@@ -1,0 +1,145 @@
+import React, { useRef, useState } from 'react';
+import { Plus, Trash2, Upload, Sparkles } from 'lucide-react';
+import { useGame } from '../../state/GameContext';
+import { parseAndValidateBackup } from '../../services/BackupService';
+import { SoundService } from '../../services/SoundService';
+import { LearniverseLogo } from '../ui/LearniverseLogo';
+import { GlossyCoinIcon, GlossyStarIcon, HeroBeanPortrait } from '../ui/MascotIllustrations';
+
+// 本機個人檔案建立與選擇畫面（不需連線註冊登入，所有資料皆存於目前瀏覽器）
+export const ProfileSetupScreen: React.FC = () => {
+  const { localProfiles, selectExistingProfile, deleteLocalProfile, importRestoredSave, setScreen } = useGame();
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [importError, setImportError] = useState<string | null>(null);
+
+  const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setImportError(null);
+    const text = await file.text();
+    const res = parseAndValidateBackup(text);
+    if (!res.ok || !res.data) {
+      SoundService.playWrong();
+      setImportError(res.errorMessage || '備份檔驗證失敗');
+      return;
+    }
+    SoundService.playFanfare();
+    await importRestoredSave(res.data);
+  };
+
+  return (
+    <div className="fixed inset-0 overflow-y-auto custom-scroll bg-gradient-to-b from-[#55B3FA] via-[#90D5FF] to-[#E6F7FF] flex flex-col items-center justify-center p-4 md:p-8">
+      <div className="mb-6 flex flex-col items-center">
+        <LearniverseLogo size="lg" />
+      </div>
+
+      <div className="w-full max-w-2xl modal-card rounded-[32px] p-5 md:p-7">
+        <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h2 className="text-xl md:text-2xl font-black text-[#4B2C08]">選擇冒險者檔案</h2>
+            <p className="text-xs md:text-sm font-bold text-[#8A5A20]">
+              純本機單人學習冒險（紀錄保存在此瀏覽器，可隨時匯出備份）
+            </p>
+          </div>
+          <button
+            onClick={() => {
+              SoundService.playClick();
+              setScreen('characterCreation');
+            }}
+            className="gold-cta inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-black text-[#4A2805]"
+          >
+            <Plus className="w-4 h-4 stroke-[3]" />
+            建立新冒險者
+          </button>
+        </div>
+
+        {localProfiles.length === 0 ? (
+          <div className="rounded-2xl bg-[#FFFDF8] border-2 border-dashed border-[#DFB571] p-6 text-center">
+            <div className="mx-auto w-20 h-20 mb-2">
+              <HeroBeanPortrait className="w-20 h-20" />
+            </div>
+            <p className="text-base font-black text-[#5C3A12]">歡迎來到六年級 3D 學習冒險世界！</p>
+            <p className="text-xs md:text-sm font-bold text-[#8B6837] mt-1">
+              點擊上方「建立新冒險者」，只要 10 秒就能捏出你的可愛小星星出發囉！
+            </p>
+            <button
+              onClick={() => {
+                SoundService.playClick();
+                setScreen('characterCreation');
+              }}
+              className="mt-4 gold-cta inline-flex items-center gap-2 px-6 py-3 rounded-full text-base font-black text-[#4A2805]"
+            >
+              <Sparkles className="w-5 h-5" />
+              馬上建立我的角色
+            </button>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-64 overflow-y-auto custom-scroll pr-1">
+            {localProfiles.map((p) => (
+              <div
+                key={p.id}
+                onClick={() => {
+                  SoundService.playClick();
+                  selectExistingProfile(p.id);
+                }}
+                className="group relative flex items-center gap-3 p-3.5 rounded-2xl bg-white border-2 border-[#E4BE7E] hover:border-[#F29E1C] hover:shadow-md cursor-pointer transition"
+              >
+                <HeroBeanPortrait bodyColor={p.appearance?.bodyColor || '#FFD140'} className="w-14 h-14 shrink-0" />
+                <div className="flex-1 min-w-0">
+                  <div className="flex items-center gap-2">
+                    <span className="font-black text-base text-[#4B2C08] truncate">{p.name}</span>
+                    <span className="px-2 py-0.5 rounded-full bg-[#3A569E] text-white text-sm font-black">
+                      Lv.{p.level}
+                    </span>
+                  </div>
+                  <div className="flex items-center gap-3 mt-1 text-xs font-bold text-[#7A5928]">
+                    <span className="inline-flex items-center gap-1">
+                      <GlossyStarIcon className="w-4 h-4" />
+                      {p.stars}
+                    </span>
+                    <span className="inline-flex items-center gap-1">
+                      <GlossyCoinIcon className="w-4 h-4" />
+                      {p.coins.toLocaleString()}
+                    </span>
+                  </div>
+                </div>
+                <button
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    if (window.confirm(`確定要刪除本機檔案「${p.name}」嗎？建議刪除前先匯出備份喔！`)) {
+                      deleteLocalProfile(p.id);
+                    }
+                  }}
+                  title="刪除此本機檔案"
+                  className="p-2 rounded-full text-slate-400 hover:text-rose-500 hover:bg-rose-50 transition"
+                >
+                  <Trash2 className="w-4 h-4" />
+                </button>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {/* 匯入 JSON 備份還原區 */}
+        <div className="mt-5 pt-4 border-t-2 border-[#EAD09B] flex flex-wrap items-center justify-between gap-2">
+          <div className="text-xs font-bold text-[#7F5C2D]">
+            在其他瀏覽器或裝置有存檔備份嗎？可匯入 JSON 備份檔還原：
+          </div>
+          <input ref={fileRef} type="file" accept=".json,application/json" className="hidden" onChange={handleImportFile} />
+          <button
+            onClick={() => fileRef.current?.click()}
+            className="cream-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-black text-[#5D370C]"
+          >
+            <Upload className="w-3.5 h-3.5" />
+            匯入備份檔 (.json)
+          </button>
+        </div>
+        {importError && (
+          <div className="mt-2 p-2.5 rounded-xl bg-rose-50 border border-rose-300 text-xs font-bold text-rose-700">
+            ⚠️ {importError}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};

@@ -1,0 +1,483 @@
+[
+  {
+    "id": "ENGL-BOSS-Q001",
+    "subjectId": "english",
+    "unitId": "english-boss",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "Phonics 3–5 跨單元辨音大檢核",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "【Phonics 期末辨音魔王】下列四組單字畫線／斜體字母的母音發音比較，哪一組兩個字的「發音完全相同」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "cry 與 candy（分別發 /aɪ/ 與 /i/）"
+      },
+      {
+        "id": "B",
+        "text": "cow 與 snow（分別發 /aʊ/ 與 /oʊ/）"
+      },
+      {
+        "id": "C",
+        "text": "house 與 yellow（分別發 /aʊ/ 與 /oʊ/）"
+      },
+      {
+        "id": "D",
+        "text": "boil 與 toy（均發 /ɔɪ/）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "唸唸看四組字：cry(/aɪ/) vs candy(/i/)、cow(/aʊ/) vs snow(/oʊ/)、boil vs toy……！",
+    "explanation": {
+      "summary": "只有 boil (/bɔɪl/) 與 toy (/tɔɪ/) 的 oi/oy 都發相同的 /ɔɪ/；字尾 -y 與字中/字尾 ow 皆各有兩套發音規則！",
+      "steps": [
+        "Phonics 3：單音節字尾 y (cry /aɪ/) ≠ 多音節字尾 y (candy /i/)。",
+        "Phonics 4：字中 oi 與字尾 oy 皆發 /ɔɪ/。",
+        "Phonics 5：cow/house (/aʊ/) ≠ snow/yellow (/oʊ/)。"
+      ],
+      "whyCorrect": "同時涵蓋 Phonics Fun 3、4、5 三課最愛考的辨音陷阱！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "Phonics 3–5 跨單元辨音大檢核"
+        },
+        "caption": "Phonics 3–5 跨單元辨音大檢核"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪一組與「mouth 和 crown」一樣都發 /aʊ/？",
+        "options": [
+          {
+            "id": "A",
+            "text": "out 與 town"
+          },
+          {
+            "id": "B",
+            "text": "snow 與 cloud"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Exact match! out 與 town 都發 /aʊ/!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Super Fun 8 跨單元期末總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 國小六上英語期末考 Phonics 辨音高頻考古題"
+    },
+    "audioText": "cry, puppy, snow, flower, coin, enjoy"
+  },
+  {
+    "id": "ENGL-BOSS-Q002",
+    "subjectId": "english",
+    "unitId": "english-boss",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "價格單複數與結帳實戰推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "在百貨公司櫃檯購買兩件以上或成雙物品（如 sunglasses 太陽眼鏡、jeans 牛仔褲）時，下列哪一組「問句＋答句」文法最正確？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How many are the jeans? — They are seven hundred fifty dollar."
+      },
+      {
+        "id": "B",
+        "text": "What is the jeans? — There are seven hundred dollars."
+      },
+      {
+        "id": "C",
+        "text": "How much are the jeans? — They are seven hundred and fifty dollars."
+      },
+      {
+        "id": "D",
+        "text": "How much is the jeans? — It is seven hundred and fifty dollars."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "成對／兩條褲管的物品 jeans/shoes/socks 在英文永遠當複數！問價格用 How much，be動詞用 are，回答用 They are 且超過 1 元 dollar 要加 s！",
+    "explanation": {
+      "summary": "成對物品用複數 be 動詞 are 與代名詞 They are；百元數字 hundred 不加 s，貨幣 dollars 要加 s。",
+      "steps": [
+        "確認疑問詞：問價格用 How much（不用 How many）。",
+        "確認單複數一致：jeans → are / They are。",
+        "檢查幣別單位：hundred 不加 s，dollars 加 s。"
+      ],
+      "whyCorrect": "這道期末魔王題集合了台灣小六英檢最容易失分的三個文法陷阱。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "價格單複數與結帳實戰推論"
+        },
+        "caption": "價格單複數與結帳實戰推論"
+      },
+      "similarQuestion": {
+        "prompt": "購買單一頂帽子 cap (190元) 時，正確對話是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "How much is the cap? — It’s one hundred and ninety dollars."
+          },
+          {
+            "id": "B",
+            "text": "How much are the cap? — They’re one ninety dollar."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Perfect! 單數用 is / It’s!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Super Fun 8 跨單元期末總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 Topic 2 月考文法高頻陷阱題"
+    },
+    "audioText": "How much are the sunglasses? They are four hundred and eighty dollars."
+  },
+  {
+    "id": "ENGL-BOSS-Q003",
+    "subjectId": "english",
+    "unitId": "english-boss",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "餐廳點餐完整句型重組",
+    "difficulty": "challenge",
+    "type": "ordering",
+    "question": "【魔王句型重組】請將下列詞彙排成文法正確的問句（你姊姊晚餐想吃什麼？）：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "What would"
+      },
+      {
+        "id": "2",
+        "text": "your sister"
+      },
+      {
+        "id": "3",
+        "text": "like"
+      },
+      {
+        "id": "4",
+        "text": "for dinner?"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "疑問詞 What ＋ 情態助動詞 would ＋ 主詞 your sister ＋ 原形動詞 like ＋ for dinner?",
+    "explanation": {
+      "summary": "What would your sister like for dinner?",
+      "steps": [
+        "注意 would 是助動詞，所以就算主詞是第三人稱單數 your sister，like 依然維持原形！"
+      ],
+      "whyCorrect": "合併了 Topic 2 的 would you like 句型與 Review 2 的三餐表達。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-dialogue",
+        "params": {
+          "sentence": "What would your sister like for dinner?"
+        },
+        "caption": "英文句型語序重組"
+      },
+      "similarQuestion": {
+        "prompt": "這題如果她決定點一份牛排，應該幫她回答？",
+        "options": [
+          {
+            "id": "A",
+            "text": "She would like steak for dinner."
+          },
+          {
+            "id": "B",
+            "text": "She would likes a steak."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Super! would 後面一樣接原形 like!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Super Fun 8 跨單元期末總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 國小六上句型重組段考題"
+    },
+    "audioText": "What would your sister like for dinner?"
+  },
+  {
+    "id": "ENGL-BOSS-Q004",
+    "subjectId": "english",
+    "unitId": "english-boss",
+    "knowledgePointId": "en-chart-reading",
+    "knowledgePointName": "菜單折扣與對話結帳素養題",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "閱讀菜單與對話，Amy 在店裡內用點完餐後拿出 500 元鈔票結帳，店員應該找給她多少元？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "270 dollars（總消費 230 元，找回 270 元）"
+      },
+      {
+        "id": "B",
+        "text": "255 dollars（總消費 245 元）"
+      },
+      {
+        "id": "C",
+        "text": "310 dollars（總消費 190 元）"
+      },
+      {
+        "id": "D",
+        "text": "150 dollars（只算了套餐價錢）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "注意讀懂 \"Combo A\" ($150) ＋ \"two ice creams\" ($40 × 2)！算完總價後再用 500 元減掉喔！",
+    "explanation": {
+      "summary": "Combo A = $150；two ice creams = $40 × 2 = $80；總共 $230；$500 - $230 = $270。",
+      "steps": [
+        "看清點餐清單：Combo A ($150) + 2 個冰淇淋 ($80) = $230。",
+        "確認付款計算找零：$500 - $230 = $270。"
+      ],
+      "whyCorrect": "真實結合餐廳英語閱讀、複數計算與購物找零推理！",
+      "wrongOptionsReason": {
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "菜單折扣與對話結帳素養題"
+        },
+        "caption": "菜單折扣與對話結帳素養題"
+      },
+      "similarQuestion": {
+        "prompt": "如果店員另外問 Amy: \"For here or to go?\" 從上文對話她選哪一種？",
+        "options": [
+          {
+            "id": "A",
+            "text": "For here（內用）"
+          },
+          {
+            "id": "B",
+            "text": "To go（外帶）"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Reading detail 100 分！她清楚說了 for here!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Super Fun 8 跨單元期末總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 Review 2 素養導向閱讀理解題"
+    },
+    "readingPassage": "【Happy Diner Weekend Menu】\n• Hamburger: $85   • French Fries: $45\n• Corn Soup: $35   • Ice Cream: $40\n• Combo A (Hamburger + Fries + Corn Soup): $150\nClerk: \"May I take your order?\"\nAmy: \"I’d like Combo A and two ice creams, for here, please.\""
+  },
+  {
+    "id": "ENGL-BOSS-Q005",
+    "subjectId": "english",
+    "unitId": "english-boss",
+    "knowledgePointId": "en-food-vocab",
+    "knowledgePointName": "跨單元聽力情境綜合判斷",
+    "difficulty": "challenge",
+    "type": "listening",
+    "question": "【魔王聽力挑戰】仔細聽結帳對話，下面哪一個選項同時符合「金額」與「男孩的回應」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "總金額 $316；男孩向店員買了三個塑膠袋"
+      },
+      {
+        "id": "B",
+        "text": "總金額 $360；男孩點了一杯紅茶並要求外帶袋子"
+      },
+      {
+        "id": "C",
+        "text": "總金額 $260；男孩覺得太貴決定不買了"
+      },
+      {
+        "id": "D",
+        "text": "總金額 $360；男孩自備購物袋所以禮貌拒絕袋子"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "注意聽數字 three hundred and _____(60 還是 16？)，再聽 Boy 說 \"No, thank you. I have my own bag.\"！",
+    "explanation": {
+      "summary": "金額為 three hundred and sixty ($360)；男孩因自備購物袋（my own bag）而說 No, thank you.",
+      "steps": [
+        "辨識數字：sixty (60) 非 sixteen (16)。",
+        "理解回應：自備袋子拒買袋子，環保又有禮貌。"
+      ],
+      "whyCorrect": "將數字聽辨、禮貌對話與生活環保素養完美融合。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "跨單元聽力情境綜合判斷"
+        },
+        "caption": "跨單元聽力情境綜合判斷"
+      },
+      "similarQuestion": {
+        "prompt": "當店員問要不要購物袋而我們不需要時，哪句話最得體？",
+        "options": [
+          {
+            "id": "A",
+            "text": "No, thank you. I have a bag."
+          },
+          {
+            "id": "B",
+            "text": "Go away!"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Polite and clear! 真有禮貌！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Super Fun 8 跨單元期末總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "國小六上英語期末聽力綜合評量仿真題"
+    },
+    "audioText": "Clerk: That’s three hundred and sixty dollars. Would you like a bag? Boy: No, thank you. I have my own bag."
+  },
+  {
+    "id": "ENGL-BOSS-Q006",
+    "subjectId": "english",
+    "unitId": "english-boss",
+    "knowledgePointId": "en-ou",
+    "knowledgePointName": "Phonics + 三餐主題終極拼寫解鎖",
+    "difficulty": "challenge",
+    "type": "spelling",
+    "question": "【最終英文拼字密碼】一天最重要的一餐「早餐」（共 9 個字母，可拆為 break + fast）：",
+    "media": null,
+    "options": [
+      {
+        "id": "0",
+        "text": "b"
+      },
+      {
+        "id": "1",
+        "text": "r"
+      },
+      {
+        "id": "2",
+        "text": "e"
+      },
+      {
+        "id": "3",
+        "text": "a"
+      },
+      {
+        "id": "4",
+        "text": "k"
+      },
+      {
+        "id": "5",
+        "text": "f"
+      },
+      {
+        "id": "6",
+        "text": "s"
+      },
+      {
+        "id": "7",
+        "text": "t"
+      },
+      {
+        "id": "8",
+        "text": "l"
+      }
+    ],
+    "answer": {
+      "acceptableText": [
+        "breakfast"
+      ]
+    },
+    "hint": "先拼「休息 break」(5字)，再拼「禁食/快 fast」(4字)，合起來就是打破整夜空腹的第一餐！",
+    "explanation": {
+      "summary": "b-r-e-a-k-f-a-s-t ＝ breakfast（早餐）。",
+      "steps": [
+        "break (b-r-e-a-k) ＋ fast (f-a-s-t) ＝ breakfast。"
+      ],
+      "whyCorrect": "掌握詞源拆字法能幫助永遠拼對這個六年級最容易拼錯的高難度單字！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "breakfast"
+        },
+        "caption": "拼字規則：breakfast"
+      },
+      "similarQuestion": {
+        "prompt": "早餐常吃的雞蛋與牛奶，在句中「I have milk and eggs _____ breakfast.」介系詞用哪一個？",
+        "options": [
+          {
+            "id": "A",
+            "text": "for"
+          },
+          {
+            "id": "B",
+            "text": "to"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Congratulations! for breakfast / lunch / dinner 完全滿分破關！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Super Fun 8 跨單元期末總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 全冊字彙總檢核"
+    },
+    "audioText": "breakfast"
+  }
+]

@@ -1,0 +1,1105 @@
+[
+  {
+    "id": "SCIE-U05-Q001",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-make",
+    "knowledgePointName": "電磁鐵製作 (漆包線磨漆與鐵棒)",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "製作「電磁鐵」時，我們使用漆包線一圈一圈朝同一方向繞在吸管或「哪一種金屬棒」上，才能讓吸迴紋針的磁力大幅增強？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "木頭竹筷"
+      },
+      {
+        "id": "B",
+        "text": "塑膠吸管（無鐵芯）"
+      },
+      {
+        "id": "C",
+        "text": "玻璃棒"
+      },
+      {
+        "id": "D",
+        "text": "鐵棒（或大鐵釘）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "線圈裡面放入會被磁化的「＿＿」芯，磁力可以瞬間增強好幾十倍！",
+    "explanation": {
+      "summary": "只有鐵磁性物質（如鐵棒、鋼釘）能被電流磁場磁化而大幅增強電磁鐵磁力；木棒、銅棒、鋁棒或塑膠都無法。",
+      "steps": [
+        "確認電磁鐵三大核心零件：電池（電源）、漆包線圈、鐵棒（鐵芯）。"
+      ],
+      "whyCorrect": "這是單元四-2 最基礎的製作概念。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電磁鐵製作 (漆包線磨漆與鐵棒)"
+        },
+        "caption": "科學觀察圖示：電磁鐵製作 (漆包線磨漆與鐵棒)"
+      },
+      "similarQuestion": {
+        "prompt": "如果實驗中把線圈裡面的鐵棒抽出來，換成一根「鋁棒」或「竹筷」，通電後磁力會怎麼變化？",
+        "options": [
+          {
+            "id": "A",
+            "text": "磁力變得極微弱（甚至吸不起迴紋針）"
+          },
+          {
+            "id": "B",
+            "text": "磁力變得比鐵棒還要強十倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！鋁和竹筷不能被強力磁化！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q002",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-make",
+    "knowledgePointName": "漆包線刮漆原因",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "纏繞完漆包線後，我們必須用砂紙把漆包線「兩端接觸電池夾子的絕緣漆徹底磨掉」，露出亮亮的銅線，這樣做的主要原因是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "磨掉外皮才會讓銅線變成磁鐵吸住木頭"
+      },
+      {
+        "id": "B",
+        "text": "如果沒磨掉電池就會爆炸起火"
+      },
+      {
+        "id": "C",
+        "text": "外層漆是絕緣體不導電；磨除絕緣漆露出裡面銅線才能接通電源形成通路"
+      },
+      {
+        "id": "D",
+        "text": "純粹為了讓電線看起來亮晶晶比較漂亮"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "漆包線表面有一層透明或紅色的「漆」，這層漆導不導電？為什麼線圈中間繞的地方不用磨？",
+    "explanation": {
+      "summary": "線圈中間保留絕緣漆可防止圈與圈之間彼此短路；兩端接點必須磨漆才能導電形成通路。",
+      "steps": [
+        "區分線圈段（留漆絕緣防短路）與兩端接頭（磨漆露出銅芯導電）。"
+      ],
+      "whyCorrect": "這是動手實作電磁鐵最常失敗卡關的第一名原因！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "漆包線刮漆原因"
+        },
+        "caption": "科學觀察圖示：漆包線刮漆原因"
+      },
+      "similarQuestion": {
+        "prompt": "如果實驗發現電磁鐵完全沒反應吸不起東西，第一步最常檢查哪兩個地方？",
+        "options": [
+          {
+            "id": "A",
+            "text": "兩端漆包線有沒有確實磨乾淨，以及電池有無電力與接觸良好"
+          },
+          {
+            "id": "B",
+            "text": "檢查教室窗戶有沒有關"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超實用的實驗除錯 CheckList！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q003",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "線圈數、電池串聯與磁極改變",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "想讓同一個電磁鐵能「吸起更多顆迴紋針（磁力變強）」，下列哪兩種做法最有效？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "把電池拿掉不接電"
+      },
+      {
+        "id": "B",
+        "text": "增加線圈纏繞圈數，或串聯更多顆電池加大電流"
+      },
+      {
+        "id": "C",
+        "text": "把鐵棒抽出來丟掉"
+      },
+      {
+        "id": "D",
+        "text": "減少線圈圈數到只剩 1 圈"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想想電線繞 20 圈 vs 60 圈、串聯 1 顆電池 vs 2 顆電池！",
+    "explanation": {
+      "summary": "線圈匝數越多、串聯電池越多（電流越大），電磁鐵產生的磁力越強。",
+      "steps": [
+        "記憶兩大增強磁力法寶：① 多繞幾圈；② 串聯增加電池數。"
+      ],
+      "whyCorrect": "掌握電磁鐵磁力強弱的兩大操縱變因。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "線圈數、電池串聯與磁極改變"
+        },
+        "caption": "科學觀察圖示：線圈數、電池串聯與磁極改變"
+      },
+      "similarQuestion": {
+        "prompt": "若保持電池數量不變，將 30 圈線圈加繞成 60 圈（同方向），磁力會怎麼變化？",
+        "options": [
+          {
+            "id": "A",
+            "text": "吸起的迴紋針數明顯變多（磁力增強）"
+          },
+          {
+            "id": "B",
+            "text": "磁力完全歸零"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！多繞一倍圈數力量會大幅提升！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q004",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "電磁鐵也有南北兩極且可改變",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "通電後的電磁鐵就像一般長條形磁鐵一樣，兩端分別是磁力最強的 N 極與 S 極；而且如果把電池正負極反接，兩端的 N、S 磁極位置也會跟著對調。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "還記得「通電導線反接電池會反轉磁場方向」嗎？所以電磁鐵磁極也能隨電流方向反轉喔！",
+    "explanation": {
+      "summary": "True！電磁鐵兩端具有磁極（磁力最強），且反接電池正負極（或改變纏繞方向）都會使 N、S 極互換！",
+      "steps": [
+        "確認磁極特性（同極相斥異極相吸）以及極性可調（電流方向 / 線圈繞向）。"
+      ],
+      "whyCorrect": "這正是電磁鐵比永久磁鐵更靈活、能應用在馬達旋轉的關鍵！",
+      "wrongOptionsReason": {
+        "F": "電磁鐵確實有南北極，而且把電池反接就能立刻把 N、S 極對調喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電磁鐵也有南北兩極且可改變"
+        },
+        "caption": "科學觀察圖示：電磁鐵也有南北兩極且可改變"
+      },
+      "similarQuestion": {
+        "prompt": "要怎麼輕鬆檢測電磁鐵的左端現在是 N 極還是 S 極？",
+        "options": [
+          {
+            "id": "A",
+            "text": "把指北針靠近左端，看誰被吸過來（吸引指北針 N 極的就是 S 極；吸引 S 極的就是 N 極）"
+          },
+          {
+            "id": "B",
+            "text": "用手摸摸看有沒有熱熱的"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "實驗檢測方法完全正確！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q005",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-make",
+    "knowledgePointName": "電磁鐵各部位磁力分佈",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "將一根通電的長條狀電磁鐵（繞滿漆包線的長鐵棒）靠近整盒迴紋針，你會看到鐵棒哪個位置吸起來的迴紋針數量「最多」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "正中央部位吸得比兩端還多"
+      },
+      {
+        "id": "B",
+        "text": "整條鐵棒只有最右端會吸、左端完全不吸"
+      },
+      {
+        "id": "C",
+        "text": "從頭到尾一顆都吸不到"
+      },
+      {
+        "id": "D",
+        "text": "鐵棒的「左右兩端（兩磁極）」吸起最多"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "長條電磁鐵就像一條條形磁鐵，磁鐵哪兩個地方吸力最強？",
+    "explanation": {
+      "summary": "磁鐵與長條電磁鐵都是「兩端磁極磁力最強、正中間磁力最弱」。",
+      "steps": [
+        "比對長條形磁鐵兩端磁極分佈規律。"
+      ],
+      "whyCorrect": "將舊經驗（三年級磁鐵）與新知識（六年級電磁鐵）連結驗證。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電磁鐵各部位磁力分佈"
+        },
+        "caption": "科學觀察圖示：電磁鐵各部位磁力分佈"
+      },
+      "similarQuestion": {
+        "prompt": "如果斷掉電源後，用這根鐵棒重新靠近迴紋針，正常應該發生什麼（若使用純軟鐵棒）？",
+        "options": [
+          {
+            "id": "A",
+            "text": "迴紋針會掉落下來，只剩極微弱或幾乎沒有殘磁"
+          },
+          {
+            "id": "B",
+            "text": "永遠吸住再也掉不下來"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！通電就有磁、斷電就消磁正是電磁鐵最大特點！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q006",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "安全與電力注意",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "製作電磁鐵進行多次測試時，如果長時間持續把電源接通都不拔掉開關，會產生什麼問題？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "電池的電量反而會自己越用越多充滿電"
+      },
+      {
+        "id": "B",
+        "text": "教室里的指北針會全部變成風車轉動"
+      },
+      {
+        "id": "C",
+        "text": "電池電量快速耗盡、電線與鐵棒容易發燙過熱造成危險，且影響後續測試公平性"
+      },
+      {
+        "id": "D",
+        "text": "電磁鐵會在十分鐘後自動變成黃金"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "電能同時有部分變成「熱能」浪費了，而且電池沒電後後面的測量會變不準喔！",
+    "explanation": {
+      "summary": "每次吸起迴紋針讀完數量應立即斷電降溫，既安全又能防止電池沒電造成數據失準。",
+      "steps": [
+        "理解實驗安全與數據維持穩定的重要性。"
+      ],
+      "whyCorrect": "科學逃脫實驗每次通電都有熱風險控管概念！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "安全與電力注意"
+        },
+        "caption": "科學觀察圖示：安全與電力注意"
+      },
+      "similarQuestion": {
+        "prompt": "做比較線圈 20 圈與 40 圈的對照實驗時，為了確保電池沒過度耗損影響公平，最好怎麼做？",
+        "options": [
+          {
+            "id": "A",
+            "text": "每次迅速測完立刻斷電，並使用電量充足的新電池"
+          },
+          {
+            "id": "B",
+            "text": "讓第一組開著電一小時再換測第二組"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常嚴謹！快測快斷才能保住數據公平與手的安全！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q007",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "決定電磁鐵磁極的兩個關鍵因素",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小誠和小安製作電磁鐵。兩人的電池放法（正極皆朝右）完全相同，但小誠的線圈是「順時針（由上往下繞）」，小安的線圈卻「反過來繞（由下往上繞）」。測出來兩根電磁鐵的磁極方向會一樣嗎？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "兩人兩端都會同時變成 N 極沒有 S 極"
+      },
+      {
+        "id": "B",
+        "text": "會相反！因為線圈繞法方向相反，會讓電流繞鐵棒旋轉的方向相反，磁極就會互換"
+      },
+      {
+        "id": "C",
+        "text": "絕對一樣，線圈怎麼亂繞都沒有差別"
+      },
+      {
+        "id": "D",
+        "text": "小安反著繞會讓電磁鐵完全失去磁性變塑膠"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "決定電磁鐵 N、S 極有兩把鑰匙：① 電池正負極方向；② 線圈「纏繞方向」！",
+    "explanation": {
+      "summary": "電流方向（電池正負極）和線圈繞向這兩者只要改變其中一項，電磁鐵的 N/S 磁極就會對調。",
+      "steps": [
+        "記憶改變磁極雙因素：換電池正負極 OR 改線圈繞向。"
+      ],
+      "whyCorrect": "很多學生只記住換電池極性會換極，容易忘記「纏繞方向」同樣決定磁極！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "決定電磁鐵磁極的兩個關鍵因素"
+        },
+        "caption": "科學觀察圖示：決定電磁鐵磁極的兩個關鍵因素"
+      },
+      "similarQuestion": {
+        "prompt": "小安不小心繞反了，如果不重新拆開重繞線圈，他可以怎麼一秒把 N/S 極調成跟小誠一模一樣？",
+        "options": [
+          {
+            "id": "A",
+            "text": "把自己的電池正負極反過來放即可！"
+          },
+          {
+            "id": "B",
+            "text": "把鐵棒塗上油漆"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "機智！！一秒反轉電池就能修正纏繞方向的差異！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q008",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-make",
+    "knowledgePointName": "線圈必須朝同一方向繞的原因",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "如果有人在纏繞漆包線時，先順時針繞了 25 圈，手一滑後半段又「倒轉方向」逆時針在同一支鐵棒上面反繞了 25 圈，結果這支電磁鐵吸得起迴紋針嗎？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "幾乎吸不起來！因為順時針 25 圈與逆時針 25 圈產生的相反磁場剛好互相抵銷了"
+      },
+      {
+        "id": "B",
+        "text": "會吸得比原來強兩倍！像螺旋槳一樣轉動"
+      },
+      {
+        "id": "C",
+        "text": "左邊吸銅幣、右邊吸塑膠尺"
+      },
+      {
+        "id": "D",
+        "text": "會把電池變成充電寶"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "前面 25 圈把左邊變成 N 極、後面反繞的 25 圈卻把左邊推成 S 極，拔河打平會怎樣？",
+    "explanation": {
+      "summary": "纏繞線圈時「全程必須保持同一方向」疊加磁場；若來回反繞會使磁力彼此抵銷歸零。",
+      "steps": [
+        "理解雙向抵銷因果：+25 ＋ (-25) ＝ 0 磁力。"
+      ],
+      "whyCorrect": "這和單元四-1 雙股反向電流抵銷的原理完美呼應！",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "線圈必須朝同一方向繞的原因"
+        },
+        "caption": "科學觀察圖示：線圈必須朝同一方向繞的原因"
+      },
+      "similarQuestion": {
+        "prompt": "因此若一不小心繞錯半圈方向，正確補救是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "拉開回到錯的那一圈，確保全部同方向一層一層整齊繞過去"
+          },
+          {
+            "id": "B",
+            "text": "直接用膠水黏起來繼續隨便亂繞"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "耐心理順線圈才會做出最強電磁鐵！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q009",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "控制變因實驗設計",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "實驗題組：想驗證「線圈數是否影響電磁鐵磁力」，已知甲組繞 30 圈、接 1 顆電池、用大鐵釘；則對照的乙組應改繞 60 圈，且必須接「＿」顆同廠牌新電池並用相同的鐵釘。（填阿拉伯數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "1"
+      ]
+    },
+    "hint": "既然要研究「線圈數」的影響，其他變因（電池數、鐵釘材質大小）必須完全相同喔！",
+    "explanation": {
+      "summary": "操縱變因是「線圈數（30 vs 60）」，因此電池數必須維持控制變因不變（皆為 1 顆）。",
+      "steps": [
+        "確認唯一改變量＝線圈圈數。",
+        "鎖定電池數＝1 顆。"
+      ],
+      "whyCorrect": "鞏固科學公平實驗的核心技巧。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "控制變因實驗設計"
+        },
+        "caption": "科學觀察圖示：控制變因實驗設計"
+      },
+      "similarQuestion": {
+        "prompt": "如果乙組變成「60 圈 ＋ 2 顆電池」，雖然吸起超多迴紋針，能直接說「一定是圈數變多造成的」嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不行，因為電池數也同時改了（變因不唯一）"
+          },
+          {
+            "id": "B",
+            "text": "可以，數字越大越好"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超級穩健的科學邏輯！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q010",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-make",
+    "knowledgePointName": "標準電磁鐵製作工序",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "請將科學課「製作一支可用的電磁鐵」標準流程依正確先後順序排列出來：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "將漆包線預留約 10 公分接頭後，朝同一方向均勻緊密地繞在鐵棒上 40 圈。"
+      },
+      {
+        "id": "2",
+        "text": "用膠帶固定線圈兩端防止鬆脫，再用砂紙把兩端預留接頭上的絕緣漆完全刮磨乾淨。"
+      },
+      {
+        "id": "3",
+        "text": "用導線將兩端磨亮的銅線接頭連接到電池座與開關。"
+      },
+      {
+        "id": "4",
+        "text": "按下開關通電，測試並計算鐵棒兩端能吸起幾根迴紋針後立即斷電。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "先同向繞線(1) → 固定＋刮除接頭絕緣漆(2) → 接電池開關(3) → 通電測試並斷電(4)！",
+    "explanation": {
+      "summary": "步驟嚴謹：繞線固定 → 除漆導通 → 接電源 → 測試紀錄安全斷電。",
+      "steps": [
+        "依動手製作先後次序排列。"
+      ],
+      "whyCorrect": "在實驗逃脫模式讓學生內化正確動手順序。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "標準電磁鐵製作工序"
+        },
+        "caption": "科學觀察圖示：標準電磁鐵製作工序"
+      },
+      "similarQuestion": {
+        "prompt": "如果沒有用砂紙刮除兩端絕緣漆（忽略第 2 步後半），在步驟 4 時將會發生什麼情況？",
+        "options": [
+          {
+            "id": "A",
+            "text": "電路斷路無法通電，一顆迴紋針也吸不起來"
+          },
+          {
+            "id": "B",
+            "text": "吸力直接變成十倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，不磨漆就形成斷路啦！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q011",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "鐵芯殘磁現象認識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "實驗室有些同學用「普通鋼釘（含碳鋼）」當鐵芯做電磁鐵，斷開電源後卻發現鋼釘竟然還微微吸得住一兩根迴紋針！這最可能發生了什麼物理現象？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "這證明鋼釘其實是用塑膠做的"
+      },
+      {
+        "id": "B",
+        "text": "鋼釘被通電線圈磁化後保留了一部分永久磁性（殘磁現象），而較純的「軟鐵棒」斷電後消磁最乾淨"
+      },
+      {
+        "id": "C",
+        "text": "因為迴紋針上有雙面膠黏在鋼釘上"
+      },
+      {
+        "id": "D",
+        "text": "因為斷電後電池其實還在秘密發射無線電波"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "有些含碳鋼鐵材被強磁場磁化後容易變成「暫時的小磁鐵（留有殘磁）」，純軟鐵則馬上退磁！",
+    "explanation": {
+      "summary": "鋼釘容易保留殘磁成為永久磁鐵材料；工業或實驗室電磁鐵偏好使用「軟鐵芯」以便一斷電立即放開重物。",
+      "steps": [
+        "理解軟鐵（易磁化也易退磁）vs 硬鋼（不易退磁，可做永久磁鐵）的差異。"
+      ],
+      "whyCorrect": "解答做實驗時經常遇到的真實「斷電卻吸住一兩根」現象！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "鐵芯殘磁現象認識"
+        },
+        "caption": "科學觀察圖示：鐵芯殘磁現象認識"
+      },
+      "similarQuestion": {
+        "prompt": "如果要用「廢鐵回收場的大型電磁鐵吊車」吊起廢汽車後在目標區「一鍵全部放下來」，鐵芯該選軟鐵還是硬鋼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "軟鐵芯（斷電馬上退磁放開廢汽車！）"
+          },
+          {
+            "id": "B",
+            "text": "硬鋼（斷電還黏在車上放不下來）"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "應用得太棒了！不然廢汽車甩不下來就糟糕了！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q012",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "線圈與電池數據判讀",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "若想在實驗機關門吸起「至少 20 根迴紋針」才能把鋼鐵門栓拉開，參照上表規律，應該把裝備設定成哪一組（測試 D）最有機會達成？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "測試 D：60 圈 ＋ 串聯 2 顆電池"
+      },
+      {
+        "id": "B",
+        "text": "測試 D：30 圈 ＋ 並聯 2 顆電池"
+      },
+      {
+        "id": "C",
+        "text": "測試 D：15 圈 ＋ 1 顆電池"
+      },
+      {
+        "id": "D",
+        "text": "測試 D：60 圈 ＋ 0 顆電池"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "同時保留兩項最有利條件：「多線圈 (60圈)」加上「多電池串聯 (2顆)」！",
+    "explanation": {
+      "summary": "單獨加圈數到 60 或單獨串聯 2 顆電池都達 11-12 根，兩者結合並聯？不，兩者結合疊加可輕鬆突破 20 根！",
+      "steps": [
+        "閱讀對照表各條件吸起數。",
+        "選出「雙強項合併」組合。"
+      ],
+      "whyCorrect": "整合數據閱讀與實驗推論設計。",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "線圈與電池數據判讀"
+        },
+        "caption": "科學觀察圖示：線圈與電池數據判讀"
+      },
+      "similarQuestion": {
+        "prompt": "在這個實驗數據中，為了減少誤差，老師建議每次都重複測三次再算「平均吸起幾根」，目的是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "減少單次擺放位置或讀數偶發偏差，讓結果更客觀可信"
+          },
+          {
+            "id": "B",
+            "text": "純粹為了把電池趕快用完"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "多次實驗取平均是很重要的科學嚴謹精神！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    },
+    "readingPassage": "實驗數據表：\n• 測試 A (30 圈, 串聯 1 顆電池)：平均吸起 5 根迴紋針\n• 測試 B (60 圈, 串聯 1 顆電池)：平均吸起 11 根迴紋針\n• 測試 C (30 圈, 串聯 2 顆電池)：平均吸起 12 根迴紋針"
+  },
+  {
+    "id": "SCIE-U05-Q013",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "同方向繞法 vs 電源與磁極綜合推理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "如果我們希望「電磁鐵甲的右端」與「電磁鐵乙的左端」產生強烈的「互相吸引」將機關鎖扣拉合，電磁鐵乙應該怎麼接電源？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "讓乙的左端變成「N 極」，這樣 N 對 N 才會吸得緊緊的"
+      },
+      {
+        "id": "B",
+        "text": "只要把乙的電池拔掉不接電，兩個之間就會強烈互相吸住合併"
+      },
+      {
+        "id": "C",
+        "text": "把乙改成只繞塑膠吸管不放鐵棒"
+      },
+      {
+        "id": "D",
+        "text": "讓乙的左端變成「S 極」：也就是把乙的電源照著「與甲相同方向（左正右負）」接法連接"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "甲與乙線圈纏繞方式一模一樣，且接法照「左正右負」接的話：左端都是 S 極、右端都是 N 極！那麼甲的右端(N)遇上乙的左端(S)會相吸還是相斥？",
+    "explanation": {
+      "summary": "相同接法下兩支都是「左 S 右 N」，因此排成一列時「甲右(N) 對 乙左(S)」剛好是異極相吸！",
+      "steps": [
+        "甲：左 S、右 N。",
+        "若乙接法與甲同向：左 S、右 N。",
+        "鄰近兩端為 甲右(N) 與 乙左(S) → 異極相吸！"
+      ],
+      "whyCorrect": "考驗極度清晰的空間磁極對應能力！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "同方向繞法 vs 電源與磁極綜合推理"
+        },
+        "caption": "科學觀察圖示：同方向繞法 vs 電源與磁極綜合推理"
+      },
+      "similarQuestion": {
+        "prompt": "反之，如果想利用電磁鐵「同極相斥」把乙推開，只要把乙的電池怎麼調整？",
+        "options": [
+          {
+            "id": "A",
+            "text": "將乙的電池反接（變成左 N 右 S），甲右(N)與乙左(N)就會相斥彈開！"
+          },
+          {
+            "id": "B",
+            "text": "不用改電源直接加膠水"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "電磁鐵極性反轉開關太強大了吧！相吸相斥任你操控！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    },
+    "readingPassage": "【電磁鐵雙磁極逃脫題】\n實驗桌上由左至右並排兩支完全一樣繞法（由左向右順時針纏繞）的電磁鐵甲與乙，兩支的相鄰端點（甲的右端與乙的左端）相距 2 公分。\n已知電磁鐵甲：正極接在左端線頭、負極接右端，結果測出甲的右端是「N 極」。"
+  },
+  {
+    "id": "SCIE-U05-Q014",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-make",
+    "knowledgePointName": "漆包線故障排除診斷",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "小美照著課本繞了 50 圈漆包線、兩端也用砂紙磨到閃亮亮、電池更是剛拆封的新電池。但是接上鐵棒通電後，鐵棒還是完全沒有磁性，且電池竟然在三秒內變得超燙！你懷疑哪裡出了隱形故障？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "鐵棒因為顏色太深所以把磁力吸收掉"
+      },
+      {
+        "id": "B",
+        "text": "50 圈太多了超過 10 圈磁力會消失"
+      },
+      {
+        "id": "C",
+        "text": "漆包線某處外層絕緣漆「破損刮傷」直接碰到鐵棒或相鄰線圈，導致電流走捷徑直接「短路」沒有真正繞完 50 圈"
+      },
+      {
+        "id": "D",
+        "text": "新電池裡面一定裝的是果汁不是電"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "電池「三秒內極度發燙」＋「無磁性」＝ 電阻極小的「短路」！思考一下電流是不是偷跑捷徑沒繞線圈？",
+    "explanation": {
+      "summary": "若繞線過程刮破中間絕緣漆，電流會直接經鐵棒或相鄰銅線走捷徑短路，造成高熱卻無多圈磁場。",
+      "steps": [
+        "解讀症狀：超高溫（短捷徑電流）＋ 無磁場（未有效經過 50 圈線圈）。"
+      ],
+      "whyCorrect": "真實還原實驗室最難抓卻超有成就感的除錯題！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "漆包線故障排除診斷"
+        },
+        "caption": "科學觀察圖示：漆包線故障排除診斷"
+      },
+      "similarQuestion": {
+        "prompt": "發現電線或電池異常急速發燙時的標準急救步驟是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "迅速切斷電源斷開夾子，等冷卻後檢查絕緣皮有無破損"
+          },
+          {
+            "id": "B",
+            "text": "直接拿去泡在水裡面通電"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "安全觀念滿分！先斷電降溫再檢修！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U05-Q015",
+    "subjectId": "science",
+    "unitId": "science-unit-05",
+    "knowledgePointId": "sci-electromagnet-strength",
+    "knowledgePointName": "綜合實驗設計與變因評估",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "四位同學都想驗證「鐵棒粗細是否影響電磁鐵磁力大小」，下列哪一位同學的實驗設計「最公正合理、無其他幹擾變因」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "小雅：只用同一根鐵棒換兩個不同顏色的膠帶測試"
+      },
+      {
+        "id": "B",
+        "text": "大寶：使用長度與材質相同但「直徑不同（細 vs 粗）」的兩根純鐵棒，各繞上剛好 40 圈同一條漆包線，分別接上同顆全新電源測試"
+      },
+      {
+        "id": "C",
+        "text": "小芬：拿細鐵棒繞 30 圈接 1 顆電池；拿粗塑膠棒繞 60 圈接 2 顆電池"
+      },
+      {
+        "id": "D",
+        "text": "阿凱：拿細銅棒與粗鐵棒各繞 20 圈比誰吸得多"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "只能改變「鐵棒的粗細（直徑）」這一項！材質（純鐵）、圈數、電池數、測試方式全部要一樣！",
+    "explanation": {
+      "summary": "只有大寶嚴格鎖定了唯一操縱變因「鐵棒直徑粗細」，其餘人皆混入了材質、圈數或電池數差異。",
+      "steps": [
+        "檢視所有選項的控制變因是否一致。"
+      ],
+      "whyCorrect": "科學探究精神的最高體現：公正對照設計。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "綜合實驗設計與變因評估"
+        },
+        "caption": "科學觀察圖示：綜合實驗設計與變因評估"
+      },
+      "similarQuestion": {
+        "prompt": "如果在「用同一卷漆包線繞在粗鐵棒跟細鐵棒相同長度」時（線長其實不一樣），或統一改比「相同圈數 40 圈」，注意哪個才是我們控制的？",
+        "options": [
+          {
+            "id": "A",
+            "text": "圈數與電流大小維持相同，只比鐵芯粗細截面積影響"
+          },
+          {
+            "id": "B",
+            "text": "隨便繞到線用完不管圈數"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "思慮極度嚴密！太令人佩服了！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-2：電磁鐵",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  }
+]

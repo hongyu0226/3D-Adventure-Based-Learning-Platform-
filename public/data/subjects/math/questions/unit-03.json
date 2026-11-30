@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "MATH-U03-Q001",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "圓心角與幾分之幾圓",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "圓心角為 90° 的扇形，是幾分之幾圓？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1/2 圓"
+      },
+      {
+        "id": "B",
+        "text": "1/3 圓"
+      },
+      {
+        "id": "C",
+        "text": "1/6 圓"
+      },
+      {
+        "id": "D",
+        "text": "1/4 圓"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "一個整圓的圓心角是 360°，將圓心角除以 360°（或 360° × 分數）即可！",
+    "explanation": {
+      "summary": "整圓是 360°，因此 90° ÷ 360° ＝ 1/4 圓。",
+      "steps": [
+        "整圓的周角是 360°。",
+        "90°/360° = 1/4；360° × 1/6 = 60°。"
+      ],
+      "whyCorrect": "圓心角占 360° 的比例就是扇形占整圓的比例。",
+      "wrongOptionsReason": {
+        "A": "記得整圓總度數是 360°，不是 180° 或 100°！",
+        "B": "記得整圓總度數是 360°，不是 180° 或 100°！",
+        "C": "記得整圓總度數是 360°，不是 180° 或 100°！"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 90
+        },
+        "caption": "圓心角 90° 扇形示意圖"
+      },
+      "similarQuestion": {
+        "prompt": "圓心角 120° 的扇形是幾分之幾圓？",
+        "options": [
+          {
+            "id": "A",
+            "text": "1/3 圓"
+          },
+          {
+            "id": "B",
+            "text": "1/4 圓"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "120 ÷ 360 ＝ 1/3 圓！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q002",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "圓心角與幾分之幾圓",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "一個 1/6 圓的扇形，它的圓心角是多少度？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "90°"
+      },
+      {
+        "id": "B",
+        "text": "120°"
+      },
+      {
+        "id": "C",
+        "text": "60°"
+      },
+      {
+        "id": "D",
+        "text": "45°"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "一個整圓的圓心角是 360°，將圓心角除以 360°（或 360° × 分數）即可！",
+    "explanation": {
+      "summary": "整圓是 360°，因此 60° ÷ 360° ＝ 1/6 圓。",
+      "steps": [
+        "整圓的周角是 360°。",
+        "90°/360° = 1/4；360° × 1/6 = 60°。"
+      ],
+      "whyCorrect": "圓心角占 360° 的比例就是扇形占整圓的比例。",
+      "wrongOptionsReason": {
+        "A": "記得整圓總度數是 360°，不是 180° 或 100°！",
+        "B": "記得整圓總度數是 360°，不是 180° 或 100°！",
+        "D": "記得整圓總度數是 360°，不是 180° 或 100°！"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 60
+        },
+        "caption": "圓心角 60° 扇形示意圖"
+      },
+      "similarQuestion": {
+        "prompt": "圓心角 120° 的扇形是幾分之幾圓？",
+        "options": [
+          {
+            "id": "A",
+            "text": "1/3 圓"
+          },
+          {
+            "id": "B",
+            "text": "1/4 圓"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "120 ÷ 360 ＝ 1/3 圓！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q003",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "扇形弧長計算",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "半徑 10 公分、圓心角 180° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "15.7 公分"
+      },
+      {
+        "id": "B",
+        "text": "31.4 公分"
+      },
+      {
+        "id": "C",
+        "text": "51.4 公分"
+      },
+      {
+        "id": "D",
+        "text": "41.4 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "弧長 ＝ 直徑 (20) × 3.14 × (180/360)",
+    "explanation": {
+      "summary": "弧長計算結果為 31.4 公分。",
+      "steps": [
+        "占圓比例 ＝ 180° ÷ 360° ＝ 0.5 圓。",
+        "弧長 ＝ 20 × 3.14 × (180/360) ＝ 31.4 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 31.4 公分。",
+      "wrongOptionsReason": {
+        "A": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "C": "題目只問「弧長」，不需要加兩條半徑！",
+        "D": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 180
+        },
+        "caption": "r=10cm, θ=180° → 弧長 31.4cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 10 公分、圓心角 180° 的扇形，它的「周長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "51.4 公分"
+          },
+          {
+            "id": "B",
+            "text": "31.4 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q004",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "扇形弧長計算",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "半徑 8 公分、圓心角 90° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "12.56 公分"
+      },
+      {
+        "id": "B",
+        "text": "28.56 公分"
+      },
+      {
+        "id": "C",
+        "text": "20.56 公分"
+      },
+      {
+        "id": "D",
+        "text": "6.28 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "弧長 ＝ 直徑 (16) × 3.14 × (90/360)",
+    "explanation": {
+      "summary": "弧長計算結果為 12.56 公分。",
+      "steps": [
+        "占圓比例 ＝ 90° ÷ 360° ＝ 0.25 圓。",
+        "弧長 ＝ 16 × 3.14 × (90/360) ＝ 12.56 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 12.56 公分。",
+      "wrongOptionsReason": {
+        "B": "題目只問「弧長」，不需要加兩條半徑！",
+        "C": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "D": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 8,
+          "angle": 90
+        },
+        "caption": "r=8cm, θ=90° → 弧長 12.56cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 8 公分、圓心角 90° 的扇形，它的「周長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "28.56 公分"
+          },
+          {
+            "id": "B",
+            "text": "12.56 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q005",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-sector-perimeter",
+    "knowledgePointName": "扇形周長定義",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "「扇形的周長」只等於扇形的「弧長」，不需要加兩條半徑。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "F"
+    },
+    "hint": "拿一塊披薩想像一下，外圍一圈除了彎彎的弧邊，還有兩條直直的邊喔！",
+    "explanation": {
+      "summary": "錯誤！扇形周長 ＝ 弧長 ＋ 半徑 × 2。",
+      "steps": [
+        "扇形是由「一段弧線」和「兩條半徑」圍成的圖形。",
+        "因此計算周長時，算出弧長後必須再加上 2 條半徑。"
+      ],
+      "whyCorrect": "沒加兩條半徑就只是弧長，不能叫扇形周長。",
+      "wrongOptionsReason": {
+        "T": "漏掉兩條半徑的話，圖形就不是封閉的周長喔！"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 120
+        },
+        "caption": "扇形周長＝綠色弧長＋兩條橘色半徑"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 5 公分的 1/4 圓扇形，周長算式末尾還要加上多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "＋ 10（兩條半徑）"
+          },
+          {
+            "id": "B",
+            "text": "＋ 5（一條半徑）"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "兩條半徑 5 × 2 ＝ 10 公分！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q006",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "扇形弧長計算",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "半徑 12 公分、圓心角 60° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "24.56 公分"
+      },
+      {
+        "id": "B",
+        "text": "6.28 公分"
+      },
+      {
+        "id": "C",
+        "text": "12.56 公分"
+      },
+      {
+        "id": "D",
+        "text": "36.56 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "弧長 ＝ 直徑 (24) × 3.14 × (60/360)",
+    "explanation": {
+      "summary": "弧長計算結果為 12.56 公分。",
+      "steps": [
+        "占圓比例 ＝ 60° ÷ 360° ＝ 0.1667 圓。",
+        "弧長 ＝ 24 × 3.14 × (60/360) ＝ 12.56 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 12.56 公分。",
+      "wrongOptionsReason": {
+        "A": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "B": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "D": "題目只問「弧長」，不需要加兩條半徑！"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 12,
+          "angle": 60
+        },
+        "caption": "r=12cm, θ=60° → 弧長 12.56cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 12 公分、圓心角 60° 的扇形，它的「周長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "36.56 公分"
+          },
+          {
+            "id": "B",
+            "text": "12.56 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q007",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-sector-perimeter",
+    "knowledgePointName": "扇形周長計算",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "半徑 10 公分、圓心角 90° 的扇形，它的「周長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "7.85 公分"
+      },
+      {
+        "id": "B",
+        "text": "35.7 公分"
+      },
+      {
+        "id": "C",
+        "text": "15.7 公分"
+      },
+      {
+        "id": "D",
+        "text": "45.7 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "先算弧長，再加兩條半徑 (10 × 2)！",
+    "explanation": {
+      "summary": "周長計算結果為 35.7 公分。",
+      "steps": [
+        "占圓比例 ＝ 90° ÷ 360° ＝ 0.25 圓。",
+        "弧長 ＝ 20 × 3.14 × (90/360) ＝ 15.7 公分。",
+        "扇形周長 ＝ 弧長 15.7 ＋ 兩條半徑 20 ＝ 35.7 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 35.7 公分。",
+      "wrongOptionsReason": {
+        "A": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "C": "這是「弧長」，你忘記加上兩條半徑了！",
+        "D": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 90
+        },
+        "caption": "r=10cm, θ=90° → 弧長 15.7cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 10 公分、圓心角 90° 的扇形，它的「弧長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "15.7 公分"
+          },
+          {
+            "id": "B",
+            "text": "35.7 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q008",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-sector-perimeter",
+    "knowledgePointName": "扇形周長計算",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "半徑 12 公分、圓心角 120° 的扇形，它的「周長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "49.12 公分"
+      },
+      {
+        "id": "B",
+        "text": "25.12 公分"
+      },
+      {
+        "id": "C",
+        "text": "61.12 公分"
+      },
+      {
+        "id": "D",
+        "text": "12.56 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "先算弧長，再加兩條半徑 (12 × 2)！",
+    "explanation": {
+      "summary": "周長計算結果為 49.12 公分。",
+      "steps": [
+        "占圓比例 ＝ 120° ÷ 360° ＝ 0.3333 圓。",
+        "弧長 ＝ 24 × 3.14 × (120/360) ＝ 25.12 公分。",
+        "扇形周長 ＝ 弧長 25.12 ＋ 兩條半徑 24 ＝ 49.12 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 49.12 公分。",
+      "wrongOptionsReason": {
+        "B": "這是「弧長」，你忘記加上兩條半徑了！",
+        "C": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "D": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 12,
+          "angle": 120
+        },
+        "caption": "r=12cm, θ=120° → 弧長 25.12cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 12 公分、圓心角 120° 的扇形，它的「弧長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "25.12 公分"
+          },
+          {
+            "id": "B",
+            "text": "49.12 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q009",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "扇形弧長計算",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "半徑 20 公分、圓心角 72° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14，只填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "25.12",
+        "25.12公分"
+      ]
+    },
+    "hint": "弧長 ＝ 直徑 (40) × 3.14 × (72/360)",
+    "explanation": {
+      "summary": "弧長計算結果為 25.12 公分。",
+      "steps": [
+        "占圓比例 ＝ 72° ÷ 360° ＝ 0.2 圓。",
+        "弧長 ＝ 40 × 3.14 × (72/360) ＝ 25.12 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 25.12 公分。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 20,
+          "angle": 72
+        },
+        "caption": "r=20cm, θ=72° → 弧長 25.12cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 20 公分、圓心角 72° 的扇形，它的「周長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "65.12 公分"
+          },
+          {
+            "id": "B",
+            "text": "25.12 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q010",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-sector-perimeter",
+    "knowledgePointName": "扇形周長計算",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "半徑 15 公分、圓心角 120° 的扇形，它的「周長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "76.4 公分"
+      },
+      {
+        "id": "B",
+        "text": "15.7 公分"
+      },
+      {
+        "id": "C",
+        "text": "61.4 公分"
+      },
+      {
+        "id": "D",
+        "text": "31.4 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "先算弧長，再加兩條半徑 (15 × 2)！",
+    "explanation": {
+      "summary": "周長計算結果為 61.4 公分。",
+      "steps": [
+        "占圓比例 ＝ 120° ÷ 360° ＝ 0.3333 圓。",
+        "弧長 ＝ 30 × 3.14 × (120/360) ＝ 31.4 公分。",
+        "扇形周長 ＝ 弧長 31.4 ＋ 兩條半徑 30 ＝ 61.4 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 61.4 公分。",
+      "wrongOptionsReason": {
+        "A": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "B": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "D": "這是「弧長」，你忘記加上兩條半徑了！"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 15,
+          "angle": 120
+        },
+        "caption": "r=15cm, θ=120° → 弧長 31.4cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 15 公分、圓心角 120° 的扇形，它的「弧長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "31.4 公分"
+          },
+          {
+            "id": "B",
+            "text": "61.4 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q011",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "扇形弧長計算",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "半徑 9 公分、圓心角 40° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14，只填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "6.28",
+        "6.28公分"
+      ]
+    },
+    "hint": "弧長 ＝ 直徑 (18) × 3.14 × (40/360)",
+    "explanation": {
+      "summary": "弧長計算結果為 6.28 公分。",
+      "steps": [
+        "占圓比例 ＝ 40° ÷ 360° ＝ 0.1111 圓。",
+        "弧長 ＝ 18 × 3.14 × (40/360) ＝ 6.28 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 6.28 公分。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 9,
+          "angle": 40
+        },
+        "caption": "r=9cm, θ=40° → 弧長 6.28cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 9 公分、圓心角 40° 的扇形，它的「周長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "24.28 公分"
+          },
+          {
+            "id": "B",
+            "text": "6.28 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q012",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "扇形弧長計算",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "半徑 10 公分、圓心角 270° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "47.1 公分"
+      },
+      {
+        "id": "B",
+        "text": "67.1 公分"
+      },
+      {
+        "id": "C",
+        "text": "57.1 公分"
+      },
+      {
+        "id": "D",
+        "text": "23.55 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "弧長 ＝ 直徑 (20) × 3.14 × (270/360)",
+    "explanation": {
+      "summary": "弧長計算結果為 47.1 公分。",
+      "steps": [
+        "占圓比例 ＝ 270° ÷ 360° ＝ 0.75 圓。",
+        "弧長 ＝ 20 × 3.14 × (270/360) ＝ 47.1 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 47.1 公分。",
+      "wrongOptionsReason": {
+        "B": "題目只問「弧長」，不需要加兩條半徑！",
+        "C": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "D": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 270
+        },
+        "caption": "r=10cm, θ=270° → 弧長 47.1cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 10 公分、圓心角 270° 的扇形，它的「周長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "67.1 公分"
+          },
+          {
+            "id": "B",
+            "text": "47.1 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q013",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-sector-perimeter",
+    "knowledgePointName": "扇形周長計算",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "半徑 10 公分、圓心角 270° 的扇形，它的「周長」大約是多少公分？（圓周率 3.14）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "47.1 公分"
+      },
+      {
+        "id": "B",
+        "text": "77.1 公分"
+      },
+      {
+        "id": "C",
+        "text": "23.55 公分"
+      },
+      {
+        "id": "D",
+        "text": "67.1 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "先算弧長，再加兩條半徑 (10 × 2)！",
+    "explanation": {
+      "summary": "周長計算結果為 67.1 公分。",
+      "steps": [
+        "占圓比例 ＝ 270° ÷ 360° ＝ 0.75 圓。",
+        "弧長 ＝ 20 × 3.14 × (270/360) ＝ 47.1 公分。",
+        "扇形周長 ＝ 弧長 47.1 ＋ 兩條半徑 20 ＝ 67.1 公分。"
+      ],
+      "whyCorrect": "公式代入無誤，結果為 67.1 公分。",
+      "wrongOptionsReason": {
+        "A": "這是「弧長」，你忘記加上兩條半徑了！",
+        "B": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。",
+        "C": "注意區分直徑與半徑，並檢查最後要算弧長還是周長。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 270
+        },
+        "caption": "r=10cm, θ=270° → 弧長 47.1cm"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 10 公分、圓心角 270° 的扇形，它的「弧長」是多少公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "47.1 公分"
+          },
+          {
+            "id": "B",
+            "text": "67.1 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！弧長與周長概念完全分清楚了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q014",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-arc-length",
+    "knowledgePointName": "由弧長反推圓心角",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "一個半徑 10 公分的扇形，已知它的「弧長」是 15.7 公分，請問它的圓心角是多少度？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "180°"
+      },
+      {
+        "id": "B",
+        "text": "60°"
+      },
+      {
+        "id": "C",
+        "text": "90°"
+      },
+      {
+        "id": "D",
+        "text": "45°"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "先算出整個圓的圓周長，看看 15.7 公分是整個圓周長的幾分之幾！",
+    "explanation": {
+      "summary": "整個圓周長為 20 × 3.14 ＝ 62.8 公分，15.7 ÷ 62.8 ＝ 1/4 圓，即 90°。",
+      "steps": [
+        "整圓周長 ＝ 10 × 2 × 3.14 ＝ 62.8 公分。",
+        "占整圓比例 ＝ 15.7 ÷ 62.8 ＝ 1/4。",
+        "圓心角 ＝ 360° × 1/4 ＝ 90°。"
+      ],
+      "whyCorrect": "弧長占圓周長的比例就等於圓心角占 360° 的比例。",
+      "wrongOptionsReason": {
+        "A": "先求整圓圓周長（用直徑 20 × 3.14），再算比例。",
+        "B": "先求整圓圓周長（用直徑 20 × 3.14），再算比例。",
+        "D": "先求整圓圓周長（用直徑 20 × 3.14），再算比例。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 90
+        },
+        "caption": "15.7 ÷ 62.8 ＝ 1/4 圓 → 90°"
+      },
+      "similarQuestion": {
+        "prompt": "半徑 10 公分、弧長 31.4 公分的扇形，圓心角是多少度？",
+        "options": [
+          {
+            "id": "A",
+            "text": "180°"
+          },
+          {
+            "id": "B",
+            "text": "90°"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "31.4 是 62.8 的一半，所以是 180°！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U03-Q015",
+    "subjectId": "math",
+    "unitId": "math-unit-03",
+    "knowledgePointId": "math-sector-perimeter",
+    "knowledgePointName": "複合弧線周長問題",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "在邊長 10 公分的正方形中，分別以左上和右下頂點為圓心、半徑 10 公分畫兩個 1/4 圓弧，兩弧圍成一片「葉子形狀」，這片葉子的周長是多少公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "51.4 公分"
+      },
+      {
+        "id": "B",
+        "text": "31.4 公分"
+      },
+      {
+        "id": "C",
+        "text": "15.7 公分"
+      },
+      {
+        "id": "D",
+        "text": "62.8 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "葉子外圍剛好由「兩段半徑 10 公分的 1/4 圓弧」組成，兩段合起來就是 1/2 圓弧！",
+    "explanation": {
+      "summary": "葉子周長 ＝ 2 段 (1/4 圓弧長) ＝ 1/2 圓弧長 ＝ 10 × 2 × 3.14 × 1/2 ＝ 31.4 公分。",
+      "steps": [
+        "每條弧是半徑 10 公分的 1/4 圓弧。",
+        "兩條弧合起來是半徑 10 公分的 1/2 圓弧。",
+        "葉子周長 ＝ 20 × 3.14 ÷ 2 ＝ 31.4 公分。"
+      ],
+      "whyCorrect": "葉子邊界沒有包含正方形邊長，只有兩條 1/4 圓弧。",
+      "wrongOptionsReason": {
+        "A": "注意葉子的邊只有兩條弧，不包含正方形邊長。",
+        "C": "注意葉子的邊只有兩條弧，不包含正方形邊長。",
+        "D": "注意葉子的邊只有兩條弧，不包含正方形邊長。"
+      },
+      "visualDiagram": {
+        "kind": "math-sector",
+        "params": {
+          "radius": 10,
+          "angle": 90
+        },
+        "caption": "兩段 1/4 弧合起來等於半圓弧 31.4 cm"
+      },
+      "similarQuestion": {
+        "prompt": "承上題，若正方形邊長變成 20 公分，這片葉子的周長會變成幾公分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "62.8 公分"
+          },
+          {
+            "id": "B",
+            "text": "31.4 公分"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "半徑變 2 倍，葉子周長也變 2 倍成為 62.8 公分！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "6-3、6-4：扇形弧長與周長",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  }
+]

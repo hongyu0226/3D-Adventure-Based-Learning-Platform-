@@ -1,0 +1,998 @@
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  AchievementDef,
+  AnswerRecord,
+  AppScreen,
+  CharacterAppearance,
+  DailyTaskTemplate,
+  DifficultyLevel,
+  GameSettings,
+  IslandLayout,
+  OverlayModal,
+  PlayerProfile,
+  QuestionItem,
+  RewardCatalogItem,
+  SubjectId,
+  SubjectInfo,
+  UnitInfo,
+  UnitProgressRecord,
+  WrongAnswerEntry,
+} from '../types/learniverse';
+import { ContentLoader, GameModeMeta, LevelConfigData } from '../services/ContentLoader';
+import {
+  createDefaultDailyTasks,
+  createDefaultIslandLayout,
+  createDefaultSettings,
+  getTodayKey,
+  LocalDatabase,
+  PlayerSaveData,
+} from '../services/LocalDatabase';
+import { grantRewards, xpRequiredForLevel } from '../services/RewardService';
+import {
+  analyzeKnowledgePoints,
+  calculateExamCountdown,
+  KnowledgePointStat,
+  SubjectAnalyticsSummary,
+  summarizeSubjects,
+} from '../services/AnalyticsService';
+import { SoundService } from '../services/SoundService';
+
+// 進行中關卡工作階段設定
+export interface ActiveQuizSession {
+  subjectId: SubjectId;
+  unit: UnitInfo | null;
+  difficulty: DifficultyLevel | 'full' | 'boss' | 'mock';
+  questions: QuestionItem[];
+  title: string;
+  isBoss?: boolean;
+  isMockExam?: boolean;
+}
+
+// 3D 世界跨元件輸入信號（使用 MutableRef 避免每幀觸發 React 重繪）
+export interface WorldInputState {
+  moveX: number; // -1 (左) ~ +1 (右)
+  moveY: number; // -1 (後) ~ +1 (前)
+  jumpRequested: boolean;
+  dashRequested: boolean; // 蛋仔翻滾加速衝刺
+  shieldRequested: boolean; // 蛋仔泡泡防護盾
+  interactRequested: boolean;
+}
+
+interface GameContextValue {
+  // 靜態教材與遊戲定義資料
+  subjects: SubjectInfo[];
+  gameModes: GameModeMeta[];
+  allUnits: Record<SubjectId, UnitInfo[]>;
+  rewardsCatalog: RewardCatalogItem[];
+  achievements: AchievementDef[];
+  dailyTaskTemplates: DailyTaskTemplate[];
+  levelConfig: LevelConfigData | null;
+  loadError: string | null;
+
+  // 本機玩家存檔與即時分析
+  save: PlayerSaveData | null;
+  localProfiles: ReturnType<typeof LocalDatabase.listLocalProfiles>;
+  kpStats: KnowledgePointStat[];
+  subjectSummaries: Record<SubjectId, SubjectAnalyticsSummary> | null;
+  examCountdown: { daysLeft: number; currentStage: LevelConfigData['examStages'][number] } | null;
+
+  // 導航與 UI 狀態
+  screen: AppScreen;
+  setScreen: (s: AppScreen) => void;
+  modal: OverlayModal;
+  setModal: (m: OverlayModal) => void;
+  selectedSubjectId: SubjectId;
+  setSelectedSubjectId: (id: SubjectId) => void;
+  selectedUnit: UnitInfo | null;
+  setSelectedUnit: (u: UnitInfo | null) => void;
+  activeQuiz: ActiveQuizSession | null;
+  videoLessonQuestion: QuestionItem | null;
+  setVideoLessonQuestion: (q: QuestionItem | null) => void;
+  pendingWrongReviewId: string | null;
+  setPendingWrongReviewId: (id: string | null) => void;
+
+  // 3D 大廳與場景互動提示
+  nearbyTarget: { kind: 'subject' | 'island' | 'tasks' | 'npc' | 'gate'; id: string; label: string } | null;
+  setNearbyTarget: (t: { kind: 'subject' | 'island' | 'tasks' | 'npc' | 'gate'; id: string; label: string } | null) => void;
+  worldInputRef: React.MutableRefObject<WorldInputState>;
+
+  // 玩家操作動作
+  createNewProfile: (name: string, appearance: CharacterAppearance) => Promise<void>;
+  selectExistingProfile: (profileId: string) => Promise<void>;
+  importRestoredSave: (restored: PlayerSaveData) => Promise<void>;
+  deleteLocalProfile: (profileId: string) => Promise<void>;
+  switchProfileScreen: () => void;
+  markTutorialCompleted: () => void;
+  updateAppearance: (appearance: CharacterAppearance) => void;
+  updateProfileName: (name: string) => void;
+  updateSettings: (partial: Partial<GameSettings>) => void;
+  buyOrUnlockItem: (itemId: string, priceCoins: number) => boolean;
+  unlockAndEquipBundle: (items: { id: string; priceCoins: number }[], appearance: CharacterAppearance) => boolean;
+  updateIslandLayout: (layout: IslandLayout) => void;
+
+  // 學習與答題紀錄寫入動作
+  enterSubjectWorld: (subjectId: SubjectId) => void;
+  openChapterMap: (subjectId: SubjectId) => void;
+  startUnitQuiz: (subjectId: SubjectId, unit: UnitInfo, mode: DifficultyLevel | 'full') => Promise<void>;
+  startBossQuiz: (subjectId: SubjectId) => Promise<void>;
+  startMockExam: (subjectFilter: SubjectId | 'all') => Promise<void>;
+  exitQuizToChapterOrLobby: () => void;
+  recordQuestionOutcome: (payload: {
+    question: QuestionItem;
+    firstAttempt: string;
+    secondAttempt?: string;
+    isCorrectFirstTry: boolean;
+    isCorrectFinal: boolean;
+    usedHint: boolean;
+    viewedExplanation: boolean;
+    passedSimilarCheck: boolean;
+  }) => void;
+  completeQuizSession: (payload: {
+    accuracyPercent: number;
+    firstTryCorrectCount: number;
+    totalQuestions: number;
+    studySeconds: number;
+  }) => { earnedXp: number; earnedCoins: number; earnedStars: number; leveledUp: boolean };
+  markWrongAnswerReviewed: (questionId: string, understoodNow: boolean) => void;
+  claimUnitChest: (unitId: string) => boolean;
+  claimDailyTaskReward: (templateId: string) => boolean;
+  claimAchievementReward: (achievementId: string) => boolean;
+  retryLoadContent: () => void;
+}
+
+const GameContext = createContext<GameContextValue | null>(null);
+
+export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [subjects, setSubjects] = useState<SubjectInfo[]>([]);
+  const [gameModes, setGameModes] = useState<GameModeMeta[]>([]);
+  const [allUnits, setAllUnits] = useState<Record<SubjectId, UnitInfo[]>>({
+    chinese: [],
+    english: [],
+    math: [],
+    social: [],
+    science: [],
+  });
+  const [rewardsCatalog, setRewardsCatalog] = useState<RewardCatalogItem[]>([]);
+  const [achievements, setAchievements] = useState<AchievementDef[]>([]);
+  const [dailyTaskTemplates, setDailyTaskTemplates] = useState<DailyTaskTemplate[]>([]);
+  const [levelConfig, setLevelConfig] = useState<LevelConfigData | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
+
+  const [save, setSave] = useState<PlayerSaveData | null>(null);
+  const [localProfiles, setLocalProfiles] = useState(() => LocalDatabase.listLocalProfiles());
+  const [screen, setScreen] = useState<AppScreen>('loading');
+  const [modal, setModal] = useState<OverlayModal>(null);
+  const [selectedSubjectId, setSelectedSubjectId] = useState<SubjectId>('math');
+  const [selectedUnit, setSelectedUnit] = useState<UnitInfo | null>(null);
+  const [activeQuiz, setActiveQuiz] = useState<ActiveQuizSession | null>(null);
+  const [videoLessonQuestion, setVideoLessonQuestion] = useState<QuestionItem | null>(null);
+  const [pendingWrongReviewId, setPendingWrongReviewId] = useState<string | null>(null);
+  const [nearbyTarget, setNearbyTarget] = useState<GameContextValue['nearbyTarget']>(null);
+
+  const worldInputRef = useRef<WorldInputState>({
+    moveX: 0,
+    moveY: 0,
+    jumpRequested: false,
+    dashRequested: false,
+    shieldRequested: false,
+    interactRequested: false,
+  });
+
+  // 將最新存檔同步寫入瀏覽器 IndexedDB 與 localStorage
+  const commitSave = useCallback((updater: (prev: PlayerSaveData) => PlayerSaveData) => {
+    setSave((prev) => {
+      if (!prev) return prev;
+      const next = updater(prev);
+      next.profile = { ...next.profile, lastActiveAt: new Date().toISOString() };
+      LocalDatabase.savePlayerData(next).then(() => {
+        setLocalProfiles(LocalDatabase.listLocalProfiles());
+      });
+      SoundService.setConfig(next.settings.sfxEnabled, next.settings.speechRate);
+      return next;
+    });
+  }, []);
+
+  // 載入靜態教材與恢復上次使用的本機檔案
+  const bootstrap = useCallback(async () => {
+    setLoadError(null);
+    setScreen('loading');
+    try {
+      const [subs, modes, unitsMap, rewards, achs, daily, lvlCfg] = await Promise.all([
+        ContentLoader.loadSubjects(),
+        ContentLoader.loadGameModes(),
+        ContentLoader.loadAllUnits(),
+        ContentLoader.loadRewardsCatalog(),
+        ContentLoader.loadAchievements(),
+        ContentLoader.loadDailyTasks(),
+        ContentLoader.loadLevelConfigs(),
+      ]);
+      setSubjects(subs);
+      setGameModes(modes);
+      setAllUnits(unitsMap);
+      setRewardsCatalog(rewards);
+      setAchievements(achs);
+      setDailyTaskTemplates(daily);
+      setLevelConfig(lvlCfg);
+
+      const profiles = LocalDatabase.listLocalProfiles();
+      setLocalProfiles(profiles);
+      const activeId = LocalDatabase.getActiveProfileId();
+
+      if (activeId) {
+        const loaded = await LocalDatabase.loadPlayerData(activeId);
+        if (loaded) {
+          // 補齊新版本新增的初始免費造型與裝飾品，確保舊存檔也能立即使用
+          const starterIds = rewards.filter((r) => r.starterUnlocked).map((r) => r.id);
+          const mergedIds = Array.from(new Set([...loaded.inventoryIds, ...starterIds]));
+          const hydratedSave =
+            mergedIds.length !== loaded.inventoryIds.length
+              ? { ...loaded, inventoryIds: mergedIds }
+              : loaded;
+          SoundService.setConfig(hydratedSave.settings.sfxEnabled, hydratedSave.settings.speechRate);
+          setSave(hydratedSave);
+          // 略作優雅過場進入 3D 大廳
+          setTimeout(() => setScreen('lobby'), 450);
+          return;
+        }
+      }
+      setTimeout(() => setScreen('profileSetup'), 450);
+    } catch (err) {
+      setLoadError(err instanceof Error ? err.message : '載入教材資料時發生未預期錯誤。');
+    }
+  }, []);
+
+  useEffect(() => {
+    bootstrap();
+  }, [bootstrap]);
+
+  // 建立新本機學生檔案與初始進度（五科第一關預設解鎖）
+  const createNewProfile = useCallback(
+    async (name: string, appearance: CharacterAppearance) => {
+      const id = `stu_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+      const now = new Date().toISOString();
+      const profile: PlayerProfile = {
+        id,
+        name: name.trim() || '小星星',
+        level: 1,
+        xp: 0,
+        xpToNext: xpRequiredForLevel(1),
+        stars: 0,
+        coins: 200, // 贈送冒險啟程零用金
+        avatarColor: appearance.bodyColor,
+        appearance,
+        createdAt: now,
+        lastActiveAt: now,
+        totalStudySeconds: 0,
+        completedTutorial: false,
+      };
+
+      const initialProgress: Record<string, UnitProgressRecord> = {};
+      (['chinese', 'english', 'math', 'social', 'science'] as SubjectId[]).forEach((subId) => {
+        const units = allUnits[subId] || [];
+        units.forEach((u, idx) => {
+          initialProgress[u.id] = {
+            unitId: u.id,
+            subjectId: subId,
+            unlocked: idx === 0, // 五科各第一單元立即可玩
+            completedDifficulties: [],
+            bestStars: 0,
+            bestAccuracy: 0,
+            attempts: 0,
+            chestClaimed: false,
+          };
+        });
+      });
+
+      const starterItems = rewardsCatalog.filter((r) => r.starterUnlocked).map((r) => r.id);
+      const newSave: PlayerSaveData = {
+        profile,
+        settings: createDefaultSettings(),
+        progress: initialProgress,
+        answerRecords: [],
+        wrongAnswers: {},
+        inventoryIds: starterItems,
+        islandLayout: createDefaultIslandLayout(),
+        claimedAchievements: [],
+        rewardTransactions: [],
+        dailyTaskState: createDefaultDailyTasks(getTodayKey()),
+      };
+
+      await LocalDatabase.savePlayerData(newSave);
+      LocalDatabase.setActiveProfileId(id);
+      setLocalProfiles(LocalDatabase.listLocalProfiles());
+      setSave(newSave);
+      setScreen('lobby');
+      setModal('tutorial');
+    },
+    [allUnits, rewardsCatalog]
+  );
+
+  const selectExistingProfile = useCallback(async (profileId: string) => {
+    const loaded = await LocalDatabase.loadPlayerData(profileId);
+    if (!loaded) return;
+    // 補齊新版本新增的初始免費造型與裝飾品
+    const starterIds = rewardsCatalog.filter((r) => r.starterUnlocked).map((r) => r.id);
+    const mergedIds = Array.from(new Set([...loaded.inventoryIds, ...starterIds]));
+    const hydrated =
+      mergedIds.length !== loaded.inventoryIds.length ? { ...loaded, inventoryIds: mergedIds } : loaded;
+    LocalDatabase.setActiveProfileId(profileId);
+    SoundService.setConfig(hydrated.settings.sfxEnabled, hydrated.settings.speechRate);
+    setSave(hydrated);
+    setScreen('lobby');
+    setModal(null);
+  }, [rewardsCatalog]);
+
+  const importRestoredSave = useCallback(async (restored: PlayerSaveData) => {
+    await LocalDatabase.savePlayerData(restored);
+    LocalDatabase.setActiveProfileId(restored.profile.id);
+    SoundService.setConfig(restored.settings.sfxEnabled, restored.settings.speechRate);
+    setLocalProfiles(LocalDatabase.listLocalProfiles());
+    setSave(restored);
+    setScreen('lobby');
+    setModal(null);
+  }, []);
+
+  const deleteLocalProfile = useCallback(async (profileId: string) => {
+    await LocalDatabase.deletePlayerData(profileId);
+    setLocalProfiles(LocalDatabase.listLocalProfiles());
+    if (save?.profile.id === profileId) {
+      setSave(null);
+      setScreen('profileSetup');
+    }
+  }, [save?.profile.id]);
+
+  const switchProfileScreen = useCallback(() => {
+    setModal(null);
+    setScreen('profileSetup');
+  }, []);
+
+  const markTutorialCompleted = useCallback(() => {
+    commitSave((prev) => ({
+      ...prev,
+      profile: { ...prev.profile, completedTutorial: true },
+    }));
+    setModal(null);
+  }, [commitSave]);
+
+  const updateAppearance = useCallback(
+    (appearance: CharacterAppearance) => {
+      commitSave((prev) => ({
+        ...prev,
+        profile: { ...prev.profile, appearance, avatarColor: appearance.bodyColor },
+      }));
+    },
+    [commitSave]
+  );
+
+  const updateProfileName = useCallback(
+    (name: string) => {
+      const trimmed = name.trim();
+      if (!trimmed) return;
+      commitSave((prev) => ({
+        ...prev,
+        profile: { ...prev.profile, name: trimmed },
+      }));
+    },
+    [commitSave]
+  );
+
+  const updateSettings = useCallback(
+    (partial: Partial<GameSettings>) => {
+      commitSave((prev) => ({
+        ...prev,
+        settings: { ...prev.settings, ...partial },
+      }));
+    },
+    [commitSave]
+  );
+
+  const buyOrUnlockItem = useCallback(
+    (itemId: string, priceCoins: number) => {
+      if (!save) return false;
+      if (save.inventoryIds.includes(itemId)) return true;
+      if (save.profile.coins < priceCoins) return false;
+      SoundService.playCoin();
+      commitSave((prev) => {
+        if (prev.inventoryIds.includes(itemId) || prev.profile.coins < priceCoins) return prev;
+        return {
+          ...prev,
+          profile: { ...prev.profile, coins: prev.profile.coins - priceCoins },
+          inventoryIds: [...prev.inventoryIds, itemId],
+          rewardTransactions: [
+            {
+              id: `tx_buy_${Date.now()}`,
+              sourceKey: `shop_${itemId}`,
+              sourceLabel: `購買裝飾外觀`,
+              type: 'item' as const,
+              amount: -priceCoins,
+              itemId,
+              createdAt: new Date().toISOString(),
+            },
+            ...prev.rewardTransactions,
+          ].slice(0, 200),
+        };
+      });
+      return true;
+    },
+    [save, commitSave]
+  );
+
+  // 一次解鎖並穿戴整組造型套裝（僅針對尚未擁有的部位計費，原子寫入避免扣款不全）
+  const unlockAndEquipBundle = useCallback(
+    (items: { id: string; priceCoins: number }[], appearance: CharacterAppearance) => {
+      if (!save) return false;
+      const missing = items.filter((it) => !save.inventoryIds.includes(it.id));
+      const totalCost = missing.reduce((sum, it) => sum + it.priceCoins, 0);
+      if (save.profile.coins < totalCost) return false;
+
+      if (totalCost > 0) SoundService.playFanfare();
+      else SoundService.playClick();
+
+      commitSave((prev) => {
+        const prevMissing = items.filter((it) => !prev.inventoryIds.includes(it.id));
+        const cost = prevMissing.reduce((sum, it) => sum + it.priceCoins, 0);
+        if (prev.profile.coins < cost) return prev;
+        const newIds = Array.from(new Set([...prev.inventoryIds, ...prevMissing.map((m) => m.id)]));
+        const now = new Date().toISOString();
+        const txs =
+          cost > 0
+            ? [
+                {
+                  id: `tx_bundle_${Date.now()}`,
+                  sourceKey: `shop_bundle_${appearance.outfitId || 'set'}`,
+                  sourceLabel: `購買整套主題造型`,
+                  type: 'item' as const,
+                  amount: -cost,
+                  itemId: prevMissing[0]?.id,
+                  createdAt: now,
+                },
+                ...prev.rewardTransactions,
+              ].slice(0, 200)
+            : prev.rewardTransactions;
+
+        return {
+          ...prev,
+          profile: {
+            ...prev.profile,
+            coins: prev.profile.coins - cost,
+            appearance,
+            avatarColor: appearance.bodyColor,
+          },
+          inventoryIds: newIds,
+          rewardTransactions: txs,
+        };
+      });
+      return true;
+    },
+    [save, commitSave]
+  );
+
+  const updateIslandLayout = useCallback(
+    (layout: IslandLayout) => {
+      commitSave((prev) => ({
+        ...prev,
+        islandLayout: { ...layout, updatedAt: new Date().toISOString() },
+      }));
+    },
+    [commitSave]
+  );
+
+  const enterSubjectWorld = useCallback((subjectId: SubjectId) => {
+    SoundService.playClick();
+    setSelectedSubjectId(subjectId);
+    setModal(null);
+    setScreen('subjectWorld');
+  }, []);
+
+  const openChapterMap = useCallback((subjectId: SubjectId) => {
+    SoundService.playClick();
+    setSelectedSubjectId(subjectId);
+    setModal(null);
+    setScreen('chapterMap');
+  }, []);
+
+  const startUnitQuiz = useCallback(
+    async (subjectId: SubjectId, unit: UnitInfo, mode: DifficultyLevel | 'full') => {
+      const all = await ContentLoader.loadQuestionsByPath(unit.questionFile);
+      const selected = mode === 'full' ? all : all.filter((q) => q.difficulty === mode);
+      setSelectedSubjectId(subjectId);
+      setSelectedUnit(unit);
+      setActiveQuiz({
+        subjectId,
+        unit,
+        difficulty: mode,
+        questions: selected,
+        title: `${unit.title}（${mode === 'basic' ? '基礎 ★' : mode === 'intermediate' ? '進階 ★★' : mode === 'challenge' ? '挑戰 ★★★' : '全單元 15 題'}）`,
+      });
+      setModal(null);
+      setScreen('quizMode');
+    },
+    []
+  );
+
+  const startBossQuiz = useCallback(async (subjectId: SubjectId) => {
+    const bossQs = await ContentLoader.loadBossQuestions(subjectId);
+    const sub = subjects.find((s) => s.id === subjectId);
+    setSelectedSubjectId(subjectId);
+    setSelectedUnit(null);
+    setActiveQuiz({
+      subjectId,
+      unit: null,
+      difficulty: 'boss',
+      questions: bossQs,
+      isBoss: true,
+      title: `${sub?.name || ''}魔王關卡・綜合挑戰`,
+    });
+    setModal(null);
+    setScreen('quizMode');
+  }, [subjects]);
+
+  const kpStats = useMemo(() => {
+    if (!save) return [];
+    return analyzeKnowledgePoints(save, allUnits);
+  }, [save, allUnits]);
+
+  const subjectSummaries = useMemo(() => {
+    if (!save) return null;
+    return summarizeSubjects(save, allUnits, kpStats);
+  }, [save, allUnits, kpStats]);
+
+  const examCountdown = useMemo(() => {
+    if (!save || !levelConfig) return null;
+    return calculateExamCountdown(save.settings.examDate, levelConfig.examStages);
+  }, [save, levelConfig]);
+
+  const startMockExam = useCallback(
+    async (subjectFilter: SubjectId | 'all') => {
+      const weakIds = kpStats.filter((k) => k.isWeak).map((k) => k.knowledgePointId);
+      const subjectsToPull: SubjectId[] =
+        subjectFilter === 'all' ? ['chinese', 'english', 'math', 'social', 'science'] : [subjectFilter];
+      const pool: QuestionItem[] = [];
+      for (const s of subjectsToPull) {
+        for (const u of allUnits[s] || []) {
+          const qs = await ContentLoader.loadQuestionsByPath(u.questionFile);
+          pool.push(...qs);
+        }
+      }
+      const weak = pool.filter((q) => weakIds.includes(q.knowledgePointId));
+      const others = pool.filter((q) => !weakIds.includes(q.knowledgePointId));
+      const shuffle = <T,>(arr: T[]) => [...arr].sort(() => Math.random() - 0.5);
+      const picked = [...shuffle(weak).slice(0, 5), ...shuffle(others)].slice(0, 10);
+
+      setSelectedSubjectId(subjectFilter === 'all' ? 'math' : subjectFilter);
+      setSelectedUnit(null);
+      setActiveQuiz({
+        subjectId: subjectFilter === 'all' ? 'math' : subjectFilter,
+        unit: null,
+        difficulty: 'mock',
+        questions: picked,
+        isMockExam: true,
+        title: subjectFilter === 'all' ? '跨五科期末衝刺模擬考 (10 題)' : `考前弱點特訓模擬考 (10 題)`,
+      });
+      setModal(null);
+      setScreen('quizMode');
+    },
+    [allUnits, kpStats]
+  );
+
+  const exitQuizToChapterOrLobby = useCallback(() => {
+    const isMock = activeQuiz?.isMockExam;
+    setActiveQuiz(null);
+    setScreen(isMock ? 'lobby' : 'chapterMap');
+  }, [activeQuiz]);
+
+  // 記錄單題作答與錯題本狀態（SRS 4.6）
+  const recordQuestionOutcome = useCallback(
+    (payload: {
+      question: QuestionItem;
+      firstAttempt: string;
+      secondAttempt?: string;
+      isCorrectFirstTry: boolean;
+      isCorrectFinal: boolean;
+      usedHint: boolean;
+      viewedExplanation: boolean;
+      passedSimilarCheck: boolean;
+    }) => {
+      const now = new Date().toISOString();
+      const rec: AnswerRecord = {
+        id: `ans_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+        questionId: payload.question.id,
+        subjectId: payload.question.subjectId,
+        unitId: payload.question.unitId,
+        knowledgePointId: payload.question.knowledgePointId,
+        difficulty: payload.question.difficulty,
+        firstAttemptAnswer: payload.firstAttempt,
+        secondAttemptAnswer: payload.secondAttempt,
+        isCorrectFirstTry: payload.isCorrectFirstTry,
+        isCorrectFinal: payload.isCorrectFinal,
+        usedHint: payload.usedHint,
+        viewedExplanation: payload.viewedExplanation,
+        passedSimilarCheck: payload.passedSimilarCheck,
+        answeredAt: now,
+      };
+
+      commitSave((prev) => {
+        const nextWrong = { ...prev.wrongAnswers };
+        // 首次答錯即登錄至錯題本，以保留完整學習軌跡
+        if (!payload.isCorrectFirstTry) {
+          const existing = nextWrong[payload.question.id];
+          nextWrong[payload.question.id] = {
+            id: existing?.id || `wa_${payload.question.id}`,
+            questionId: payload.question.id,
+            subjectId: payload.question.subjectId,
+            unitId: payload.question.unitId,
+            knowledgePointId: payload.question.knowledgePointId,
+            knowledgePointName: payload.question.knowledgePointName,
+            firstAttemptAnswer: payload.firstAttempt,
+            secondAttemptAnswer: payload.secondAttempt,
+            usedHint: payload.usedHint,
+            viewedExplanation: payload.viewedExplanation,
+            understood: payload.isCorrectFinal || payload.passedSimilarCheck,
+            reviewStatus: payload.isCorrectFinal || payload.passedSimilarCheck ? 'reviewed' : 'pending',
+            practiceCount: (existing?.practiceCount || 0) + 1,
+            lastWrongAt: now,
+            lastReviewedAt: payload.viewedExplanation ? now : existing?.lastReviewedAt,
+          };
+        }
+
+        // 更新今日「每日知識快充 5 題」進度
+        const today = getTodayKey();
+        const dtState =
+          prev.dailyTaskState.dateKey === today ? prev.dailyTaskState : createDefaultDailyTasks(today);
+        const nextTasks = dtState.tasks.map((t) =>
+          t.templateId === 'daily_short_review' ? { ...t, progress: t.progress + 1 } : t
+        );
+
+        return {
+          ...prev,
+          answerRecords: [rec, ...prev.answerRecords].slice(0, 600),
+          wrongAnswers: nextWrong,
+          dailyTaskState: { ...dtState, tasks: nextTasks },
+        };
+      });
+    },
+    [commitSave]
+  );
+
+  // 關卡結算：計算星星、更新解鎖進度、發放獎勵並檢查成就/科目獎盃解鎖
+  const completeQuizSession = useCallback(
+    (payload: {
+      accuracyPercent: number;
+      firstTryCorrectCount: number;
+      totalQuestions: number;
+      studySeconds: number;
+    }) => {
+      if (!save || !activeQuiz || !levelConfig) {
+        return { earnedXp: 0, earnedCoins: 0, earnedStars: 0, leveledUp: false };
+      }
+      const modeKey = activeQuiz.difficulty;
+      const cfg = levelConfig.difficultyRewards[modeKey] || levelConfig.difficultyRewards.basic;
+      const passed = payload.accuracyPercent >= levelConfig.passAccuracyThreshold;
+      const earnedStars =
+        payload.accuracyPercent >= levelConfig.starThresholds.threeStars
+          ? 3
+          : payload.accuracyPercent >= levelConfig.starThresholds.twoStars
+          ? 2
+          : payload.accuracyPercent >= levelConfig.starThresholds.oneStar
+          ? 1
+          : 0;
+
+      const earnedXp = Math.max(15, payload.firstTryCorrectCount * cfg.xpPerCorrect + (passed ? 25 : 10));
+      const earnedCoins = Math.max(20, payload.firstTryCorrectCount * cfg.coinsPerCorrect + (passed ? cfg.clearBonusCoins : 15));
+      let didLevelUp = false;
+
+      commitSave((prev) => {
+        let working = { ...prev };
+        working.profile = {
+          ...working.profile,
+          totalStudySeconds: working.profile.totalStudySeconds + payload.studySeconds,
+        };
+
+        const nextProgress = { ...working.progress };
+        const subUnits = allUnits[activeQuiz.subjectId] || [];
+
+        if (activeQuiz.unit) {
+          const unitId = activeQuiz.unit.id;
+          const prevRec: UnitProgressRecord = nextProgress[unitId] || {
+            unitId,
+            subjectId: activeQuiz.subjectId,
+            unlocked: true,
+            completedDifficulties: [],
+            bestStars: 0,
+            bestAccuracy: 0,
+            attempts: 0,
+            chestClaimed: false,
+          };
+
+          const completedSet = new Set(prevRec.completedDifficulties);
+          if (passed) {
+            if (activeQuiz.difficulty === 'full') {
+              completedSet.add('basic');
+              completedSet.add('intermediate');
+              completedSet.add('challenge');
+            } else if (
+              activeQuiz.difficulty === 'basic' ||
+              activeQuiz.difficulty === 'intermediate' ||
+              activeQuiz.difficulty === 'challenge'
+            ) {
+              completedSet.add(activeQuiz.difficulty);
+            }
+          }
+
+          const newStars = Math.max(prevRec.bestStars, earnedStars);
+          const starDelta = Math.max(0, newStars - prevRec.bestStars);
+
+          nextProgress[unitId] = {
+            ...prevRec,
+            unlocked: true,
+            completedDifficulties: Array.from(completedSet),
+            bestStars: newStars,
+            bestAccuracy: Math.max(prevRec.bestAccuracy, payload.accuracyPercent),
+            attempts: prevRec.attempts + 1,
+            lastPlayedAt: new Date().toISOString(),
+          };
+
+          // 過關後自動解鎖同科目下一個單元
+          if (passed) {
+            const idx = subUnits.findIndex((u) => u.id === unitId);
+            if (idx >= 0 && idx + 1 < subUnits.length) {
+              const nextU = subUnits[idx + 1];
+              const existingNext = nextProgress[nextU.id] || {
+                unitId: nextU.id,
+                subjectId: activeQuiz.subjectId,
+                unlocked: true,
+                completedDifficulties: [],
+                bestStars: 0,
+                bestAccuracy: 0,
+                attempts: 0,
+                chestClaimed: false,
+              };
+              nextProgress[nextU.id] = { ...existingNext, unlocked: true };
+            }
+          }
+
+          working.progress = nextProgress;
+
+          // 發放星星差額（防止刷同一關無限疊加星星）
+          const res = grantRewards(working, {
+            sourceKey: `quiz_${unitId}_${Date.now()}`,
+            sourceLabel: `完成單元：${activeQuiz.unit.title}`,
+            xp: earnedXp,
+            coins: earnedCoins,
+            stars: starDelta,
+            itemId: passed ? `trophy_${activeQuiz.subjectId}` : undefined,
+            allowRepeat: true,
+          });
+          working = res.save;
+          didLevelUp = res.leveledUp;
+        } else {
+          // 魔王關或跨單元模擬考
+          if (activeQuiz.isBoss && passed && subUnits.length > 0) {
+            const firstId = subUnits[0].id;
+            if (nextProgress[firstId]) {
+              nextProgress[firstId] = { ...nextProgress[firstId], bossCleared: true };
+            }
+          }
+          working.progress = nextProgress;
+          const res = grantRewards(working, {
+            sourceKey: `special_${activeQuiz.subjectId}_${Date.now()}`,
+            sourceLabel: activeQuiz.title,
+            xp: earnedXp,
+            coins: earnedCoins,
+            stars: activeQuiz.isBoss && passed ? 3 : passed ? 1 : 0,
+            itemId: activeQuiz.isBoss && passed ? `trophy_${activeQuiz.subjectId}` : undefined,
+            allowRepeat: true,
+          });
+          working = res.save;
+          didLevelUp = res.leveledUp;
+        }
+
+        // 推進每日任務進度
+        const today = getTodayKey();
+        const dtState =
+          working.dailyTaskState.dateKey === today ? working.dailyTaskState : createDefaultDailyTasks(today);
+        const nextTasks = dtState.tasks.map((t) => {
+          if (t.templateId === 'daily_main_unit' && activeQuiz.unit) {
+            return { ...t, progress: t.progress + 1 };
+          }
+          if (
+            t.templateId === 'daily_comprehensive' &&
+            (activeQuiz.isMockExam || activeQuiz.isBoss || activeQuiz.difficulty === 'challenge')
+          ) {
+            return { ...t, progress: t.progress + 1 };
+          }
+          return t;
+        });
+
+        working.dailyTaskState = { ...dtState, tasks: nextTasks };
+        return working;
+      });
+
+      return { earnedXp, earnedCoins, earnedStars, leveledUp: didLevelUp };
+    },
+    [save, activeQuiz, levelConfig, allUnits, commitSave]
+  );
+
+  // 錯題本標記複習並計入每日錯題任務
+  const markWrongAnswerReviewed = useCallback(
+    (questionId: string, understoodNow: boolean) => {
+      const now = new Date().toISOString();
+      commitSave((prev) => {
+        const entry = prev.wrongAnswers[questionId];
+        if (!entry) return prev;
+        const updated: WrongAnswerEntry = {
+          ...entry,
+          understood: understoodNow,
+          reviewStatus: understoodNow ? 'mastered' : 'reviewed',
+          practiceCount: entry.practiceCount + 1,
+          lastReviewedAt: now,
+        };
+        const today = getTodayKey();
+        const dtState =
+          prev.dailyTaskState.dateKey === today ? prev.dailyTaskState : createDefaultDailyTasks(today);
+        const nextTasks = dtState.tasks.map((t) =>
+          t.templateId === 'daily_wrong_review' ? { ...t, progress: t.progress + 1 } : t
+        );
+        return {
+          ...prev,
+          wrongAnswers: { ...prev.wrongAnswers, [questionId]: updated },
+          dailyTaskState: { ...dtState, tasks: nextTasks },
+        };
+      });
+    },
+    [commitSave]
+  );
+
+  const claimUnitChest = useCallback(
+    (unitId: string) => {
+      if (!save || !levelConfig) return false;
+      const rec = save.progress[unitId];
+      if (!rec || rec.chestClaimed || rec.completedDifficulties.length === 0) return false;
+      SoundService.playFanfare();
+      commitSave((prev) => {
+        const cur = prev.progress[unitId];
+        if (!cur || cur.chestClaimed) return prev;
+        const withChest = {
+          ...prev,
+          progress: {
+            ...prev.progress,
+            [unitId]: { ...cur, chestClaimed: true },
+          },
+        };
+        return grantRewards(withChest, {
+          sourceKey: `chest_${unitId}`,
+          sourceLabel: `領取單元通關寶箱`,
+          coins: levelConfig.chestRewards.unitChestCoins,
+          stars: levelConfig.chestRewards.unitChestStars,
+          xp: 40,
+        }).save;
+      });
+      return true;
+    },
+    [save, levelConfig, commitSave]
+  );
+
+  const claimDailyTaskReward = useCallback(
+    (templateId: string) => {
+      if (!save) return false;
+      const tpl = dailyTaskTemplates.find((d) => d.id === templateId);
+      const taskState = save.dailyTaskState.tasks.find((t) => t.templateId === templateId);
+      if (!tpl || !taskState || taskState.claimed) return false;
+      const noWrongFallback =
+        templateId === 'daily_wrong_review' && Object.keys(save.wrongAnswers).length === 0;
+      if (taskState.progress < tpl.target && !noWrongFallback) return false;
+
+      SoundService.playFanfare();
+      commitSave((prev) => {
+        const key = `daily_${prev.dailyTaskState.dateKey}_${templateId}`;
+        const nextTasks = prev.dailyTaskState.tasks.map((t) =>
+          t.templateId === templateId ? { ...t, claimed: true } : t
+        );
+        const updated = {
+          ...prev,
+          dailyTaskState: { ...prev.dailyTaskState, tasks: nextTasks },
+        };
+        return grantRewards(updated, {
+          sourceKey: key,
+          sourceLabel: `每日任務：${tpl.title}`,
+          xp: tpl.rewardXp,
+          coins: tpl.rewardCoins,
+          stars: tpl.rewardStars,
+        }).save;
+      });
+      return true;
+    },
+    [save, dailyTaskTemplates, commitSave]
+  );
+
+  const claimAchievementReward = useCallback(
+    (achievementId: string) => {
+      if (!save) return false;
+      if (save.claimedAchievements.includes(achievementId)) return false;
+      const ach = achievements.find((a) => a.id === achievementId);
+      if (!ach) return false;
+      SoundService.playFanfare();
+      commitSave((prev) => {
+        if (prev.claimedAchievements.includes(achievementId)) return prev;
+        const updated = {
+          ...prev,
+          claimedAchievements: [...prev.claimedAchievements, achievementId],
+        };
+        return grantRewards(updated, {
+          sourceKey: `ach_${achievementId}`,
+          sourceLabel: `達成成就：${ach.title}`,
+          xp: ach.rewardXp,
+          coins: ach.rewardCoins,
+          itemId: ach.rewardItemId,
+        }).save;
+      });
+      return true;
+    },
+    [save, achievements, commitSave]
+  );
+
+  const value: GameContextValue = {
+    subjects,
+    gameModes,
+    allUnits,
+    rewardsCatalog,
+    achievements,
+    dailyTaskTemplates,
+    levelConfig,
+    loadError,
+    save,
+    localProfiles,
+    kpStats,
+    subjectSummaries,
+    examCountdown,
+    screen,
+    setScreen,
+    modal,
+    setModal,
+    selectedSubjectId,
+    setSelectedSubjectId,
+    selectedUnit,
+    setSelectedUnit,
+    activeQuiz,
+    videoLessonQuestion,
+    setVideoLessonQuestion,
+    pendingWrongReviewId,
+    setPendingWrongReviewId,
+    nearbyTarget,
+    setNearbyTarget,
+    worldInputRef,
+    createNewProfile,
+    selectExistingProfile,
+    importRestoredSave,
+    deleteLocalProfile,
+    switchProfileScreen,
+    markTutorialCompleted,
+    updateAppearance,
+    updateProfileName,
+    updateSettings,
+    buyOrUnlockItem,
+    unlockAndEquipBundle,
+    updateIslandLayout,
+    enterSubjectWorld,
+    openChapterMap,
+    startUnitQuiz,
+    startBossQuiz,
+    startMockExam,
+    exitQuizToChapterOrLobby,
+    recordQuestionOutcome,
+    completeQuizSession,
+    markWrongAnswerReviewed,
+    claimUnitChest,
+    claimDailyTaskReward,
+    claimAchievementReward,
+    retryLoadContent: bootstrap,
+  };
+
+  return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
+};
+
+export function useGame(): GameContextValue {
+  const ctx = useContext(GameContext);
+  if (!ctx) throw new Error('useGame 必須在 GameProvider 內部使用');
+  return ctx;
+}

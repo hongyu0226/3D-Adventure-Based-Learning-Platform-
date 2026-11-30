@@ -1,0 +1,1116 @@
+[
+  {
+    "id": "CHIN-U03-Q001",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-novel-type",
+    "knowledgePointName": "小說類型辨識",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "以太空旅行、未來機器人、時空跳躍或外星文明為主題的小說，通常屬於哪一種小說類型？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "歷史小說"
+      },
+      {
+        "id": "B",
+        "text": "武俠小說"
+      },
+      {
+        "id": "C",
+        "text": "田園散文"
+      },
+      {
+        "id": "D",
+        "text": "科幻小說"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "結合「科學幻想」的故事題材。",
+    "explanation": {
+      "summary": "以科學原理或未來科技幻想為背景的文學作品稱為科幻小說。",
+      "steps": [
+        "提取關鍵字：太空、機器人、時空跳躍 → 科技幻想。"
+      ],
+      "whyCorrect": "科幻小說建立在科技想像與未來世界的推演上。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "小說類型辨識"
+        },
+        "caption": "線索解析：小說類型辨識"
+      },
+      "similarQuestion": {
+        "prompt": "《三國演義》這類依據歷史朝代與史實改編的故事屬於哪種小說？",
+        "options": [
+          {
+            "id": "A",
+            "text": "歷史小說"
+          },
+          {
+            "id": "B",
+            "text": "科幻小說"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，依據歷史背景寫成的是歷史小說！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q002",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-novel-type",
+    "knowledgePointName": "小說類型辨識",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "以懸疑謎案、尋找線索、邏輯推理找出真相為核心的情節，屬於哪一種小說類型？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "神話傳說"
+      },
+      {
+        "id": "B",
+        "text": "遊記散文"
+      },
+      {
+        "id": "C",
+        "text": "推理（偵探）小說"
+      },
+      {
+        "id": "D",
+        "text": "寓言故事"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "就跟我們現在玩的「知識推理大搜查」一樣喔！",
+    "explanation": {
+      "summary": "透過蒐集線索、排除矛盾、推理真相的小說是偵探／推理小說。",
+      "steps": [
+        "對應關鍵字：謎案、線索、邏輯推理。"
+      ],
+      "whyCorrect": "推理小說重在線索鋪陳與邏輯破案。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "小說類型辨識"
+        },
+        "caption": "線索解析：小說類型辨識"
+      },
+      "similarQuestion": {
+        "prompt": "福爾摩斯與名偵探柯南系列屬於哪一類小說？",
+        "options": [
+          {
+            "id": "A",
+            "text": "推理小說"
+          },
+          {
+            "id": "B",
+            "text": "武俠小說"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q003",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-note-structure",
+    "knowledgePointName": "筆記策略與文章結構",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "做閱讀筆記時，利用「九宮格」或「心智圖」整理文章重點，最大的好處是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "可以省略閱讀課文內容直接猜出所有答案"
+      },
+      {
+        "id": "B",
+        "text": "能快速看出文章結構與各重點之間的邏輯關聯"
+      },
+      {
+        "id": "C",
+        "text": "可以把整篇文章一字不漏地全部抄完"
+      },
+      {
+        "id": "D",
+        "text": "一定能讓字跡自動變得比印刷體漂亮"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "圖表式筆記能把密密麻麻的文字變成清楚的層次架構！",
+    "explanation": {
+      "summary": "九宮格與心智圖屬於結構化視覺筆記，能幫大腦迅速統整主旨與段落關係。",
+      "steps": [
+        "認識圖表筆記目的：精簡提取關鍵詞、呈現上下層關聯。"
+      ],
+      "whyCorrect": "好的筆記是「重組思考」，而非逐字抄寫。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "筆記策略與文章結構"
+        },
+        "caption": "線索解析：筆記策略與文章結構"
+      },
+      "similarQuestion": {
+        "prompt": "如果想比較兩位歷史人物的個性與結局異同，最適合用哪種筆記圖表？",
+        "options": [
+          {
+            "id": "A",
+            "text": "比較表格或雙氣泡圖"
+          },
+          {
+            "id": "B",
+            "text": "空白行事曆"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "比較表最能一眼看出異同！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q004",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-editing",
+    "knowledgePointName": "文章修改與潤飾",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "修改作文時，「刪除多餘重複的字詞、替換更精準的動詞與成語」可以讓文章讀起來更流暢生動。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "「好文章是改出來的」，精簡與潤飾就是修改重點！",
+    "explanation": {
+      "summary": "正確！修改潤飾包含刪去冗詞、調整語序與替換精準詞彙。",
+      "steps": [
+        "檢查冗言贅字。",
+        "將「走很快」換成「大步流星」或「飛奔」。"
+      ],
+      "whyCorrect": "潤飾能有效提升表達力與閱讀順暢度。",
+      "wrongOptionsReason": {
+        "F": "寫完初稿後刪除贅詞與優化用字，正是潤飾的核心動作喔！"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "文章修改與潤飾"
+        },
+        "caption": "偵探線索筆記：文章修改與潤飾"
+      },
+      "similarQuestion": {
+        "prompt": "以下哪個動詞把「他很快地跑過去」潤飾得更有畫面感？",
+        "options": [
+          {
+            "id": "A",
+            "text": "他如箭一般飛奔過去"
+          },
+          {
+            "id": "B",
+            "text": "他有做移動"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "飛奔加上比喻，畫面立刻生動起來！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q005",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-note-structure",
+    "knowledgePointName": "筆記策略與文章結構",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "記敘文寫作最基本的四段式結構順序是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "合、轉、承、起"
+      },
+      {
+        "id": "B",
+        "text": "頭、尾、中、尾"
+      },
+      {
+        "id": "C",
+        "text": "因、數、形、果"
+      },
+      {
+        "id": "D",
+        "text": "起、承、轉、合"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "開頭引起動機、接著發展經過、遇見轉折變化、最後收尾感悟！",
+    "explanation": {
+      "summary": "「起（開端）、承（發展）、轉（轉折高潮）、合（結局感悟）」是經典文章結構。",
+      "steps": [
+        "起：交代背景人物。",
+        "承：推展事件過程。",
+        "轉：事件或心情起伏。",
+        "合：結尾總結感觸。"
+      ],
+      "whyCorrect": "掌握起承轉合讓文章有條理且引人入勝。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "筆記策略與文章結構"
+        },
+        "caption": "線索解析：筆記策略與文章結構"
+      },
+      "similarQuestion": {
+        "prompt": "故事中突然發生重大變化或衝突的段落，通常是結構中的哪一部分？",
+        "options": [
+          {
+            "id": "A",
+            "text": "轉"
+          },
+          {
+            "id": "B",
+            "text": "起"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，就是負責製造波瀾的「轉」！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q006",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-editing",
+    "knowledgePointName": "文章修改與潤飾",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "句子：「今天的天氣非常十分地晴朗。」這句話犯了哪一種常見語病？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "標點符號遺漏"
+      },
+      {
+        "id": "B",
+        "text": "因果關係顛倒"
+      },
+      {
+        "id": "C",
+        "text": "詞語重複（非常和十分意思相同）"
+      },
+      {
+        "id": "D",
+        "text": "缺少主詞"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "「非常」和「十分」都在形容程度很深，放在一起會不會太多餘了？",
+    "explanation": {
+      "summary": "「非常」與「十分」意思重疊，應刪去其中一個，改為「今天的天氣非常晴朗」。",
+      "steps": [
+        "檢查近義副詞是否堆疊。",
+        "保留一個使句意乾淨俐落。"
+      ],
+      "whyCorrect": "避免詞意重複是文章修改的第一步。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "文章修改與潤飾"
+        },
+        "caption": "線索解析：文章修改與潤飾"
+      },
+      "similarQuestion": {
+        "prompt": "「我心裡感到十分地非常快樂」該怎麼修改才正確？",
+        "options": [
+          {
+            "id": "A",
+            "text": "我心裡感到非常快樂"
+          },
+          {
+            "id": "B",
+            "text": "我心裡感到十分地非常很更快樂"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "簡潔又通順！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q007",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-editing",
+    "knowledgePointName": "文章修改與潤飾",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "請幫這句病句診斷病因：「經過老師耐心講解後，讓我終於搞懂了這道數學題。」該如何修改最通順？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "這句話完全沒有主詞缺失的問題"
+      },
+      {
+        "id": "B",
+        "text": "刪去「讓」，改為「經過老師耐心講解後，我終於搞懂了這道數學題。」"
+      },
+      {
+        "id": "C",
+        "text": "把「數學題」改成「體育課」"
+      },
+      {
+        "id": "D",
+        "text": "把「耐心」改為「大聲」即可"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "把「經過…後」遮住，句子變成「讓我終於搞懂了」—咦？誰讓誰？主詞不見了！",
+    "explanation": {
+      "summary": "「經過……讓……」同時使用會使句子失去主詞，刪去「讓」或刪去「經過」即可。",
+      "steps": [
+        "辨識介詞「經過」與使役動詞「讓」並用造成的缺主詞語病。",
+        "讓「我」成為真正的主詞。"
+      ],
+      "whyCorrect": "檢查主詞是否清楚，是高年級文章潤飾的重要指標。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "文章修改與潤飾"
+        },
+        "caption": "線索解析：文章修改與潤飾"
+      },
+      "similarQuestion": {
+        "prompt": "「由於下大雨，使運動會只好延期。」應如何刪減一個字讓句子通順？",
+        "options": [
+          {
+            "id": "A",
+            "text": "刪去「使」字"
+          },
+          {
+            "id": "B",
+            "text": "刪去「運動會」"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太棒了！「由於下大雨，運動會只好延期」超通順！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q008",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-note-structure",
+    "knowledgePointName": "筆記策略與文章結構",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在做議論文（提出主張與理由的文章）的筆記時，除了寫下「作者的立場主張」外，還必須整理哪一項關鍵內容？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "支持主張的「論據（理由與舉例）」"
+      },
+      {
+        "id": "B",
+        "text": "作者家裡有幾隻寵物"
+      },
+      {
+        "id": "C",
+        "text": "文章總共有幾個逗號"
+      },
+      {
+        "id": "D",
+        "text": "印製這本書的紙張重量"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "要說服別人相信你的想法，不能只有口號，還得拿出「證據與理由」喔！",
+    "explanation": {
+      "summary": "議論文三大要素為「論點（立場）、論據（理由事例）、論證（推論過程）」。",
+      "steps": [
+        "分清記敘文（人時地事）與議論文（主張＋證據）筆記重點的差異。"
+      ],
+      "whyCorrect": "整理出論點與論據，才能看穿文章是否有說服力。",
+      "wrongOptionsReason": {
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "筆記策略與文章結構"
+        },
+        "caption": "線索解析：筆記策略與文章結構"
+      },
+      "similarQuestion": {
+        "prompt": "議論文中用來證明自己觀點正確的故事或統計數據，稱為什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "論據"
+          },
+          {
+            "id": "B",
+            "text": "伏筆"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，是論據！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q009",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-note-structure",
+    "knowledgePointName": "段落重組結構",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "下面四句話原本屬於同一段話，請將它們排成邏輯最通順的段落順序：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "因此，每天只要撥出十五分鐘筆記與整理，學習就會越來越輕鬆。"
+      },
+      {
+        "id": "2",
+        "text": "許多同學常覺得考前課本內容好多，不知從何複習起。"
+      },
+      {
+        "id": "3",
+        "text": "試著用顏色螢光筆標出關鍵詞，並在頁邊畫出小樹狀圖。"
+      },
+      {
+        "id": "4",
+        "text": "其實，只要平時養成做筆記的習慣，就能大幅減少考前壓力。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ]
+    },
+    "hint": "提出問題困難(2) → 給出解決方向(4) → 具體做法(3) → 「因此」總結(1)！",
+    "explanation": {
+      "summary": "「問題 → 觀點 → 方法 → 因此總結」是最清楚的說明段脈絡。",
+      "steps": [
+        "「因此」必然放結論(1)。",
+        "先提困擾(2)再說「其實」轉折(4)並接具體建議(3)。"
+      ],
+      "whyCorrect": "連接詞「其實」、「因此」是段落排序的最佳路標。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "段落重組結構"
+        },
+        "caption": "文章脈絡與結構排序"
+      },
+      "similarQuestion": {
+        "prompt": "看到句子開頭出現「總而言之」或「因此」，它通常位於段落的哪個位置？",
+        "options": [
+          {
+            "id": "A",
+            "text": "結尾總結處"
+          },
+          {
+            "id": "B",
+            "text": "最開頭第一句"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，結論連接詞通常放在段尾！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q010",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-novel-type",
+    "knowledgePointName": "小說類型辨識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "這段文字最具備哪一類小說的開場特徵？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "自然生態百科說明書"
+      },
+      {
+        "id": "B",
+        "text": "純抒情風景散文"
+      },
+      {
+        "id": "C",
+        "text": "冒險推理解謎小說"
+      },
+      {
+        "id": "D",
+        "text": "古代宮廷飲食食譜"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "生鏽鑰匙、神秘日期、被撕掉的日記……這些線索都在勾起你的好奇心！",
+    "explanation": {
+      "summary": "利用神秘線索與懸念吸引讀者追查真相，是冒險推理小說的常見寫法。",
+      "steps": [
+        "捕捉懸疑物品線索：鑰匙、神秘年份、缺失的日記頁。"
+      ],
+      "whyCorrect": "「製造懸念」能立刻讓讀者跟著主角展開調查。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "小說類型辨識"
+        },
+        "caption": "線索解析：小說類型辨識"
+      },
+      "similarQuestion": {
+        "prompt": "小說開頭先提出一個未解謎團吸引讀者往下看，這種寫法叫做？",
+        "options": [
+          {
+            "id": "A",
+            "text": "設置懸念（埋伏筆）"
+          },
+          {
+            "id": "B",
+            "text": "條列式目錄"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，設置懸念讓故事超有吸引力！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "「小傑在廢棄天文台裡找到一把生鏽的黃銅鑰匙，上面刻著 1998 年的日期，而日記本最後一頁卻被撕掉了……」"
+  },
+  {
+    "id": "CHIN-U03-Q011",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-editing",
+    "knowledgePointName": "文章修改與潤飾",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "將「我昨天看了一本很好看的書，覺得很有趣」修改成具體有畫面的句子時，除了修改用字，還可以使用「＿＿法」把抽象的「好看」展開成角色做了什麼事、讓人如何感動。（提示：與縮寫相反的寫作方法，填兩個字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "擴寫",
+        "詳寫"
+      ]
+    },
+    "hint": "把短句子加上細節、動作與對話變豐富，叫「＿寫」。",
+    "explanation": {
+      "summary": "「擴寫」透過加入五感細節與具體例子，讓平淡的形容詞變得立體。",
+      "steps": [
+        "區分「縮寫（保留主幹）」與「擴寫（補充血肉細節）」。"
+      ],
+      "whyCorrect": "寫作時把「好看」具體舉出情節，說服力立刻倍增。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "文章修改與潤飾"
+        },
+        "caption": "語文偵探推論：文章修改與潤飾"
+      },
+      "similarQuestion": {
+        "prompt": "當老師評語寫「內容太簡略，請補充細節」，最需要運用什麼練習？",
+        "options": [
+          {
+            "id": "A",
+            "text": "擴寫細節與感官描寫"
+          },
+          {
+            "id": "B",
+            "text": "全部刪成五個字"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！補充細節能讓故事生動起來。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q012",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-note-structure",
+    "knowledgePointName": "筆記策略與文章結構",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在「康乃爾筆記法」或分欄筆記中，通常建議在頁面最下方或側欄留一塊區域做什麼用？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "用自己的話寫下整頁重點摘要與疑問反思"
+      },
+      {
+        "id": "B",
+        "text": "貼滿完全無關的貼紙遮住文字"
+      },
+      {
+        "id": "C",
+        "text": "留白給同學拿去畫塗鴉漫畫"
+      },
+      {
+        "id": "D",
+        "text": "重複抄寫頁碼十遍"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "讀完一頁筆記後，幫自己做一個「一句話總結」！",
+    "explanation": {
+      "summary": "筆記不只是記錄重點，最後用自己的話摘要能真正內化理解。",
+      "steps": [
+        "左欄關鍵字問題、右欄重點、下方個人摘要。"
+      ],
+      "whyCorrect": "用自己的話重新輸出，是最有效的複習策略。",
+      "wrongOptionsReason": {
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "筆記策略與文章結構"
+        },
+        "caption": "線索解析：筆記策略與文章結構"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪種習慣最有助於透過筆記發現自己的學習盲點？",
+        "options": [
+          {
+            "id": "A",
+            "text": "把還看不懂的地方打問號標記並寫下疑問"
+          },
+          {
+            "id": "B",
+            "text": "只挑自己原本就會的寫下來"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "標記疑問就能精準複習弱點！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U03-Q013",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-editing",
+    "knowledgePointName": "綜合修改潤飾推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "如果你是文字小編輯，必須一次指出並修正這段文字中的所有不順暢之處，哪個修改版本最完美？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "「這場園遊會不但賣很多東西，而且還非常累，大家就開心回家了。」"
+      },
+      {
+        "id": "B",
+        "text": "「這場園遊會不但好吃的東西，而且玩得十分很累，大家也算開心。」"
+      },
+      {
+        "id": "C",
+        "text": "「園遊會賣東西和遊戲，十分很累，但非常快樂。」"
+      },
+      {
+        "id": "D",
+        "text": "「這場園遊會不但販售許多美味小吃，還設計了好玩的遊戲；雖然我們玩得十分疲憊，心裡卻非常開心。」"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "原句有三個小毛病：「賣東西／舉辦遊戲」詞彙較口語平淡、「十分很累」詞語重複、連接詞重複「非常」。",
+    "explanation": {
+      "summary": "修正後精準替換「美味小吃、設計遊戲、十分疲憊」，刪去「十分很」冗詞，並調整分號使節奏俐落。",
+      "steps": [
+        "檢查原句冗詞：「十分很累」刪去「很」。",
+        "升級平淡詞彙：「賣好吃的東西」→「販售美味小吃」。",
+        "「舉辦了遊戲」搭配較卡，改為「設計／舉辦了有趣的遊戲活動」。"
+      ],
+      "whyCorrect": "優秀的潤飾兼顧語法正確、詞彙精準與語氣流暢。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "綜合修改潤飾推論"
+        },
+        "caption": "線索解析：綜合修改潤飾推論"
+      },
+      "similarQuestion": {
+        "prompt": "修改文章時看到「舉辦了很好的成績」應該改換哪個動詞才搭配得上？",
+        "options": [
+          {
+            "id": "A",
+            "text": "「取得了」很好的成績"
+          },
+          {
+            "id": "B",
+            "text": "「吃掉了」很好的成績"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "動賓搭配得當非常重要！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "原句：「這場園遊會不但賣了很多好吃的東西，而且還舉辦了好玩的遊戲，雖然我們玩得十分很累，可是大家的心裡都非常開心。」"
+  },
+  {
+    "id": "CHIN-U03-Q014",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-note-structure",
+    "knowledgePointName": "文章結構總分總推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "請偵探分析這篇文章採用的是哪一種段落結構模式？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "純倒敘懸疑結構"
+      },
+      {
+        "id": "B",
+        "text": "空間由近到遠結構"
+      },
+      {
+        "id": "C",
+        "text": "總 — 分 — 總 結構"
+      },
+      {
+        "id": "D",
+        "text": "時間先後順敘結構"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "第一段先提出總體觀點，中間舉兩類書本分別說明，最後一段再總結呼應！",
+    "explanation": {
+      "summary": "首段點題（總），中段分論科學與傳記（分），末段總結呼應（總），為標準「總—分—總」結構。",
+      "steps": [
+        "段1：總論閱讀如翅膀。",
+        "段2、3：分項舉例說明好處。",
+        "段4：「因此」總結全文。"
+      ],
+      "whyCorrect": "「總分總」結構最常出現在說明文與議論文中，條理最清楚。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "文章結構總分總推論"
+        },
+        "caption": "線索解析：文章結構總分總推論"
+      },
+      "similarQuestion": {
+        "prompt": "若想幫這篇文章製作筆記，最中間核心格子該寫什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "閱讀能開拓視野與心靈成長"
+          },
+          {
+            "id": "B",
+            "text": "科學雜誌價格比較"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全掌握文章核心主旨！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "（第一段）養成閱讀習慣，就像替心靈裝上一對能飛越時空的翅膀。\n（第二段）透過閱讀科學雜誌，我們能認識宇宙奧祕與生活原理。\n（第三段）透過閱讀人物傳記，我們能從前人經驗學會面對困難的勇氣。\n（第四段）因此，讓書本成為每天的好朋友，我們的視野將變得更加寬廣豐富。"
+  },
+  {
+    "id": "CHIN-U03-Q015",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-03",
+    "knowledgePointId": "zh-novel-type",
+    "knowledgePointName": "跨小說類型創作分析",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "小美打算寫一篇「未來西元 2150 年，一名使用傳統毛筆武功的俠客在月球基地偵破能量寶石竊案」的小說。這篇小說融合了哪三種小說類型的元素？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "童話 ＋ 遊記 ＋ 詩歌"
+      },
+      {
+        "id": "B",
+        "text": "科幻 ＋ 武俠 ＋ 推理"
+      },
+      {
+        "id": "C",
+        "text": "歷史 ＋ 田園 ＋ 神話"
+      },
+      {
+        "id": "D",
+        "text": "寓言 ＋ 日記 ＋ 書信"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "逐一拆解元素：「西元 2150 年月球基地」、「毛筆武功俠客」、「偵破竊案」！",
+    "explanation": {
+      "summary": "未來月球屬於科幻，俠客武功屬於武俠，偵破竊案屬於推理。",
+      "steps": [
+        "2150年／月球基地 → 科幻",
+        "俠客武功 → 武俠",
+        "偵破竊案 → 推理。"
+      ],
+      "whyCorrect": "現代創作常跨類型融合，但辨識各元素特色仍很清晰。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "跨小說類型創作分析"
+        },
+        "caption": "線索解析：跨小說類型創作分析"
+      },
+      "similarQuestion": {
+        "prompt": "在這篇小說裡，「科學理論背景與未來科技設定」屬於哪個類型的貢獻？",
+        "options": [
+          {
+            "id": "A",
+            "text": "科幻小說"
+          },
+          {
+            "id": "B",
+            "text": "武俠小說"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，科幻元素提供了未來科技舞台！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "語文天地三＋讀寫練功房 2：小說類型、筆記策略、文章結構、修改潤飾",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  }
+]

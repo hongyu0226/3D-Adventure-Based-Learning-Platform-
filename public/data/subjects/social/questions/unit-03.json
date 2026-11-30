@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "SOCI-U03-Q001",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-app",
+    "knowledgePointName": "生物科技在醫療與農業的應用",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一項屬於「生物科技」在我們日常生活或醫療中的應用？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "用太陽能板把陽光轉成電能"
+      },
+      {
+        "id": "B",
+        "text": "利用滑輪組和槓桿吊起大型貨櫃"
+      },
+      {
+        "id": "C",
+        "text": "使用雷達波預測颱風路徑"
+      },
+      {
+        "id": "D",
+        "text": "研發疫苗預防傳染病、利用微生物發酵製作優酪乳與醬油，或培育抗病蟲害作物"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "「生物」科技會利用細胞、基因或微生物等生命系統來改良產品或治病！",
+    "explanation": {
+      "summary": "生物科技橫跨傳統發酵（麵包/優酪乳）與現代基因工程（疫苗/抗病作物/胰島素）。",
+      "steps": [
+        "辨識應用領域是否涉及生命體、微生物或基因技術。"
+      ],
+      "whyCorrect": "幫助學生從身邊食品與醫藥認識生物科技。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "生物科技在醫療與農業的應用"
+        },
+        "caption": "策略分析：生物科技在醫療與農業的應用"
+      },
+      "similarQuestion": {
+        "prompt": "糖尿病患者使用的大量純淨「胰島素」，現在常透過基因工程改造哪種微小生物幫忙生產？",
+        "options": [
+          {
+            "id": "A",
+            "text": "細菌或酵母菌（微生物工廠）"
+          },
+          {
+            "id": "B",
+            "text": "石頭與砂礫"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！現代生技大幅造福醫療健康！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q002",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "基因改造標示與知情權",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在超市買豆腐、豆漿或玉米製品時，政府規定如果使用了「基因改造黃豆或玉米」，包裝上必須明確標示「基因改造」，這是為了保障消費者的什麼權利？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "不需要付錢就能拿走的權利"
+      },
+      {
+        "id": "B",
+        "text": "規定每個人都不准吃豆製品的強制權"
+      },
+      {
+        "id": "C",
+        "text": "知情權與自由選擇權"
+      },
+      {
+        "id": "D",
+        "text": "一定要免費打五折的權利"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "讓消費者買東西前清楚「知道」原料來源，自己決定要不要購買！",
+    "explanation": {
+      "summary": "強制清楚標示基因改造食品成分，能落實消費者的「知情權」與「選擇權」。",
+      "steps": [
+        "連結食品標示法規與消費者權益。"
+      ],
+      "whyCorrect": "這也是課本對基改科技規範的核心說明之一。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "基因改造標示與知情權"
+        },
+        "caption": "策略分析：基因改造標示與知情權"
+      },
+      "similarQuestion": {
+        "prompt": "如果你買包裝零食發現成分標示模糊不清甚至塗掉來源，該怎麼做比較安全？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不購買並挑選標示清楚合法的產品"
+          },
+          {
+            "id": "B",
+            "text": "越神秘越好吃立刻買五包"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常正確！看清食品標示保護自己健康！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q003",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "科技倫理規範",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "對於「複製人（複製與現存人類基因完全相同的個體）」這項技術，目前世界各國幾乎都用法律嚴格禁止，最主要原因是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為科學家不喜歡雙胞胎"
+      },
+      {
+        "id": "B",
+        "text": "涉及嚴重的人類生命尊嚴、倫理道德與家庭身分混亂爭議"
+      },
+      {
+        "id": "C",
+        "text": "因為影印機太貴買不起"
+      },
+      {
+        "id": "D",
+        "text": "因為複製出來的衣服一定尺寸不合"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想想如果可以隨意製造「另一個你」甚至當作器官工具，對人的生命尊重會帶來什麼衝擊？",
+    "explanation": {
+      "summary": "科技能力「做得到」不代表道德倫理上「應該做」，複製人違反人類尊嚴與生命倫理。",
+      "steps": [
+        "理解科技發展需要「倫理規範」與「法律界線」把關。"
+      ],
+      "whyCorrect": "建立科技必須服務人性尊嚴的核心觀念。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "科技倫理規範"
+        },
+        "caption": "策略分析：科技倫理規範"
+      },
+      "similarQuestion": {
+        "prompt": "進行醫學或生物實驗時，各國通常要求遵守哪項原則？",
+        "options": [
+          {
+            "id": "A",
+            "text": "尊重生命倫理、遵守安全法規並經倫理委員會審查"
+          },
+          {
+            "id": "B",
+            "text": "只要自己好奇誰都不用問直接實驗"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，安全與倫理審查非常重要！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q004",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-app",
+    "knowledgePointName": "生物科技的正反兩面影響",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "生物科技雖然帶來更精準的藥物和抗旱作物，但也可能衍生生態平衡破壞或基因隱私等新挑戰，因此需要規範管理。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "任何科技都像兩面刃，既有造福人類的潛力，也有需要防範的風險！",
+    "explanation": {
+      "summary": "True！生物科技帶來便利與醫療進步的同時，也伴隨生態與倫理風險，必須搭配法令規範。",
+      "steps": [
+        "肯定正面貢獻。",
+        "留意生態外流與基因個資風險。"
+      ],
+      "whyCorrect": "理性客觀看待科技利弊是社會科重要能力。",
+      "wrongOptionsReason": {
+        "F": "生技確實有許多造福處但也須靠法規避開生態與倫理風險！"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "生物科技的正反兩面影響"
+        },
+        "caption": "知識競技卡：生物科技的正反兩面影響"
+      },
+      "similarQuestion": {
+        "prompt": "基因改造作物如果花粉隨風飄散到野生雜草身上，可能讓雜草也獲得抗藥性變成「超級雜草」，這屬於哪種風險？",
+        "options": [
+          {
+            "id": "A",
+            "text": "生態環境衝擊風險"
+          },
+          {
+            "id": "B",
+            "text": "交通塞車風險"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！生態風險正是需要田間安全隔離審查的原因！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q005",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-app",
+    "knowledgePointName": "傳統與現代生技分辨",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一項食物製作歷史悠久，其實早在古時候人類就已運用「微生物發酵」的生物科技概念？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "用微波爐加熱冷開水"
+      },
+      {
+        "id": "B",
+        "text": "把塑膠粒融化壓成臉盆"
+      },
+      {
+        "id": "C",
+        "text": "用鋼鐵鍛造菜刀"
+      },
+      {
+        "id": "D",
+        "text": "釀造醬油、製作麵包與味噌"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "酵母菌讓麵團膨脹、麴菌讓黃豆發酵變香！",
+    "explanation": {
+      "summary": "酵母發酵做麵包、乳酸菌做優酪乳、麴菌釀醬油，都是傳統生物技術的日常展現。",
+      "steps": [
+        "分辨生物發酵過程 vs 純物理加熱或金屬加工。"
+      ],
+      "whyCorrect": "拉近「生物科技」與生活餐桌的距離。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "傳統與現代生技分辨"
+        },
+        "caption": "策略分析：傳統與現代生技分辨"
+      },
+      "similarQuestion": {
+        "prompt": "讓生麵團發酵變得鬆軟好吃的微生物是哪一種？",
+        "options": [
+          {
+            "id": "A",
+            "text": "酵母菌"
+          },
+          {
+            "id": "B",
+            "text": "地球磁鐵"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yum! 酵母菌是麵包的好朋友！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q006",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "生物多樣性保育",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "開發生物科技藥品時，許多珍貴成分來自熱帶雨林或海洋裡的野生動植物。這提醒我們除了實驗室研究，還要重視什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只需留下人工飼養的雞和豬就夠了"
+      },
+      {
+        "id": "B",
+        "text": "把實驗室廢水直接倒進溪流中"
+      },
+      {
+        "id": "C",
+        "text": "保護自然棲地與生物多樣性，避免物種滅絕"
+      },
+      {
+        "id": "D",
+        "text": "把森林裡所有野花連根拔起全部拿去煮掉"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "大自然就是最大的基因寶庫！物種一旦滅絕就永遠找不到它的奧祕了。",
+    "explanation": {
+      "summary": "保護生物多樣性不僅維護生態平衡，也為未來醫學和生技保留珍貴資源。",
+      "steps": [
+        "連結「自然棲地保育」與「生物資源永續」。"
+      ],
+      "whyCorrect": "結合環保與生技的跨課題視野。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "生物多樣性保育"
+        },
+        "caption": "策略分析：生物多樣性保育"
+      },
+      "similarQuestion": {
+        "prompt": "設立「國家公園與野生動物保護區」對生物多樣性有什麼幫助？",
+        "options": [
+          {
+            "id": "A",
+            "text": "提供物種安全棲息地並保存珍貴基因庫"
+          },
+          {
+            "id": "B",
+            "text": "讓遊客隨時可以捕抓動物回家"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！保護區守護大自然珍貴寶庫！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q007",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-app",
+    "knowledgePointName": "醫療生物科技突破",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "有些遺傳性疾病過去很難根治，現代醫學研究「基因檢測」與「精準醫療」，能帶來什麼主要的助益？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "可以把不喜歡寫作業的性格瞬間刪掉"
+      },
+      {
+        "id": "B",
+        "text": "提早評估個人疾病風險，並依個人體質設計更合適且副作用更低的治療方案"
+      },
+      {
+        "id": "C",
+        "text": "保證讓人長生不老永遠不會感冒"
+      },
+      {
+        "id": "D",
+        "text": "不用看醫生只要照鏡子就能換心臟"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "每個人的基因體質略微不同，對同一種藥的反應也不同！",
+    "explanation": {
+      "summary": "精準醫療依個人基因與生活環境差異，量身打造預防與治療策略，提高治癒率並減少副作用。",
+      "steps": [
+        "了解基因檢測能協助風險預防與用藥精準化。"
+      ],
+      "whyCorrect": "同時注意不可過度神化科技，保持科學客觀。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "醫療生物科技突破"
+        },
+        "caption": "策略分析：醫療生物科技突破"
+      },
+      "similarQuestion": {
+        "prompt": "如果某間保險公司要求取得每個人的基因檢測結果，並拒絕讓帶有遺傳風險的人投保，這會產生什麼爭議？",
+        "options": [
+          {
+            "id": "A",
+            "text": "基因隱私外洩與基因歧視問題"
+          },
+          {
+            "id": "B",
+            "text": "保險單紙張太薄的問題"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "思考超深刻！這正是各國立法防止「基因歧視」的原因！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q008",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "實驗動物福祉 3R",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在研發新藥必須進行動物實驗時，國際科學界提倡「替代 (Replacement)、減量 (Reduction)、精緻化 (Refinement)」的 3R 原則。其中「精緻化」是指什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "改善飼養環境與實驗操作方法，盡最大努力減輕動物的痛苦與壓力"
+      },
+      {
+        "id": "B",
+        "text": "把實驗動物打扮得像明星一樣拍照"
+      },
+      {
+        "id": "C",
+        "text": "在實驗室播搖滾樂讓動物不睡覺"
+      },
+      {
+        "id": "D",
+        "text": "把實驗動物數量增加十倍"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "既然不得不借重動物幫助人類驗證藥物安全，我們要怎樣對待牠們才符合生命倫理？",
+    "explanation": {
+      "summary": "實驗動物 3R：儘可能找電腦模擬或細胞培養「替代」，「減少」動物使用數量，並「精緻化」照護減少痛苦。",
+      "steps": [
+        "對應三個英文字詞意義與倫理關懷。"
+      ],
+      "whyCorrect": "展現生物科技與生命教育（愛護動物）的結合。",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "實驗動物福祉 3R"
+        },
+        "caption": "策略分析：實驗動物福祉 3R"
+      },
+      "similarQuestion": {
+        "prompt": "用「電腦模擬」或「人工皮膚晶片」代替部分動物測試，屬於 3R 中的哪一項？",
+        "options": [
+          {
+            "id": "A",
+            "text": "替代 (Replacement)"
+          },
+          {
+            "id": "B",
+            "text": "增加數量"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，能不用動物就能測試就是最棒的「替代」！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q009",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "生物安全與外來種防範",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "把經過基因改造或外來的生物隨意棄養、放生到野外環境，可能會威脅本土生物生存甚至破壞＿＿平衡，因此各國都嚴格管制生物安全與檢疫。（請填兩個字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "生態"
+      ]
+    },
+    "hint": "森林與河川中所有生物與環境互相依存的那個平衡系統：＿＿平衡。",
+    "explanation": {
+      "summary": "維護生態平衡需要嚴格執行海關動植物檢疫與生物安全規範，不可隨意引進或棄養。",
+      "steps": [
+        "連結外來入侵種（如福壽螺、小花蔓澤蘭、綠鬣蜥）對生態的影響。"
+      ],
+      "whyCorrect": "提醒學生生物安全不僅在實驗室，也就在日常生活中。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "生物安全與外來種防範"
+        },
+        "caption": "公民策略筆記：生物安全與外來種防範"
+      },
+      "similarQuestion": {
+        "prompt": "出國旅遊回台時，為什麼海關嚴格禁止私自攜帶未經檢疫的新鮮水果或肉製品入境？",
+        "options": [
+          {
+            "id": "A",
+            "text": "防止把外國病蟲害或動物傳染病帶入國內，保護農業與生態安全"
+          },
+          {
+            "id": "B",
+            "text": "因為海關人員想自己留下來吃"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！護國神山級的邊境檢疫就是為了守住農業與生態安全！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q010",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-app",
+    "knowledgePointName": "生技新藥與食品核准規範",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "一款新研發的生技疫苗或食品要合法上市給民眾使用，必須經過嚴謹的安全把關，請排出合理的審查流程順序：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "【實驗室研發】在安全防護實驗室內分析成分與作用原理。"
+      },
+      {
+        "id": "2",
+        "text": "【安全性測試】經過嚴格毒理、動物或體外安全測試確認無害。"
+      },
+      {
+        "id": "3",
+        "text": "【人體臨床試驗】在志願者知情同意下分階段驗證實際保護力與副作用。"
+      },
+      {
+        "id": "4",
+        "text": "【政府審核標示】由衛福部／食藥署審查通過後核准上市並清楚標示。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "從實驗室基礎測試 → 臨床前安全 → 受試者同意驗證 → 政府法規核准上市！",
+    "explanation": {
+      "summary": "層層把關確保生技產品安全有效，也是規範保障公眾健康的核心制度。",
+      "steps": [
+        "辨識從「基礎研發 → 臨床驗證 → 法規核准」的嚴謹流程。"
+      ],
+      "whyCorrect": "了解新聞常說「第幾期臨床試驗、食藥署核准」背後的公民意義。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "生技新藥與食品核准規範"
+        },
+        "caption": "社會策略決策流程"
+      },
+      "similarQuestion": {
+        "prompt": "在人體試驗階段，受試者最基本必須享有的權利是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "充分被告知風險並簽署「知情同意書」，且隨時可退出"
+          },
+          {
+            "id": "B",
+            "text": "完全不能問醫生任何問題"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "知情同意是醫學倫理鐵則！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q011",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-app",
+    "knowledgePointName": "農業生技與糧食安全",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "面對極端氣候引發乾旱或海水倒灌，科學家培育「耐旱或耐鹽分的水稻」主要是想解決全球哪一項重要難題？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "減少陽光照射到地球表面"
+      },
+      {
+        "id": "B",
+        "text": "糧食危機與農作物歉收問題"
+      },
+      {
+        "id": "C",
+        "text": "讓稻米變成藍色當成畫筆"
+      },
+      {
+        "id": "D",
+        "text": "讓農夫以後都不必喝水"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "氣候變遷讓許多土地缺水或鹽化種不出糧食，耐旱品種能幫助什麼？",
+    "explanation": {
+      "summary": "培育耐旱、抗病或高營養作物，能提升面對氣候變遷的糧食安全。",
+      "steps": [
+        "對照問題（氣候變遷耕地惡化）與解方（耐逆境作物）。"
+      ],
+      "whyCorrect": "看見生物科技正面解決人類生存難題的力量。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "農業生技與糧食安全"
+        },
+        "caption": "策略分析：農業生技與糧食安全"
+      },
+      "similarQuestion": {
+        "prompt": "如果作物本身就有抵抗某種害蟲的能力，這還能順便帶來哪個環保好處？",
+        "options": [
+          {
+            "id": "A",
+            "text": "減少農藥噴灑量，降低土壤與水源汙染"
+          },
+          {
+            "id": "B",
+            "text": "吸引更多老鼠搬進農田"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "聰明！少噴農藥對土地跟農民都更健康！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q012",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "基因隱私與生物特徵安全",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "現在很多手機或門口採用「指紋辨識、人臉辨識」等生物特徵解鎖。這些生物特徵資料一旦被竊取外洩，和一般「密碼」相比有什麼最大麻煩？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "一般密碼洩漏還可以重設修改，但你的指紋與長相一輩子無法輕易更換"
+      },
+      {
+        "id": "B",
+        "text": "因為指紋會每過兩週自己全部改變"
+      },
+      {
+        "id": "C",
+        "text": "因為手機會變得很重拿不動"
+      },
+      {
+        "id": "D",
+        "text": "完全沒有任何麻煩，隨便公開在網路上沒關係"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "你的帳號密碼忘了可以按「更改密碼」，但你能按下「更換指紋」嗎？",
+    "explanation": {
+      "summary": "生物特徵具唯一且終身不變的特性，因此更須嚴格加密儲存在本地安全晶片，不可隨意上傳收集！",
+      "steps": [
+        "比較傳統密碼（可更改）vs 生物特徵（不可更改）。"
+      ],
+      "whyCorrect": "將生物科技知識延伸至生活中每日使用的生物辨識安全！",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "基因隱私與生物特徵安全"
+        },
+        "caption": "策略分析：基因隱私與生物特徵安全"
+      },
+      "similarQuestion": {
+        "prompt": "保護生物特徵資料的正確做法之一是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "了解並限制不明程式隨意掃描留存自己的人臉與聲紋"
+          },
+          {
+            "id": "B",
+            "text": "把清晰指紋高清照片設成社群大頭貼"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！守護生物特徵隱私超重要！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q013",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "基改食品爭議公共決策",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "在民主與法規健全的社會中，政府制定下列哪一項規範策略最能尊重雙方立場？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "不經過任何標示直接把所有豆腐都混在一起賣，禁止家長詢問成分"
+      },
+      {
+        "id": "B",
+        "text": "把提出擔憂的家長全部罰款，強迫全班每餐吃指定食物"
+      },
+      {
+        "id": "C",
+        "text": "禁止科學家做任何農業品種研究，回到只吃野草的時代"
+      },
+      {
+        "id": "D",
+        "text": "建立嚴格上市安全審查與田間隔離規範、落實所有產品清楚標示（基改／非基改），並讓校園午餐依循透明採購自主選擇"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把焦點放在「科學安全把關」、「透明標示知情權」和「自由選擇空間」三件事！",
+    "explanation": {
+      "summary": "台灣目前法規正採「安全審查＋強制標示＋校園午餐優先非基改」模式，同時保障產業管理與民眾選擇權。",
+      "steps": [
+        "平衡科學安全審查、產業運作、生態隔離與消費者選擇權。"
+      ],
+      "whyCorrect": "理解真實台灣社會對基改議題的法規現況與多方利益折衝。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "基改食品爭議公共決策"
+        },
+        "caption": "策略分析：基改食品爭議公共決策"
+      },
+      "similarQuestion": {
+        "prompt": "這項措施中「清楚標示」扮演了什麼核心角色？",
+        "options": [
+          {
+            "id": "A",
+            "text": "把選擇權交還給消費者，達成資訊透明互信"
+          },
+          {
+            "id": "B",
+            "text": "單純增加印刷廠訂單"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常精準！透明公開是化解科技爭議的最佳橋梁！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    },
+    "readingPassage": "【社區論壇辯論】\n甲農夫：「我想種抗蟲基改玉米，這樣不必常噴農藥、成本也降低。」\n乙家長：「雖然目前科學評估合法基改食物在標準內可安全食用，但我還是擔心長期影響與生態混雜，希望學校午餐保留給孩子吃非基改豆腐的選擇。」"
+  },
+  {
+    "id": "SOCI-U03-Q014",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-app",
+    "knowledgePointName": "科技與倫理界線推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "有科學家研發出「基因編輯技術」，未來理論上不但能修復導致先天重症的基因缺陷，甚至可能幫尚未出生的寶寶挑選「超高身高、特定眼睛顏色或運動基因」。為什麼許多倫理學者強烈警告必須禁止「訂製完美寶寶」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為所有醫生都討厭運動員與高個子"
+      },
+      {
+        "id": "B",
+        "text": "因為這樣全世界所有人的生日都會變成同一天"
+      },
+      {
+        "id": "C",
+        "text": "這會把生命變成可以挑剔選購的商品，並可能因貧富差距擴大造成嚴重社會階級不平等與歧視"
+      },
+      {
+        "id": "D",
+        "text": "因為編輯完基因後寶寶會變得喜歡吃太多冰淇淋"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "想一想：「治病救人」跟「花錢把小孩當商品訂製規格、讓有錢人才能買到優勢基因」差別在哪裡？",
+    "explanation": {
+      "summary": "醫療治病值得審慎研究，但非醫療目的的「基因增強／訂製嬰兒」會衝擊人性尊嚴並製造深層階級不平等。",
+      "steps": [
+        "區分「治療嚴重疾病」與「商業客製化增強」。",
+        "思辨社會公平與生命價值。"
+      ],
+      "whyCorrect": "展現最高層次的科技倫理反思力。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "科技與倫理界線推論"
+        },
+        "caption": "策略分析：科技與倫理界線推論"
+      },
+      "similarQuestion": {
+        "prompt": "因此國際科學組織對基因編輯達成的主要共識是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "需謹慎規範並限制在嚴重疾病治療研究，禁止隨意進行人體胚胎遺傳改造"
+          },
+          {
+            "id": "B",
+            "text": "越早開設基因美顏商店越好"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "判斷得既理性又有溫度！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U03-Q015",
+    "subjectId": "social",
+    "unitId": "social-unit-03",
+    "knowledgePointId": "soc-biotech-ethics",
+    "knowledgePointName": "資源與法規策略總結",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "總結單元三（資訊、能源、生物科技），這三項現代科技在發展與應用時共同最需要遵守的社會原則是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "把所有科技研究都鎖起來永遠不告訴人民任何細節"
+      },
+      {
+        "id": "B",
+        "text": "科技發展必須以人為本、遵守法律倫理規範、兼顧環境永續並接受民主社會監督"
+      },
+      {
+        "id": "C",
+        "text": "科技只要速度越快越新奇，完全不需要考慮安全與道德規範"
+      },
+      {
+        "id": "D",
+        "text": "只要高科技公司賺大錢，隱私權和生態環境都可以全部犧牲"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "把這三課的最後核心（資安倫理、節能永續、生技規範）串起來找出共同點！",
+    "explanation": {
+      "summary": "科技本身沒有好壞，決定它帶來幸福或危機的，是人類的倫理原則、法治規範與永續責任。",
+      "steps": [
+        "串連三課核心價值：以人為本、安全、倫理、永續。"
+      ],
+      "whyCorrect": "這正好作為從「科技與生活（單元三）」過渡到「規範與民主（單元四）」的橋樑！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "資源與法規策略總結"
+        },
+        "caption": "策略分析：資源與法規策略總結"
+      },
+      "similarQuestion": {
+        "prompt": "我們每個人作為小公民，在日常中也能如何實踐科技素養？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不亂傳假消息、尊重版權、節能減碳並尊重生命"
+          },
+          {
+            "id": "B",
+            "text": "覺得那是大人的事完全不關心"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太棒了！公民行動就從小處開始！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第三課：生物科技與規範",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  }
+]

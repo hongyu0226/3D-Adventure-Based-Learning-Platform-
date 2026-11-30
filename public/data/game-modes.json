@@ -1,0 +1,42 @@
+[
+  {
+    "id": "DetectiveMode",
+    "subjectId": "chinese",
+    "name": "知識推理大搜查",
+    "tagline": "蒐集線索・寫下案件筆記・破解語文謎團",
+    "mechanics": ["場景線索搜尋", "人物證詞對話", "閱讀理解推論", "案件筆記整理"],
+    "accentColor": "#FF6B8B"
+  },
+  {
+    "id": "TreasureEscapeMode",
+    "subjectId": "english",
+    "name": "知識逃脫尋寶",
+    "tagline": "聽音辨字・拼字解謎・收集金鑰開啟出口",
+    "mechanics": ["英語語音朗讀", "拼字方塊組合", "句子重組機關", "雙語提示切換"],
+    "accentColor": "#479BFF"
+  },
+  {
+    "id": "ParkourMode",
+    "subjectId": "math",
+    "name": "知識跑酷大冒險",
+    "tagline": "3D 幾何空中跑酷・算對公式開啟彩虹橋",
+    "mechanics": ["3D 平台跳躍", "閘門暫停安全保護", "幾何公式圖解", "精準計算解鎖"],
+    "accentColor": "#FFBE2E"
+  },
+  {
+    "id": "StrategyArenaMode",
+    "subjectId": "social",
+    "name": "知識技能競技場",
+    "tagline": "五大功能知識卡・資源管理・公民策略推理",
+    "mechanics": ["提示卡線索", "分析卡比對", "行動卡解題", "防護卡再思機會", "知識卡總結"],
+    "accentColor": "#5AC476"
+  },
+  {
+    "id": "ScienceEscapeMode",
+    "subjectId": "science",
+    "name": "科學實驗逃脫",
+    "tagline": "安全實驗守則・操作科學裝置・觀察因果逃脫",
+    "mechanics": ["實驗安全提醒", "互動實驗操作", "現象觀察動畫", "出口機關解鎖"],
+    "accentColor": "#9370F0"
+  }
+]

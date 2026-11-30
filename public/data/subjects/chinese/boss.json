@@ -1,0 +1,462 @@
+[
+  {
+    "id": "CHIN-BOSS-Q001",
+    "subjectId": "chinese",
+    "unitId": "chinese-boss",
+    "knowledgePointId": "zh-monologue",
+    "knowledgePointName": "跨課形音義綜合辨誤考古題",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "【魔王形音義總檢】請找出下列四個語句中，國字與注音「全部正確無誤」的一組：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "「猝」（ㄗㄨˊ）不及防的暴風雨，讓大家進退兩難、杯盤狼「藉」（ㄐㄧㄝˋ）"
+      },
+      {
+        "id": "B",
+        "text": "他總愛「自怨自艾」（ㄞˋ），對未來的前途感到「束手無冊」"
+      },
+      {
+        "id": "C",
+        "text": "經過一「宿」（ㄙㄨˋ）的休養後，他「剝」（ㄅㄛ）開桔子皮並「鍥」（ㄑㄧˋ）而不捨地練字"
+      },
+      {
+        "id": "D",
+        "text": "「杳」（ㄧㄠˇ）無人煙的荒野中，火苗正「熾」（ㄔˋ）熱地「裊」（ㄋㄧㄠˇ）裊升起"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "逐字檢查「杳(ㄧㄠˇ)、猝(ㄘㄨˋ)、藉(ㄐㄧˊ/ㄐㄧㄝˋ)、艾(ㄧˋ)、無策、一宿(ㄒㄧㄡˇ)、鍥(ㄑㄧㄝˋ)」！",
+    "explanation": {
+      "summary": "唯一全部正確的是第一項：「杳（ㄧㄠˇ）、熾（ㄔˋ）、裊（ㄋㄧㄠˇ）」。其餘選項分別誤植 ㄗㄨˊ/藉ㄐㄧㄝˋ、艾ㄞˋ/束手無冊、一宿ㄙㄨˋ/鍥ㄑㄧˋ。",
+      "steps": [
+        "拆解各題陷阱：猝讀 ㄘㄨˋ、狼藉讀 ㄐㄧˊ。",
+        "自怨自艾讀 ㄧˋ、束手無「策」。",
+        "一宿讀 ㄒㄧㄡˇ、鍥而不捨讀 ㄑㄧㄝˋ。"
+      ],
+      "whyCorrect": "這題一次掃描南一六上第8至第12課全部容易寫錯唸錯的核心字詞。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "跨課形音義綜合辨誤考古題"
+        },
+        "caption": "線索解析：跨課形音義綜合辨誤考古題"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪組詞語字形完全正確沒有錯別字？",
+        "options": [
+          {
+            "id": "A",
+            "text": "水泄不通、鍥而不捨"
+          },
+          {
+            "id": "B",
+            "text": "水洩不通、契而不捨"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太強了！「水泄不通」是「泄」不是「洩」，「鍥而不捨」是金字旁喔！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "南一六上跨課段考總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "臺灣國小六年級上學期國語期末評量形音義高頻錯題綜合彙編"
+    }
+  },
+  {
+    "id": "CHIN-BOSS-Q002",
+    "subjectId": "chinese",
+    "unitId": "chinese-boss",
+    "knowledgePointId": "zh-emotion",
+    "knowledgePointName": "第八課 vs 第十課人物成長比較",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "比較這兩位不同時空背景的男孩，他們身上展現出哪一種最感人的共同「成長力量」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "兩人都選擇逃避現實、離家出走再也不回頭"
+      },
+      {
+        "id": "B",
+        "text": "兩人成功都只是靠別人不勞而獲送禮物"
+      },
+      {
+        "id": "C",
+        "text": "面對巨大壓力或委屈時不向困難屈服，用冷靜反思與實際行動承擔起責任"
+      },
+      {
+        "id": "D",
+        "text": "兩人都有魔法護身符幫忙在半夜完成工作"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "一個靠自己點燃求生之火，一個靠自己深夜筆耕分擔家計；面對逆境時他們做了什麼共通選擇？",
+    "explanation": {
+      "summary": "不論是荒野求生還是守護家庭，兩位少年都展現了「在淚水與委屈中不逃避，以智慧和行動扛起難關」的堅韌精神。",
+      "steps": [
+        "提取《飢渴好火伴》精神：哭後冷靜、嘗試改良直到成功。",
+        "提取《少年筆耕》精神：委屈中持續為愛付出不抱怨。"
+      ],
+      "whyCorrect": "跨課比較人物共同主旨，能把單篇閱讀提升到完整品格素養。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "第八課 vs 第十課人物成長比較"
+        },
+        "caption": "線索解析：第八課 vs 第十課人物成長比較"
+      },
+      "similarQuestion": {
+        "prompt": "如果這兩位少年相見並互相鼓勵，哪句話最符合他們的心境？",
+        "options": [
+          {
+            "id": "A",
+            "text": "「再苦再累，撐過去、動手去做，就會看見曙光！」"
+          },
+          {
+            "id": "B",
+            "text": "「遇到難事直接躲起來睡大頭覺吧！」"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "精準傳達兩課合奏的生命韌性！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "南一六上跨課段考總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上閱讀理解跨課統整段考素養題"
+    },
+    "readingPassage": "《飢渴好「火」伴》中，布萊恩面對無人荒島獨自絕望痛哭後，學會冷靜觀察與調整方法；《少年筆耕》中，敘里奧默默忍受父親的誤會與責難，堅持半夜代筆替全家分勞。"
+  },
+  {
+    "id": "CHIN-BOSS-Q003",
+    "subjectId": "chinese",
+    "unitId": "chinese-boss",
+    "knowledgePointId": "zh-strategy",
+    "knowledgePointName": "《火燒連環船》vs《黃蓉智退霍都》智取比較",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "將第九課《火燒連環船》與閱讀充電站《黃蓉智退霍都》並列閱讀，兩者在「扭轉強弱懸殊情勢」的計策邏輯上有何高度相似之處？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "都依靠對方主帥突然忘記帶兵器而莫名其妙獲勝"
+      },
+      {
+        "id": "B",
+        "text": "都在實力或人數不佔優勢時，敏銳看穿對手的性格弱點（如自負好勝、急功近利）並以智巧取勝"
+      },
+      {
+        "id": "C",
+        "text": "都一定要在長江水上使用鐵鍊把船鎖起來並點火"
+      },
+      {
+        "id": "D",
+        "text": "都直接派出數十萬大軍正面用力衝鋒硬拚"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "周瑜／龐統看準曹操急著治暈船與驕傲輕敵；黃蓉看準霍都的傲慢好勝不願在知識謎題丟臉！",
+    "explanation": {
+      "summary": "高明計謀的核心皆是「觀察對手心性盲點 → 設局引導對手落入自己擅長的賽場」，達成以智勝力。",
+      "steps": [
+        "比對《火燒連環船》：兵力劣勢 → 針對曹軍弱點與東風設局。",
+        "比對《黃蓉智退霍都》：不宜硬武打 → 針對霍都高傲以智力難題逼退。"
+      ],
+      "whyCorrect": "掌握小說人物「以柔克剛、以智勝力」的寫作共通結構。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "《火燒連環船》vs《黃蓉智退霍都》智取比較"
+        },
+        "caption": "線索解析：《火燒連環船》vs《黃蓉智退霍都》智取比較"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪位歷史人物的外交機智也最符合「察言觀色、以巧破傲」？",
+        "options": [
+          {
+            "id": "A",
+            "text": "從容回答楚王「出使狗國才從狗洞進」的晏子"
+          },
+          {
+            "id": "B",
+            "text": "只會抱怨天氣太熱卻毫無對策的人"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太精準了！晏子、黃蓉與周瑜諸葛亮都是用頭腦獲勝的典範！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "南一六上跨課段考總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上小說單元跨篇比較閱讀考古題"
+    }
+  },
+  {
+    "id": "CHIN-BOSS-Q004",
+    "subjectId": "chinese",
+    "unitId": "chinese-boss",
+    "knowledgePointId": "zh-perspective",
+    "knowledgePointName": "議論文取捨觀＋古典詩視角比較",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "思考這兩段智慧的關係，若一位小學生正苦惱著「美術社、籃球隊與科學研習都想參加，卻忙得每樣都做不好」，結合這兩課該怎麼給他最佳建議？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "先從不同角度客觀評估自己真正的興趣與時間極限（〈題西林壁〉多元視角），再果斷摘除次要選項、專注培育最重要的一兩朵花（《明智的抉擇》）"
+      },
+      {
+        "id": "B",
+        "text": "只要換個姿勢歪著頭看課表，時間就會自動從一天二十四小時變成七十二小時"
+      },
+      {
+        "id": "C",
+        "text": "全部社團都參加並每樣作業都隨便抄別人的應付就好"
+      },
+      {
+        "id": "D",
+        "text": "把三個社團的同學通通趕走，自己獨佔教室就不會吵了"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "先「看清全貌（不同立場與長遠效果）」，再「明智取捨（重質不重量）」！",
+    "explanation": {
+      "summary": "多元視角能幫我們冷靜評估每項選擇的利弊，而「明智的抉擇」則是評估之後勇敢做取捨、集中火力。",
+      "steps": [
+        "〈題西林壁〉→ 跳出局部迷思看清整體負擔。",
+        "《明智的抉擇》→ 取捨集中資源讓核心強項綻放。"
+      ],
+      "whyCorrect": "這道魔王題訓練學生將不同文體（哲理詩 vs 議論文）整合成解決生活困境的高階決策思維。",
+      "wrongOptionsReason": {
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "議論文取捨觀＋古典詩視角比較"
+        },
+        "caption": "線索解析：議論文取捨觀＋古典詩視角比較"
+      },
+      "similarQuestion": {
+        "prompt": "若只顧著樣樣都報卻樣樣精疲力盡，像第十一課中的哪個比喻？",
+        "options": [
+          {
+            "id": "A",
+            "text": "一把柴想同時燒開十壺水，結果半壺也沒開"
+          },
+          {
+            "id": "B",
+            "text": "水到渠成"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "把課文比喻記得好清楚！一針見血！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "南一六上跨課段考總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上第十一課、第十二課暨語文天地四跨文體素養題"
+    },
+    "readingPassage": "《明智的抉擇》建議人要像修剪花苞一樣懂得「專注取捨」；蘇軾〈題西林壁〉則寫「橫看成嶺側成峰，遠近高低各不同」。"
+  },
+  {
+    "id": "CHIN-BOSS-Q005",
+    "subjectId": "chinese",
+    "unitId": "chinese-boss",
+    "knowledgePointId": "zh-imagery",
+    "knowledgePointName": "動態摹寫 vs 親情寫作手法鑑賞",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "對比《夢幻全壘打》的「慢動作藝術時間與誇張幽默」及《少年筆耕》的「無聲擁抱啜泣」，下列敘述何者最準確呈現這兩位名家的筆法特色？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "兩篇文章全篇都在介紹大聯盟棒球隊的比賽歷史規則"
+      },
+      {
+        "id": "B",
+        "text": "兩篇文章都完全沒有運用任何動詞與心理感受描寫"
+      },
+      {
+        "id": "C",
+        "text": "《少年筆耕》是一篇幽默搞笑漫畫，《夢幻全壘打》是一首七言絕句"
+      },
+      {
+        "id": "D",
+        "text": "侯文詠善用誇飾幽默與節奏拉長放大童趣驚奇；亞米契斯則以節制細膩的白描神態刻劃深刻親情"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "想一想侯文詠（頑皮故事集作者）被阿嬤拿家法追著跑還要慢動作欣賞全壘打的筆調，與《愛的教育》半夜靜悄悄父親擁抱兒子的筆調！",
+    "explanation": {
+      "summary": "同樣是精彩敘事文，可因主題不同切換「誇張明快童趣」與「含蓄溫情神態」截然不同的文字節奏。",
+      "steps": [
+        "判讀侯文詠筆風：輕鬆幽默、想像誇飾、慢動作放大高潮。",
+        "判讀亞米契斯筆風：靜謐微光、動作細節（「僵住」「啜泣」）感人至深。"
+      ],
+      "whyCorrect": "培養高年級作家筆法品味，有助於自由寫作時依照題材挑選正確語氣。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "動態摹寫 vs 親情寫作手法鑑賞"
+        },
+        "caption": "線索解析：動態摹寫 vs 親情寫作手法鑑賞"
+      },
+      "similarQuestion": {
+        "prompt": "寫一篇「園遊會大鬧烏龍」的趣味記事，較適合借鏡哪一課的節奏與語調？",
+        "options": [
+          {
+            "id": "A",
+            "text": "《夢幻全壘打》生動誇飾與慢動作放大趣味"
+          },
+          {
+            "id": "B",
+            "text": "嚴肅枯燥的科學條例清單"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！幽默誇張加上生動瞬間描述最合適！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "南一六上跨課段考總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上第十課《少年筆耕》與第十二課《夢幻全壘打》寫作手法對比題"
+    }
+  },
+  {
+    "id": "CHIN-BOSS-Q006",
+    "subjectId": "chinese",
+    "unitId": "chinese-boss",
+    "knowledgePointId": "zh-editing",
+    "knowledgePointName": "語文天地三、四標點與修辭總綜合",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "【語文天地綜合應用】在整理六年級閱讀報告時，下列哪一個句子的「標點符號與病句修改」完全正確？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "亞米契斯（愛的教育作者）寫了一位十二歲少年，他熬夜抄寫，爸爸發現後，他卻非常開心的嚎啕大哭，真令人佩服。"
+      },
+      {
+        "id": "B",
+        "text": "這本書非常值得一看再看，讓人感覺好像如同置身於書中江湖世界一般似的。"
+      },
+      {
+        "id": "C",
+        "text": "「明智的抉擇」一文引用古語「水多柴少」，提醒我們：學習應重質不重量，才不會顧此失彼。"
+      },
+      {
+        "id": "D",
+        "text": "「《明智的抉擇》」提醒我們學習雖然很好，但是因此卻所以顧此失彼。"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "檢查關聯詞誤用（「雖然…但是…因此卻所以」）、語意矛盾（「父親誤會被解開是感動啜泣，非開心大哭」）與贅字堆疊（「好像如同…一般似的」）！",
+    "explanation": {
+      "summary": "正確句標點清楚、因果邏輯連貫、精簡無贅詞。錯誤選項犯了冗贅詞堆疊、關聯詞錯亂及情緒詞誤用毛病。",
+      "steps": [
+        "檢視乙句：「但是因此卻所以」嚴重混雜連詞。",
+        "檢視丙句：「開心」與「嚎啕大哭」情境格格不入。",
+        "檢視丁句：「好像」「如同」「一般」「似的」四重冗贅！"
+      ],
+      "whyCorrect": "這是語文天地三「修改潤飾」與語文天地四「進階標點」的終極綜合試煉！",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "語文天地三、四標點與修辭總綜合"
+        },
+        "caption": "線索解析：語文天地三、四標點與修辭總綜合"
+      },
+      "similarQuestion": {
+        "prompt": "修改病句「我看到桌上那張幾乎差一點就要完全破掉的舊照片」，刪去贅詞後最精簡流暢的是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "我看到桌上那張幾乎快破掉的舊照片。"
+          },
+          {
+            "id": "B",
+            "text": "我看到桌上那張差一點幾乎要非常破舊的老舊相片。"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "恭喜全破國語魔王關！語文敏感度達到滿分水準！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "南一六上跨課段考總複習魔王關",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上語文天地三、四暨國小畢業總複習標點與修辭考古題"
+    }
+  }
+]

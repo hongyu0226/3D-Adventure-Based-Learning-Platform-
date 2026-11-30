@@ -1,0 +1,1253 @@
+[
+  {
+    "id": "MATH-U01-Q001",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "兩量和問題 (基準量×(1+比值))",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "當比較量是基準量的 k 倍時，若想一次算出「基準量與比較量的和」，應該使用哪個算式？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "基準量 × 比值"
+      },
+      {
+        "id": "B",
+        "text": "基準量 × (1 － 比值)"
+      },
+      {
+        "id": "C",
+        "text": "基準量 ÷ (1 ＋ 比值)"
+      },
+      {
+        "id": "D",
+        "text": "基準量 × (1 ＋ 比值)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把基準量看成 1，比較量看成 k，兩者合起來就是幾個基準量呢？",
+    "explanation": {
+      "summary": "基準量為 1 倍，比較量為 k 倍，兩量和等於基準量的 (1 ＋ k) 倍。",
+      "steps": [
+        "把基準量當作 1。",
+        "比較量是基準量的 k 倍（比值）。",
+        "兩量和＝基準量 × (1 ＋ 比值)。"
+      ],
+      "whyCorrect": "將兩量倍數相加 (1 ＋ 比值)，再乘上基準量即可得到總和。",
+      "wrongOptionsReason": {
+        "A": "這只算出「比較量」，沒有加上基準量本身。",
+        "B": "這是計算兩量相差多少的「兩量差」算式。",
+        "C": "除法是用在已知總和反推基準量時才使用。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 100,
+          "ratio": 0.6,
+          "mode": "sum"
+        },
+        "caption": "基準量 1 倍 ＋ 比較量 0.6 倍"
+      },
+      "similarQuestion": {
+        "prompt": "若基準量是 1，比較量是基準量的 0.8 倍，兩量的總和是基準量的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "0.8 倍"
+          },
+          {
+            "id": "B",
+            "text": "1.8 倍"
+          },
+          {
+            "id": "C",
+            "text": "0.2 倍"
+          },
+          {
+            "id": "D",
+            "text": "8 倍"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "1 ＋ 0.8 ＝ 1.8 倍，答對了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q002",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "兩量和問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "哥哥的零用錢是 240元，弟弟的零用錢是哥哥的零用錢的 0.5 倍，請問兩者合起來一共有多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "600 元"
+      },
+      {
+        "id": "B",
+        "text": "360 元（備選3）"
+      },
+      {
+        "id": "C",
+        "text": "360 元"
+      },
+      {
+        "id": "D",
+        "text": "120 元"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "先想成基準量×(1＋0.5)，算出倍數和再乘。",
+    "explanation": {
+      "summary": "哥哥的零用錢是基準量（240），弟弟的零用錢是 120，因此總和為 360 元。",
+      "steps": [
+        "基準量＝240，比值＝0.5。",
+        "倍數和＝1 ＋ 0.5 ＝ 1.5。",
+        "計算：240 × 1.5 ＝ 360 元。"
+      ],
+      "whyCorrect": "先求倍數和再乘以基準量，可得正確結果 360 元。",
+      "wrongOptionsReason": {
+        "A": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。",
+        "B": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。",
+        "D": "這只是比較量本身，題目問的是兩量的總和或差。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 240,
+          "ratio": 0.5,
+          "mode": "sum"
+        },
+        "caption": "基準量 240 與 0.5 倍比較量"
+      },
+      "similarQuestion": {
+        "prompt": "若基準量為 100，比較量為基準量的 0.5 倍，兩量和是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "150"
+          },
+          {
+            "id": "B",
+            "text": "50"
+          },
+          {
+            "id": "C",
+            "text": "80"
+          },
+          {
+            "id": "D",
+            "text": "100"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "基準量 100 乘以 1.5 即得答案！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q003",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-diff-ratio",
+    "knowledgePointName": "兩量差問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "紅繩長度（公尺）是 60公尺，藍繩長度（公尺）是紅繩長度（公尺）的 1.4 倍，請問兩者相差多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "204 公尺"
+      },
+      {
+        "id": "B",
+        "text": "24 公尺"
+      },
+      {
+        "id": "C",
+        "text": "84 公尺"
+      },
+      {
+        "id": "D",
+        "text": "144 公尺"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "差值是 |1 － 1.4| 倍，乘上基準量 60 即可。",
+    "explanation": {
+      "summary": "紅繩長度（公尺）是基準量（60），藍繩長度（公尺）是 84，因此相差為 24 公尺。",
+      "steps": [
+        "基準量＝60，比值＝1.4。",
+        "倍數差＝|1 － 1.4| ＝ 0.4。",
+        "計算：60 × 0.4 ＝ 24 公尺。"
+      ],
+      "whyCorrect": "先求倍數差再乘以基準量，可得正確結果 24 公尺。",
+      "wrongOptionsReason": {
+        "A": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。",
+        "C": "這只是比較量本身，題目問的是兩量的總和或差。",
+        "D": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 60,
+          "ratio": 1.4,
+          "mode": "diff"
+        },
+        "caption": "基準量 60 與 1.4 倍比較量"
+      },
+      "similarQuestion": {
+        "prompt": "若基準量為 100，比較量為基準量的 1.4 倍，兩量差是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "40"
+          },
+          {
+            "id": "B",
+            "text": "140"
+          },
+          {
+            "id": "C",
+            "text": "240"
+          },
+          {
+            "id": "D",
+            "text": "100"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "基準量 100 乘以 0.4 即得答案！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q004",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-diff-ratio",
+    "knowledgePointName": "兩量差問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "大水桶容量（公升）是 30公升，小水桶容量（公升）是大水桶容量（公升）的 0.4 倍，請問兩者相差多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "18 公升"
+      },
+      {
+        "id": "B",
+        "text": "12 公升"
+      },
+      {
+        "id": "C",
+        "text": "42 公升"
+      },
+      {
+        "id": "D",
+        "text": "72 公升"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "差值是 |1 － 0.4| 倍，乘上基準量 30 即可。",
+    "explanation": {
+      "summary": "大水桶容量（公升）是基準量（30），小水桶容量（公升）是 12，因此相差為 18 公升。",
+      "steps": [
+        "基準量＝30，比值＝0.4。",
+        "倍數差＝|1 － 0.4| ＝ 0.6。",
+        "計算：30 × 0.6 ＝ 18 公升。"
+      ],
+      "whyCorrect": "先求倍數差再乘以基準量，可得正確結果 18 公升。",
+      "wrongOptionsReason": {
+        "B": "這只是比較量本身，題目問的是兩量的總和或差。",
+        "C": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。",
+        "D": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 30,
+          "ratio": 0.4,
+          "mode": "diff"
+        },
+        "caption": "基準量 30 與 0.4 倍比較量"
+      },
+      "similarQuestion": {
+        "prompt": "若基準量為 100，比較量為基準量的 0.4 倍，兩量差是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "60"
+          },
+          {
+            "id": "B",
+            "text": "40"
+          },
+          {
+            "id": "C",
+            "text": "140"
+          },
+          {
+            "id": "D",
+            "text": "100"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "基準量 100 乘以 0.6 即得答案！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q005",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "兩量和問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "故事書頁數是 150頁，漫畫書頁數是故事書頁數的 1.2 倍，請問兩者合起來一共有多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "180 頁"
+      },
+      {
+        "id": "B",
+        "text": "30 頁"
+      },
+      {
+        "id": "C",
+        "text": "480 頁"
+      },
+      {
+        "id": "D",
+        "text": "330 頁"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "先想成基準量×(1＋1.2)，算出倍數和再乘。",
+    "explanation": {
+      "summary": "故事書頁數是基準量（150），漫畫書頁數是 180，因此總和為 330 頁。",
+      "steps": [
+        "基準量＝150，比值＝1.2。",
+        "倍數和＝1 ＋ 1.2 ＝ 2.2。",
+        "計算：150 × 2.2 ＝ 330 頁。"
+      ],
+      "whyCorrect": "先求倍數和再乘以基準量，可得正確結果 330 頁。",
+      "wrongOptionsReason": {
+        "A": "這只是比較量本身，題目問的是兩量的總和或差。",
+        "B": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。",
+        "C": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 150,
+          "ratio": 1.2,
+          "mode": "sum"
+        },
+        "caption": "基準量 150 與 1.2 倍比較量"
+      },
+      "similarQuestion": {
+        "prompt": "若基準量為 100，比較量為基準量的 1.2 倍，兩量和是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "220"
+          },
+          {
+            "id": "B",
+            "text": "120"
+          },
+          {
+            "id": "C",
+            "text": "20"
+          },
+          {
+            "id": "D",
+            "text": "100"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "基準量 100 乘以 2.2 即得答案！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q006",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "兩量和問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "六年甲班人數是 25人，六年乙班人數是六年甲班人數的 1.2 倍，請問兩者合起來一共有多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "5 人"
+      },
+      {
+        "id": "B",
+        "text": "80 人"
+      },
+      {
+        "id": "C",
+        "text": "55 人"
+      },
+      {
+        "id": "D",
+        "text": "30 人"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "先想成基準量×(1＋1.2)，算出倍數和再乘。",
+    "explanation": {
+      "summary": "六年甲班人數是基準量（25），六年乙班人數是 30，因此總和為 55 人。",
+      "steps": [
+        "基準量＝25，比值＝1.2。",
+        "倍數和＝1 ＋ 1.2 ＝ 2.2。",
+        "計算：25 × 2.2 ＝ 55 人。"
+      ],
+      "whyCorrect": "先求倍數和再乘以基準量，可得正確結果 55 人。",
+      "wrongOptionsReason": {
+        "A": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。",
+        "B": "請重新檢查加減倍數是否用反或忘記加上基準量 1 倍。",
+        "D": "這只是比較量本身，題目問的是兩量的總和或差。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 25,
+          "ratio": 1.2,
+          "mode": "sum"
+        },
+        "caption": "基準量 25 與 1.2 倍比較量"
+      },
+      "similarQuestion": {
+        "prompt": "若基準量為 100，比較量為基準量的 1.2 倍，兩量和是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "220"
+          },
+          {
+            "id": "B",
+            "text": "120"
+          },
+          {
+            "id": "C",
+            "text": "20"
+          },
+          {
+            "id": "D",
+            "text": "100"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "基準量 100 乘以 2.2 即得答案！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q007",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "兩量和反推基準量",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "媽媽買了一件外套和一雙鞋子，鞋子價錢是外套的 0.6 倍，兩件共花了 3200 元，外套是多少元？",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "2000",
+        "2000元"
+      ]
+    },
+    "hint": "把題目中的「的」前面那個量當成基準量 (1 倍)，用 3200 除以倍數和 (1.6)。",
+    "explanation": {
+      "summary": "基準量為 2000元。",
+      "steps": [
+        "找出基準量（當作 1），另一量為 0.6。",
+        "倍數和 ＝ 1.6。",
+        "基準量 ＝ 3200 ÷ 1.6 ＝ 2000元。"
+      ],
+      "whyCorrect": "3200 對應的是基準量的 1.6 倍，相除即得 1 倍的基準量 2000。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 2000,
+          "ratio": 0.6,
+          "mode": "sum"
+        },
+        "caption": "3200 ÷ 1.6 ＝ 2000"
+      },
+      "similarQuestion": {
+        "prompt": "如果兩量和為 6400，倍數關係相同（0.6倍），基準量會變成多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "4000元"
+          },
+          {
+            "id": "B",
+            "text": "2000元"
+          },
+          {
+            "id": "C",
+            "text": "1000元"
+          },
+          {
+            "id": "D",
+            "text": "2010元"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "總量變 2 倍，基準量也跟著變 2 倍（4000）！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q008",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-diff-ratio",
+    "knowledgePointName": "兩量差反推基準量",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "甲數是乙數的 1.5 倍，甲、乙兩數相差 45，請問乙數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "90"
+      },
+      {
+        "id": "B",
+        "text": "135"
+      },
+      {
+        "id": "C",
+        "text": "22.5"
+      },
+      {
+        "id": "D",
+        "text": "110"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "把題目中的「的」前面那個量當成基準量 (1 倍)，用 45 除以倍數差 (0.5)。",
+    "explanation": {
+      "summary": "基準量為 90。",
+      "steps": [
+        "找出基準量（當作 1），另一量為 1.5。",
+        "倍數差 ＝ 0.5。",
+        "基準量 ＝ 45 ÷ 0.5 ＝ 90。"
+      ],
+      "whyCorrect": "45 對應的是基準量的 0.5 倍，相除即得 1 倍的基準量 90。",
+      "wrongOptionsReason": {
+        "B": "小心確認哪一個量才是「基準量」，並且反推時要用除法。",
+        "C": "小心確認哪一個量才是「基準量」，並且反推時要用除法。",
+        "D": "小心確認哪一個量才是「基準量」，並且反推時要用除法。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 90,
+          "ratio": 1.5,
+          "mode": "diff"
+        },
+        "caption": "45 ÷ 0.5 ＝ 90"
+      },
+      "similarQuestion": {
+        "prompt": "如果兩量差為 90，倍數關係相同（1.5倍），基準量會變成多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "180"
+          },
+          {
+            "id": "B",
+            "text": "90"
+          },
+          {
+            "id": "C",
+            "text": "45"
+          },
+          {
+            "id": "D",
+            "text": "100"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "總量變 2 倍，基準量也跟著變 2 倍（180）！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q009",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "兩量和反推基準量",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "六年級參加游泳營的男生是女生的 75%，男女生共有 70 人，女生有幾人？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "30人"
+      },
+      {
+        "id": "B",
+        "text": "122.5人"
+      },
+      {
+        "id": "C",
+        "text": "60人"
+      },
+      {
+        "id": "D",
+        "text": "40人"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把題目中的「的」前面那個量當成基準量 (1 倍)，用 70 除以倍數和 (1.75)。",
+    "explanation": {
+      "summary": "基準量為 40人。",
+      "steps": [
+        "找出基準量（當作 1），另一量為 0.75。",
+        "倍數和 ＝ 1.75。",
+        "基準量 ＝ 70 ÷ 1.75 ＝ 40人。"
+      ],
+      "whyCorrect": "70 對應的是基準量的 1.75 倍，相除即得 1 倍的基準量 40。",
+      "wrongOptionsReason": {
+        "A": "小心確認哪一個量才是「基準量」，並且反推時要用除法。",
+        "B": "小心確認哪一個量才是「基準量」，並且反推時要用除法。",
+        "C": "小心確認哪一個量才是「基準量」，並且反推時要用除法。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 40,
+          "ratio": 0.75,
+          "mode": "sum"
+        },
+        "caption": "70 ÷ 1.75 ＝ 40"
+      },
+      "similarQuestion": {
+        "prompt": "如果兩量和為 140，倍數關係相同（0.75倍），基準量會變成多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "80人"
+          },
+          {
+            "id": "B",
+            "text": "40人"
+          },
+          {
+            "id": "C",
+            "text": "20人"
+          },
+          {
+            "id": "D",
+            "text": "50人"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "總量變 2 倍，基準量也跟著變 2 倍（80）！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q010",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-diff-ratio",
+    "knowledgePointName": "兩量差反推基準量",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "水果店裡蘋果箱數比橘子箱數多 25%，已知蘋果比橘子多 12 箱，橘子有幾箱？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "3箱"
+      },
+      {
+        "id": "B",
+        "text": "68箱"
+      },
+      {
+        "id": "C",
+        "text": "48箱"
+      },
+      {
+        "id": "D",
+        "text": "60箱"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "把題目中的「的」前面那個量當成基準量 (1 倍)，用 12 除以倍數差 (0.25)。",
+    "explanation": {
+      "summary": "基準量為 48箱。",
+      "steps": [
+        "找出基準量（當作 1），另一量為 1.25。",
+        "倍數差 ＝ 0.25。",
+        "基準量 ＝ 12 ÷ 0.25 ＝ 48箱。"
+      ],
+      "whyCorrect": "12 對應的是基準量的 0.25 倍，相除即得 1 倍的基準量 48。",
+      "wrongOptionsReason": {
+        "A": "小心確認哪一個量才是「基準量」，並且反推時要用除法。",
+        "B": "小心確認哪一個量才是「基準量」，並且反推時要用除法。",
+        "D": "小心確認哪一個量才是「基準量」，並且反推時要用除法。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 48,
+          "ratio": 1.25,
+          "mode": "diff"
+        },
+        "caption": "12 ÷ 0.25 ＝ 48"
+      },
+      "similarQuestion": {
+        "prompt": "如果兩量差為 24，倍數關係相同（1.25倍），基準量會變成多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "96箱"
+          },
+          {
+            "id": "B",
+            "text": "48箱"
+          },
+          {
+            "id": "C",
+            "text": "24箱"
+          },
+          {
+            "id": "D",
+            "text": "58箱"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "總量變 2 倍，基準量也跟著變 2 倍（96）！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q011",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-diff-ratio",
+    "knowledgePointName": "兩量差反推基準量",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "妹妹存的錢是姊姊的 0.4 倍，姊姊比妹妹多存了 360 元，姊姊存了多少元？",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "600",
+        "600元"
+      ]
+    },
+    "hint": "把題目中的「的」前面那個量當成基準量 (1 倍)，用 360 除以倍數差 (0.6)。",
+    "explanation": {
+      "summary": "基準量為 600元。",
+      "steps": [
+        "找出基準量（當作 1），另一量為 0.4。",
+        "倍數差 ＝ 0.6。",
+        "基準量 ＝ 360 ÷ 0.6 ＝ 600元。"
+      ],
+      "whyCorrect": "360 對應的是基準量的 0.6 倍，相除即得 1 倍的基準量 600。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 600,
+          "ratio": 0.4,
+          "mode": "diff"
+        },
+        "caption": "360 ÷ 0.6 ＝ 600"
+      },
+      "similarQuestion": {
+        "prompt": "如果兩量差為 720，倍數關係相同（0.4倍），基準量會變成多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "1200元"
+          },
+          {
+            "id": "B",
+            "text": "600元"
+          },
+          {
+            "id": "C",
+            "text": "300元"
+          },
+          {
+            "id": "D",
+            "text": "610元"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "總量變 2 倍，基準量也跟著變 2 倍（1200）！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q012",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "反推基準量公式",
+    "difficulty": "intermediate",
+    "type": "trueFalse",
+    "question": "「已知兩量和與比值時，基準量 ＝ 兩量和 ÷ (1 ＋ 比值)。」這個說法正確嗎？",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "原本「基準量 × (1＋比值) ＝ 兩量和」，反過來求基準量時要用除法。",
+    "explanation": {
+      "summary": "正確！已知兩量和要反推基準量（1 倍），必須除以倍數和 (1 ＋ 比值)。",
+      "steps": [
+        "列出關係式：基準量 × (1 ＋ 比值) ＝ 兩量和。",
+        "移項反推：基準量 ＝ 兩量和 ÷ (1 ＋ 比值)。"
+      ],
+      "whyCorrect": "乘法關係的逆運算就是除法。",
+      "wrongOptionsReason": {
+        "F": "乘除互逆，求 1 倍量確實在已知總和時要除以 (1＋比值)。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 100,
+          "ratio": 0.5,
+          "mode": "sum"
+        },
+        "caption": "總和 ÷ 倍數和 ＝ 基準量"
+      },
+      "similarQuestion": {
+        "prompt": "若已知兩量差與比值（比較量＞基準量），如何反推基準量？",
+        "options": [
+          {
+            "id": "A",
+            "text": "兩量差 ÷ (比值 － 1)"
+          },
+          {
+            "id": "B",
+            "text": "兩量差 × (比值 － 1)"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，先算相差倍數再相除！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q013",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "多步驟兩量和差應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "圖書館裡文學書是科學書的 1.6 倍，後來又買進 30 本文學書，結果兩類書共 290 本。請問原本科學書有多少本？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "110 本"
+      },
+      {
+        "id": "B",
+        "text": "160 本"
+      },
+      {
+        "id": "C",
+        "text": "120 本"
+      },
+      {
+        "id": "D",
+        "text": "100 本"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "先把後來多買的 30 本文學書從總數 290 扣掉，找出原本兩類書的總和！",
+    "explanation": {
+      "summary": "依題意調整多餘或缺少的常數後，再用倍數和或差求解，答案為 100 本。",
+      "steps": [
+        "原本兩類書總和 ＝ 290 － 30 ＝ 260 本。",
+        "倍數和 ＝ 1 ＋ 1.6 ＝ 2.6 倍。",
+        "原本科學書（基準量）＝ 260 ÷ 2.6 ＝ 100 本。"
+      ],
+      "whyCorrect": "驗算：將結果 100 本 代回題目條件完全符合！",
+      "wrongOptionsReason": {
+        "A": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。",
+        "B": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。",
+        "C": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 100,
+          "ratio": 1.6,
+          "mode": "sum"
+        },
+        "caption": "畫出線段圖把多出或剪掉的部分標記出來"
+      },
+      "similarQuestion": {
+        "prompt": "一枝鋼筆比一枝鉛筆的 3 倍多 10 元，兩枝共 90 元，鉛筆多少元？",
+        "options": [
+          {
+            "id": "A",
+            "text": "20 元"
+          },
+          {
+            "id": "B",
+            "text": "30 元"
+          },
+          {
+            "id": "C",
+            "text": "70 元"
+          },
+          {
+            "id": "D",
+            "text": "25 元"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(90 － 10) ÷ (1 ＋ 3) ＝ 20 元，答對了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q014",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "多步驟兩量和差應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "甲、乙兩條彩帶，甲是乙的 2.2 倍。若從甲剪掉 18 公分後，甲還比乙長 42 公分，請問乙彩帶原本長多少公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "60 公分"
+      },
+      {
+        "id": "B",
+        "text": "110 公分"
+      },
+      {
+        "id": "C",
+        "text": "50 公分"
+      },
+      {
+        "id": "D",
+        "text": "35 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "甲剪掉 18 公分後還長 42 公分，代表原本甲比乙多 42 ＋ 18 公分！",
+    "explanation": {
+      "summary": "依題意調整多餘或缺少的常數後，再用倍數和或差求解，答案為 50 公分。",
+      "steps": [
+        "原本兩條彩帶的長度差 ＝ 42 ＋ 18 ＝ 60 公分。",
+        "倍數差 ＝ 2.2 － 1 ＝ 1.2 倍。",
+        "乙彩帶（基準量）＝ 60 ÷ 1.2 ＝ 50 公分。"
+      ],
+      "whyCorrect": "驗算：將結果 50 公分 代回題目條件完全符合！",
+      "wrongOptionsReason": {
+        "A": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。",
+        "B": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。",
+        "D": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 50,
+          "ratio": 1.6,
+          "mode": "sum"
+        },
+        "caption": "畫出線段圖把多出或剪掉的部分標記出來"
+      },
+      "similarQuestion": {
+        "prompt": "一枝鋼筆比一枝鉛筆的 3 倍多 10 元，兩枝共 90 元，鉛筆多少元？",
+        "options": [
+          {
+            "id": "A",
+            "text": "20 元"
+          },
+          {
+            "id": "B",
+            "text": "30 元"
+          },
+          {
+            "id": "C",
+            "text": "70 元"
+          },
+          {
+            "id": "D",
+            "text": "25 元"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(90 － 10) ÷ (1 ＋ 3) ＝ 20 元，答對了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U01-Q015",
+    "subjectId": "math",
+    "unitId": "math-unit-01",
+    "knowledgePointId": "math-sum-ratio",
+    "knowledgePointName": "多步驟兩量和差應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "小宇買一顆籃球和一雙球襪，籃球價錢比球襪的 4 倍多 80 元，兩件共花了 980 元，請問籃球是多少元？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "820 元"
+      },
+      {
+        "id": "B",
+        "text": "800 元"
+      },
+      {
+        "id": "C",
+        "text": "180 元"
+      },
+      {
+        "id": "D",
+        "text": "720 元"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "先從 980 元減掉多出來的 80 元，就能算出球襪（1倍）的價錢，別忘了題目最後問的是「籃球」喔！",
+    "explanation": {
+      "summary": "依題意調整多餘或缺少的常數後，再用倍數和或差求解，答案為 800 元。",
+      "steps": [
+        "先扣掉多出的 80 元：980 － 80 ＝ 900 元。",
+        "倍數和 ＝ 1 ＋ 4 ＝ 5 倍。",
+        "球襪 ＝ 900 ÷ 5 ＝ 180 元。",
+        "籃球 ＝ 980 － 180 ＝ 800 元。"
+      ],
+      "whyCorrect": "驗算：將結果 800 元 代回題目條件完全符合！",
+      "wrongOptionsReason": {
+        "A": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。",
+        "C": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。",
+        "D": "注意題目最後問的是基準量還是比較量，且要先處理多或少的數值。"
+      },
+      "visualDiagram": {
+        "kind": "math-sum-diff",
+        "params": {
+          "base": 800,
+          "ratio": 1.6,
+          "mode": "sum"
+        },
+        "caption": "畫出線段圖把多出或剪掉的部分標記出來"
+      },
+      "similarQuestion": {
+        "prompt": "一枝鋼筆比一枝鉛筆的 3 倍多 10 元，兩枝共 90 元，鉛筆多少元？",
+        "options": [
+          {
+            "id": "A",
+            "text": "20 元"
+          },
+          {
+            "id": "B",
+            "text": "30 元"
+          },
+          {
+            "id": "C",
+            "text": "70 元"
+          },
+          {
+            "id": "D",
+            "text": "25 元"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(90 － 10) ÷ (1 ＋ 3) ＝ 20 元，答對了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "5-2、5-3：兩量和問題、兩量差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  }
+]

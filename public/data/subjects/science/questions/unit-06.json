@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "SCIE-U06-Q001",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-vs-magnet",
+    "knowledgePointName": "電磁鐵與傳統磁鐵的異同",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "比較「電磁鐵」和「傳統永久磁鐵」，下列哪一項是電磁鐵「獨有」的優點與特性？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "電磁鐵完全不需要電力永遠都有強大磁力"
+      },
+      {
+        "id": "B",
+        "text": "傳統磁鐵可以隨意用開關一秒關閉磁力"
+      },
+      {
+        "id": "C",
+        "text": "電磁鐵無法吸引鐵製品"
+      },
+      {
+        "id": "D",
+        "text": "可以靠電流開關控制磁力有無，也能透過增減電流／圈數調整磁力大小並互換 N/S 極"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "想想廢鐵吊車為什麼不用永久磁鐵而要用電磁鐵！",
+    "explanation": {
+      "summary": "電磁鐵「通電有磁、斷電消磁、磁力可調、磁極可反轉」的彈性，是傳統永久磁鐵做不到的。",
+      "steps": [
+        "整理異同比較表（共同點：皆有兩極、可吸鐵、同斥異吸；相異點：可控性）。"
+      ],
+      "whyCorrect": "四-3 的第一核心知識就是對比兩者異同！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電磁鐵與傳統磁鐵的異同"
+        },
+        "caption": "科學觀察圖示：電磁鐵與傳統磁鐵的異同"
+      },
+      "similarQuestion": {
+        "prompt": "那麼「傳統永久磁鐵」跟電磁鐵相比，也有哪一項便利優點呢？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不須接電線與電池即可隨時使用（如冰箱磁鐵、黑板磁鐵）"
+          },
+          {
+            "id": "B",
+            "text": "可以無限增強到一萬倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "各有所長！不須供電方便輕巧就是永久磁鐵的強項！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q002",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "生活中的電與磁應用",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列我們每天接觸或看過的物品中，哪一組「全部都有運用電磁鐵（電生磁）」的原理來運作？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "木頭餐桌、陶瓷盤子與玻璃杯"
+      },
+      {
+        "id": "B",
+        "text": "傳統水銀溫度計與手動放大鏡"
+      },
+      {
+        "id": "C",
+        "text": "電風扇馬達、傳統電鈴與耳機喇叭"
+      },
+      {
+        "id": "D",
+        "text": "鉛筆、橡皮擦與塑膠直尺"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "只要裡面有靠電轉動的「馬達」、會震動發聲的「喇叭」，或是會敲響鈴鐺的「電鈴」都是喔！",
+    "explanation": {
+      "summary": "馬達（風扇、吹風機、電動玩具車）、喇叭耳機、電鈴、磁浮列車、電磁起重機皆利用電磁作用！",
+      "steps": [
+        "辨識生活中電轉動或磁振動的家電用品。"
+      ],
+      "whyCorrect": "連結課本知識與滿屋子的家用電器！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "生活中的電與磁應用"
+        },
+        "caption": "科學觀察圖示：生活中的電與磁應用"
+      },
+      "similarQuestion": {
+        "prompt": "吹風機與洗衣機裡面能夠靠電力高速旋轉的核心零件是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "小馬達（電動機）"
+          },
+          {
+            "id": "B",
+            "text": "指北針玻璃片"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！馬達裡就藏著電磁鐵與磁鐵互相推斥轉動的秘密！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q003",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "廢鐵資源回收應用",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "資源回收場的大型起重機吊臂下方掛著一個大圓盤（電磁鐵），通電時能吸起好幾百公斤的廢棄鋼鐵汽車，到達指定堆放區後只需要做什麼動作就能放開所有廢鐵？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "把起重機整個倒立過來"
+      },
+      {
+        "id": "B",
+        "text": "切斷電流開關（斷電使電磁鐵磁力消失）"
+      },
+      {
+        "id": "C",
+        "text": "請十個人用鐵鎚慢慢把汽車敲下來"
+      },
+      {
+        "id": "D",
+        "text": "拿吹風機對著大圓盤吹氣"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想想電磁鐵最帥氣的開關魔法！",
+    "explanation": {
+      "summary": "通電吸起廢鐵（同時還能把鋼鐵從混合垃圾中自動分選出），移至目標區「斷電」便自動鬆開落下！",
+      "steps": [
+        "理解「自動化分選＋高效率搬運與釋放」的工業原理。"
+      ],
+      "whyCorrect": "這個經典例子同時考驗生活應用與材料（只吸鐵磁性物質）知識。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "廢鐵資源回收應用"
+        },
+        "caption": "科學觀察圖示：廢鐵資源回收應用"
+      },
+      "similarQuestion": {
+        "prompt": "這個電磁吊車大圓盤能夠吸起混在垃圾裡的「鋁罐」或「塑膠瓶」嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不行，磁場主要吸引鐵、鈷、鎳製品（鋁與塑膠不具鐵磁性）"
+          },
+          {
+            "id": "B",
+            "text": "可以吸起全世界所有塑膠"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超棒！所以這還能順便將鐵罐與鋁罐自動分開呢！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q004",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "磁浮列車原理",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "「磁浮列車」利用強大磁力讓車體與軌道之間產生「懸浮間隙」（沒有接觸磨擦），所以行駛起來摩擦力極小、特別安靜又非常高速。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "利用磁鐵同極相斥或異極相吸把整台列車「浮」在軌道上方！",
+    "explanation": {
+      "summary": "True！少了車輪與鐵軌間的劇烈滾動摩擦，磁浮列車能大幅減噪並達到每小時數百公里的超高速。",
+      "steps": [
+        "理解「懸浮減摩」與「推進前進」背後的電磁原理。"
+      ],
+      "whyCorrect": "這是最能激發六年級學生想像力的現代高速交通應用。",
+      "wrongOptionsReason": {
+        "F": "磁浮列車確實就是靠電磁極性交互作用讓車體懸浮並推進的喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "磁浮列車原理"
+        },
+        "caption": "科學觀察圖示：磁浮列車原理"
+      },
+      "similarQuestion": {
+        "prompt": "磁浮列車能「懸浮」在軌道上，跟我們玩兩個永久磁鐵棒「同極相斥讓上方磁鐵浮在鉛筆上」實驗是不是很像？",
+        "options": [
+          {
+            "id": "A",
+            "text": "非常像！都是利用同極相斥（或吸引調控）克服重力懸浮"
+          },
+          {
+            "id": "B",
+            "text": "完全無關，列車是靠汽球飛起來"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "小小實驗裡藏著世界最先進的高鐵科技喔！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q005",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "簡易馬達轉動核心要件",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在科學課用「漆包線繞成圓線圈、一顆電池、迴紋針支架和一塊強力永久磁鐵」製作簡易小馬達時，如果把「永久磁鐵」拿走，線圈還會一直旋轉嗎？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "會轉得比以前快五倍，因為沒有磁鐵擋路"
+      },
+      {
+        "id": "B",
+        "text": "線圈會垂直飛到天空"
+      },
+      {
+        "id": "C",
+        "text": "電池會立刻變成磁鐵飛出來"
+      },
+      {
+        "id": "D",
+        "text": "不會！因為沒有固定磁場跟線圈電磁場互相排斥或吸引，線圈失去了推動旋轉的外力"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "馬達轉動需要兩股磁力互相「推擠轉圈」，如果拿走下面的永久磁鐵只剩通電線圈，它還有對手推它嗎？",
+    "explanation": {
+      "summary": "電動機（馬達）旋轉必須靠「通電線圈產生的磁場」與「固定磁鐵磁場」彼此相吸相斥產生轉矩。",
+      "steps": [
+        "檢查馬達必要元件：電源＋可轉動線圈＋固定磁鐵。"
+      ],
+      "whyCorrect": "讓學生真正懂簡易小馬達為什麼會一直轉下去。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "簡易馬達轉動核心要件"
+        },
+        "caption": "科學觀察圖示：簡易馬達轉動核心要件"
+      },
+      "similarQuestion": {
+        "prompt": "在做簡易線圈馬達時，我們常常刻意把一側線頭的絕緣漆「只刮掉半圈（半面）」，這有什麼巧思？",
+        "options": [
+          {
+            "id": "A",
+            "text": "讓線圈轉半圈通電受力推動、轉另外半圈斷電靠慣性滑過去，才不會在原地來回卡住！"
+          },
+          {
+            "id": "B",
+            "text": "只是因為砂紙用完了偷懶只磨一半"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "這個「刮半圈漆」的小巧思超級天才對吧！就是簡易換向器！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q006",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "門鈴與電鈴運作",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "傳統學校「噹噹噹」響個不停的電鈴裡，按下開關後電磁鐵通電吸住鐵片槌敲響鈴鐺，這瞬間會把電路彈開斷電；斷電後發生什麼事才會一直重複敲響？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "敲一次後電鈴就會永久壞掉必須換新的"
+      },
+      {
+        "id": "B",
+        "text": "因為鈴鐺本身也是電磁鐵會永遠吸住不放"
+      },
+      {
+        "id": "C",
+        "text": "斷電後電磁鐵失去磁力，彈簧把鐵片拉回原位又重新接通電路，如此周而復始連續敲擊"
+      },
+      {
+        "id": "D",
+        "text": "裡面其實躲著一隻小小鳥用嘴巴敲"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "把「通電吸過去敲鈴（順便斷電）→ 斷電沒磁力彈回來（順便又接通）」想成一個自動循環小機關！",
+    "explanation": {
+      "summary": "電鈴巧妙利用「通電吸合即自動斷開、彈回接觸又再通電」的循環機制，使小槌快速來回敲打鈴碗！",
+      "steps": [
+        "拆解電鈴五步循環因果。"
+      ],
+      "whyCorrect": "這簡直就是自然課「科學實驗逃脫」最漂亮的機械電磁自動裝置！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "門鈴與電鈴運作"
+        },
+        "caption": "科學觀察圖示：門鈴與電鈴運作"
+      },
+      "similarQuestion": {
+        "prompt": "如果彈簧斷掉了，按下電鈴開關會發生什麼事？",
+        "options": [
+          {
+            "id": "A",
+            "text": "鐵槌只會敲一下或停住，無法彈回繼續敲響"
+          },
+          {
+            "id": "B",
+            "text": "聲音會變得越來越大聲"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "因果分析精準！少了回彈力就沒辦法形成循環！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q007",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "電池反接對小馬達的影響",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小智做好一台簡易電磁玩具車（內部裝有直流小馬達）。開關打開時玩具車往前跑；如果小智把電池盒裡的電池「正負極方向全部反過來裝」，玩具車最可能發生什麼變化？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "輪胎會全部自動脫落"
+      },
+      {
+        "id": "B",
+        "text": "馬達反方向旋轉，玩具車變成「往後倒退嚕」"
+      },
+      {
+        "id": "C",
+        "text": "玩具車車燈會變大十倍但車輪不動"
+      },
+      {
+        "id": "D",
+        "text": "玩具車依然用更快的速度往前衝"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "電池反接 → 流進線圈的電流方向相反 → 電磁鐵磁極跟著反轉 → 馬達旋轉方向會……？",
+    "explanation": {
+      "summary": "直流馬達改變電流方向即反轉電磁極性，使得旋轉方向逆轉，帶動車輪倒轉！",
+      "steps": [
+        "建立因果鏈：電流反向 → 電磁鐵磁極反轉 → 推力方向相反 → 馬達倒轉。"
+      ],
+      "whyCorrect": "將四-2 電流方向改變磁極的理論直接解釋日常玩具現象！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電池反接對小馬達的影響"
+        },
+        "caption": "科學觀察圖示：電池反接對小馬達的影響"
+      },
+      "similarQuestion": {
+        "prompt": "如果想讓玩具車「跑得更快（轉速加快）」而不要倒退，該怎麼調整電池接法？",
+        "options": [
+          {
+            "id": "A",
+            "text": "維持同方向「串聯」增加一顆電池提高電流"
+          },
+          {
+            "id": "B",
+            "text": "把電池反著放"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太聰明了！串聯加速、反接倒車！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q008",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-vs-magnet",
+    "knowledgePointName": "磁極相吸相斥與馬達推進",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "高鐵與磁浮列車利用軌道與車身間電磁鐵「一前一後」不斷變換 N、S 極，讓車體穩定推進高速前進。若前方軌道吸引車頭、後方軌道推擠車身，此時後方軌道與車尾呈現的磁極關係應該是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "同極相斥（把車子向前推開），同時前方軌道以異極相吸（把車子往前拉引）"
+      },
+      {
+        "id": "B",
+        "text": "前後全部都緊緊互相吸引死死黏在原地"
+      },
+      {
+        "id": "C",
+        "text": "前後全部都是沒有磁力的塑膠片"
+      },
+      {
+        "id": "D",
+        "text": "車子底下裝了兩百顆籃球往前滾"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "前面要「拉」著車子前進（異極相＿）、後面要「推」著車子往前（同極相＿）！",
+    "explanation": {
+      "summary": "磁浮推進結合前方異極相吸的拉力與後方同極相斥的推力，配合電流快速切換極性持續加速！",
+      "steps": [
+        "分析前後推拉受力方向與磁極法則對應。"
+      ],
+      "whyCorrect": "展現將基本科學法則推導至先進交通科技的能力。",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "磁極相吸相斥與馬達推進"
+        },
+        "caption": "科學觀察圖示：磁極相吸相斥與馬達推進"
+      },
+      "similarQuestion": {
+        "prompt": "磁浮列車之所以能夠比一般輪軌列車省去哪一種最大阻礙與能量消耗？",
+        "options": [
+          {
+            "id": "A",
+            "text": "車輪與鐵軌間的直接接觸摩擦力"
+          },
+          {
+            "id": "B",
+            "text": "列車內部電燈的電費"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！無接觸懸浮把輪軌摩擦力幾乎降為零！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q009",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "電與磁互動元件名稱",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "家用電器中，把「電能」透過電磁作用轉化成旋轉「動能」的裝置（例如電扇、果汁機裡面核心動力元件），一般簡稱為馬達，正式科學名稱叫做「＿＿＿」（提示：與將動能轉成電能的「發電機」相對，填三個中文字）。",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "電動機"
+      ]
+    },
+    "hint": "利用「電」來產生「動」力的「機」器：電＿＿。",
+    "explanation": {
+      "summary": "「電動機（馬達）」把電能轉成動能；「發電機」則相反（靠磁鐵與線圈相對運動把動能轉成電能）。",
+      "steps": [
+        "記住正式名稱「電動機」，區分發電機與電動機能量轉換方向。"
+      ],
+      "whyCorrect": "建立精確科學術語概念。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電與磁互動元件名稱"
+        },
+        "caption": "科學觀察圖示：電與磁互動元件名稱"
+      },
+      "similarQuestion": {
+        "prompt": "腳踏車車燈或手搖發電手電筒是靠轉動把「動能」轉成「電能」，那裡面裝的是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "發電機"
+          },
+          {
+            "id": "B",
+            "text": "烤麵包機"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！發電機與電動機是一對雙胞胎好兄弟！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q010",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "耳機喇叭發聲因果鏈",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "戴上耳機或音響聽英語聽力時，聲音是靠內部「電磁線圈＋永久磁鐵＋振動膜」發出來的！請排出喇叭把電訊號變成聲音的正確因果順序：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "播放器把聲音訊號轉成忽大忽小、方向變化的電流，送進喇叭內的漆包線圈。"
+      },
+      {
+        "id": "2",
+        "text": "線圈成為磁力強弱與極性隨之迅速變化的電磁鐵。"
+      },
+      {
+        "id": "3",
+        "text": "電磁鐵線圈與旁邊固定的永久磁鐵互相吸引或排斥，帶動紙盆振動膜快速前後振動。"
+      },
+      {
+        "id": "4",
+        "text": "振動膜推動周圍空氣產生疏密波（聲波），傳入耳朵就聽見清晰聲音！"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "電流訊號輸入(1) → 線圈產生變化磁力(2) → 與永久磁鐵推拉振動薄膜(3) → 推動空氣成聲波(4)！",
+    "explanation": {
+      "summary": "喇叭其實是一套精密快速的「電流 → 磁力 → 機械振動 → 聲波」轉換器！",
+      "steps": [
+        "從電訊號到聲波的完整物理轉換鏈。"
+      ],
+      "whyCorrect": "讓學生驚喜發現原來聽音樂和學習英語的耳機裡也天天上演電磁鐵魔法！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "耳機喇叭發聲因果鏈"
+        },
+        "caption": "科學觀察圖示：耳機喇叭發聲因果鏈"
+      },
+      "similarQuestion": {
+        "prompt": "如果喇叭裡面那塊「固定的永久磁鐵」破掉不見了，耳機還能正常大聲放音樂嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "幾乎無法發聲（線圈失去互相推拉的磁場對象）"
+          },
+          {
+            "id": "B",
+            "text": "音質會變立體聲加倍大聲"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！永久磁鐵與電磁鐵缺一不可！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q011",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-vs-magnet",
+    "knowledgePointName": "電磁安全與居家節能",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "有些人家裡門口裝了「電磁門禁鎖」，只要刷感應卡斷開電磁鐵吸力門就會開；或有些大型機器設有「過電流自動斷電安全開關（無熔絲開關）」。思考一下：無熔絲開關裡面的電磁鐵通常會在什麼緊急狀況瞬間作動跳脫？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "每過十秒就定期自己關掉電視"
+      },
+      {
+        "id": "B",
+        "text": "當電器短路或同時插太多高功率插頭造成「電流過大危險」時，內部電磁鐵吸力強大到足以拉開開關切斷電源，保護全家不被電線走火危害"
+      },
+      {
+        "id": "C",
+        "text": "當家裡沒有人開電燈非常省電時會自動跳電"
+      },
+      {
+        "id": "D",
+        "text": "只要外面天氣打雷但家裡完全沒接電也會永遠吸住不放"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "把「電流越大 → 電磁鐵磁力越強」這個性質拿來當作「安全警報守門員」！",
+    "explanation": {
+      "summary": "電流過載時電磁鐵磁力突破彈簧拉力門檻，立刻觸發跳閘斷電，是極聰明的居家防火保護裝置！",
+      "steps": [
+        "連結核心法則：電流過高 → 磁力暴增 → 觸發自動斷路機關。"
+      ],
+      "whyCorrect": "將電磁鐵特性完美結合居家用電安全教育！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電磁安全與居家節能"
+        },
+        "caption": "科學觀察圖示：電磁安全與居家節能"
+      },
+      "similarQuestion": {
+        "prompt": "如果家裡插頭或延長線插滿吹風機、烤箱與電暖器導致跳電，這提醒我們什麼安全警訊？",
+        "options": [
+          {
+            "id": "A",
+            "text": "該迴路總電流已超過負荷（過載），應立即拔除部分高功率電器再復歸開關"
+          },
+          {
+            "id": "B",
+            "text": "拿膠帶把開關硬黏死不讓它跳開"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "安全知識滿分！千萬不可用膠帶死壓開關喔！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q012",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-vs-magnet",
+    "knowledgePointName": "物品分類檢驗：電磁吸力限鐵磁性",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小明想利用自己製作的高效能電磁鐵裝置幫忙快速分類桌上散落的四種小物：「鐵製迴紋針、銅製硬幣、鋁製拉環、塑膠鈕扣」。其中「保證能順利被電磁鐵吸起來」的是哪一樣？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "鐵製迴紋針"
+      },
+      {
+        "id": "B",
+        "text": "銅製硬幣"
+      },
+      {
+        "id": "C",
+        "text": "鋁製汽水拉環"
+      },
+      {
+        "id": "D",
+        "text": "塑膠鈕扣"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "電磁鐵跟一般磁鐵一樣，只會強力吸引含「鐵、鈷、鎳」的金屬！銅、鋁、塑膠都不會被吸起來喔！",
+    "explanation": {
+      "summary": "銅、鋁、金、銀雖能導電，但並不屬於鐵磁性物質，不會被靜止磁場吸引。",
+      "steps": [
+        "檢查材質：鐵迴紋針（鐵磁性）vs 銅/鋁/塑膠（非鐵磁性）。"
+      ],
+      "whyCorrect": "突破「只要是金屬就都會被磁鐵吸住」的超高頻迷思！",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "物品分類檢驗：電磁吸力限鐵磁性"
+        },
+        "caption": "科學觀察圖示：物品分類檢驗：電磁吸力限鐵磁性"
+      },
+      "similarQuestion": {
+        "prompt": "為什麼許多家庭買煮湯的「白鐵鍋（304 不鏽鋼）」時發現磁鐵吸不太住或吸力很弱，這是假的金屬嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不是假的！304 不鏽鋼因金屬晶體成分比例關係通常不具明顯磁性，依然是真不鏽鋼金屬"
+          },
+          {
+            "id": "B",
+            "text": "代表裡面全部是塑膠做的"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "哇！生活小常識大加分！以後逛百貨公司就不會誤會不鏽鋼鍋啦！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q013",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "科學逃脫機關：雙重電磁鐵門鎖設計",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "為了讓「門栓 B（右側的電磁鐵 B 右端）」成功把「永久磁鐵 S 極卡榫」大力向右推開，電磁鐵 B 的右端必須設計成哪一個磁極？如果要用同一條電路又同時讓門栓 A 照常吸住鐵門栓，門栓 A 須擔心磁極是 N 還是 S 嗎？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "電磁鐵 B 右端必須為「N 極」才會把對面的 S 極推開；而且門栓 A 只吸 N 極不吸 S 極"
+      },
+      {
+        "id": "B",
+        "text": "必須斷開整個電源讓兩邊完全沒有磁力才能把鐵吸開"
+      },
+      {
+        "id": "C",
+        "text": "磁極 N 和 S 只要擦一擦油漆就能自動互換位置"
+      },
+      {
+        "id": "D",
+        "text": "電磁鐵 B 右端必須為「S 極（同極相斥推開卡榫）」；而門栓 A 是「未磁化鐵棒門栓」，不論電磁鐵 A 產生 N 極或 S 極都能吸住鐵門栓，所以只要對齊好電磁鐵 B 的繞線或正負極接法即可同時解鎖！"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "拆成兩半思考超簡單：① 要推開永久磁鐵的「S 極」，對面必須用「同極相＿」的什麼極？② 電磁鐵吸「普通純鐵門栓」時，N 極跟 S 極都能吸起來嗎？",
+    "explanation": {
+      "summary": "對普通鐵製品（門栓 A），磁鐵的 N 極與 S 極皆可吸引；對永久磁鐵（門栓 B 面對 S 極），則必須同極（S 極）才能相斥推開！",
+      "steps": [
+        "判斷 B 端需求：推開永久磁鐵 S 極 → B 右端需 S 極。",
+        "判斷 A 端限制：吸一般鐵製品 → N、S 極均可吸引，無極性衝突！"
+      ],
+      "whyCorrect": "完美融合磁性基本定律、電磁極性調控與機關設計思維！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "科學逃脫機關：雙重電磁鐵門鎖設計"
+        },
+        "caption": "科學觀察圖示：科學逃脫機關：雙重電磁鐵門鎖設計"
+      },
+      "similarQuestion": {
+        "prompt": "這道雙門鎖機關如果把整顆電池方向反過來接，會發生什麼現象？",
+        "options": [
+          {
+            "id": "A",
+            "text": "A 依然能吸住鐵門栓，但 B 的右端變成 N 極反而緊緊吸住 S 極卡榫打不開門！"
+          },
+          {
+            "id": "B",
+            "text": "兩邊同時都會發射雷射光"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "恭喜！！你把四-1 到四-3 整個電磁單元徹底融會貫通了！！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    },
+    "readingPassage": "【科學實驗逃脫最後一道門鎖】\n實驗室出口的電子安全門有 A、B 兩個彈簧門栓：門栓 A 是一根未磁化的純鐵插銷，當左邊電磁鐵 A 通電時會被「吸進」鬆開；同時門栓 B 右側裝有一片「永久磁鐵卡榫（其左側面朝向電磁鐵 B 右端，極性為 S 極）」，必須由電磁鐵 B 右端向右「推開」使卡榫退位。\n目前有一條單獨電路同時串聯驅動左側電磁鐵 A 與右側電磁鐵 B。"
+  },
+  {
+    "id": "SCIE-U06-Q014",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-vs-magnet",
+    "knowledgePointName": "電磁裝置設計權衡分析",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "工程團隊受託設計一台「救援地震倒塌建築鋼樑的超高重型電磁起重機」，在思考以下四組改良計畫時，哪一個組合同時考量了「最大磁力提升」與「實際工程安全」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "改裝一塊永久磁鐵，吸起鋼樑後派人拿乙炔切割機去燒掉磁鐵才放得下來"
+      },
+      {
+        "id": "B",
+        "text": "只裝 1 顆乾電池並只繞 2 圈細電線就去吊 10 公噸鋼樑"
+      },
+      {
+        "id": "C",
+        "text": "使用高純度軟鐵芯、多層精密漆包銅線（保護絕緣防短路）、可控大功率直流電供應與緊急備用電源防鋼樑突墜"
+      },
+      {
+        "id": "D",
+        "text": "用木頭當鐵芯並將線圈外皮全部剝光直接繞在鐵板上"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "結合課本所有知識：選什麼鐵芯材料（軟鐵防殘磁）、線圈絕緣重要嗎、電源如何保證可控安全？",
+    "explanation": {
+      "summary": "重型電磁工程結合軟鐵高導磁、絕緣線圈多匝數、高電流控制與安全備援機制，展現科學知識的真實價值。",
+      "steps": [
+        "綜合檢核鐵芯、絕緣、電力控制與現場安全。"
+      ],
+      "whyCorrect": "將國小自然推升至真實工程安全視野。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電磁裝置設計權衡分析"
+        },
+        "caption": "科學觀察圖示：電磁裝置設計權衡分析"
+      },
+      "similarQuestion": {
+        "prompt": "重型電磁吊車在移動鋼樑上方時萬一停電突墜非常危險，這說明為什麼現場嚴禁人員站在吊運鋼樑正下方，且吊車常設機械防墜鎖扣與備用電池？",
+        "options": [
+          {
+            "id": "A",
+            "text": "一旦電源中斷電磁鐵會立即消磁鬆脫，必須有物理安全鎖與人員淨空保護"
+          },
+          {
+            "id": "B",
+            "text": "怕電磁鐵沒電會自己飛上天"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完美的安全科學素養！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U06-Q015",
+    "subjectId": "science",
+    "unitId": "science-unit-06",
+    "knowledgePointId": "sci-em-life",
+    "knowledgePointName": "電生磁與環保永續生活反思",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "從本學期自然課學到「電能產生磁（電動機馬達）」，也認識過水力與風力發電（利用渦輪轉動「磁生電」發電機）。比較風力發電機與家裡電風扇的構造，下列哪一句洞察最貼近物理科學的對稱之美？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "這兩者完全互不相干，一個用空氣一個用火"
+      },
+      {
+        "id": "B",
+        "text": "電風扇是「輸入電能 → 電磁作用轉動扇葉吹風」；風力發電機正好相反，是「風吹動葉片 → 帶動線圈與磁鐵相對轉動產生電能」"
+      },
+      {
+        "id": "C",
+        "text": "風力發電機其實是插著插座消耗全球電力來吹冷氣幫地球降溫"
+      },
+      {
+        "id": "D",
+        "text": "電風扇裡面完全沒有任何磁鐵與銅線圈，只靠塑膠片自己飛轉"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "把「電 → 動能（電扇）」跟「動能 → 電（風機）」的箭頭反過來看，裡面其實都有磁鐵和銅線圈在共舞！",
+    "explanation": {
+      "summary": "電生磁（電動機）與磁生電（發電機）正是現代電力文明一體兩面的能量轉換奇蹟，完美串聯自然與社會科綠能知識！",
+      "steps": [
+        "對照能量方向：電能 ⇄ 磁場交互作用 ⇄ 機械動能。"
+      ],
+      "whyCorrect": "作為自然科最終壓軸題，跨科串聯整套學習冒險的核心智慧！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-electromagnet",
+        "params": {
+          "topic": "電生磁與環保永續生活反思"
+        },
+        "caption": "科學觀察圖示：電生磁與環保永續生活反思"
+      },
+      "similarQuestion": {
+        "prompt": "若用手動快速轉動一台玩具小馬達的轉軸，並把它的兩條電線接到一顆微小 LED 燈泡，你猜猜看會不會亮起來？",
+        "options": [
+          {
+            "id": "A",
+            "text": "會的！因為馬達反過來轉動時就變成一台小型發電機（磁生電）"
+          },
+          {
+            "id": "B",
+            "text": "不可能，絕對只會發出冰冷空氣"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超精彩！！科學實驗島逃脫任務圓滿大成功！！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-3：電磁作用與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  }
+]

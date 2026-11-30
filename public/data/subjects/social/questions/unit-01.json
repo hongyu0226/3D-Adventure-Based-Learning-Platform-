@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "SOCI-U01-Q001",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-info-life",
+    "knowledgePointName": "資訊科技對生活的改變",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一項最符合「資訊科技為日常生活帶來的正向便利」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "完全取消人與人見面交流只打電動"
+      },
+      {
+        "id": "B",
+        "text": "讓每個人每天不用睡覺一直滑手機"
+      },
+      {
+        "id": "C",
+        "text": "把所有公園都拆掉改建機房"
+      },
+      {
+        "id": "D",
+        "text": "透過行動支付、線上查詢即時公車動態與遠距視訊聯繫親友"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "想想交通查詢、線上學習、視訊關懷長輩等生活便利例子！",
+    "explanation": {
+      "summary": "資訊科技讓溝通、學習、交通與消費更加即時便利。",
+      "steps": [
+        "區分科技帶來的正面生活改善與過度沉迷問題。"
+      ],
+      "whyCorrect": "這正符合第一課強調的數位生活轉變。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "資訊科技對生活的改變"
+        },
+        "caption": "策略分析：資訊科技對生活的改變"
+      },
+      "similarQuestion": {
+        "prompt": "圖書館導入線上預約與電子書系統有什麼好處？",
+        "options": [
+          {
+            "id": "A",
+            "text": "突破時間與地點限制快速借閱資料"
+          },
+          {
+            "id": "B",
+            "text": "讓紙本書全部不能看"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，讓知識取得更便利！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q002",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "網路倫理、著作權與資安防護",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在網路上看見別人辛苦拍攝的攝影作品或插畫，如果你想放進自己的公開簡報或網頁中，最尊重「著作權」的做法是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只要網頁沒寫禁止就全部隨便下載販賣"
+      },
+      {
+        "id": "B",
+        "text": "付費購買的圖庫就可以直接拿去當商標賣錢"
+      },
+      {
+        "id": "C",
+        "text": "先取得原作者授權，或使用標示創用 CC（允許合法引用）的作品並註明出處"
+      },
+      {
+        "id": "D",
+        "text": "只要自己存下來把作者名字裁掉就可以當成自己畫的"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "原創作品受到《著作權法》保護，未經同意隨意重製公開會侵權喔！",
+    "explanation": {
+      "summary": "尊重著作權須事先取得同意，或依創用 CC 條款規範標示來源。",
+      "steps": [
+        "確認是否屬於合法授權範圍。",
+        "清楚標明原作者與出處。"
+      ],
+      "whyCorrect": "保護智慧財產權才能鼓勵更多人持續創作好作品。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "網路倫理、著作權與資安防護"
+        },
+        "caption": "策略分析：網路倫理、著作權與資安防護"
+      },
+      "similarQuestion": {
+        "prompt": "同學借你購買的正版電子書密碼要你複製轉寄給全班，這樣做合適嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不合適，可能侵害著作權與使用條款"
+          },
+          {
+            "id": "B",
+            "text": "沒關係，反正是免費分享"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！正版授權僅限合法個人使用。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q003",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "網路倫理、著作權與資安防護",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "收到一封陌生簡訊寫：「恭喜抽中免費最新手機！請立刻點擊網址輸入身分證字號、生日與銀行帳號！」此時最安全的行動是？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "把網站截圖並把自己的密碼寫在貼文裡"
+      },
+      {
+        "id": "B",
+        "text": "不點擊陌生連結、不提供個人隱私資料，並向師長求證或撥打 165 反詐騙專線"
+      },
+      {
+        "id": "C",
+        "text": "趕快把爸媽的卡號填進去領獎"
+      },
+      {
+        "id": "D",
+        "text": "立刻轉發到所有班級群組叫大家一起填"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "天下沒有白吃的午餐！遇到索取身分證與帳戶的連結就是典型釣魚詐騙！",
+    "explanation": {
+      "summary": "保護個人資料（個資）最重要的原則：不輕信不明中獎訊息、不點擊可疑連結、不外洩密碼與證件號。",
+      "steps": [
+        "辨識釣魚詐騙特徵（急迫感＋不明連結＋索取個資）。",
+        "採取查證與封鎖行動。"
+      ],
+      "whyCorrect": "建立數位時代的資安與防詐警覺心。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "網路倫理、著作權與資安防護"
+        },
+        "caption": "策略分析：網路倫理、著作權與資安防護"
+      },
+      "similarQuestion": {
+        "prompt": "設定網站密碼時，哪一種密碼最安全？",
+        "options": [
+          {
+            "id": "A",
+            "text": "混合大小寫英文字母、數字與符號，不用生日或 123456"
+          },
+          {
+            "id": "B",
+            "text": "直接用自己的名字和電話號碼"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常安全！複雜密碼能保護個人帳號。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q004",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "網路霸凌與發言責任",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "在網路上用匿名帳號留言嘲笑或攻擊別人，因為大家不知道我的真實姓名，所以完全不需要負任何法律責任。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "F"
+    },
+    "hint": "匿名只是沒顯示本名，但網路足跡 (IP 位址) 依然追查得到喔！",
+    "explanation": {
+      "summary": "錯誤！網路言論同樣受《刑法》與《民法》規範，惡意侮辱、誹謗或霸凌都需負法律責任。",
+      "steps": [
+        "打破「匿名就沒事」迷思。",
+        "記住網路禮儀：將心比心、不散布傷害性言論。"
+      ],
+      "whyCorrect": "數位公民素養強調「言論自由伴隨法律與道德責任」。",
+      "wrongOptionsReason": {
+        "T": "在網路上攻擊他人依然觸犯公然侮辱或誹謗等法律責任喔！"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "網路霸凌與發言責任"
+        },
+        "caption": "知識競技卡：網路霸凌與發言責任"
+      },
+      "similarQuestion": {
+        "prompt": "看到同學在群組被惡意 P 圖嘲笑時，下列哪個做法才有助阻止網路霸凌？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不轉傳、不附和，保留證據並告知師長協助處理"
+          },
+          {
+            "id": "B",
+            "text": "跟著一起按讚留言更好笑"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常勇敢又有正義感！拒絕轉傳就能止住傷害。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q005",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-info-life",
+    "knowledgePointName": "數位落差認識",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在資訊時代中，有些人因居住偏遠、經濟條件或年齡不熟悉操作，導致較難使用網路獲得資訊與資源，這種現象稱為什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "時差效應"
+      },
+      {
+        "id": "B",
+        "text": "網路塞車"
+      },
+      {
+        "id": "C",
+        "text": "溫室效應"
+      },
+      {
+        "id": "D",
+        "text": "數位落差"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "在「數位」資源取得與使用能力上產生的「落差」！",
+    "explanation": {
+      "summary": "城鄉、世代或經濟條件造成的資訊近用不平等，稱為「數位落差」。",
+      "steps": [
+        "理解名詞「數位落差」與關懷弱勢的公民連結。"
+      ],
+      "whyCorrect": "政府與民間透過偏鄉電腦教室、免費教學與長輩數位課程縮短數位落差。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "數位落差認識"
+        },
+        "caption": "策略分析：數位落差認識"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪項行動有助於縮短高齡長輩與科技之間的數位落差？",
+        "options": [
+          {
+            "id": "A",
+            "text": "設計字體大、操作簡單且有語音輔助的界面並耐心教學"
+          },
+          {
+            "id": "B",
+            "text": "把操作說明字體縮得像螞蟻一樣小"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！友善介面與耐心陪伴能讓長輩安心使用科技！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q006",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "假訊息查證",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "群組裡突然瘋傳一則訊息：「明天起全國停水七天，快搶購礦泉水！」但沒有寫來源也沒有日期，你該怎麼做？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為字數很多看起來很認真所以一定是真的"
+      },
+      {
+        "id": "B",
+        "text": "自己在上面再加一句「緊急通知」然後轉貼"
+      },
+      {
+        "id": "C",
+        "text": "先查證政府官網（如自來水公司）或正規新聞媒體，未經確認前不轉傳"
+      },
+      {
+        "id": "D",
+        "text": "馬上傳給所有親戚朋友叫大家恐慌搶購"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "面對誇張聳動又來源不明的訊息，記住「先查證、不亂傳」！",
+    "explanation": {
+      "summary": "對可疑訊息應透過官方網站或事實查核平台查證，避免成為假訊息的幫兇。",
+      "steps": [
+        "檢查有無官方來源與確切日期。",
+        "至自來水公司等官方管道核對。"
+      ],
+      "whyCorrect": "假訊息防制是資訊科技與生活極為重要的一環。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "假訊息查證"
+        },
+        "caption": "策略分析：假訊息查證"
+      },
+      "similarQuestion": {
+        "prompt": "辨識假訊息的三步驟口訣中，不包含下列哪一項？",
+        "options": [
+          {
+            "id": "A",
+            "text": "看到驚悚標題馬上轉傳分享"
+          },
+          {
+            "id": "B",
+            "text": "多方查證來源與發布日期"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！不能看到標題就急著轉傳！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q007",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-info-life",
+    "knowledgePointName": "物聯網與 AI 應用判別",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小美家裡的智慧冷氣能感應室溫自動調整風量，還能在她放學快到家前用手機遠端開啟。這主要運用了資訊科技中的哪一項技術概念？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "人工手動搖扇"
+      },
+      {
+        "id": "B",
+        "text": "物聯網 (IoT) 與智慧感測控制"
+      },
+      {
+        "id": "C",
+        "text": "古早手動機械齒輪"
+      },
+      {
+        "id": "D",
+        "text": "傳統紙本飛鴿傳書"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "讓「物品」都「連上網」互相溝通控制！",
+    "explanation": {
+      "summary": "將日常電器連結網路並搭配感測器與遠端控制，即屬於物聯網（Internet of Things）應用。",
+      "steps": [
+        "辨識關鍵機制：感應器＋連網＋遠端控制。"
+      ],
+      "whyCorrect": "理解課本介紹的智慧生活與科技趨勢。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "物聯網與 AI 應用判別"
+        },
+        "caption": "策略分析：物聯網與 AI 應用判別"
+      },
+      "similarQuestion": {
+        "prompt": "除了智慧家電，智慧農業利用土壤濕度感測器自動澆水，也運用了哪種概念？",
+        "options": [
+          {
+            "id": "A",
+            "text": "物聯網感測技術"
+          },
+          {
+            "id": "B",
+            "text": "木刻印刷術"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，科技讓農業也能精準省水！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q008",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "線上學習與健康平衡",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小威發現自己放學後常不小心滑短影音到半夜，結果隔天上課打瞌睡、視力也變模糊了。從公民自律策略來看，他該怎麼調整？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "設定每天 3C 使用時間上限、落實每 30 分鐘休息 10 分鐘，睡前遠離螢幕"
+      },
+      {
+        "id": "B",
+        "text": "乾脆把眼睛閉起來用聽的滑到天亮"
+      },
+      {
+        "id": "C",
+        "text": "怪罪科技發明得太好玩並把電腦摔壞"
+      },
+      {
+        "id": "D",
+        "text": "上課睡覺反正晚上再繼續追劇就好"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "科技是工具，我們要做科技的主人而不是被手機控制喔！",
+    "explanation": {
+      "summary": "建立數位健康習慣（控管時間、護眼距離、不影響作息），才是聰明使用科技。",
+      "steps": [
+        "識別問題：過度沉迷影響健康與學習。",
+        "採取方案：時間管理與數位斷捨離。"
+      ],
+      "whyCorrect": "知識技能競技場強調合理平衡生活與科技。",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "線上學習與健康平衡"
+        },
+        "caption": "策略分析：線上學習與健康平衡"
+      },
+      "similarQuestion": {
+        "prompt": "用眼護眼原則「3010」是指什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "用眼 30 分鐘，休息 10 分鐘"
+          },
+          {
+            "id": "B",
+            "text": "一天看 3010 分鐘螢幕"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！保護視力非常重要！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q009",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "個人資料保護原則",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "我國為了防止個人姓名、電話、身分證號、病歷與行蹤遭到不當蒐集或外洩，專門制定了《＿＿＿＿＿保護法》（簡稱個資法）。（請填四個中文字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "個人資料"
+      ]
+    },
+    "hint": "簡稱是「個資法」，全名是《＿＿資料保護法》！",
+    "explanation": {
+      "summary": "《個人資料保護法》保障民眾的隱私與資訊自主權。",
+      "steps": [
+        "記憶法律名稱：《個人資料保護法》。"
+      ],
+      "whyCorrect": "了解科技方便背後需要法律制度加以保護。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "個人資料保護原則"
+        },
+        "caption": "公民策略筆記：個人資料保護原則"
+      },
+      "similarQuestion": {
+        "prompt": "同學問卷調查想公開貼出全班同學的住家地址與手機號碼，這違反了什麼法律精神？",
+        "options": [
+          {
+            "id": "A",
+            "text": "個人資料保護法"
+          },
+          {
+            "id": "B",
+            "text": "道路交通規則"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常正確！不能隨意公開他人個資！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q010",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "查證可疑資訊步驟",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "面對網路上出現疑似偽造的「名人推薦投資影片」，請排列出最謹慎正確的數位公民處理步驟：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "保持懷疑：注意影片嘴型、語氣與急迫催促匯款的不自然處。"
+      },
+      {
+        "id": "2",
+        "text": "查找來源：檢查發文帳號是否為剛註冊或沒有藍勾勾認證的假帳號。"
+      },
+      {
+        "id": "3",
+        "text": "多方查證：到名人官方粉絲頁或查核中心網站比對真偽。"
+      },
+      {
+        "id": "4",
+        "text": "停止擴散：確認為假訊息後按下檢舉並提醒身邊親友別受騙。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "從第一時間察覺異常(1) → 追查帳號(2) → 官方比對(3) → 檢舉阻止(4)！",
+    "explanation": {
+      "summary": "「疑 → 查 → 對 → 舉」四步驟防範深偽 (Deepfake) 詐騙。",
+      "steps": [
+        "依查證先後邏輯排列。"
+      ],
+      "whyCorrect": "現在 AI 深偽換臉詐騙增加，高年級學生必須學會辨別流程。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "查證可疑資訊步驟"
+        },
+        "caption": "社會策略決策流程"
+      },
+      "similarQuestion": {
+        "prompt": "AI 合成的假影片常有什麼破綻可觀察？",
+        "options": [
+          {
+            "id": "A",
+            "text": "嘴型與聲音微幅不同步、光影邊緣不自然"
+          },
+          {
+            "id": "B",
+            "text": "畫質一定都是黑白的"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "觀察力超強！細節往往會露出馬腳。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q011",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-info-life",
+    "knowledgePointName": "資訊科技跨產業影響",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "過去購買車票必須一大早到車站排隊買紙本票；現在許多人用手機電子車票 QR Code 就能感應進站。這同時帶來了哪兩項正面影響？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "讓不識字的人完全被禁止搭車"
+      },
+      {
+        "id": "B",
+        "text": "節省民眾排隊交通時間，也大幅減少紙張消耗達到環保效益"
+      },
+      {
+        "id": "C",
+        "text": "讓火車永遠不會故障也不用維修人員"
+      },
+      {
+        "id": "D",
+        "text": "使手機完全不用充電就能永久運作"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想想電子票證對「旅客效率」與「自然資源」有什麼好處？",
+    "explanation": {
+      "summary": "無紙化電子票證兼顧時間效率與減碳節紙，不過仍須保留現場協助櫃檯照顧不會用手機的長輩！",
+      "steps": [
+        "評估便利性（免排隊）與環保性（少紙張），並思考包容性。"
+      ],
+      "whyCorrect": "在策略競技中練習從多面向評估科技措施。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "資訊科技跨產業影響"
+        },
+        "caption": "策略分析：資訊科技跨產業影響"
+      },
+      "similarQuestion": {
+        "prompt": "推動電子票證的同時，車站仍保留人工售票窗口是為了什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "照顧高齡長輩或沒有智慧手機的旅客需求"
+          },
+          {
+            "id": "B",
+            "text": "純粹覺得空間太大"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "有同理心又周全！這就是包容性設計。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q012",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "合理使用與授權分辨",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "老師在課堂上為了教學說明，引用了新聞報導裡的一段數據並清楚標出新聞來源，這屬於著作權法中的哪一種概念？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "合理使用（以教學研究為目的且適量引用並註明出處）"
+      },
+      {
+        "id": "B",
+        "text": "惡意盜版販賣牟利"
+      },
+      {
+        "id": "C",
+        "text": "完全不看來源的隨意抄襲"
+      },
+      {
+        "id": "D",
+        "text": "偽造文書罪"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "為了非營利的課堂「教學說明」，適當摘錄並標記出處叫做……？",
+    "explanation": {
+      "summary": "在合理範圍內為教學或報導目的適當引用並標明出處，稱為「合理使用」，並非隨意抄襲。",
+      "steps": [
+        "確認三個要件：非營利教學目的、比例適當（非整本書掃描）、標示出處。"
+      ],
+      "whyCorrect": "學生做專題報告時必須清楚界定合法引用與抄襲的界線。",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "合理使用與授權分辨"
+        },
+        "caption": "策略分析：合理使用與授權分辨"
+      },
+      "similarQuestion": {
+        "prompt": "把整本市售參考書全部影印發給全班算「合理使用」嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不算！超出合理比例且侵害出版社權益"
+          },
+          {
+            "id": "B",
+            "text": "算，只要是學生都可以整本印"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，不可整本影印代替購買喔！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q013",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-info-life",
+    "knowledgePointName": "數位科技雙面刃分析",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "針對這個社會情境，身為社區規劃者的你運用「行動卡」提出哪一種解決方案最能兼顧效率與溫度？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "規定不會用觸控機的老人以後禁止來買東西"
+      },
+      {
+        "id": "B",
+        "text": "立刻把所有電腦拆掉回到五十年前完全用算盤計價"
+      },
+      {
+        "id": "C",
+        "text": "要求三位原店員全部失業離開社區"
+      },
+      {
+        "id": "D",
+        "text": "保留一台人工友善結帳櫃檯（或安排導覽人員協助），並放大自助機螢幕字體與加入語音引導"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "策略競技的核心精神：保留科技帶來的效率，同時用友善配套照顧弱勢與轉型！",
+    "explanation": {
+      "summary": "科技進步不該排除弱勢族群；保留友善輔助機制與協助店員轉任服務顧問，才能創造多贏。",
+      "steps": [
+        "診斷問題：效率提升 vs 數位落差與就業衝擊。",
+        "提出折衷平衡方案：保留友善人工通道＋無障礙螢幕設計。"
+      ],
+      "whyCorrect": "培養面對科技變遷時的全面公民決策思考。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "數位科技雙面刃分析"
+        },
+        "caption": "策略分析：數位科技雙面刃分析"
+      },
+      "similarQuestion": {
+        "prompt": "這個案例說明了推動新科技時除了看「速度與成本」，還必須重視什麼價值？",
+        "options": [
+          {
+            "id": "A",
+            "text": "公平性與社會包容度"
+          },
+          {
+            "id": "B",
+            "text": "機器的外殼要越亮越好"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒的公民洞察力！公平與包容讓科技更有溫度。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    },
+    "readingPassage": "社區商店全面改為無人自助結帳機後，年輕顧客結帳速度快了一倍；但獨居的陳阿嬤因為視力不好又看不懂觸控螢幕步驟，連續三次結帳失敗不敢再進這家店。同時原本的三位收銀店員也面臨工作轉換的壓力。"
+  },
+  {
+    "id": "SOCI-U01-Q014",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "AI 時代資訊素養與版權倫理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "如果同學直接使用生成式 AI 產出一整篇六百字的作文，連字都沒改就直接簽上自己的名字交去參加「原創作文比賽」，這個行為違反了哪些原則？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "完全沒有問題，AI 寫的字就是我自己的原創思想"
+      },
+      {
+        "id": "B",
+        "text": "只違反了寫作文一定要用鉛筆的規定"
+      },
+      {
+        "id": "C",
+        "text": "學術／比賽誠信原則（未誠實揭露非本人原創），且失去自我思考練習的機會"
+      },
+      {
+        "id": "D",
+        "text": "違反電力節約法因為電腦太耗電"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "「原創作文比賽」要求的是參賽者自己的真實思考與寫作喔！AI 應該是輔助工具而非代寫槍手。",
+    "explanation": {
+      "summary": "使用 AI 輔助查找靈感需誠實標註並自己改寫深化，冒充本人原創參賽屬於不誠實舞弊。",
+      "steps": [
+        "區分「把 AI 當老師問思路」與「直接代寫冒充原創」。"
+      ],
+      "whyCorrect": "這正是 2026 年小學生最貼近生活的數位倫理議題！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "AI 時代資訊素養與版權倫理"
+        },
+        "caption": "策略分析：AI 時代資訊素養與版權倫理"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪一種使用 AI 的方式最健康、最有助學習？",
+        "options": [
+          {
+            "id": "A",
+            "text": "請 AI 檢查自己寫完的文章有哪些錯字或結構建議，自己再修改潤飾"
+          },
+          {
+            "id": "B",
+            "text": "作業全部複製貼上交差了事"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常成熟！你才是學習的主角！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U01-Q015",
+    "subjectId": "social",
+    "unitId": "social-unit-01",
+    "knowledgePointId": "soc-digital-safety",
+    "knowledgePointName": "線上隱私權與足跡反思",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "小凱為了測試免費心理測驗遊戲，隨手同意網站要求「讀取聯絡人、相機、定位與真實姓名」，不久後開始收到陌生廣告電話。這告訴我們什麼數位安全教訓？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "改換一個暱稱就永遠不會留下任何網路紀錄"
+      },
+      {
+        "id": "B",
+        "text": "下載或授權應用程式前應仔細檢視「權限要求是否合理」，避免過度授權造成數位足跡與個資外洩"
+      },
+      {
+        "id": "C",
+        "text": "以後看到免費遊戲只要馬上按「全部同意」就不會有廣告"
+      },
+      {
+        "id": "D",
+        "text": "心理測驗一定需要開啟手機定位和聯絡人才能算準星座"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "一個純文字心理測驗，真的需要開你的「相機」和「通訊錄」嗎？",
+    "explanation": {
+      "summary": "遵守「最小權限原則」：只給程式完成功能所需的必要權限，珍惜並保護個人數位足跡。",
+      "steps": [
+        "檢查程式功能與索取權限是否相符。",
+        "不合理即拒絕或尋找安全替代服務。"
+      ],
+      "whyCorrect": "保護隱私從每一次按下「允許權限」前多想三秒開始。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "線上隱私權與足跡反思"
+        },
+        "caption": "策略分析：線上隱私權與足跡反思"
+      },
+      "similarQuestion": {
+        "prompt": "什麼是「數位足跡 (Digital Footprint)」？",
+        "options": [
+          {
+            "id": "A",
+            "text": "我們在網路瀏覽、發文、點讚留下的可追蹤紀錄"
+          },
+          {
+            "id": "B",
+            "text": "踩在電子秤上顯示的體重數字"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！上網就像走過沙灘，都會留下足跡喔！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第一課：資訊科技與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "math-unit-01",
+    "subjectId": "math",
+    "order": 1,
+    "title": "5-2、5-3：兩量和與兩量差",
+    "subtitle": "基準量與比較量・兩量和與兩量差問題",
+    "textbookLesson": "翰林六上・第五單元 5-2、5-3",
+    "knowledgePoints": [
+      { "id": "math-sum-ratio", "name": "兩量和問題 (基準量×(1+比值))" },
+      { "id": "math-diff-ratio", "name": "兩量差問題 (基準量×|1-比值|)" }
+    ],
+    "storyIntro": "幾何跑道的第一座光橋需要精確計算基準量與比較量的和與差，快躍上空中跑道出發！",
+    "questionFile": "data/subjects/math/questions/unit-01.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "math-unit-02",
+    "subjectId": "math",
+    "order": 2,
+    "title": "6-1、6-2：圓周率與圓周長",
+    "subtitle": "圓周率約 3.14・直徑半徑與圓周長計算",
+    "textbookLesson": "翰林六上・第六單元 6-1、6-2",
+    "knowledgePoints": [
+      { "id": "math-pi-concept", "name": "圓周率定義與性質" },
+      { "id": "math-circumference", "name": "圓周長計算與反推直徑/半徑" }
+    ],
+    "storyIntro": "旋轉圓環跳台正等待正確的圓周長公式解鎖！記得國小標準圓周率使用 3.14 喔！",
+    "questionFile": "data/subjects/math/questions/unit-02.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "math-unit-03",
+    "subjectId": "math",
+    "order": 3,
+    "title": "6-3、6-4：扇形弧長與周長",
+    "subtitle": "圓心角幾分之幾圓・弧長與扇形周長",
+    "textbookLesson": "翰林六上・第六單元 6-3、6-4",
+    "knowledgePoints": [
+      { "id": "math-arc-length", "name": "扇形弧長計算" },
+      { "id": "math-sector-perimeter", "name": "扇形周長 (弧長＋兩條半徑)" }
+    ],
+    "storyIntro": "空中出現了缺角的披薩形狀跑道！算扇形周長時可別忘了把兩條半徑也加上去喔！",
+    "questionFile": "data/subjects/math/questions/unit-03.json",
+    "estimatedMinutes": 10
+  },
+  {
+    "id": "math-unit-04",
+    "subjectId": "math",
+    "order": 4,
+    "title": "7：放大圖、縮小圖與比例尺",
+    "subtitle": "對應角相等・邊長倍率・比例尺換算",
+    "textbookLesson": "翰林六上・第七單元",
+    "knowledgePoints": [
+      { "id": "math-scale-figure", "name": "放大圖與縮小圖性質 (面積倍率)" },
+      { "id": "math-map-scale", "name": "比例尺與實際距離換算" }
+    ],
+    "storyIntro": "進入巨型與迷你切換跑道！掌握邊長倍數、角度不變與公分／公尺／公里換算就能飛越障礙！",
+    "questionFile": "data/subjects/math/questions/unit-04.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "math-unit-05",
+    "subjectId": "math",
+    "order": 5,
+    "title": "8-1、8-2：間隔問題與數形規則",
+    "subtitle": "兩端都種、只種一端、都不種與圖形規律",
+    "textbookLesson": "翰林六上・第八單元 8-1、8-2",
+    "knowledgePoints": [
+      { "id": "math-interval", "name": "間隔數與物品數量關係" },
+      { "id": "math-pattern", "name": "數形排列規律推算" }
+    ],
+    "storyIntro": "跑道兩旁的路燈藏著間隔數密碼！分清楚兩端有沒有放置物件，就能算出正確數量！",
+    "questionFile": "data/subjects/math/questions/unit-05.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "math-unit-06",
+    "subjectId": "math",
+    "order": 6,
+    "title": "8-3、8-4：選擇組合與和差問題",
+    "subtitle": "搭配方法數・(和+差)÷2 與 (和-差)÷2",
+    "textbookLesson": "翰林六上・第八單元 8-3、8-4",
+    "knowledgePoints": [
+      { "id": "math-combination", "name": "選擇與搭配組合計算" },
+      { "id": "math-sum-diff-solve", "name": "兩數和差公式解題" }
+    ],
+    "storyIntro": "數字王國的最終彩虹橋就在前方！靈活運用樹狀圖組合與和差線段圖，衝向終點拱門吧！",
+    "questionFile": "data/subjects/math/questions/unit-06.json",
+    "estimatedMinutes": 10
+  }
+]

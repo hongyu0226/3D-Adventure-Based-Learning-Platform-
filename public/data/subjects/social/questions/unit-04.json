@@ -1,0 +1,1104 @@
+[
+  {
+    "id": "SOCI-U04-Q001",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-norms",
+    "knowledgePointName": "風俗習慣、倫理道德與法律的差異",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一種社會規範是「由國家立法機關制定、具有國家公權力強制力，違反時會受到罰鍰或刑罰處分」的？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "風俗習慣"
+      },
+      {
+        "id": "B",
+        "text": "宗教信仰"
+      },
+      {
+        "id": "C",
+        "text": "班級禮儀習慣"
+      },
+      {
+        "id": "D",
+        "text": "法律"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "只有它由政府機關依法強制執行，違規會開罰單或判刑！",
+    "explanation": {
+      "summary": "風俗習慣與道德主要靠內心良知與社會輿論約束；唯有「法律」具備國家強制力。",
+      "steps": [
+        "比較三種社會規範的約束力量來源。"
+      ],
+      "whyCorrect": "這是單元四最基本必考的核心區分！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "風俗習慣、倫理道德與法律的差異"
+        },
+        "caption": "策略分析：風俗習慣、倫理道德與法律的差異"
+      },
+      "similarQuestion": {
+        "prompt": "過年團圓吃年夜飯、端午節划龍舟主要屬於哪一種社會規範？",
+        "options": [
+          {
+            "id": "A",
+            "text": "風俗習慣"
+          },
+          {
+            "id": "B",
+            "text": "刑事法律"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，這是代代相傳的民俗習慣！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q002",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-norms",
+    "knowledgePointName": "風俗習慣與道德區辨",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "搭捷運或公車時，主動把座位讓給行動不便的長輩或孕婦，雖然沒有法律強制規定不讓座會被關，但大家仍讚美這樣的行為，這主要是遵循哪一種規範？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "憲法條文"
+      },
+      {
+        "id": "B",
+        "text": "消防安全法"
+      },
+      {
+        "id": "C",
+        "text": "倫理道德"
+      },
+      {
+        "id": "D",
+        "text": "交通刑法"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "靠內心良知、同理心與禮讓美德引導的行為規範。",
+    "explanation": {
+      "summary": "倫理道德源自內心良心與愛人之心，是維持社會溫暖互助的重要力量。",
+      "steps": [
+        "辨識無強制罰則但受社會普遍肯定之善行 → 倫理道德。"
+      ],
+      "whyCorrect": "清楚分辨道德禮讓與法律強制的差異。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "風俗習慣與道德區辨"
+        },
+        "caption": "策略分析：風俗習慣與道德區辨"
+      },
+      "similarQuestion": {
+        "prompt": "在沒有監視器的凌晨，撿到錢包依然送到派出所還給失主，展現的是什麼力量？",
+        "options": [
+          {
+            "id": "A",
+            "text": "內心道德良知（兼符合法律不侵占遺失物）"
+          },
+          {
+            "id": "B",
+            "text": "完全靠運氣"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "真棒！良知是最強的自我規範！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q003",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "兒童與公民基本權益保障",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "當兩個人的權利似乎發生衝突時，例如「我想在家大聲練習打鼓（自由）」vs「鄰居深夜需要安靜休息（健康生活權）」，應該秉持什麼原則？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "自由代表我可以對任何鄰居做任何事不必在乎別人"
+      },
+      {
+        "id": "B",
+        "text": "行使自己的自由時，不可妨害他人的合法權益與公共秩序"
+      },
+      {
+        "id": "C",
+        "text": "誰的力氣比較大、聲音比較吵就誰贏"
+      },
+      {
+        "id": "D",
+        "text": "每天晚上凌晨三點輪流大叫看誰撐得久"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "自由不是「想怎樣就怎樣」，而是在不傷害別人的界線內自由！",
+    "explanation": {
+      "summary": "權利與義務（尊重他人權利）一體兩面，不得以自己的自由侵害他人權益。",
+      "steps": [
+        "評估雙方需求並找出合適時間或隔音解決辦法（如白天在規定時段或去練團室練習）。"
+      ],
+      "whyCorrect": "建立「界線與互相尊重」的公民素養。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "兒童與公民基本權益保障"
+        },
+        "caption": "策略分析：兒童與公民基本權益保障"
+      },
+      "similarQuestion": {
+        "prompt": "因此如果真的想在家練鼓，比較尊重鄰居的做法是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "換成靜音電子鼓戴耳機，或在白天合理時段短時間練習並事先溝通"
+          },
+          {
+            "id": "B",
+            "text": "半夜兩點把窗戶全部打開用力敲"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超貼心！這樣既能追夢又不打擾鄰居！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q004",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "兒童權利認識",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "聯合國《兒童權利公約》強調兒童也有表達自己意見的「表意權」，只要不傷害他人，大人與社會應傾聽並重視兒童的想法。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "未滿 18 歲的兒童青少年不只是「被照顧者」，也是有尊嚴和聲音的小公民喔！",
+    "explanation": {
+      "summary": "True！《兒童權利公約》四大核心包括：生存與發展權、受保護權、禁止歧視、兒童最佳利益與表意參與權。",
+      "steps": [
+        "肯定兒童享有安全、受教與表達意見的基本權利。"
+      ],
+      "whyCorrect": "讓六年級學生認識自身與同儕的基本權益。",
+      "wrongOptionsReason": {
+        "F": "《兒童權利公約》確實特別保障孩子安全成長與發表想法的權利喔！"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "兒童權利認識"
+        },
+        "caption": "知識競技卡：兒童權利認識"
+      },
+      "similarQuestion": {
+        "prompt": "學校設置「學生自治信箱」或邀請學生代表參與營養午餐菜色討論，落實了孩子的什麼權利？",
+        "options": [
+          {
+            "id": "A",
+            "text": "參與權與表意權"
+          },
+          {
+            "id": "B",
+            "text": "免寫功課權"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！孩子也能理性為校園變更好發聲！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q005",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-norms",
+    "knowledgePointName": "憲法與法律地位",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在我國所有法律規範中，位階最高、如同國家總藍圖且保障人民基本權利的是哪一部？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "班規"
+      },
+      {
+        "id": "B",
+        "text": "社區大樓公約"
+      },
+      {
+        "id": "C",
+        "text": "學校借書規則"
+      },
+      {
+        "id": "D",
+        "text": "憲法"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "任何其他法律都不能跟它相牴觸，它是國家的根本大法！",
+    "explanation": {
+      "summary": "憲法是國家的根本大法，位階最高，保障人民平等、自由、受教等基本權利並規範政府權力。",
+      "steps": [
+        "記住法規金字塔最頂層：憲法 ＞ 法律 ＞ 命令/自治條例。"
+      ],
+      "whyCorrect": "認識法治國家的基本秩序架構。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "憲法與法律地位"
+        },
+        "caption": "策略分析：憲法與法律地位"
+      },
+      "similarQuestion": {
+        "prompt": "如果某條新規定明顯違反憲法保障人民的平等權，這條規定會怎麼樣？",
+        "options": [
+          {
+            "id": "A",
+            "text": "無效（應修改或廢止）"
+          },
+          {
+            "id": "B",
+            "text": "自動把憲法撕掉"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！沒有任何法規可以違背憲法！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q006",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "受教權與平等權",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "憲法保障國民不論性別、族群、居住在都市或偏鄉，都擁有平等接受國民教育的權利。這是保障人民的哪兩項基本權利？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "免繳稅權 與 超速駕駛權"
+      },
+      {
+        "id": "B",
+        "text": "無限制任意破壞公物權"
+      },
+      {
+        "id": "C",
+        "text": "平等權 與 受教育權"
+      },
+      {
+        "id": "D",
+        "text": "秘密集會權 與 免費旅遊權"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "「不論性別族群都一樣」是＿等權；「都能接受國民教育」是受＿育權！",
+    "explanation": {
+      "summary": "平等權與受教權是保障每個人發揮潛能的重要基礎人權。",
+      "steps": [
+        "擷取題幹關鍵詞：「平等」與「接受國民教育」。"
+      ],
+      "whyCorrect": "把抽象權利概念落實到學生每天都在享有的學校生活。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "受教權與平等權"
+        },
+        "caption": "策略分析：受教權與平等權"
+      },
+      "similarQuestion": {
+        "prompt": "政府補助偏鄉學校建置圖書館與營養午餐，主要是為了實現哪項基本價值？",
+        "options": [
+          {
+            "id": "A",
+            "text": "實質平等與保障受教權益"
+          },
+          {
+            "id": "B",
+            "text": "限制城市學校開學"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常棒！照顧弱勢才能讓起跑點更公平！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q007",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-norms",
+    "knowledgePointName": "三種規範互動比較",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "下列關於「風俗習慣、倫理道德、法律」的敘述，哪一個「最正確」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只要不犯法，對朋友說話惡毒、到處欺騙別人也算是很棒的道德典範"
+      },
+      {
+        "id": "B",
+        "text": "部分重大的道德原則（如不可傷害他人、不可偷竊）同時也被納入法律，成為具有強制力的規定"
+      },
+      {
+        "id": "C",
+        "text": "這三者完全互相矛盾，守道德就不能守法律"
+      },
+      {
+        "id": "D",
+        "text": "風俗習慣自古以來一成不變，永遠不會隨時代調整"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想想「不能偷東西」、「孝順扶養父母與兒童保護」是不是既是道德要求也是法律義務？",
+    "explanation": {
+      "summary": "法律往往是「最低限度的道德底線」；道德標準比法律更高，而風俗也會隨環保與性別平權觀念演變（如減香減燒金紙）。",
+      "steps": [
+        "確認三者相輔相成，共同維持社會秩序。"
+      ],
+      "whyCorrect": "釐清許多學生常把「合法」誤當成「完全合乎道德」的觀念盲點。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "三種規範互動比較"
+        },
+        "caption": "策略分析：三種規範互動比較"
+      },
+      "similarQuestion": {
+        "prompt": "為什麼有些傳統祭祀習俗現在提倡「以米代金、心誠少燒紙錢」？這說明了什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "風俗習慣也會配合現代環保觀念與公共健康而演進調整"
+          },
+          {
+            "id": "B",
+            "text": "表示我們要全部忘掉祖先"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "理解太好了！保留敬意同時改善空氣品質！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q008",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "權利遭受侵害時的合法救濟",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "假設小華網購一雙全新球鞋，收到包裹打開卻發現賣家寄來一隻破舊拖鞋，而且傳訊息給賣家卻被直接封鎖不理睬。小華應該採取哪種合法途徑維護自身權益？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "保留購物頁面、對話與開箱證據，向「消費者服務中心 (1950)」或網路平台申請消費申訴與調解"
+      },
+      {
+        "id": "B",
+        "text": "上網公布賣家全家姓名地址號召網友去砸店"
+      },
+      {
+        "id": "C",
+        "text": "自己也去註冊假帳號詐騙別人把錢賺回來"
+      },
+      {
+        "id": "D",
+        "text": "摸摸鼻子自認倒楣並從此再也不穿鞋子"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "遇上消費糾紛或權益受損，要走「合法理性救濟管道」，千萬不能用私刑報復以暴制暴喔！",
+    "explanation": {
+      "summary": "保留證據並透過 1950 消保專線、調解委員會或司法途徑處理，才是法治社會維護權益的正途。",
+      "steps": [
+        "第一步：保全對話與照片證據。",
+        "第二步：循平台申訴或撥打 1950 消費保護管道。"
+      ],
+      "whyCorrect": "這是最實用的生活法律防護知識卡！",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "權利遭受侵害時的合法救濟"
+        },
+        "caption": "策略分析：權利遭受侵害時的合法救濟"
+      },
+      "similarQuestion": {
+        "prompt": "在網路購物享有「七天猶豫期（鑑賞期）」保護消費者的主要是哪一部法律？",
+        "options": [
+          {
+            "id": "A",
+            "text": "消費者保護法"
+          },
+          {
+            "id": "B",
+            "text": "野生動物保育法"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！《消費者保護法》保障網購退貨檢查權益！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q009",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-norms",
+    "knowledgePointName": "交通與安全法規觀念",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "行人走在斑馬線上享有優先通行權，駕駛人行經路口未禮讓行人會依法被開罰並記點。遵守交通號誌與法規的最終目的是為了維護公共＿＿與保護每個人的生命安全。（填兩個中文字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "秩序",
+        "安全"
+      ]
+    },
+    "hint": "本課標題的三個詞之一：規範、＿＿與權益！",
+    "explanation": {
+      "summary": "交通法規看似限制速度與行進方向，實質上是為了保護所有用路人的生命權益與道路秩序。",
+      "steps": [
+        "理解法規與「自由安全並存」的關係。"
+      ],
+      "whyCorrect": "將規範觀念落實到每天上放學過馬路的觀察。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "交通與安全法規觀念"
+        },
+        "caption": "公民策略筆記：交通與安全法規觀念"
+      },
+      "similarQuestion": {
+        "prompt": "為什麼過馬路時「不滑手機、走行人穿越道、留意轉彎大車內輪差」既是保護自己也是守秩序？",
+        "options": [
+          {
+            "id": "A",
+            "text": "安全是雙向配合，注意周邊狀況能大大降低事故風險"
+          },
+          {
+            "id": "B",
+            "text": "因為大車司機永遠看得見車底角落"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超棒的安全觀念！注意大車視線死角與內輪差救命又守序！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q010",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "處理同學間衝突的順序",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "班上排練表演時，兩位組員為了「站位順序」差點吵起來，請排出最符合「理性秩序與尊重權益」的調解步驟：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "暫停爭吵冷靜深呼吸，避免用人身攻擊字眼傷害對方。"
+      },
+      {
+        "id": "2",
+        "text": "輪流說出各自的訴求與擔心（例如太後面會被擋住看不到）。"
+      },
+      {
+        "id": "3",
+        "text": "共同討論雙贏辦法（例如依身高調整或半場交換站位）。"
+      },
+      {
+        "id": "4",
+        "text": "全組確認同意規則並共同遵守執行。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "先降溫情緒(1) → 各自陳述需求(2) → 協商雙贏方案(3) → 共識遵守(4)！",
+    "explanation": {
+      "summary": "「冷靜 → 傾聽 → 協商 → 守約」是微型公民社會解決爭議的標準程序。",
+      "steps": [
+        "由情緒管理到規則建立的邏輯順序。"
+      ],
+      "whyCorrect": "教導學生將公民秩序應用於日常生活紛爭處理。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "處理同學間衝突的順序"
+        },
+        "caption": "社會策略決策流程"
+      },
+      "similarQuestion": {
+        "prompt": "在第(2)步對方說話時，最重要的小動作是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不打斷對方，試著理解他真正擔心什麼"
+          },
+          {
+            "id": "B",
+            "text": "摀住耳朵不停大叫"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "用心傾聽往往就解決了一半的誤會！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q011",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "隱私權與網路肖像",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小芳未經同意把同學在教室不小心跌倒出糗的影片拍下來，配上搞笑文字上傳公開社群媒體，還笑說「這只是言論自由」。這個說法哪裡出了問題？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "言論自由的意思就是可以隨便讓別人難堪"
+      },
+      {
+        "id": "B",
+        "text": "公開散播他人出糗影片已侵害對方的隱私權、肖像權與人格尊嚴，並非合法自由範圍"
+      },
+      {
+        "id": "C",
+        "text": "這完全沒有問題，只要手機自己買的想拍誰就拍誰"
+      },
+      {
+        "id": "D",
+        "text": "只要不加上文字只放影片就完全符合校園禮儀"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "每個人都有不被隨意偷拍、不被公開羞辱的權利（人格權／隱私權／肖像權）！",
+    "explanation": {
+      "summary": "自由必須尊重他人隱私與名譽，未經同意拍攝並嘲弄散播已越過法律與道德紅線。",
+      "steps": [
+        "辨識受侵害權利：隱私權、肖像權、名譽權。"
+      ],
+      "whyCorrect": "極度貼近小學生日常使用手機與社群媒體的真實情境！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "隱私權與網路肖像"
+        },
+        "caption": "策略分析：隱私權與網路肖像"
+      },
+      "similarQuestion": {
+        "prompt": "拍照想分享到網路前，最禮貌且尊重權益的動作是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "先徵求照片中每個人的同意，不同意的人應打碼或不上傳"
+          },
+          {
+            "id": "B",
+            "text": "管他的先傳再說"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超棒的數位紳士/淑女風範！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q012",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-norms",
+    "knowledgePointName": "法律隨時代修訂",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "過去有些法律規定並不完善（例如早期曾重男輕女或缺乏線上詐騙規範），後來經過立法院重新修訂完善。這說明了法律具備什麼特性？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "法律會隨著社會觀念進步與時代需求不斷檢討修正，讓公平正義更完整"
+      },
+      {
+        "id": "B",
+        "text": "法律一旦寫進書裡，一萬年都絕對不能改半個字"
+      },
+      {
+        "id": "C",
+        "text": "只要民眾覺得不方便，誰都可以自己拿紅筆把法條塗掉改寫"
+      },
+      {
+        "id": "D",
+        "text": "古代皇帝寫的規定比現在憲法還要優先有效"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "社會在進步、科技在改變，原本沒有規範到的問題就需要……？",
+    "explanation": {
+      "summary": "法律必須與時俱進，透過法定民主程序修法，才能持續貼近人權與現代社會需要。",
+      "steps": [
+        "理解法律修正的必要性與合法修法途徑。"
+      ],
+      "whyCorrect": "這也自然銜接到下一課「民主社會的運作」。",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "法律隨時代修訂"
+        },
+        "caption": "策略分析：法律隨時代修訂"
+      },
+      "similarQuestion": {
+        "prompt": "我國有權審議制定與修改中央法律的機關是哪一個？",
+        "options": [
+          {
+            "id": "A",
+            "text": "立法院"
+          },
+          {
+            "id": "B",
+            "text": "各校學生會"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！由民意代表組成的立法院負責立法與修法！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q013",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "權益衝突平衡策略",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "若你在競技場打出「分析卡」與「行動卡」，哪個規畫最能兼顧「寵物活動空間」與「老幼安全權益」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "永遠規定社區禁止人類小孩與長輩靠近任何草坪"
+      },
+      {
+        "id": "B",
+        "text": "叫養狗居民把狗關在浴室一輩子不准出門"
+      },
+      {
+        "id": "C",
+        "text": "讓所有人跟沒有牽繩的大型犬每天在同一個溜滑梯旁邊賽跑"
+      },
+      {
+        "id": "D",
+        "text": "將草坪分區或用低矮圍欄隔出一角設為「寵物友善奔跑專區」（區外須繫牽繩並清理便溺），其餘區域保留給親子散步"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "非黑即白（全開放 vs 全禁止）一定會讓一方受傷！有沒有「空間分區＋管理規範」的方案？",
+    "explanation": {
+      "summary": "透過「物理區隔專區＋牽繩與清潔公約」創造雙贏秩序，展現成熟公共管理智慧。",
+      "steps": [
+        "釐清雙方正當利益：動物運動福利 vs 老幼安全權。",
+        "提出空間分流＋公約制度解方。"
+      ],
+      "whyCorrect": "學會不再用單一贏家思維，而是設計照顧彼此權益的規則。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "權益衝突平衡策略"
+        },
+        "caption": "策略分析：權益衝突平衡策略"
+      },
+      "similarQuestion": {
+        "prompt": "這項專區方案能成功長久運作，養狗飼主還必須配合哪項公約義務？",
+        "options": [
+          {
+            "id": "A",
+            "text": "出專區立即繫牽繩並隨手撿拾清理寵物排泄物"
+          },
+          {
+            "id": "B",
+            "text": "把圍欄拆掉當柴火"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！享受專區權益的同時也要盡到衛生與安全責任！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    },
+    "readingPassage": "【社區寵物公園爭議】\n養狗居民希望社區草坪全面開放狗狗不用牽繩自由奔跑；但有幼兒家長與怕狗長輩擔心發生撲倒或咬傷意外，希望禁止任何寵物進入社區。"
+  },
+  {
+    "id": "SOCI-U04-Q014",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-norms",
+    "knowledgePointName": "正義原則與程序正當性",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "學校遺失了一支昂貴的鋼筆，有人在班會上提議：「乾脆強迫全班 28 位同學立刻把書包全部倒在地上搜查，就能馬上抓到小偷！」為什麼老師勸阻這樣做並改用其他方法？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為老師根本不在乎學生東西不見"
+      },
+      {
+        "id": "B",
+        "text": "因為只能搜查座號單數的同學才算合法"
+      },
+      {
+        "id": "C",
+        "text": "未經正當程序與合理根據就強制搜查所有人書包，會侵害全班多數同學的隱私與人格尊嚴"
+      },
+      {
+        "id": "D",
+        "text": "因為倒在地上怕粉筆灰把鋼筆弄髒"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "為了追查一件事，就能隨便犧牲所有無辜同學的隱私和尊嚴嗎？（想想法治國家的「無罪推定」與「隱私尊重」）",
+    "explanation": {
+      "summary": "「程序正義」告訴我們：不能為了追求效率而採取侵害基本尊嚴的手段，應先採取遺失物通報、私下主動歸還箱與釐清時間線等方法。",
+      "steps": [
+        "權衡「尋回失物」與「多數無辜者人格尊嚴與隱私」。",
+        "認識不該有「先假設人人都是小偷」的集體搜身文化。"
+      ],
+      "whyCorrect": "深化高年級學生對法治精神與基本人權的敏感度。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "正義原則與程序正當性"
+        },
+        "caption": "策略分析：正義原則與程序正當性"
+      },
+      "similarQuestion": {
+        "prompt": "不把全班當嫌疑犯搜查，老師可以先採取哪種溫和又有效的做法？",
+        "options": [
+          {
+            "id": "A",
+            "text": "請大家檢查是否誤拿進自己袋子，並設不記名歸還處給予台階下"
+          },
+          {
+            "id": "B",
+            "text": "叫大家站在操場淋雨三小時"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "既有智慧又給人尊嚴與改過空間！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U04-Q015",
+    "subjectId": "social",
+    "unitId": "social-unit-04",
+    "knowledgePointId": "soc-rights",
+    "knowledgePointName": "權利與義務一體兩面總論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "下列四位小六學生對「權利與責任」的發言，哪一位展現了最成熟完整的公民素養？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "大宇：「法律是大人管小孩子的工具，大人自己不需要遵守。」"
+      },
+      {
+        "id": "B",
+        "text": "小澄：「我享有在安靜整潔圖書館看書的權利，同時我也負有輕聲細語與把書放回原位的責任。」"
+      },
+      {
+        "id": "C",
+        "text": "阿強：「享受福利是我的權利，打掃環境是班長和值日生一個人的責任。」"
+      },
+      {
+        "id": "D",
+        "text": "小芬：「我有選擇看什麼電影的權利，所以電影院就算禁止帶外食我也要偷帶臭豆腐進去吃。」"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "找出真正把「自己享有的好處」和「應該付出的守序責任」連在一起看的人！",
+    "explanation": {
+      "summary": "權利與義務（責任）如同一體兩面，每個人都守住自己的責任，大家才能共同享受美好權利。",
+      "steps": [
+        "逐一檢視四位同學是否只索取不付出或無視公共規範。"
+      ],
+      "whyCorrect": "呼應本單元所有核心學習目標。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "權利與義務一體兩面總論"
+        },
+        "caption": "策略分析：權利與義務一體兩面總論"
+      },
+      "similarQuestion": {
+        "prompt": "「法律之前人人平等」推翻了哪一句錯誤觀念？",
+        "options": [
+          {
+            "id": "A",
+            "text": "「大人、有錢人或官員犯法不用受罰」"
+          },
+          {
+            "id": "B",
+            "text": "「每個人都要遵守交通規則」"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！無論身分地位都一樣受法律保障與規範！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第一課：規範、秩序與權益",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "science-unit-01",
+    "subjectId": "science",
+    "order": 1,
+    "title": "三-1：動物如何運動",
+    "subtitle": "骨骼關節肌肉配合與陸海空動物運動構造",
+    "textbookLesson": "康軒六上・第三單元 三-1",
+    "knowledgePoints": [
+      { "id": "sci-muscle-bone", "name": "骨骼、關節與肌肉收縮舒張" },
+      { "id": "sci-animal-move", "name": "各類動物運動構造與環境適應" }
+    ],
+    "storyIntro": "生物觀察室的機械動物標本停擺了！觀察肌肉伸屈與鰭、翼、足構造，啟動正確連動機關！",
+    "questionFile": "data/subjects/science/questions/unit-01.json",
+    "estimatedMinutes": 8
+  },
+  {
+    "id": "science-unit-02",
+    "subjectId": "science",
+    "order": 2,
+    "title": "三-2：動物如何呼吸",
+    "subtitle": "肺、鰓、氣管、皮膚等呼吸構造與氣體交換",
+    "textbookLesson": "康軒六上・第三單元 三-2",
+    "knowledgePoints": [
+      { "id": "sci-respiratory-organs", "name": "動物呼吸器官分類 (肺/鰓/氣管/皮膚)" },
+      { "id": "sci-gas-exchange", "name": "氧氣與二氧化碳交換現象" }
+    ],
+    "storyIntro": "水族箱與生態觀察箱的通氣閘門需要正確配對呼吸構造！小心區分鯨豚用肺、魚類用鰓的陷阱題！",
+    "questionFile": "data/subjects/science/questions/unit-02.json",
+    "estimatedMinutes": 8
+  },
+  {
+    "id": "science-unit-03",
+    "subjectId": "science",
+    "order": 3,
+    "title": "三-3：動物與生活",
+    "subtitle": "恆溫與變溫動物、生殖方式與育幼行為",
+    "textbookLesson": "康軒六上・第三單元 三-3",
+    "knowledgePoints": [
+      { "id": "sci-temperature", "name": "恆溫動物與變溫動物適應行為" },
+      { "id": "sci-reproduction", "name": "卵生、胎生與親代育幼行為" }
+    ],
+    "storyIntro": "生態島的夜間溫度驟降！協助分類恆溫與變溫動物並辨識卵生胎生線索，開啟下個實驗區！",
+    "questionFile": "data/subjects/science/questions/unit-03.json",
+    "estimatedMinutes": 8
+  },
+  {
+    "id": "science-unit-04",
+    "subjectId": "science",
+    "order": 4,
+    "title": "四-1：指北針",
+    "subtitle": "地球磁場・指北針構造・通電電線使磁針偏轉",
+    "textbookLesson": "康軒六上・第四單元 四-1",
+    "knowledgePoints": [
+      { "id": "sci-compass", "name": "指北針受地磁與磁鐵影響" },
+      { "id": "sci-current-magnet", "name": "通電導線產生磁場與偏轉方向" }
+    ],
+    "storyIntro": "注意實驗安全！避免電線短路過熱，觀察電池正負極反接與導線位置如何影響指北針偏轉角度！",
+    "questionFile": "data/subjects/science/questions/unit-04.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "science-unit-05",
+    "subjectId": "science",
+    "order": 5,
+    "title": "四-2：電磁鐵",
+    "subtitle": "漆包線圈、鐵棒磁化與影響電磁鐵磁力因素",
+    "textbookLesson": "康軒六上・第四單元 四-2",
+    "knowledgePoints": [
+      { "id": "sci-electromagnet-make", "name": "電磁鐵製作 (漆包線磨漆與鐵棒)" },
+      { "id": "sci-electromagnet-strength", "name": "線圈數、電池串聯與磁極改變" }
+    ],
+    "storyIntro": "實驗室吊臂需要吸起指定數量的迴紋針！調整串聯電池數與線圈匝數，掌握操縱變因！",
+    "questionFile": "data/subjects/science/questions/unit-05.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "science-unit-06",
+    "subjectId": "science",
+    "order": 6,
+    "title": "四-3：電磁作用與生活",
+    "subtitle": "電磁鐵與永久磁鐵比較・生活中的電與磁應用",
+    "textbookLesson": "康軒六上・第四單元 四-3",
+    "knowledgePoints": [
+      { "id": "sci-em-vs-magnet", "name": "電磁鐵與傳統磁鐵的異同" },
+      { "id": "sci-em-life", "name": "磁浮列車、電鈴、馬達與資源回收應用" }
+    ],
+    "storyIntro": "科學實驗島的最終磁浮逃脫門等你啟動！整理電磁鐵在生活中的妙用並完成最終因果測試！",
+    "questionFile": "data/subjects/science/questions/unit-06.json",
+    "estimatedMinutes": 9
+  }
+]

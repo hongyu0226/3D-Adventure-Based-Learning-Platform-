@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "MATH-U04-Q001",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "放大縮小圖對應角性質",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "一個三角形的三個內角分別是 30°、60°、90°，把它畫成「3 倍放大圖」後，原本 30° 的角會變成幾度？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "90°"
+      },
+      {
+        "id": "B",
+        "text": "10°"
+      },
+      {
+        "id": "C",
+        "text": "60°"
+      },
+      {
+        "id": "D",
+        "text": "30°"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "放大或縮小只改變邊長，對應角大小完全不變！",
+    "explanation": {
+      "summary": "正確答案為 30°。",
+      "steps": [
+        "放大或縮小只改變邊長，對應角大小完全不變！",
+        "原本 30° 的角仍是 30°。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q002",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "放大圖對應邊計算",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "長 6 公分、寬 4 公分的長方形，畫成「2 倍放大圖」後，長與寬分別是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "長 3 公分、寬 2 公分"
+      },
+      {
+        "id": "B",
+        "text": "長 12 公分、寬 4 公分"
+      },
+      {
+        "id": "C",
+        "text": "長 12 公分、寬 8 公分"
+      },
+      {
+        "id": "D",
+        "text": "長 8 公分、寬 6 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "長：6 × 2 ＝ 12 公分；寬：4 × 2 ＝ 8 公分。",
+    "explanation": {
+      "summary": "正確答案為 長 12 公分、寬 8 公分。",
+      "steps": [
+        "長：6 × 2 ＝ 12 公分；寬：4 × 2 ＝ 8 公分。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q003",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "相似圖形概念",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "丙圖是丁圖的 1/3 倍縮小圖，代表丙圖與丁圖的「形狀相同，只是大小不同」。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "拿放大鏡看一張照片，形狀會被壓扁嗎？",
+    "explanation": {
+      "summary": "正確！放大與縮小圖會維持原來形狀。",
+      "steps": [
+        "放大與縮小圖都維持對應角相等、對應邊成比例，所以形狀相同。"
+      ],
+      "whyCorrect": "對應角相等且對應邊成固定比例。",
+      "wrongOptionsReason": {
+        "F": "只要長與寬用相同倍率縮放，形狀就會完全相同。"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:3"
+        },
+        "caption": "放大縮小保持對應角相等"
+      },
+      "similarQuestion": {
+        "prompt": "若只把長方形的「長」變 2 倍，「寬」維持不變，這還是原本的 2 倍放大圖嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不是，所有邊都要同乘 2 倍"
+          },
+          {
+            "id": "B",
+            "text": "是的"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，所有對應邊長必須乘以相同倍率！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q004",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "縮小圖對應邊計算",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "底 8 公分、高 6 公分的直角三角形，它的「1/2 倍縮小圖」的底是多少公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "4 公分"
+      },
+      {
+        "id": "B",
+        "text": "16 公分"
+      },
+      {
+        "id": "C",
+        "text": "2 公分"
+      },
+      {
+        "id": "D",
+        "text": "6 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "底：8 × 1/2 ＝ 4 公分。",
+    "explanation": {
+      "summary": "正確答案為 4 公分。",
+      "steps": [
+        "底：8 × 1/2 ＝ 4 公分。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q005",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-map-scale",
+    "knowledgePointName": "比例尺單位換算",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "地圖比例尺「1：1000」表示地圖上 1 公分，相當於實際長度幾公尺？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "100 公尺"
+      },
+      {
+        "id": "B",
+        "text": "1000 公尺"
+      },
+      {
+        "id": "C",
+        "text": "1 公尺"
+      },
+      {
+        "id": "D",
+        "text": "10 公尺"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "1000 公分 ÷ 100 ＝ 10 公尺。",
+    "explanation": {
+      "summary": "正確答案為 10 公尺。",
+      "steps": [
+        "1000 公分 ÷ 100 ＝ 10 公尺。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q006",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "放大圖邊長計算",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "邊長 5 公分的正方形，畫成「3 倍放大圖」後，放大圖的邊長是多少公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "45 公分"
+      },
+      {
+        "id": "B",
+        "text": "25 公分"
+      },
+      {
+        "id": "C",
+        "text": "15 公分"
+      },
+      {
+        "id": "D",
+        "text": "8 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "5 × 3 ＝ 15 公分。",
+    "explanation": {
+      "summary": "正確答案為 15 公分。",
+      "steps": [
+        "5 × 3 ＝ 15 公分。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q007",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "放大圖面積倍率",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "正方形畫成「3 倍放大圖」後，放大圖的「面積」會變成原圖面積的幾倍？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "12 倍"
+      },
+      {
+        "id": "B",
+        "text": "9 倍"
+      },
+      {
+        "id": "C",
+        "text": "3 倍"
+      },
+      {
+        "id": "D",
+        "text": "6 倍"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "長變 3 倍、寬變 3 倍，面積倍率＝ 3 × 3 ＝ 9 倍。",
+    "explanation": {
+      "summary": "正確答案為 9 倍。",
+      "steps": [
+        "長變 3 倍、寬變 3 倍，面積倍率＝ 3 × 3 ＝ 9 倍。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q008",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-map-scale",
+    "knowledgePointName": "比例尺實際距離計算",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "地圖上 A、B 兩地相距 4 公分，已知地圖比例尺為 1：50000，請問 A、B 兩地實際距離是多少「公里」？（只填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "2"
+      ]
+    },
+    "hint": "實際距離＝ 4 × 50000 ＝ 200000 公分。",
+    "explanation": {
+      "summary": "正確答案為 2。",
+      "steps": [
+        "實際距離＝ 4 × 50000 ＝ 200000 公分。",
+        "200000 公分 ＝ 2000 公尺 ＝ 2 公里。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q009",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-map-scale",
+    "knowledgePointName": "反推地圖長度",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "某條道路實際長 600 公尺，在比例尺 1：20000 的地圖上會畫成幾公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "30 公分"
+      },
+      {
+        "id": "B",
+        "text": "0.3 公分"
+      },
+      {
+        "id": "C",
+        "text": "12 公分"
+      },
+      {
+        "id": "D",
+        "text": "3 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "600 公尺 ＝ 60000 公分。",
+    "explanation": {
+      "summary": "正確答案為 3 公分。",
+      "steps": [
+        "600 公尺 ＝ 60000 公分。",
+        "圖上長 ＝ 60000 ÷ 20000 ＝ 3 公分。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q010",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "縮小圖面積倍率",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "把一個圓的半徑畫成「1/2 倍縮小圖」，縮小後圓的面積是原圖面積的幾分之幾？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1/8"
+      },
+      {
+        "id": "B",
+        "text": "1/16"
+      },
+      {
+        "id": "C",
+        "text": "1/4"
+      },
+      {
+        "id": "D",
+        "text": "1/2"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "邊長(半徑)變 1/2 倍，面積倍率＝ (1/2) × (1/2) ＝ 1/4。",
+    "explanation": {
+      "summary": "正確答案為 1/4。",
+      "steps": [
+        "邊長(半徑)變 1/2 倍，面積倍率＝ (1/2) × (1/2) ＝ 1/4。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q011",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-map-scale",
+    "knowledgePointName": "求比例尺比值",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "教室實際長 10 公尺，在設計圖上畫成 5 公分，這張設計圖的比例尺是 1：多少？（只填比值後面的數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "200"
+      ]
+    },
+    "hint": "10 公尺 ＝ 1000 公分。",
+    "explanation": {
+      "summary": "正確答案為 200。",
+      "steps": [
+        "10 公尺 ＝ 1000 公分。",
+        "5 : 1000 化簡為 1 : 200。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q012",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "周長與面積倍率區分",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "長方形的 2 倍放大圖，面積是原圖的 4 倍，那麼它的「周長」是原圖的幾倍？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "2 倍"
+      },
+      {
+        "id": "B",
+        "text": "4 倍"
+      },
+      {
+        "id": "C",
+        "text": "8 倍"
+      },
+      {
+        "id": "D",
+        "text": "1 倍"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "周長是一維長度，倍率與邊長相同（2 倍）；面積才是 2 × 2 ＝ 4 倍。",
+    "explanation": {
+      "summary": "正確答案為 2 倍。",
+      "steps": [
+        "周長是一維長度，倍率與邊長相同（2 倍）；面積才是 2 × 2 ＝ 4 倍。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q013",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-map-scale",
+    "knowledgePointName": "比例尺與實際面積",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "在比例尺「1：25000」的地圖上，一塊長方形公園圖上長 4 公分、寬 2 公分，請問這塊公園的「實際面積」是多少公頃？（1 公頃＝10000 平方公尺）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "5 公頃"
+      },
+      {
+        "id": "B",
+        "text": "200 公頃"
+      },
+      {
+        "id": "C",
+        "text": "500 公頃"
+      },
+      {
+        "id": "D",
+        "text": "50 公頃"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "實際長 ＝ 4 × 25000 ＝ 100000 公分 ＝ 1000 公尺。",
+    "explanation": {
+      "summary": "正確答案為 50 公頃。",
+      "steps": [
+        "實際長 ＝ 4 × 25000 ＝ 100000 公分 ＝ 1000 公尺。",
+        "實際寬 ＝ 2 × 25000 ＝ 50000 公分 ＝ 500 公尺。",
+        "實際面積 ＝ 1000 × 500 ＝ 500000 平方公尺 ＝ 50 公頃。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q014",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-map-scale",
+    "knowledgePointName": "雙比例尺圖上距離轉換",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "同一段兩城鎮的道路，在甲地圖（比例尺 1：10000）上長 12 公分；請問在乙地圖（比例尺 1：30000）上會是幾公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "6 公分"
+      },
+      {
+        "id": "B",
+        "text": "3 公分"
+      },
+      {
+        "id": "C",
+        "text": "4 公分"
+      },
+      {
+        "id": "D",
+        "text": "36 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "實際距離 ＝ 12 × 10000 ＝ 120000 公分。",
+    "explanation": {
+      "summary": "正確答案為 4 公分。",
+      "steps": [
+        "實際距離 ＝ 12 × 10000 ＝ 120000 公分。",
+        "乙地圖長 ＝ 120000 ÷ 30000 ＝ 4 公分。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "B": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U04-Q015",
+    "subjectId": "math",
+    "unitId": "math-unit-04",
+    "knowledgePointId": "math-scale-figure",
+    "knowledgePointName": "小數倍率面積計算",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "甲三角形是乙三角形的 2.5 倍放大圖，乙三角形面積是 20 平方公分，甲三角形面積是多少平方公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "250 平方公分"
+      },
+      {
+        "id": "B",
+        "text": "125 平方公分"
+      },
+      {
+        "id": "C",
+        "text": "50 平方公分"
+      },
+      {
+        "id": "D",
+        "text": "100 平方公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "面積倍率 ＝ 2.5 × 2.5 ＝ 6.25 倍。",
+    "explanation": {
+      "summary": "正確答案為 125 平方公分。",
+      "steps": [
+        "面積倍率 ＝ 2.5 × 2.5 ＝ 6.25 倍。",
+        "甲面積 ＝ 20 × 6.25 ＝ 125 平方公分。"
+      ],
+      "whyCorrect": "注意單位換算（1公尺=100公分、1公里=100000公分）與面積倍率為邊長倍率的平方！",
+      "wrongOptionsReason": {
+        "A": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "C": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！",
+        "D": "記得：角度不變、面積變為倍率平方、比例尺要先統一成公分再換算！"
+      },
+      "visualDiagram": {
+        "kind": "math-scale",
+        "params": {
+          "scale": "1:25000"
+        },
+        "caption": "比例尺＝圖上距離：實際距離（同單位）"
+      },
+      "similarQuestion": {
+        "prompt": "正方形邊長放大 4 倍，它的面積會變成原來的幾倍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "16 倍"
+          },
+          {
+            "id": "B",
+            "text": "4 倍"
+          },
+          {
+            "id": "C",
+            "text": "8 倍"
+          },
+          {
+            "id": "D",
+            "text": "12 倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4 × 4 ＝ 16 倍！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "7：放大圖、縮小圖、比例尺",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  }
+]

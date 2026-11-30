@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "ENGL-U06-Q001",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "三餐英文單字",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "一天當中的三餐「早餐、午餐、晚餐」，正確的英文依序是哪一組？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "lunch / dinner / breakfast"
+      },
+      {
+        "id": "B",
+        "text": "dinner / breakfast / lunch"
+      },
+      {
+        "id": "C",
+        "text": "morning / afternoon / night"
+      },
+      {
+        "id": "D",
+        "text": "breakfast / lunch / dinner"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "早上是 breakfast，中午是 lunch，晚上是 dinner！",
+    "explanation": {
+      "summary": "breakfast（早餐）、lunch（午餐）、dinner（晚餐）。",
+      "steps": [
+        "記住三餐時間配對。"
+      ],
+      "whyCorrect": "三餐描述是 Review 2 的核心生活主題。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "三餐英文單字"
+        },
+        "caption": "三餐英文單字"
+      },
+      "similarQuestion": {
+        "prompt": "星期天早上比較晚起床把早餐和午餐一起吃，英文叫 brunch，是哪兩個字的結合？",
+        "options": [
+          {
+            "id": "A",
+            "text": "breakfast + lunch"
+          },
+          {
+            "id": "B",
+            "text": "bread + dinner"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! br(eakfast) + (l)unch = brunch!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "breakfast, lunch, dinner"
+  },
+  {
+    "id": "ENGL-U06-Q002",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "三餐句型表達",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "想問朋友「你早餐吃什麼？」，標準的英文問句介系詞應該用哪一個？\"What do you have ____ breakfast?\"",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "at"
+      },
+      {
+        "id": "B",
+        "text": "under"
+      },
+      {
+        "id": "C",
+        "text": "for"
+      },
+      {
+        "id": "D",
+        "text": "on"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "在三餐前面表示「當作早餐／午餐／晚餐」，固定使用介系詞 f-o-r！",
+    "explanation": {
+      "summary": "for breakfast / for lunch / for dinner。",
+      "steps": [
+        "記住固定搭配：have + 食物 + for + 三餐名稱。"
+      ],
+      "whyCorrect": "介系詞搭配是國小升國中銜接的重要文法！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "三餐句型表達"
+        },
+        "caption": "三餐句型表達"
+      },
+      "similarQuestion": {
+        "prompt": "「我晚餐吃米飯和魚肉」：I have rice and fish ____ dinner.",
+        "options": [
+          {
+            "id": "A",
+            "text": "for"
+          },
+          {
+            "id": "B",
+            "text": "in"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Correct! for dinner!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "What do you have for breakfast? I have bread and milk."
+  },
+  {
+    "id": "ENGL-U06-Q003",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "第三人稱單數動詞變化",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "當主詞是「He / She / Kevin（第三人稱單數）」時，句型要改成 \"He has eggs for breakfast.\"（用 has 而不是 have）。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "True / 正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "False / 錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "I have / You have，那 She 或 He 要用哪一個？",
+    "explanation": {
+      "summary": "True！第三人稱單數現在式「吃/喝」動詞 have 要變成 has。",
+      "steps": [
+        "I/You/We/They → have",
+        "He/She/It/單數人名 → has。"
+      ],
+      "whyCorrect": "三餐習慣描述最常使用第三人稱單數來介紹家人或朋友！",
+      "wrongOptionsReason": {
+        "F": "He / She 確實要搭配 has，這是正確的喔！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "第三人稱單數動詞變化"
+        },
+        "caption": "第三人稱單數動詞變化"
+      },
+      "similarQuestion": {
+        "prompt": "「Amy 午餐吃三明治」：Amy ____ a sandwich for lunch.",
+        "options": [
+          {
+            "id": "A",
+            "text": "has"
+          },
+          {
+            "id": "B",
+            "text": "have"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! Amy is singular → has!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "She has noodles for lunch."
+  },
+  {
+    "id": "ENGL-U06-Q004",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "三餐聽力理解",
+    "difficulty": "basic",
+    "type": "listening",
+    "question": "【聽力辨識】請問 Kevin 晚餐喜歡吃什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "米飯、蔬菜與雞湯"
+      },
+      {
+        "id": "B",
+        "text": "麵包、起司與果汁"
+      },
+      {
+        "id": "C",
+        "text": "漢堡、薯條與可樂"
+      },
+      {
+        "id": "D",
+        "text": "披薩、沙拉與冰紅茶"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "聽取最後的三項名詞：rice, vegetables, chicken soup!",
+    "explanation": {
+      "summary": "rice（米飯）、vegetables（蔬菜）、chicken soup（雞湯）。",
+      "steps": [
+        "辨別食材英文單字。"
+      ],
+      "whyCorrect": "鞏固三餐食物字彙的聽覺記憶。",
+      "wrongOptionsReason": {
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "三餐聽力理解"
+        },
+        "caption": "三餐聽力理解"
+      },
+      "similarQuestion": {
+        "prompt": "如果「不吃蔬菜只喝可樂」這樣均衡嗎？英文說「健康食物」是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "healthy food"
+          },
+          {
+            "id": "B",
+            "text": "heavy toy"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! Eat more healthy food!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "For dinner, Kevin likes rice, vegetables, and chicken soup."
+  },
+  {
+    "id": "ENGL-U06-Q005",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-chart-reading",
+    "knowledgePointName": "英語表格基本讀取",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "觀察六年甲班午餐調查表，班上「最多人」選擇的午餐是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Beef Noodles（8 位學生）"
+      },
+      {
+        "id": "B",
+        "text": "Chicken Salad（5 位學生）"
+      },
+      {
+        "id": "C",
+        "text": "Pizza（20 位學生）"
+      },
+      {
+        "id": "D",
+        "text": "Rice & Fish（12 位學生）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "比對三個數字大小：12、8、5！",
+    "explanation": {
+      "summary": "12 > 8 > 5，因此 Rice & Fish 最受歡迎。",
+      "steps": [
+        "直接由表內讀取最大值項。"
+      ],
+      "whyCorrect": "培養基礎英語表格圖表識讀力。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "英語表格基本讀取"
+        },
+        "caption": "英語表格基本讀取"
+      },
+      "similarQuestion": {
+        "prompt": "這份調查表一共統計了幾位學生（假設每人選一項）？",
+        "options": [
+          {
+            "id": "A",
+            "text": "25 位學生 (12+8+5)"
+          },
+          {
+            "id": "B",
+            "text": "20 位學生"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "12+8+5 = 25! 算得真快！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "【Class 6A Lunch Survey】\n• Rice & Fish: 12 students\n• Beef Noodles: 8 students\n• Chicken Salad: 5 students"
+  },
+  {
+    "id": "ENGL-U06-Q006",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "三餐時間與問候",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "「What time do you have dinner?」最適合的回答是哪一句？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "It is eighty dollars."
+      },
+      {
+        "id": "B",
+        "text": "On the desk."
+      },
+      {
+        "id": "C",
+        "text": "At six thirty in the evening."
+      },
+      {
+        "id": "D",
+        "text": "Three apples, please."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "What time 問的是「幾點幾分」，回答通常用介系詞 At ＋ 時間！",
+    "explanation": {
+      "summary": "At + 時刻（如 At six thirty.）。",
+      "steps": [
+        "What time → 找時間回答。"
+      ],
+      "whyCorrect": "Review 2 複習綜合時間、餐點與對話。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "三餐時間與問候"
+        },
+        "caption": "三餐時間與問候"
+      },
+      "similarQuestion": {
+        "prompt": "在「幾點幾分」前面固定搭配哪個時間介系詞？",
+        "options": [
+          {
+            "id": "A",
+            "text": "at"
+          },
+          {
+            "id": "B",
+            "text": "on"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Correct! At 7:00!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "What time do you have lunch? At twelve o’clock."
+  },
+  {
+    "id": "ENGL-U06-Q007",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-chart-reading",
+    "knowledgePointName": "英文三餐紀錄表判讀",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "根據 Mia 的三餐紀錄表，下列哪一個句子是「錯誤的」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mia eats an apple after or with dinner."
+      },
+      {
+        "id": "B",
+        "text": "Mia has noodles and orange juice for lunch."
+      },
+      {
+        "id": "C",
+        "text": "Mia has breakfast at seven thirty."
+      },
+      {
+        "id": "D",
+        "text": "Mia has fish and broccoli for dinner."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "對照表內 Lunch (12:15) 那一欄，Mia 午餐吃的是什麼？",
+    "explanation": {
+      "summary": "表內 Mia 的午餐是 Curry Rice 與 Corn Soup，不是 noodles and orange juice。",
+      "steps": [
+        "核對每一句的主詞、食物與餐點名稱是否與表格相符。"
+      ],
+      "whyCorrect": "英語圖表閱讀最常考「選出與圖表不符的選項」。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "英文三餐紀錄表判讀"
+        },
+        "caption": "英文三餐紀錄表判讀"
+      },
+      "similarQuestion": {
+        "prompt": "Mia 在幾點吃晚餐？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6:40 p.m. (18:40)"
+          },
+          {
+            "id": "B",
+            "text": "7:30 a.m."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Right! 18:40 is 6:40 in the evening!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "【Mia’s Meal Diary】\n• Breakfast (7:30): Toast, Egg, Milk\n• Lunch (12:15): Curry Rice, Corn Soup\n• Dinner (18:40): Fish, Broccoli, Rice, Apple"
+  },
+  {
+    "id": "ENGL-U06-Q008",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "三餐習慣句型重組",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "【句子重組開鎖】請排成正確問句（你哥哥早餐都吃什麼？）：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "What does"
+      },
+      {
+        "id": "2",
+        "text": "your brother"
+      },
+      {
+        "id": "3",
+        "text": "have"
+      },
+      {
+        "id": "4",
+        "text": "for breakfast?"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "疑問詞 What ＋ 單數助動詞 does ＋ 主詞 your brother ＋ 原形動詞 have ＋ for breakfast?",
+    "explanation": {
+      "summary": "What does your brother have for breakfast?（助動詞 does 後面動詞要還原為 have！）",
+      "steps": [
+        "注意陷阱：雖然是 your brother，但前面已有 does，所以動詞用原形 have，不可用 has！"
+      ],
+      "whyCorrect": "這句完美檢驗助動詞 does 後面恢復原形動詞的重要文法。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-dialogue",
+        "params": {
+          "sentence": "What does your brother have for breakfast?（助動詞 does 後面動詞要還原為 have！）"
+        },
+        "caption": "英文句型語序重組"
+      },
+      "similarQuestion": {
+        "prompt": "如果要用「肯定句」回答：他吃吐司和豆漿，要怎麼用動詞？He ____ toast and soy milk.",
+        "options": [
+          {
+            "id": "A",
+            "text": "has"
+          },
+          {
+            "id": "B",
+            "text": "have"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Awesome! 肯定句沒有 does 幫忙，所以用 has!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "What does your brother have for breakfast?"
+  },
+  {
+    "id": "ENGL-U06-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "三餐單字拼寫填空",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "「We usually have _____ (晚餐) together with our family at 6:30 p.m.」（請填入正確的英文單字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "dinner"
+      ]
+    },
+    "hint": "d-i-n-n-e-r（注意有兩個 n 喔！）。",
+    "explanation": {
+      "summary": "dinner ＝ 晚餐。",
+      "steps": [
+        "確認拼寫 d-i-n-n-e-r。"
+      ],
+      "whyCorrect": "避免把 dinner 少寫一個 n！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "dinner"
+        },
+        "caption": "拼字規則：dinner"
+      },
+      "similarQuestion": {
+        "prompt": "「早餐」怎麼拼？b-r-e-a-k-f-a-s-t，一共有幾個字母？",
+        "options": [
+          {
+            "id": "A",
+            "text": "9 個字母"
+          },
+          {
+            "id": "B",
+            "text": "6 個字母"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "break(5) + fast(4) = 9! 這樣拆解很好背吧！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "We eat dinner at seven in the evening."
+  },
+  {
+    "id": "ENGL-U06-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-chart-reading",
+    "knowledgePointName": "對比圖表與對話計算",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "看價目表與 Leo 的對話，如果這是 Leo 連續 5 天上學的每天固定早餐，他這 5 天早餐總共會花多少元？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "250 dollars"
+      },
+      {
+        "id": "B",
+        "text": "300 dollars"
+      },
+      {
+        "id": "C",
+        "text": "275 dollars"
+      },
+      {
+        "id": "D",
+        "text": "55 dollars"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "先算一天多少錢（Egg Roll $30 ＋ Black Tea $25），再乘以 5 天！",
+    "explanation": {
+      "summary": "一天 $30 ＋ $25 ＝ $55；5 天共 $55 × 5 ＝ $275。",
+      "steps": [
+        "單日花費：$30 + $25 = $55",
+        "五日總花費：$55 × 5 = $275。"
+      ],
+      "whyCorrect": "整合價目表讀圖、英語對話與多步驟運算。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "對比圖表與對話計算"
+        },
+        "caption": "對比圖表與對話計算"
+      },
+      "similarQuestion": {
+        "prompt": "如果第五天他改喝比較便宜的 Soy Milk ($20)，這五天會少花幾元？",
+        "options": [
+          {
+            "id": "A",
+            "text": "5 dollars ($25-$20)"
+          },
+          {
+            "id": "B",
+            "text": "20 dollars"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Smart! 省下 5 元!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "【Breakfast Shop Chart】\n• Sandwich: $35  |  • Egg Roll: $30\n• Soy Milk: $20  |  • Black Tea: $25\nLeo: \"I want an egg roll and black tea.\""
+  },
+  {
+    "id": "ENGL-U06-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "常見食物拼字",
+    "difficulty": "intermediate",
+    "type": "spelling",
+    "question": "【拼字解鎖】「午餐」的正確英文拼法是（5 個字母）：",
+    "media": null,
+    "options": [
+      {
+        "id": "0",
+        "text": "l"
+      },
+      {
+        "id": "1",
+        "text": "u"
+      },
+      {
+        "id": "2",
+        "text": "n"
+      },
+      {
+        "id": "3",
+        "text": "c"
+      },
+      {
+        "id": "4",
+        "text": "h"
+      },
+      {
+        "id": "5",
+        "text": "a"
+      },
+      {
+        "id": "6",
+        "text": "d"
+      }
+    ],
+    "answer": {
+      "acceptableText": [
+        "lunch"
+      ]
+    },
+    "hint": "l ＋ un ＋ ch，唸作 /lʌntʃ/！",
+    "explanation": {
+      "summary": "l-u-n-c-h ＝ lunch。",
+      "steps": [
+        "l (/l/) + u (/ʌ/) + nch (/ntʃ/)。"
+      ],
+      "whyCorrect": "確認三餐單字拼寫全數過關。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "lunch"
+        },
+        "caption": "拼字規則：lunch"
+      },
+      "similarQuestion": {
+        "prompt": "「早午餐（breakfast + lunch）」合體字是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "brunch"
+          },
+          {
+            "id": "B",
+            "text": "breakch"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes, brunch!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "lunch"
+  },
+  {
+    "id": "ENGL-U06-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "飲食習慣問答",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "問句：\"Does Tina eat vegetables for dinner?\"，下列哪一個簡答文法完全正確？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Yes, she does."
+      },
+      {
+        "id": "B",
+        "text": "Yes, she do."
+      },
+      {
+        "id": "C",
+        "text": "Yes, she is."
+      },
+      {
+        "id": "D",
+        "text": "No, he doesn’t."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "注意問句開頭助動詞是「Does」，而且主詞 Tina 是女生 (she)！",
+    "explanation": {
+      "summary": "用 Does 問就用 does / doesn’t 簡答，Tina 代名詞為 she。",
+      "steps": [
+        "確認助動詞一致（Does → does）。",
+        "確認代名詞性別（Tina → she）。"
+      ],
+      "whyCorrect": "Review 2 複習現在簡單式問答一致原則。",
+      "wrongOptionsReason": {
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "飲食習慣問答"
+        },
+        "caption": "飲食習慣問答"
+      },
+      "similarQuestion": {
+        "prompt": "若否定簡答呢？No, she ____.",
+        "options": [
+          {
+            "id": "A",
+            "text": "doesn’t"
+          },
+          {
+            "id": "B",
+            "text": "isn’t"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! No, she doesn’t!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Do you drink milk every morning? Yes, I do."
+  },
+  {
+    "id": "ENGL-U06-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-chart-reading",
+    "knowledgePointName": "跨班級雙軸統計圖表推理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "閱讀兩班飲料偏好統計表，選出「完全正確」的分析結論：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "6B 最喜歡的飲料是 Green Tea（共 14 人）"
+      },
+      {
+        "id": "B",
+        "text": "喜歡 Apple Juice 的總人數比 Milk Tea 還多"
+      },
+      {
+        "id": "C",
+        "text": "兩班喜歡 Green Tea 的人數一模一樣多"
+      },
+      {
+        "id": "D",
+        "text": "合計兩班人數後，Milk Tea 是最受歡迎的飲料（共 22 人），而 6A 最喜歡的是 Apple Juice"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把每種飲料的「6A + 6B」總人數都算出來，再對照各班單獨第一名！",
+    "explanation": {
+      "summary": "總計：Milk Tea 22 人（8+14）＞ Apple Juice 16 人 ＞ Green Tea 12 人；6A 單班最高為 Apple Juice (10人)。",
+      "steps": [
+        "Apple Juice 合計 16；Milk Tea 合計 22；Green Tea 合計 12。",
+        "比對單班最大值與總和最大值。"
+      ],
+      "whyCorrect": "能進行雙欄位數據比較與跨項目推論。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "跨班級雙軸統計圖表推理"
+        },
+        "caption": "跨班級雙軸統計圖表推理"
+      },
+      "similarQuestion": {
+        "prompt": "在英文裡我們怎麼形容「最喜歡的」飲料？My ______ drink is milk tea.",
+        "options": [
+          {
+            "id": "A",
+            "text": "favorite"
+          },
+          {
+            "id": "B",
+            "text": "hungry"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! favorite!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "【Favorite Drinks Survey (Class 6A vs Class 6B)】\n• Apple Juice — 6A: 10人 | 6B: 6人\n• Milk Tea — 6A: 8人 | 6B: 14人\n• Green Tea — 6A: 7人 | 6B: 5人"
+  },
+  {
+    "id": "ENGL-U06-Q014",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "綜合雙語短文與文法推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "閱讀 Sam 的短文介紹後，推論下列哪一件事最貼近 Sam 的生活習慣？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sam 每天中午都自己回家吃牛排和可樂"
+      },
+      {
+        "id": "B",
+        "text": "Sam 晚餐總是在學校吃三明治和蘋果"
+      },
+      {
+        "id": "C",
+        "text": "Sam 每天都有吃三餐（從不跳過任何一餐），晚餐是爸爸下廚煮的牛肉麵"
+      },
+      {
+        "id": "D",
+        "text": "Sam 早上七點半起床而且不吃早餐"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "留意時間對應：6:50(早) / At noon(中午) / In the evening(晚上)，以及 \"I never skip meals!\"！",
+    "explanation": {
+      "summary": "At noon = 中午(午餐)；never skip meals = 從不漏掉任何一餐；dad cooks beef noodles = 爸爸煮牛肉麵。",
+      "steps": [
+        "比對時間與食物地點：早(sandwich)、午(at school: rice, fish, veggies)、晚(dad cooks beef noodles)。"
+      ],
+      "whyCorrect": "將所有本冊所學字彙、三餐描述與生活閱讀融會貫通。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "綜合雙語短文與文法推論"
+        },
+        "caption": "綜合雙語短文與文法推論"
+      },
+      "similarQuestion": {
+        "prompt": "短文中「At noon」最接近哪一個具體時間點？",
+        "options": [
+          {
+            "id": "A",
+            "text": "12:00 p.m.（正午）"
+          },
+          {
+            "id": "B",
+            "text": "12:00 a.m.（半夜）"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great job! noon is midday / 12:00 p.m.!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "Hello, I am Sam. On school days, I get up at 6:50 and have a sandwich for breakfast. At noon, I eat rice, fish, and vegetables at school. In the evening, my dad cooks beef noodles for us. I never skip meals!",
+    "audioText": "Hello, I am Sam. On school days, I get up at 6:50 and have a sandwich for breakfast. At noon, I eat rice, fish, and vegetables at school. In the evening, my dad cooks beef noodles for us. I never skip meals!"
+  },
+  {
+    "id": "ENGL-U06-Q015",
+    "subjectId": "english",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "en-three-meals",
+    "knowledgePointName": "綜合聽力與 Phonics 整合大考驗",
+    "difficulty": "challenge",
+    "type": "listening",
+    "question": "【逃脫最終聽力密碼】聽這句包含前面所有 Phonics 單字的句子，選出唯一完全符合句意與時間的選項：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "8:40 吃水煮玉米與漢堡"
+      },
+      {
+        "id": "B",
+        "text": "7:40 吃棕色烤吐司、水煮蛋與豆漿"
+      },
+      {
+        "id": "C",
+        "text": "7:14 吃炒飯、牛肉湯與柳橙汁"
+      },
+      {
+        "id": "D",
+        "text": "6:40 吃蘋果派與珍珠奶茶"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "注意聽時間 seven _____(40 還是 14？) 以及三種食物：brown toast, boiled egg, soy milk!",
+    "explanation": {
+      "summary": "seven forty = 7:40；toast(吐司)、boiled egg(水煮蛋，含 oi!)、soy milk(豆漿，含 oy!)，brown(含 ow!)！",
+      "steps": [
+        "辨識 Phonics 複習彩蛋：Roy(oy), brown(ow), boiled(oi), soy(oy)!"
+      ],
+      "whyCorrect": "把前幾課所有的發音單字和主題對話全部整合到同一個真實聽力句中！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "綜合聽力與 Phonics 整合大考驗"
+        },
+        "caption": "綜合聽力與 Phonics 整合大考驗"
+      },
+      "similarQuestion": {
+        "prompt": "這句話中除了「Roy」之外，還有哪兩個字含有 /ɔɪ/（oi 或 oy）？",
+        "options": [
+          {
+            "id": "A",
+            "text": "boiled 和 soy"
+          },
+          {
+            "id": "B",
+            "text": "toast 和 egg"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Incredible! 你已經完全掌握 Phonics 3-5 與 Topic 2 了！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Review 2：圖表閱讀、對話、三餐描述",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Roy has brown toast, a boiled egg, and soy milk for breakfast at seven forty."
+  }
+]

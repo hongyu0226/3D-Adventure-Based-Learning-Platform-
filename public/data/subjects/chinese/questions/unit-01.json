@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "CHIN-U01-Q001",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-success",
+    "knowledgePointName": "求生關鍵與成功要素",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在南一六上第八課《飢渴好「火」伴》中，獨自流落荒野的主角布萊恩不斷嘗試用手斧敲擊岩石產生火花，最後是用哪一種細軟易燃物才成功接住火苗？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "剛從湖裡撈起來的濕鵝卵石"
+      },
+      {
+        "id": "B",
+        "text": "沉重潮濕的大塊綠色濕木頭"
+      },
+      {
+        "id": "C",
+        "text": "飛機上掉落的塑膠救生衣"
+      },
+      {
+        "id": "D",
+        "text": "撕成極細軟絨毛的樺樹皮碎片"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "生火需要乾燥且纖維極細的天然火絨，課文中提到他撕下某種樹皮磨成細毛！",
+    "explanation": {
+      "summary": "布萊恩經歷多次失敗後，發現把樺樹皮撕成細軟絨毛（增加接觸空氣面積）才能順利引燃火苗。",
+      "steps": [
+        "回憶《手斧男孩》生火關鍵：岩石＋手斧（火花）＋乾燥樺樹皮細毛（引火絨）。",
+        "配合輕輕吹氣供給氧氣而成功燃起營火。"
+      ],
+      "whyCorrect": "細節觀察加上不斷改良材料，正是荒野求生成功的關鍵。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "求生關鍵與成功要素"
+        },
+        "caption": "線索解析：求生關鍵與成功要素"
+      },
+      "similarQuestion": {
+        "prompt": "布萊恩生火的過程，同時印證了自然課學過的哪三個燃燒條件？",
+        "options": [
+          {
+            "id": "A",
+            "text": "燃料（樺樹皮）、助燃物（空氣吹氣）、達到燃點（手斧火花）"
+          },
+          {
+            "id": "B",
+            "text": "冰水、磁鐵與真空環境"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "國語與自然完美跨科連結！燃燒三要素全齊備了！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第八課《飢渴好「火」伴》（節選《手斧男孩》）段考考古題彙整"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q002",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-emotion",
+    "knowledgePointName": "題目意涵與擬人陪伴",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "課文題目《飢渴好「火」伴》刻意在「火」字加上引號，並諧音成「夥伴」，主要想表達主角對火的什麼情感？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "代表主角當時只想要喝熱紅茶"
+      },
+      {
+        "id": "B",
+        "text": "代表手斧和打火機一起組成團隊"
+      },
+      {
+        "id": "C",
+        "text": "在孤單飢渴的荒野中，火不僅帶來溫暖與安全，更像一位能安慰心靈的忠實朋友"
+      },
+      {
+        "id": "D",
+        "text": "火只是一種會燒毀森林的可怕災難"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "讀讀看題目裡的「好『火』伴」—一個人流落荒野時，升起的火光帶給他什麼心理感受？",
+    "explanation": {
+      "summary": "引號強調雙關（火／夥伴），將無生命的營火擬人化成陪伴布萊恩度過黑夜的摯友。",
+      "steps": [
+        "辨析修辭：諧音雙關（火伴＝夥伴）兼擬人情懷。",
+        "體會主角「飢渴盼望」獲得溫暖與安全感的心境。"
+      ],
+      "whyCorrect": "標題把生理上的「飢渴求生」與心理上的「渴求陪伴」緊密結合。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "題目意涵與擬人陪伴"
+        },
+        "caption": "線索解析：題目意涵與擬人陪伴"
+      },
+      "similarQuestion": {
+        "prompt": "「我有了朋友！雖然沒有嘴巴不會說話，卻保護著我」這裡的朋友指的是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "辛辛苦苦生起來的營火"
+          },
+          {
+            "id": "B",
+            "text": "樹林裡的大黑熊"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，有溫度、會發光的營火就是布萊恩的好「火」伴！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第八課《飢渴好「火」伴》課文賞析考古題"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q003",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-monologue",
+    "knowledgePointName": "南一六上第八課高頻字音考古題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "【月考高頻字音題】下列關於南一六上第八課生字語詞的讀音，哪一組「完全正確」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "「杳」無人煙（ㄖˋ）／「頹」然坐地（ㄊㄨㄟˊ）／「猝」然（ㄘㄨㄟˋ）"
+      },
+      {
+        "id": "B",
+        "text": "「杳」無人煙（ㄧㄠˇ）／「頹」然坐地（ㄊㄨㄟˊ）／「猝」然（ㄘㄨˋ）"
+      },
+      {
+        "id": "C",
+        "text": "「杳」無人煙（ㄔㄚˊ）／「頹」然坐地（ㄊㄨㄟˊ）／「猝」然（ㄗㄨˊ）"
+      },
+      {
+        "id": "D",
+        "text": "「杳」無人煙（ㄧㄠˇ）／「頹」然坐地（ㄉㄨㄟˋ）／「猝」然（ㄘㄨˋ）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "「杳」是日落樹下表示幽暗深遠（ㄧㄠˇ，不是查ㄔㄚˊ）；「猝」讀ㄘㄨˋ；「頹」讀ㄊㄨㄟˊ！",
+    "explanation": {
+      "summary": "正確字音：「杳」（ㄧㄠˇ，音同咬）、「頹」（ㄊㄨㄟˊ）、「猝」（ㄘㄨˋ，音同促）。",
+      "steps": [
+        "區分「杳（ㄧㄠˇ）」與「查（ㄔㄚˊ）」，日上木為東、日下木為杳。",
+        "記住「猝（ㄘㄨˋ）」代表突然、「頹（ㄊㄨㄟˊ）」代表失意傾倒。"
+      ],
+      "whyCorrect": "這三個字都是六年級上學期期中/期末評量最愛考的易錯注音字。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "南一六上第八課高頻字音考古題"
+        },
+        "caption": "線索解析：南一六上第八課高頻字音考古題"
+      },
+      "similarQuestion": {
+        "prompt": "成語「杳無音訊」的正確解釋是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "遙遠而完全沒有消息"
+          },
+          {
+            "id": "B",
+            "text": "每天都寄好幾封信"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！杳無音訊就是一點消息也沒有。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "國小六年級上學期國語第八課生字形音義定期評量考古題"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q004",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-emotion",
+    "knowledgePointName": "情緒轉折與冷靜反思",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "在《飢渴好「火」伴》中，主角多次生火失敗曾挫敗到大哭一場，但他哭到筋疲力盡後反而變得異常冷靜，這說明適度宣洩情緒後再重新思考，往往能成為扭轉局面的關鍵轉折。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "人在最絕望大哭後，原本混亂的情緒反而沉澱下來，開始認真分析「為什麼火花點不著」……",
+    "explanation": {
+      "summary": "正確！布萊恩沒有被淚水打垮，哭完冷靜下來觀察手斧與樹皮才發現問題所在。",
+      "steps": [
+        "第一階段：盲目敲打 → 失敗崩潰大哭。",
+        "情緒轉折：筋疲力盡後冷靜思考 → 找出「需要細軟樺樹皮」的方法。"
+      ],
+      "whyCorrect": "情緒高低起伏後歸於理性分析，是本課最重要的人物心理變化。",
+      "wrongOptionsReason": {
+        "F": "課文中正是在大哭筋疲力盡後，主角才突然冷靜下來看清失敗原因喔！"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "情緒轉折與冷靜反思"
+        },
+        "caption": "偵探線索筆記：情緒轉折與冷靜反思"
+      },
+      "similarQuestion": {
+        "prompt": "哭完冷靜下來後，布萊恩接著做了哪一件幫助生火成功的事？",
+        "options": [
+          {
+            "id": "A",
+            "text": "動腦思考火花需要更細軟易燃的介質，改用樺樹皮絨毛"
+          },
+          {
+            "id": "B",
+            "text": "直接把斧頭丟進湖裡睡覺"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很棒！情緒沉澱後的冷靜分析救了他！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第八課《飢渴好「火」伴》文意理解考古題"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q005",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-success",
+    "knowledgePointName": "字音字義考古題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "【月考高頻題】語詞「自怨自艾」與「煙霧裊裊」、「熾熱」中，「艾、裊、熾」的正確讀音依序是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ㄞˋ／ㄉㄠˇ／ㄓˋ"
+      },
+      {
+        "id": "B",
+        "text": "ㄧˋ／ㄋㄧㄠˋ／ㄓˋ"
+      },
+      {
+        "id": "C",
+        "text": "ㄞˋ／ㄋㄧㄠˇ／ㄔˋ"
+      },
+      {
+        "id": "D",
+        "text": "ㄧˋ／ㄋㄧㄠˇ／ㄔˋ"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "「自怨自艾」的「艾」不讀 ㄞˋ，古義指「治理、悔改」（讀 ㄧˋ）；火勢猛烈「熾」讀 ㄔˋ；「裊」讀 ㄋㄧㄠˇ！",
+    "explanation": {
+      "summary": "「自怨自艾」讀 ㄗˋ ㄩㄢˋ ㄗˋ ㄧˋ（悔恨並改過）；「裊」讀 ㄋㄧㄠˇ；「熾」讀 ㄔˋ。",
+      "steps": [
+        "注意破音字：「艾草」讀 ㄞˋ，但「自怨自艾（悔改）」讀 ㄧˋ。",
+        "辨別「熾（ㄔˋ）」常被誤讀為「ㄓˋ」，一定要記清楚！"
+      ],
+      "whyCorrect": "「自怨自艾」的讀音「ㄧˋ」幾乎每年必考於六上段考與國私中入學考！",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "字音字義考古題"
+        },
+        "caption": "線索解析：字音字義考古題"
+      },
+      "similarQuestion": {
+        "prompt": "「自怨自艾」原本是指埋怨自己並痛改前非，現代多用來形容人？",
+        "options": [
+          {
+            "id": "A",
+            "text": "一味悔恨責怪自己卻沒有振作"
+          },
+          {
+            "id": "B",
+            "text": "非常欣賞自己的才華"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，記住「艾」要讀「ㄧˋ」喔！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "臺灣國小六上國語形音義段考考古題（熾、裊、自怨自艾）"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q006",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-success",
+    "knowledgePointName": "多音字與成語應用",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一個句子裡的「剝」字讀音（ㄅㄠ vs ㄅㄛ）與成語使用「完全正確」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "他每天「剝」（ㄅㄠ）削勞工的薪水，真令人感到生氣"
+      },
+      {
+        "id": "B",
+        "text": "他對自己「鍥而不捨」（ㄑㄧˋ）地放棄所有練習感到很得意"
+      },
+      {
+        "id": "C",
+        "text": "他小心地「剝」（ㄅㄠ）開乾燥樺樹皮，並以「鍥而不捨」（ㄑㄧㄝˋ）的精神一再敲擊火石"
+      },
+      {
+        "id": "D",
+        "text": "他面對困難「束手無策」，只好用「剝」（ㄅㄛ）開橘子吃下肚"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "「剝」單字口語去外皮常讀 ㄅㄠ（如剝皮、剝橘子），複合書面詞讀 ㄅㄛ（如剝削、剝奪）；「鍥」讀 ㄑㄧㄝˋ！",
+    "explanation": {
+      "summary": "口語單用去外皮讀「ㄅㄠ」，書面語（剝削、剝離）讀「ㄅㄛ」；「鍥而不捨」表堅持不懈。",
+      "steps": [
+        "檢查讀音：「剝開樹皮」為口語動作讀 ㄅㄠ；「剝削」為書面詞應讀 ㄅㄛ。",
+        "檢查字音：「鍥」讀 ㄑㄧㄝˋ，不可誤讀為 ㄑㄧˋ。"
+      ],
+      "whyCorrect": "精準辨別一字多音與成語誤用，是國語基礎題拉開差距的關鍵。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "多音字與成語應用"
+        },
+        "caption": "線索解析：多音字與成語應用"
+      },
+      "similarQuestion": {
+        "prompt": "「束手無策」這句成語在第八課情境裡可以用來形容什麼時刻？",
+        "options": [
+          {
+            "id": "A",
+            "text": "最初火石敲不出火苗、又餓又冷卻毫無辦法時"
+          },
+          {
+            "id": "B",
+            "text": "生火成功後大口烤魚慶祝時"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！束手無策就是毫無辦法。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上第八課語文練習考古題"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q007",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-emotion",
+    "knowledgePointName": "人物情緒與行為轉折",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "根據上段情節與動作描寫，布萊恩能夠在第二次嘗試取得成功的關鍵情緒與方法轉折為何？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "大喊大叫讓森林裡的動物幫他搧風"
+      },
+      {
+        "id": "B",
+        "text": "從急躁崩潰轉為冷靜反思，調整樹皮細度並改變吹氣力道"
+      },
+      {
+        "id": "C",
+        "text": "因為生氣把石頭砸碎後自動冒出岩漿"
+      },
+      {
+        "id": "D",
+        "text": "靠別人剛好路過借給他一支防風打火機"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "對比失敗原因「急著吹了一大口氣」和之後他的調整「剝得像棉花細碎、像呼氣一樣溫柔」！",
+    "explanation": {
+      "summary": "失落後沒有放棄，而是針對「燃料細度」與「氧氣流速（輕吹）」做出細膩調整。",
+      "steps": [
+        "剖析失敗點：急促大口吹氣反把未穩定的火星吹散。",
+        "找出成功調整：將樹皮撥成絨毛並溫柔供氧。"
+      ],
+      "whyCorrect": "細節描寫同時展現求生科學原理與人物冷靜成長的心境變化。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "人物情緒與行為轉折"
+        },
+        "caption": "線索解析：人物情緒與行為轉折"
+      },
+      "similarQuestion": {
+        "prompt": "「一閃即逝」在文中形容火花的什麼樣子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "亮起來一瞬間立刻消失"
+          },
+          {
+            "id": "B",
+            "text": "持續燃燒了三天三夜"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，閃一下就不見所以更要把握機會引燃！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第八課《飢渴好「火」伴》段考閱測改編"
+    },
+    "readingPassage": "布萊恩用力一揮，手斧重重砸在黑色岩壁上，擦出一閃即逝的金黃火花。他屏住呼吸蹲在乾燥樹皮屑旁，卻不小心急著吹了一大口氣，微弱火苗瞬間被吹得只剩一縷青煙。他頹然跪倒，過了一會兒卻抹去眼角淚水，把樹皮剝得像棉花般細碎：「慢一點，像呼氣一樣溫柔……」"
+  },
+  {
+    "id": "CHIN-U01-Q008",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-success",
+    "knowledgePointName": "成語填空與字形檢核",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "在《飢渴好「火」伴》中，主角在毫無辦法時幾乎陷入絕境，我們可以用「束手無＿＿」來形容一點對策也沒有的窘境。（請填入最後一個正確國字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "策"
+      ]
+    },
+    "hint": "對策、計策的「＿」（竹部）。",
+    "explanation": {
+      "summary": "「束手無策」比喻好像雙手被綁住一樣，一點解決辦法也想不出來。",
+      "steps": [
+        "注意字形為「策」（竹部），不要錯寫成「冊」或「測」。"
+      ],
+      "whyCorrect": "這句成語在敘述主角生火前遇困、思考對策前後對比時最常出現。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "成語填空與字形檢核"
+        },
+        "caption": "語文偵探推論：成語填空與字形檢核"
+      },
+      "similarQuestion": {
+        "prompt": "「束手無策」的反義詞最適合選下列哪一個？",
+        "options": [
+          {
+            "id": "A",
+            "text": "足智多謀（辦法很多）"
+          },
+          {
+            "id": "B",
+            "text": "一籌莫展"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "「一籌莫展」才是近義詞，「足智多謀」是辦法很多喔！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上第八課生字與成語測驗"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q009",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-monologue",
+    "knowledgePointName": "內心獨白手法辨析",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "下列哪一句話最像是布萊恩在點火瞬間，透過「內心獨白」對自己與火種喊話的心理聲音？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "「樺樹皮屬於雙子葉木本植物的外層保護組織。」"
+      },
+      {
+        "id": "B",
+        "text": "「加拿大北部夏季白晝時間約長達十六個小時。」"
+      },
+      {
+        "id": "C",
+        "text": "「飛機駕駛員當時身穿深藍色制服並戴上墨鏡。」"
+      },
+      {
+        "id": "D",
+        "text": "「拜託你了，小小的火花！一定要撐住，沒有火，我就活不下去啊！」"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "內心獨白往往帶著第一人稱視角、強烈渴望或自問自答的情緒語氣！",
+    "explanation": {
+      "summary": "「拜託你了…一定要撐住！」直接呈現人物緊繃又渴望生機的內心聲音。",
+      "steps": [
+        "尋找第一人稱語氣詞與呼告感嘆。",
+        "排除純植物常識、地理知識與客觀人物外觀描述。"
+      ],
+      "whyCorrect": "內心獨白讓讀者在關鍵時刻與主角心跳同步。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "內心獨白手法辨析"
+        },
+        "caption": "線索解析：內心獨白手法辨析"
+      },
+      "similarQuestion": {
+        "prompt": "這句內心獨白同時運用了對無生物「火花」說話的哪種修辭？",
+        "options": [
+          {
+            "id": "A",
+            "text": "擬人（呼告）"
+          },
+          {
+            "id": "B",
+            "text": "對偶"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，把火花當成聽得懂話的朋友般呼喊，感染力十足！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上第八課修辭教學重點"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q010",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-emotion",
+    "knowledgePointName": "事件與情緒變化排序",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "請依《飢渴好「火」伴》的真實情節脈絡，排出布萊恩生火過程與情緒轉折的正確順序：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "手斧擊石意外迸出火花，燃起一絲希望卻總是點不著枯草。"
+      },
+      {
+        "id": "2",
+        "text": "多次失敗讓他絕望崩潰、放聲大哭，覺得自己撐不下去。"
+      },
+      {
+        "id": "3",
+        "text": "哭完冷靜反思失敗原因，耐心將樺樹皮撕磨成極細軟的絨毛。"
+      },
+      {
+        "id": "4",
+        "text": "捕捉火花後俯身輕輕呵氣，紅豔火苗竄起，歡呼自己有了「好夥伴」。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "從偶然發現火花(1) → 多次失敗挫折大哭(2) → 沉澱分析改用細樹皮(3) → 成功升火重燃希望(4)！",
+    "explanation": {
+      "summary": "課文呈現「意外發現 → 遇挫哭泣 → 冷靜分析改良 → 成功喜悅」的完整心理成長線。",
+      "steps": [
+        "先有「敲出火花」的發現，才展開嘗試與挫折，大哭後才有冷靜改良與成功。"
+      ],
+      "whyCorrect": "清楚掌握課文情緒與事件的因果演進。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "事件與情緒變化排序"
+        },
+        "caption": "文章脈絡與結構排序"
+      },
+      "similarQuestion": {
+        "prompt": "若省去第(2)段崩潰哭泣與第(3)段冷靜反思直接成功，故事會少掉什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "主角面對挫敗並靠智慧克服難關的成長張力"
+          },
+          {
+            "id": "B",
+            "text": "石頭會不會變色"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！挫折與轉折才是冒險故事最動人的地方！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上第八課課文情節結構整理"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q011",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-success",
+    "knowledgePointName": "成功要素分析",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "如果布萊恩第一次敲出火花卻點不著，只是生氣地繼續猛敲大木塊而完全不檢討材料太粗、吹氣太急的問題，結果會怎樣？這提醒我們成功要素少了哪一環？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "缺少等一年後森林自己發生雷擊"
+      },
+      {
+        "id": "B",
+        "text": "缺少「觀察反思原因並調整方法」，光靠蠻力重複錯誤行動難以成功"
+      },
+      {
+        "id": "C",
+        "text": "缺少把斧頭漆成紅色的裝飾步驟"
+      },
+      {
+        "id": "D",
+        "text": "缺少在旁邊大聲播放音樂的儀式"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "只顧著拼命出力卻不改掉錯的做法，問題出在「方向／方法」沒有修正！",
+    "explanation": {
+      "summary": "盲目重複失敗動作只會徒勞無功，「觀察失敗線索 → 調整做法」才是突破瓶頸的核心。",
+      "steps": [
+        "檢視行動要素：有工具（斧頭）、有努力（用力敲）。",
+        "指出欠缺關鍵：精準改良火絨材料與風力控制。"
+      ],
+      "whyCorrect": "將荒野生火故事連結到讀書與解題策略：反思比盲目蠻幹更重要。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "成功要素分析"
+        },
+        "caption": "線索解析：成功要素分析"
+      },
+      "similarQuestion": {
+        "prompt": "「工欲善其事，必先利其器」在這課裡可以怎麼印證？",
+        "options": [
+          {
+            "id": "A",
+            "text": "找到並準備好細軟乾燥的樺樹皮絨毛，才能接住火花"
+          },
+          {
+            "id": "B",
+            "text": "拿最大把的鐵鎚敲石頭就一定會著火"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "說得太好了！找對材料和方法就是成功的一半！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q012",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-emotion",
+    "knowledgePointName": "心理感受摹寫修辭",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "當文章描寫等待火花引燃時：「他的心像懸在半空中的石頭，七上八下地跳個不停，連指尖都緊繃發抖。」這段話結合了哪兩種寫作手法？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "譬喻修辭與神態動作細節描寫"
+      },
+      {
+        "id": "B",
+        "text": "頂真修辭與空間對偶"
+      },
+      {
+        "id": "C",
+        "text": "借代修辭與時間倒敘"
+      },
+      {
+        "id": "D",
+        "text": "反襯對比與說明文數據統計"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "「像…一樣」是譬喻，「指尖緊繃發抖」是身體微小的動作神態細節！",
+    "explanation": {
+      "summary": "用「懸空石頭」比喻忐忑不安（譬喻），再用「指尖發抖」具體展現緊張感（動作細節）。",
+      "steps": [
+        "「像懸在半空中的石頭」＝明喻。",
+        "「連指尖都緊繃發抖」＝動作細節刻劃。"
+      ],
+      "whyCorrect": "將抽象的「好緊張」轉化為讀者能同時看見與感受到的生理與視覺畫面。",
+      "wrongOptionsReason": {
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "心理感受摹寫修辭"
+        },
+        "caption": "線索解析：心理感受摹寫修辭"
+      },
+      "similarQuestion": {
+        "prompt": "「喜悅像一道暖流湧上心頭，他忍不住放聲歡呼」也用了哪種修辭？",
+        "options": [
+          {
+            "id": "A",
+            "text": "譬喻"
+          },
+          {
+            "id": "B",
+            "text": "設問"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，用暖流來比喻內心的喜悅！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U01-Q013",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-monologue",
+    "knowledgePointName": "課文文句深度推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "閱讀偵探推論：明明主角還沒吃到任何食物或喝到水，為什麼火光一升起，「飢渴與孤單似乎都退了一步」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為看著火光五分鐘肚子就會自動變飽不需吃東西"
+      },
+      {
+        "id": "B",
+        "text": "因為他準備喝下滾燙的樹皮灰燼解渴"
+      },
+      {
+        "id": "C",
+        "text": "因為只要升起火就會立刻有一台直升機降落"
+      },
+      {
+        "id": "D",
+        "text": "因為火象徵希望、驅離野獸的安全感與重新掌控生存的主導權，大幅安撫了心理上的恐懼與絕望"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "人在極度不安時會覺得飢渴被放大十倍；一旦擁有了「能保暖、照亮黑夜、還能煮水」的火種，內心多了什麼力量？",
+    "explanation": {
+      "summary": "心理上的安全感與希望，能緩和生理煎熬帶來的崩潰感；火讓人類從被動恐懼轉為主動求生。",
+      "steps": [
+        "區分生理現實（仍未進食）與心理感受（恐懼消退、重燃希望）。",
+        "理解「對火說話」代表心靈孤寂得到撫慰。"
+      ],
+      "whyCorrect": "高年級閱讀強調讀出「文字背後的心理與象徵意義」。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "課文文句深度推論"
+        },
+        "caption": "線索解析：課文文句深度推論"
+      },
+      "similarQuestion": {
+        "prompt": "這段描寫最能呼應題目《飢渴好「火」伴》裡的哪一個深層主旨？",
+        "options": [
+          {
+            "id": "A",
+            "text": "人類在困境中靠智慧點燃希望之光，同時療癒身心孤寂"
+          },
+          {
+            "id": "B",
+            "text": "森林裡露營生火很簡單不用學"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "推論非常透徹！那團火正是希望與勇氣的化身！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第八課素養導向閱讀理解題"
+    },
+    "readingPassage": "課文選段寫道：「他終於生起火了，火舌舔著乾燥的樹枝發出劈啪輕響。這時，飢渴與孤單似乎都退了一步。他對著跳動的橘色火光輕聲說：『喂，朋友，晚上請多指教。』」"
+  },
+  {
+    "id": "CHIN-U01-Q014",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-success",
+    "knowledgePointName": "求生要素與學習遷移",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "如果把《飢渴好「火」伴》中布萊恩生火成功的三個要素對應到「解決學習難題」，乙組最符合哪兩項核心特質？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只重抄同一句錯誤算式二十遍"
+      },
+      {
+        "id": "B",
+        "text": "躲避所有困難題型只寫最簡單的加法"
+      },
+      {
+        "id": "C",
+        "text": "冷靜拆解失敗線索（畫圖檢視條件）與不輕言放棄的實驗修正精神"
+      },
+      {
+        "id": "D",
+        "text": "立刻哭泣並期待題目自己出現答案"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "想想布萊恩如何從亂敲石頭，改為觀察樹皮並輕吹供氧？乙組同學做了什麼類似動作？",
+    "explanation": {
+      "summary": "無論面對荒野求生還是課業挑戰，「拆解線索（圖解）＋修正方法堅持到底」都是共通成功法則。",
+      "steps": [
+        "類比行為：重讀畫圖分析 ≡ 觀察樺樹皮與吹氣力道。",
+        "類比心態：不合上課本 ≡ 哭完擦乾眼淚繼續試。"
+      ],
+      "whyCorrect": "將文本跨情境遷移到日常學習態度，是國語素養測驗的標準出法。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "求生要素與學習遷移"
+        },
+        "caption": "線索解析：求生要素與學習遷移"
+      },
+      "similarQuestion": {
+        "prompt": "若你在數學考卷遇到卡關的大魔王題，最適合採用哪種「手斧男孩心法」？",
+        "options": [
+          {
+            "id": "A",
+            "text": "深呼吸穩住心情，圈出已知條件畫圖重理思路"
+          },
+          {
+            "id": "B",
+            "text": "直接把考卷揉掉放棄檢查"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太棒了！穩住陣腳找線索才是真正的破關者！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "甲組學生遇到不會解的數學應用題，卡住五分鐘就嘆氣合上課本；乙組學生把題目重讀一遍、畫出線段圖並回憶課堂學過的例子，雖然花了十五分鐘才解開，卻徹底懂了同類型題目。"
+  },
+  {
+    "id": "CHIN-U01-Q015",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-01",
+    "knowledgePointId": "zh-emotion",
+    "knowledgePointName": "人物情感與語氣層次推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "比較兩個句子：\n（甲）「布萊恩很開心火終於燒起來了。」\n（乙）「那一點微紅突然像花瓣般綻開，橘黃色火舌貪婪地咬住細絨毛。布萊恩先是呆住，隨即顫抖著吐出低啞的笑聲，眼眶裡卻滾出兩行熱淚。」\n為什麼（乙）句在文學表現上遠勝（甲）句？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為（乙）句的作者不認識開心怎麼寫"
+      },
+      {
+        "id": "B",
+        "text": "因為（乙）運用譬喻、擬人動態摹寫與「呆住→顫笑→熱淚」多層次神態，讓讀者如臨現場體會喜極而泣的震撼"
+      },
+      {
+        "id": "C",
+        "text": "因為（乙）句有五十二個字而（甲）句太短不合規定"
+      },
+      {
+        "id": "D",
+        "text": "因為（乙）句說明火焰其實是一朵玫瑰花"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "注意（乙）句把火寫成「像花瓣綻開」、「貪婪咬住」，還寫出人物「又笑又流淚」的多層次反應！",
+    "explanation": {
+      "summary": "（乙）結合感官摹寫、譬喻（花瓣）、擬人（貪婪）與情感反差（笑中帶淚），展現極高張力。",
+      "steps": [
+        "比較「直接告知開心」vs「透過細節畫面展現喜極而泣」。",
+        "辨別多層次心理情緒交織的寫作價值。"
+      ],
+      "whyCorrect": "這是銜接寫作潤飾「具體刻劃勝於抽象標籤」的高階鑑賞題。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "人物情感與語氣層次推論"
+        },
+        "caption": "線索解析：人物情感與語氣層次推論"
+      },
+      "similarQuestion": {
+        "prompt": "文中描寫「橘黃色火舌貪婪地咬住細絨毛」主要使用了哪一種修辭讓火有生命感？",
+        "options": [
+          {
+            "id": "A",
+            "text": "擬人（轉化）"
+          },
+          {
+            "id": "B",
+            "text": "頂真"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！「貪婪地咬住」讓火活靈活現起來！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第八課：飢渴好「火」伴",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  }
+]

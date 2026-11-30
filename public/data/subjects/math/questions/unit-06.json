@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "MATH-U06-Q001",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "乘法原理選擇組合",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "早餐店有 3 種漢堡和 4 種飲料，各選 1 種搭配成一份早餐，一共有幾種不同的組合？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "7 種"
+      },
+      {
+        "id": "B",
+        "text": "9 種"
+      },
+      {
+        "id": "C",
+        "text": "16 種"
+      },
+      {
+        "id": "D",
+        "text": "12 種"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "乘法原理：3 × 4 ＝ 12 種組合。",
+    "explanation": {
+      "summary": "計算結果為 12 種。",
+      "steps": [
+        "乘法原理：3 × 4 ＝ 12 種組合。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q002",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-sum-diff-solve",
+    "knowledgePointName": "和差公式求大數",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "甲、乙兩數的和是 40，兩數的差是 10（甲＞乙），請問「較大數甲」是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "30"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "25"
+      },
+      {
+        "id": "D",
+        "text": "15"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "大數 ＝ (和 ＋ 差) ÷ 2 ＝ (40 ＋ 10) ÷ 2 ＝ 25。",
+    "explanation": {
+      "summary": "計算結果為 25。",
+      "steps": [
+        "大數 ＝ (和 ＋ 差) ÷ 2 ＝ (40 ＋ 10) ÷ 2 ＝ 25。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q003",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-sum-diff-solve",
+    "knowledgePointName": "和差公式求小數",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "甲、乙兩數的和是 40，兩數的差是 10（甲＞乙），請問「較小數乙」是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "15"
+      },
+      {
+        "id": "C",
+        "text": "25"
+      },
+      {
+        "id": "D",
+        "text": "10"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "小數 ＝ (和 － 差) ÷ 2 ＝ (40 － 10) ÷ 2 ＝ 15。",
+    "explanation": {
+      "summary": "計算結果為 15。",
+      "steps": [
+        "小數 ＝ (和 － 差) ÷ 2 ＝ (40 － 10) ÷ 2 ＝ 15。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q004",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "路線搭配組合",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "從 A 鎮到 B 鎮有 2 條路，從 B 鎮到 C 鎮有 5 條路，從 A 經 B 到 C 一共有幾種走法？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "10 種"
+      },
+      {
+        "id": "B",
+        "text": "7 種"
+      },
+      {
+        "id": "C",
+        "text": "25 種"
+      },
+      {
+        "id": "D",
+        "text": "8 種"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "路線搭配：2 × 5 ＝ 10 種走法。",
+    "explanation": {
+      "summary": "計算結果為 10 種。",
+      "steps": [
+        "路線搭配：2 × 5 ＝ 10 種走法。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q005",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-sum-diff-solve",
+    "knowledgePointName": "和差公式應用",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "兩數的和是 28，差是 6，較小的數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "17"
+      },
+      {
+        "id": "B",
+        "text": "14"
+      },
+      {
+        "id": "C",
+        "text": "22"
+      },
+      {
+        "id": "D",
+        "text": "11"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "小數 ＝ (28 － 6) ÷ 2 ＝ 22 ÷ 2 ＝ 11。",
+    "explanation": {
+      "summary": "計算結果為 11。",
+      "steps": [
+        "小數 ＝ (28 － 6) ÷ 2 ＝ 22 ÷ 2 ＝ 11。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q006",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "多層搭配組合",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "有 3 件上衣、2 件褲子和 2 頂帽子，各選 1 件穿搭，共有 3 ＋ 2 ＋ 2 ＝ 7 種穿法。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "F"
+    },
+    "hint": "搭配穿搭是一層接一層完成，要用乘法還是加法？",
+    "explanation": {
+      "summary": "錯誤！搭配選取步驟必須用乘法：3 × 2 × 2 ＝ 12 種。",
+      "steps": [
+        "需要「同時搭配」上衣、褲子與帽子，應該用乘法：3 × 2 × 2 ＝ 12 種。"
+      ],
+      "whyCorrect": "分步驟完成搭配組合應相乘。",
+      "wrongOptionsReason": {
+        "T": "只有「從 3 件衣服或 2 件裙子擇一」才用加法。"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 2,
+          "c": 2
+        },
+        "caption": "樹狀圖分支搭配：3 × 2 × 2 ＝ 12"
+      },
+      "similarQuestion": {
+        "prompt": "2 種主餐配 3 種飲料，共有幾種套餐？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 種"
+          },
+          {
+            "id": "B",
+            "text": "5 種"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "2 × 3 ＝ 6 種！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q007",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-sum-diff-solve",
+    "knowledgePointName": "和差生活應用",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小華和小明共有 86 顆彈珠，小華比小明多 14 顆，小華有幾顆彈珠？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "72 顆"
+      },
+      {
+        "id": "B",
+        "text": "50 顆"
+      },
+      {
+        "id": "C",
+        "text": "36 顆"
+      },
+      {
+        "id": "D",
+        "text": "43 顆"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "小華（大數）＝ (86 ＋ 14) ÷ 2 ＝ 100 ÷ 2 ＝ 50 顆。",
+    "explanation": {
+      "summary": "計算結果為 50 顆。",
+      "steps": [
+        "小華（大數）＝ (86 ＋ 14) ÷ 2 ＝ 100 ÷ 2 ＝ 50 顆。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q008",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "兩人一組組合數",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "有紅、黃、藍、綠 4 位小朋友比賽握手，每兩個人都要握一次手（不能重複），一共會握幾次手？（只填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "6"
+      ]
+    },
+    "hint": "第 1 人握 3 次、第 2 人再握 2 次、第 3 人再握 1 次。",
+    "explanation": {
+      "summary": "計算結果為 6。",
+      "steps": [
+        "第 1 人握 3 次、第 2 人再握 2 次、第 3 人再握 1 次。",
+        "3 ＋ 2 ＋ 1 ＝ 6 次（或 4 × 3 ÷ 2 ＝ 6）。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q009",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-sum-diff-solve",
+    "knowledgePointName": "長方形周長與和差",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "一個長方形的周長是 48 公分，長比寬多 4 公分，請問它的「寬」是多少公分？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "14 公分"
+      },
+      {
+        "id": "B",
+        "text": "22 公分"
+      },
+      {
+        "id": "C",
+        "text": "26 公分"
+      },
+      {
+        "id": "D",
+        "text": "10 公分"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "長 ＋ 寬 ＝ 周長 ÷ 2 ＝ 48 ÷ 2 ＝ 24 公分。",
+    "explanation": {
+      "summary": "計算結果為 10 公分。",
+      "steps": [
+        "長 ＋ 寬 ＝ 周長 ÷ 2 ＝ 48 ÷ 2 ＝ 24 公分。",
+        "寬（小數）＝ (24 － 4) ÷ 2 ＝ 10 公分。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q010",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "有順序排列選法",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "從 5 位同學中選出 2 位擔任正、副班長（職務不同，順序有別），一共有幾種選法？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "25 種"
+      },
+      {
+        "id": "B",
+        "text": "15 種"
+      },
+      {
+        "id": "C",
+        "text": "20 種"
+      },
+      {
+        "id": "D",
+        "text": "10 種"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "正班長有 5 種選法，副班長剩 4 種選法。",
+    "explanation": {
+      "summary": "計算結果為 20 種。",
+      "steps": [
+        "正班長有 5 種選法，副班長剩 4 種選法。",
+        "5 × 4 ＝ 20 種。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q011",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-sum-diff-solve",
+    "knowledgePointName": "隱藏差值和差問題",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "兩個連續奇數的和是 64（提示：相鄰奇數差為 2），較大的那個奇數是多少？（填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "33"
+      ]
+    },
+    "hint": "兩個連續奇數相差 2，所以和＝64、差＝2。",
+    "explanation": {
+      "summary": "計算結果為 33。",
+      "steps": [
+        "兩個連續奇數相差 2，所以和＝64、差＝2。",
+        "大數 ＝ (64 ＋ 2) ÷ 2 ＝ 33。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q012",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "幣值湊數列舉組合",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "書包裡有 10 元硬幣和 5 元硬幣各數枚，若用它們組成「45 元」（每種至少 1 枚），有幾種組合方式？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "4 種"
+      },
+      {
+        "id": "B",
+        "text": "5 種"
+      },
+      {
+        "id": "C",
+        "text": "3 種"
+      },
+      {
+        "id": "D",
+        "text": "6 種"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "列出 10 元個數：(4個10+1個5)、(3個10+3個5)、(2個10+5個5)、(1個10+7個5)，共 4 種。",
+    "explanation": {
+      "summary": "計算結果為 4 種。",
+      "steps": [
+        "列出 10 元個數：(4個10+1個5)、(3個10+3個5)、(2個10+5個5)、(1個10+7個5)，共 4 種。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q013",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-sum-diff-solve",
+    "knowledgePointName": "總和不變移轉和差問題",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "姊姊有 120 元，妹妹有 60 元，姊姊要給妹妹多少元之後，姊姊還是比妹妹多 10 元？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "30 元"
+      },
+      {
+        "id": "B",
+        "text": "35 元"
+      },
+      {
+        "id": "C",
+        "text": "20 元"
+      },
+      {
+        "id": "D",
+        "text": "25 元"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "兩人總錢數不變 ＝ 120 ＋ 60 ＝ 180 元。",
+    "explanation": {
+      "summary": "計算結果為 25 元。",
+      "steps": [
+        "兩人總錢數不變 ＝ 120 ＋ 60 ＝ 180 元。",
+        "最後姊姊比妹妹多 10 元，所以最後姊姊＝ (180 ＋ 10) ÷ 2 ＝ 95 元。",
+        "姊姊要給出 ＝ 120 － 95 ＝ 25 元。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q014",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "條件限制三位數組合",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "從數字卡「1、2、3、4」中任選三張排成一個三位數（數字不可重複），而且這個三位數要是「偶數」，共有幾種排法？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "6 種"
+      },
+      {
+        "id": "B",
+        "text": "18 種"
+      },
+      {
+        "id": "C",
+        "text": "12 種"
+      },
+      {
+        "id": "D",
+        "text": "24 種"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "偶數個位只能放 2 或 4（有 2 種選法）。",
+    "explanation": {
+      "summary": "計算結果為 12 種。",
+      "steps": [
+        "偶數個位只能放 2 或 4（有 2 種選法）。",
+        "百位剩 3 種選法、十位剩 2 種選法。",
+        "2 × 3 × 2 ＝ 12 種。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "B": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U06-Q015",
+    "subjectId": "math",
+    "unitId": "math-unit-06",
+    "knowledgePointId": "math-combination",
+    "knowledgePointName": "循環賽場次組合",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "5 支籃球隊進行單循環賽（每兩隊都要打一場），比賽完畢後一共有幾場比賽？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "15 場"
+      },
+      {
+        "id": "B",
+        "text": "10 場"
+      },
+      {
+        "id": "C",
+        "text": "20 場"
+      },
+      {
+        "id": "D",
+        "text": "25 場"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "4 ＋ 3 ＋ 2 ＋ 1 ＝ 10 場（或 5 × 4 ÷ 2 ＝ 10 場）。",
+    "explanation": {
+      "summary": "計算結果為 10 場。",
+      "steps": [
+        "4 ＋ 3 ＋ 2 ＋ 1 ＝ 10 場（或 5 × 4 ÷ 2 ＝ 10 場）。"
+      ],
+      "whyCorrect": "和差問題牢記大數=(和+差)÷2、小數=(和-差)÷2；組合問題區分有無順序重複。",
+      "wrongOptionsReason": {
+        "A": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "C": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！",
+        "D": "記得先確認題目求大數還是小數，或是區分排列組合是否重複！"
+      },
+      "visualDiagram": {
+        "kind": "math-combo",
+        "params": {
+          "a": 3,
+          "b": 4
+        },
+        "caption": "和差線段與樹狀組合圖解"
+      },
+      "similarQuestion": {
+        "prompt": "兩數和 30、差 8，大數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "19"
+          },
+          {
+            "id": "B",
+            "text": "11"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "(30 ＋ 8) ÷ 2 ＝ 19！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-3、8-4：選擇與組合、和差問題",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  }
+]

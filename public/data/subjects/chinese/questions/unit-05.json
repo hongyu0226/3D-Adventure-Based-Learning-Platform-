@@ -1,0 +1,1119 @@
+[
+  {
+    "id": "CHIN-U05-Q001",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-perspective",
+    "knowledgePointName": "不同觀點與立場",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "「橫看成嶺側成峰，遠近高低各不同」（蘇軾〈題西林壁〉），這兩句古典詩最想告訴我們什麼人生道理？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "盧山上面的石頭隨時會改變形狀"
+      },
+      {
+        "id": "B",
+        "text": "爬山的時候只能往左邊看不能往右邊看"
+      },
+      {
+        "id": "C",
+        "text": "遠看山一定比近看山更矮"
+      },
+      {
+        "id": "D",
+        "text": "站在不同角度與位置看同一件事物，會得到截然不同的觀點與樣貌"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "從正面（橫看）和側面（側）望過去，山峰長得一樣嗎？",
+    "explanation": {
+      "summary": "因為觀看位置（角度、距離）不同，看到的局部樣貌就不同，提醒人要學會多角度思考。",
+      "steps": [
+        "理解字面：正面是山嶺、側面像高峰。",
+        "領悟寓意：換位思考與多元觀點。"
+      ],
+      "whyCorrect": "這是強調「不同觀點」最經典的宋詩名句。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "不同觀點與立場"
+        },
+        "caption": "線索解析：不同觀點與立場"
+      },
+      "similarQuestion": {
+        "prompt": "「不識廬山真面目，只緣身在此山中」指出為什麼常常看不清事情全貌？",
+        "options": [
+          {
+            "id": "A",
+            "text": "當局者迷，自己處在事件裡缺乏客觀距離"
+          },
+          {
+            "id": "B",
+            "text": "因為山下霧太大看不到地圖"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！跳出原本立場才能看見全貌！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q002",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-classical",
+    "knowledgePointName": "古典詩文意涵",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "古典詩文中，下列哪一個季節意象常出現在「離別送別」詩（如〈送孟浩然之廣陵〉、〈渭城曲〉）裡？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "端午龍舟與艾草"
+      },
+      {
+        "id": "B",
+        "text": "熱氣球與太空梭"
+      },
+      {
+        "id": "C",
+        "text": "柳枝（柳）、長江孤帆或夕陽美酒"
+      },
+      {
+        "id": "D",
+        "text": "中秋月餅與燈籠"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "「柳」和「留」諧音，古人送朋友遠行常會折柳枝相贈喔！",
+    "explanation": {
+      "summary": "「柳（留）」與「孤帆遠影」是古典送別詩最典型的情感意象。",
+      "steps": [
+        "記住諧音雙關：柳 ≒ 留。",
+        "記住送別畫面：目送孤帆消失天際。"
+      ],
+      "whyCorrect": "了解古典詩意象能快速讀懂詩人情感。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "古典詩文意涵"
+        },
+        "caption": "線索解析：古典詩文意涵"
+      },
+      "similarQuestion": {
+        "prompt": "「孤帆遠影碧空盡，唯見長江天際流」表現李白送別好友時的什麼心情？",
+        "options": [
+          {
+            "id": "A",
+            "text": "依依不捨、久久目送朋友遠去"
+          },
+          {
+            "id": "B",
+            "text": "趕快回家睡午覺"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，船都看不見了還望著江水，真是情深意重！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q003",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-trait",
+    "knowledgePointName": "論點與事例推論（明智的抉擇）",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在南一六上第十一課《明智的抉擇》（王溢嘉）中，作者舉出「花農忍痛摘除多餘的花苞，才讓留下的花開得格外碩大美麗」，主要是想論證什麼人生智慧？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "鼓勵大家做事情只要半途而廢全部摘光光"
+      },
+      {
+        "id": "B",
+        "text": "重質不重量、懂得取捨與專注投入，才比「貪多嚼不爛」更有成就"
+      },
+      {
+        "id": "C",
+        "text": "為了節省花盆裡的泥土與自來水費用"
+      },
+      {
+        "id": "D",
+        "text": "因為花朵太多會讓花農忘記數到第幾朵"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "書中還提到「同時煮十鍋水卻只有一把柴，一鍋也燒不開」的例子！取與捨之間要學會……？",
+    "explanation": {
+      "summary": "課文以議論文架構舉「花農疏蕾」「一把柴燒水」為例，論證「捨得才能獲得精華」的核心觀點。",
+      "steps": [
+        "對應事例與觀點：摘除多餘花苞 → 集中有限養分 → 開出最美花朵（重質不重量）。"
+      ],
+      "whyCorrect": "辨識議論文中的「論據（例子）」如何支撐作者「論點」，是第十一課必考題。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "論點與事例推論（明智的抉擇）"
+        },
+        "caption": "線索解析：論點與事例推論（明智的抉擇）"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪一句成語最貼近《明智的抉擇》勸人「學會選擇專注，不要什麼都想要」？",
+        "options": [
+          {
+            "id": "A",
+            "text": "貪多嚼不爛、重質不重量"
+          },
+          {
+            "id": "B",
+            "text": "多多益善、來者不拒"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！集中在少數最重要的事才能做到最好！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第十一課《明智的抉擇》（王溢嘉）段考課文核心考題"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q004",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-perspective",
+    "knowledgePointName": "不同觀點與立場",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "當兩位同學對同一篇故事或事件有不同看法時，一定只有其中一個人完全正確，另一個人必定在說謊。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "F"
+    },
+    "hint": "還記得「盲人摸象」嗎？每個人的立場與掌握的線索可能不一樣喔！",
+    "explanation": {
+      "summary": "錯誤！不同立場、需求與關注面向，常讓人得出不同卻各有道理的觀點。",
+      "steps": [
+        "思考角度差異（例如環保角度 vs 經濟方便角度）。",
+        "學習尊重並理解不同觀點背後的理由。"
+      ],
+      "whyCorrect": "理解多元觀點是高年級公民與語文素養的核心。",
+      "wrongOptionsReason": {
+        "T": "不同觀點往往源自關注的角度與立場不同，不一定誰對誰錯！"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "不同觀點與立場"
+        },
+        "caption": "偵探線索筆記：不同觀點與立場"
+      },
+      "similarQuestion": {
+        "prompt": "「盲人摸象」故事提醒我們看待問題時應該避免什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "以偏概全，只看到局部就當作全部"
+          },
+          {
+            "id": "B",
+            "text": "跟大家交換自己摸到的線索"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，要綜合所有線索才不會以偏概全！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q005",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-classical",
+    "knowledgePointName": "古典詩文意涵",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在五言或七言「絕句」中，一首詩固定總共有幾句？哪兩句通常必須押韻？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "共 8 句；只有奇數句押韻"
+      },
+      {
+        "id": "B",
+        "text": "共 4 句；只有第 1 句和第 3 句押韻"
+      },
+      {
+        "id": "C",
+        "text": "共 6 句；每一句都不能押韻"
+      },
+      {
+        "id": "D",
+        "text": "共 4 句；第 2 句和第 4 句押韻（第 1 句可押可不押）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "回想《靜夜思》或《登鸛雀樓》有幾句？最後一個字的韻母在哪幾句相同？",
+    "explanation": {
+      "summary": "絕句一共四句，偶數句（二、四句）必須押韻，讀起來更有音樂節奏感。",
+      "steps": [
+        "以《登鸛雀樓》驗證：白日依山盡(1)，黃河入海流(2,ou)，欲窮千里目(3)，更上一層樓(4,ou)。"
+      ],
+      "whyCorrect": "掌握近體詩格律基礎有助朗誦與鑑賞。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "古典詩文意涵"
+        },
+        "caption": "線索解析：古典詩文意涵"
+      },
+      "similarQuestion": {
+        "prompt": "「律詩」一共有幾句？中間兩聯有什麼特別要求？",
+        "options": [
+          {
+            "id": "A",
+            "text": "共 8 句，三四句、五六句通常要對仗"
+          },
+          {
+            "id": "B",
+            "text": "共 2 句，不用押韻"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！八句律詩中間兩聯講究工整對仗！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q006",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-classical",
+    "knowledgePointName": "古典詩文意涵",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "讀到古文中的「之」或「者」時，若發現句子寫「學而時習之」，這裡的「之」通常指什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "表示走路走到一半停下來"
+      },
+      {
+        "id": "B",
+        "text": "一個沒有任何意思的標點符號"
+      },
+      {
+        "id": "C",
+        "text": "代名詞，指「前面學到的知識或事物」"
+      },
+      {
+        "id": "D",
+        "text": "現代的「的」字用來形容太陽"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "學習並且按時複習「它」，這裡的「之」代替了什麼？",
+    "explanation": {
+      "summary": "「學而時習之」中的「之」是代詞，指代「所學的知識或道理」。",
+      "steps": [
+        "把「之」試著代入「它／這些道理」看看通不通順。"
+      ],
+      "whyCorrect": "認識常見文言虛詞代詞能大幅提升閱讀古文的能力。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "古典詩文意涵"
+        },
+        "caption": "線索解析：古典詩文意涵"
+      },
+      "similarQuestion": {
+        "prompt": "「愛蓮說」名句「出淤泥而不染」讚美君子具備什麼品質？",
+        "options": [
+          {
+            "id": "A",
+            "text": "身處不良環境仍保持高潔操守"
+          },
+          {
+            "id": "B",
+            "text": "很喜歡去泥巴裡玩水"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，不隨波逐流的高潔品格！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q007",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-perspective",
+    "knowledgePointName": "不同觀點與立場",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "從這三方提出的不同觀點可以看出，決定人們看法的關鍵通常是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "那塊空地太小無法種任何植物"
+      },
+      {
+        "id": "B",
+        "text": "各自的年齡需求、生活重心與價值關注點"
+      },
+      {
+        "id": "C",
+        "text": "大家故意在和彼此作對吵架"
+      },
+      {
+        "id": "D",
+        "text": "只有環保志工有讀過設計圖"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "長輩想乘涼散步、爸媽想帶小孩放電、志工關心自然生態—各自重視什麼？",
+    "explanation": {
+      "summary": "不同身分的居民依據自身生活經驗與核心關注出發，因此形成各有道理的不同意見。",
+      "steps": [
+        "分析長輩立場：休閒安全。",
+        "分析爸媽立場：親子遊憩。",
+        "分析志工立場：生態保育。"
+      ],
+      "whyCorrect": "看見不同觀點背後的「合理需求」，才能開啟建設性溝通！",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "不同觀點與立場"
+        },
+        "caption": "線索解析：不同觀點與立場"
+      },
+      "similarQuestion": {
+        "prompt": "如果要兼顧這三方的需求來規劃空地，哪個做法最有智慧？",
+        "options": [
+          {
+            "id": "A",
+            "text": "分區設計：在原生植物綠蔭旁規劃步道與安全小遊戲區"
+          },
+          {
+            "id": "B",
+            "text": "全部鋪滿水泥停車場誰都別用"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "整合多元需求是最高明的方案！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "社區想把一塊空地改建。長輩們希望蓋成遮蔭涼亭與散步步道；年輕爸媽希望裝設溜滑梯與親子沙坑；環保志工則建議保留原生態草地，種滿台灣原生植物吸引蝴蝶。"
+  },
+  {
+    "id": "CHIN-U05-Q008",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-classical",
+    "knowledgePointName": "古典詩文意涵",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "詩人朱熹表面上在稱讚池塘清澈如鏡子，實際上後半兩句是用「源頭活水」比喻什麼道理？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "人必須不斷閱讀學習新知識，心靈與思考才不會枯竭僵化"
+      },
+      {
+        "id": "B",
+        "text": "買房子的時候旁邊一定要有小水塘"
+      },
+      {
+        "id": "C",
+        "text": "每天只要多喝開水就會自動考滿分"
+      },
+      {
+        "id": "D",
+        "text": "池塘如果不加蓋子就會一直下雨"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "注意詩的題目叫《觀書有感》！「活水」不斷注入池塘，就像我們不斷……？",
+    "explanation": {
+      "summary": "題為《觀書有感》，藉池塘因活水流動而清澈，比喻讀書吸收新知才能讓頭腦清明靈活。",
+      "steps": [
+        "讀標題：《觀書有感》（讀書心得）。",
+        "對比意象：方塘（心靈頭腦）← 源頭活水（持續閱讀學習）。"
+      ],
+      "whyCorrect": "古典哲理詩常以自然景物喻寫人生智慧。",
+      "wrongOptionsReason": {
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "古典詩文意涵"
+        },
+        "caption": "線索解析：古典詩文意涵"
+      },
+      "similarQuestion": {
+        "prompt": "若一個人停止學習新知、固守舊習慣，就像池塘少了什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "源頭活水，變成一灘死水"
+          },
+          {
+            "id": "B",
+            "text": "一條鯉魚"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "理解完全透徹！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "朱熹〈觀書有感〉：「半畝方塘一鑑開，天光雲影共徘徊。問渠那得清如許？為有源頭活水來。」"
+  },
+  {
+    "id": "CHIN-U05-Q009",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-trait",
+    "knowledgePointName": "行為推論人物性格",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "歷史人物晏子出使楚國時，面對楚王故意開小門想羞辱他，晏子不氣也不硬闖，而是冷靜回答：「出使狗國才從狗洞進！」這表現晏子什麼樣的性格？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "懦弱怕事、只好乖乖爬過小門"
+      },
+      {
+        "id": "B",
+        "text": "暴躁易怒、馬上拔劍跟衛兵打架"
+      },
+      {
+        "id": "C",
+        "text": "不懂外交禮儀、喜歡開別人玩笑"
+      },
+      {
+        "id": "D",
+        "text": "機智勇敢、不卑不亢、維護國家尊嚴"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "晏子沒有用拳頭也沒有委屈自己，而是用高明的邏輯反將對方一軍！",
+    "explanation": {
+      "summary": "晏子用幽默機智的話語化解難題，既維持風度又守住尊嚴。",
+      "steps": [
+        "拆解反應：面對挑釁不失控（沉著）。",
+        "分析回應：以邏輯反設讓對方自討沒趣（機智）。"
+      ],
+      "whyCorrect": "言語與反應最能刻劃人物的高度與智慧。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "行為推論人物性格"
+        },
+        "caption": "線索解析：行為推論人物性格"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪句成語最適合形容晏子的這番表現？",
+        "options": [
+          {
+            "id": "A",
+            "text": "能言善道、臨危不亂"
+          },
+          {
+            "id": "B",
+            "text": "慌不擇路"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！智慧與勇氣兼備。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q010",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-classical",
+    "knowledgePointName": "古典詩文意涵",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "〈遊子吟〉名句「誰言寸草心，報得三春暉」，詩中把「母愛」比喻成春天的＿＿＿，把子女的孝心比喻成小草。（請填兩個字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "陽光",
+        "日光",
+        "春暉",
+        "太陽"
+      ]
+    },
+    "hint": "「暉」是指什麼自然界的光芒呢？（提示：兩個字，溫暖照耀小草的＿光）",
+    "explanation": {
+      "summary": "「三春暉」指春季溫暖的陽光，比喻母親無私滋養孩子的深恩。",
+      "steps": [
+        "理解意象配對：寸草（微小的子女）vs 三春暉（溫暖寬廣的陽光＝母愛）。"
+      ],
+      "whyCorrect": "這兩句以反問語氣極言母愛之偉大難以報盡。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "古典詩文意涵"
+        },
+        "caption": "語文偵探推論：古典詩文意涵"
+      },
+      "similarQuestion": {
+        "prompt": "「誰言寸草心，報得三春暉」在修辭上屬於哪一種問句？",
+        "options": [
+          {
+            "id": "A",
+            "text": "激問（答案就在問題反面：難以報答）"
+          },
+          {
+            "id": "B",
+            "text": "懸問（不知道答案）"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "高年級修辭掌握得很棒！正是激問！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q011",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-perspective",
+    "knowledgePointName": "生活時間與藝術時間（夢幻全壘打）",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在南一六上第十二課《夢幻全壘打》（侯文詠）中，主角揮棒擊出全壘打的那幾秒鐘，作者卻用好幾頁文字細膩描寫球在空中的旋轉、觀眾「水泄不通」的掌聲與跑壘時的驚奇狂喜。這種把短短幾秒放慢放大的寫法稱為什麼技巧？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "一種只用於自然科實驗報告的秒錶公式"
+      },
+      {
+        "id": "B",
+        "text": "將短短的「生活時間」拉長為細膩的「藝術時間」（慢動作特寫摹寫）"
+      },
+      {
+        "id": "C",
+        "text": "為了拖延比賽時間避免阿嬤出來追人"
+      },
+      {
+        "id": "D",
+        "text": "說明棒球場其實距離地球有好幾光年遠"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "現實世界揮棒跑壘只要幾秒（生活時間），但在作者與小男孩心中卻漫長無比（心理／藝術時間）！",
+    "explanation": {
+      "summary": "把幾秒鐘高潮瞬間用慢動作特寫拉長敘述，並用「水泄不通的掌聲」化無形為有形（擬物轉化），深刻展現反敗為勝的狂喜。",
+      "steps": [
+        "理解語文教學核心詞：「生活時間」（實際秒數）vs「藝術時間」（讀者閱讀感受到的張力長度）。",
+        "辨別轉化修辭：「掌聲水泄不通」把無形聲音比擬成有形液體或人群。"
+      ],
+      "whyCorrect": "這是六上第十二課課文賞析與考卷寫作題最常考的重點概念。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "生活時間與藝術時間（夢幻全壘打）"
+        },
+        "caption": "線索解析：生活時間與藝術時間（夢幻全壘打）"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪一個句子運用了與「水泄不通的掌聲」相似的轉化（形象化聲音）修辭？",
+        "options": [
+          {
+            "id": "A",
+            "text": "寂靜像厚厚的雪花般落滿整個房間"
+          },
+          {
+            "id": "B",
+            "text": "今天棒球場的草皮非常綠"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！把抽象的聲音或安靜變得有重量與畫面感！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第十二課《夢幻全壘打》（侯文詠）敘事技巧段考考古題"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q012",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-classical",
+    "knowledgePointName": "詩詞意境發展順序",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "請將王之渙〈登鸛雀樓〉四句依照正確的「所見遠景 → 人生哲理昇華」順序排列：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "白日依山盡，"
+      },
+      {
+        "id": "2",
+        "text": "黃河入海流。"
+      },
+      {
+        "id": "3",
+        "text": "欲窮千里目，"
+      },
+      {
+        "id": "4",
+        "text": "更上一層樓。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "前兩句先寫太陽下山與黃河奔流的壯闊風景，後兩句再點出向上登高的哲理！",
+    "explanation": {
+      "summary": "先寫景（白日、黃河），後說理（欲窮、更上），由視覺景觀帶出積極進取的心境。",
+      "steps": [
+        "景：夕陽依山、黃河入海。",
+        "理：想看得更遠，必須再往高處爬。"
+      ],
+      "whyCorrect": "「借景入理」讓這首五言絕句流傳千古。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "詩詞意境發展順序"
+        },
+        "caption": "文章脈絡與結構排序"
+      },
+      "similarQuestion": {
+        "prompt": "我們常用「更上一層樓」來祝福別人什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "學業或表現能不斷精進突破"
+          },
+          {
+            "id": "B",
+            "text": "搭電梯不要按錯樓層"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "哈哈對！是鼓勵自己或朋友更進步！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U05-Q013",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-perspective",
+    "knowledgePointName": "雙重視角推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "讀完這兩段改寫自童話的不同視角後，最合理的深度體會是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "狼因為很餓所以隨時破壞別人的房子完全正確"
+      },
+      {
+        "id": "B",
+        "text": "小豬根本不應該建造堅固的磚頭房子"
+      },
+      {
+        "id": "C",
+        "text": "只要寫得可憐就可以推翻一切事實"
+      },
+      {
+        "id": "D",
+        "text": "理解雙方的難處與生存立場，但在維護自身安全與不侵害他人之間仍需有規範與分寸"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "看清楚！理解狼為什麼這麼做（同理），是否等於贊同隨意破壞別人房屋呢？",
+    "explanation": {
+      "summary": "切換視角能讓我們多一份同理心（看見狼的生存壓力），同時仍能清楚辨別保護家園的界線。",
+      "steps": [
+        "同理立場：狼有求生撫育壓力；小豬有居住安全權利。",
+        "分辨「理解動機」與「行為對錯」。"
+      ],
+      "whyCorrect": "這正是高階閱讀中「同理不同觀點而不失原則」的思考練習。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "雙重視角推論"
+        },
+        "caption": "線索解析：雙重視角推論"
+      },
+      "similarQuestion": {
+        "prompt": "這種改寫經典童話、讓反派說出自己故事的寫作手法，主要用意是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "訓練讀者跳脫單一成見，練習換位思考"
+          },
+          {
+            "id": "B",
+            "text": "讓原本的童話書變厚賣更貴"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "推論非常深入！換位思考讓思考更成熟。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "【狼的自白】：「森林裡的食物越來越少，冬天孩子都快餓死了，我只是想找點肉讓寶寶活下來，卻被小豬說成十惡不赦的壞蛋。」\n【三隻小豬說】：「他半夜不敲門就吹垮我們的房子，我們當然要保護自己！」"
+  },
+  {
+    "id": "CHIN-U05-Q014",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-classical",
+    "knowledgePointName": "古典詩文跨文本比較",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "比較甲、乙兩首詩，兩位詩人共同借用了哪一個意象，來表達哪一種相似的情感？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "借用「江水」意象，表達準備隱居山林的決心"
+      },
+      {
+        "id": "B",
+        "text": "借用「低頭」動作，表達忘記帶行李的懊惱"
+      },
+      {
+        "id": "C",
+        "text": "借用「明月」意象，共同表達深切的「思鄉之情」"
+      },
+      {
+        "id": "D",
+        "text": "借用「春風」意象，表達想要去江南旅行的興奮"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "找兩首詩都出現的詞：「明月」和「還／故鄉」！",
+    "explanation": {
+      "summary": "「明月」在中華古典詩詞中最常作為思念家鄉與親人的情感寄託。",
+      "steps": [
+        "比對共通關鍵字：明月。",
+        "比對情感關鍵字：何時照我「還」 vs 「思故鄉」。"
+      ],
+      "whyCorrect": "跨詩歌意象比較是語文閱讀的重要高階題型。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "古典詩文跨文本比較"
+        },
+        "caption": "線索解析：古典詩文跨文本比較"
+      },
+      "similarQuestion": {
+        "prompt": "蘇軾「但願人長久，千里共嬋娟」中的「嬋娟」同樣是指思念時望著的什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "月亮"
+          },
+          {
+            "id": "B",
+            "text": "蝴蝶"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，千里共嬋娟就是一起看著同一輪明月！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "甲詩：「春風又綠江南岸，明月何時照我還？」（王安石〈泊船瓜洲〉）\n乙詩：「舉頭望明月，低頭思故鄉。」（李白〈靜夜思〉）"
+  },
+  {
+    "id": "CHIN-U05-Q015",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-05",
+    "knowledgePointId": "zh-trait",
+    "knowledgePointName": "言行矛盾推論人物性格",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "綜合他「對外」與「對內」的行為矛盾，哪一組詞語最能精準揭穿陳員外的真實性格？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "節儉樸實、平易近人"
+      },
+      {
+        "id": "B",
+        "text": "沽名釣譽、表裡不一"
+      },
+      {
+        "id": "C",
+        "text": "樂善好施、仁慈寬厚"
+      },
+      {
+        "id": "D",
+        "text": "大智若愚、深藏不露"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "對外高調發米只為了博取好名聲，對待身邊辛勞的人卻刻薄無情……。",
+    "explanation": {
+      "summary": "他送米並非出自真善，而是為了虛名（沽名釣譽），對內苛刻展現「表裡不一」。",
+      "steps": [
+        "對比「大聲誇耀送米」與「苛扣工錢不給病假」。",
+        "得出虛偽愛慕虛名的真實面貌。"
+      ],
+      "whyCorrect": "識破人物言行反差，是閱讀偵探的核心功力。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "言行矛盾推論人物性格"
+        },
+        "caption": "線索解析：言行矛盾推論人物性格"
+      },
+      "similarQuestion": {
+        "prompt": "若一個人平常話不多，卻默默替大家修好壞掉的桌椅不求回報，適合用哪個詞？",
+        "options": [
+          {
+            "id": "A",
+            "text": "默默行善、實事求是"
+          },
+          {
+            "id": "B",
+            "text": "沽名釣譽"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，正好和陳員外形成對比！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "表面上，陳員外逢人就送一包白米，大聲誇耀自己多慷慨；但私底下，他卻苛扣家裡長工微薄的工錢，連長工生病也不願借半天休息。"
+  }
+]

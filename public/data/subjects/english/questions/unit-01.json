@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "ENGL-U01-Q001",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "字尾 -y 發長音 /aɪ/",
+    "difficulty": "basic",
+    "type": "listening",
+    "question": "【聽音選字】請點擊上方語音播放鈕聽單字發音，選出字尾 -y 發 /aɪ/ 音的正確單字：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "happy"
+      },
+      {
+        "id": "B",
+        "text": "baby"
+      },
+      {
+        "id": "C",
+        "text": "sunny"
+      },
+      {
+        "id": "D",
+        "text": "fly"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "單音節字（母音只有字尾 y）通常發長母音 /aɪ/，唸作「弗萊」！",
+    "explanation": {
+      "summary": "fly 只有一個音節，字尾 -y 發 /aɪ/ 音（類似 eye / I）。",
+      "steps": [
+        "聽讀聲音 /flaɪ/。",
+        "單音節字如 fly, cry, sky, my 中字尾 y 發 /aɪ/。"
+      ],
+      "whyCorrect": "fly 只有 f-l-y 三個字母且只有一個音節，故字尾 y 發 /aɪ/。",
+      "wrongOptionsReason": {
+        "A": "happy、baby、sunny 都有兩個音節，字尾 -y 發短音 /i/。",
+        "B": "happy、baby、sunny 都有兩個音節，字尾 -y 發短音 /i/。",
+        "C": "happy、baby、sunny 都有兩個音節，字尾 -y 發短音 /i/。"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 發長音 /aɪ/"
+        },
+        "caption": "字尾 -y 發長音 /aɪ/"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪個字中的 -y 發音跟 fly 相同？",
+        "options": [
+          {
+            "id": "A",
+            "text": "sky"
+          },
+          {
+            "id": "B",
+            "text": "rainy"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! sky /skaɪ/ 跟 fly 押韻！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "fly"
+  },
+  {
+    "id": "ENGL-U01-Q002",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "字尾 -y 發短音 /i/",
+    "difficulty": "basic",
+    "type": "listening",
+    "question": "【聽音選字】請聽英語發音，選出字尾 -y 發短音 /i/ 的單字：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "shy"
+      },
+      {
+        "id": "B",
+        "text": "dry"
+      },
+      {
+        "id": "C",
+        "text": "happy"
+      },
+      {
+        "id": "D",
+        "text": "cry"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "注意聽最後是不是輕快的「一 (/i/)」音，而且這是一個雙音節字！",
+    "explanation": {
+      "summary": "happy 唸作 /ˈhæpi/，字尾 -y 發 /i/。",
+      "steps": [
+        "雙音節以上單字字尾的 -y 多發短音 /i/，如 happy, sunny, puppy。"
+      ],
+      "whyCorrect": "happy 有 hap-py 兩個音節，字尾 -y 發 /i/。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 發短音 /i/"
+        },
+        "caption": "字尾 -y 發短音 /i/"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪個單字唸起來最後是 /i/ 的聲音？",
+        "options": [
+          {
+            "id": "A",
+            "text": "sunny"
+          },
+          {
+            "id": "B",
+            "text": "my"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great! sunny 的 y 發 /i/ 音！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "happy"
+  },
+  {
+    "id": "ENGL-U01-Q003",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "字尾 -y 發長音 /aɪ/",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一組單字的字尾「-y」全部都發 /aɪ/ 的音？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "sunny / my / puppy"
+      },
+      {
+        "id": "B",
+        "text": "cry / sky / dry"
+      },
+      {
+        "id": "C",
+        "text": "baby / candy / windy"
+      },
+      {
+        "id": "D",
+        "text": "happy / cry / funny"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "找出一整組全都是「只有 1 個音節、且只有 y 當母音」的單字！",
+    "explanation": {
+      "summary": "cry, sky, dry 皆為單音節字，字尾 -y 都發 /aɪ/。",
+      "steps": [
+        "檢查各單字音節數：cry(1)、sky(1)、dry(1)。"
+      ],
+      "whyCorrect": "其他選項皆混有雙音節字（baby, candy, windy, happy, sunny 等）。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 發長音 /aɪ/"
+        },
+        "caption": "字尾 -y 發長音 /aɪ/"
+      },
+      "similarQuestion": {
+        "prompt": "在「try」這個字裡，字尾 -y 怎麼發音？",
+        "options": [
+          {
+            "id": "A",
+            "text": "/aɪ/（同 fly）"
+          },
+          {
+            "id": "B",
+            "text": "/i/（同 happy）"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Correct! try /traɪ/!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "cry, sky, dry"
+  },
+  {
+    "id": "ENGL-U01-Q004",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "字尾 -y 發短音 /i/",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "單字「baby」和「candy」中的字尾 -y，發音規則與「fly」一樣都是發 /aɪ/ 音。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "True / 正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "False / 錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "F"
+    },
+    "hint": "唸唸看：「杯比 (ba-by)」、「肯迪 (can-dy)」—最後是「一」還是「愛」？",
+    "explanation": {
+      "summary": "False！baby 與 candy 都是雙音節字，字尾 -y 發 /i/ 音，而不是 /aɪ/。",
+      "steps": [
+        "唸讀 baby /ˈbeɪbi/ 與 candy /ˈkændi/。",
+        "確認結尾是 /i/ 而非 /aɪ/。"
+      ],
+      "whyCorrect": "fly 是單音節發 /aɪ/，baby/candy 為雙音節發 /i/。",
+      "wrongOptionsReason": {
+        "T": "仔細分辨雙音節結尾的 /i/ 音喔！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 發短音 /i/"
+        },
+        "caption": "字尾 -y 發短音 /i/"
+      },
+      "similarQuestion": {
+        "prompt": "「puppy」字尾 -y 發音與誰相同？",
+        "options": [
+          {
+            "id": "A",
+            "text": "happy"
+          },
+          {
+            "id": "B",
+            "text": "shy"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Good job! puppy & happy both end with /i/!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "baby, candy"
+  },
+  {
+    "id": "ENGL-U01-Q005",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "字尾 -y 發短音 /i/",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "「Today is ______ (多風的) and cool.」選出字尾 -y 發 /i/ 音且符合句意的單字：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "sky"
+      },
+      {
+        "id": "B",
+        "text": "cry"
+      },
+      {
+        "id": "C",
+        "text": "fly"
+      },
+      {
+        "id": "D",
+        "text": "windy"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "形容天氣「有風的」：wind 加上 y！",
+    "explanation": {
+      "summary": "windy 意為「多風的」，雙音節字尾 -y 發 /i/。",
+      "steps": [
+        "名詞 wind（風）＋ y → 形容詞 windy（多風的）。"
+      ],
+      "whyCorrect": "符合天氣描述句意與 /i/ 發音規則。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 發短音 /i/"
+        },
+        "caption": "字尾 -y 發短音 /i/"
+      },
+      "similarQuestion": {
+        "prompt": "「下雨的、多雨的」英文是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "rainy"
+          },
+          {
+            "id": "B",
+            "text": "dry"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes, rain + y = rainy!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "windy"
+  },
+  {
+    "id": "ENGL-U01-Q006",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "字尾 -y 發長音 /aɪ/",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "看中文提示選單字：「害羞的」（字尾 -y 發 /aɪ/ 音）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "party"
+      },
+      {
+        "id": "B",
+        "text": "sorry"
+      },
+      {
+        "id": "C",
+        "text": "shy"
+      },
+      {
+        "id": "D",
+        "text": "funny"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "sh- 開頭，害羞時臉紅紅的……。",
+    "explanation": {
+      "summary": "shy /ʃaɪ/ 意為「害羞的」，字尾 -y 發 /aɪ/。",
+      "steps": [
+        "sh 發 /ʃ/，搭配單音節字尾 y 發 /aɪ/ → /ʃaɪ/。"
+      ],
+      "whyCorrect": "其他選項都是雙音節詞，意思分別為好笑、派對與抱歉。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 發長音 /aɪ/"
+        },
+        "caption": "字尾 -y 發長音 /aɪ/"
+      },
+      "similarQuestion": {
+        "prompt": "「天空」的英文單字（-y 發 /aɪ/）是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "sky"
+          },
+          {
+            "id": "B",
+            "text": "sunny"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great! The blue sky!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "shy"
+  },
+  {
+    "id": "ENGL-U01-Q007",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "字尾 -y 拼字應用",
+    "difficulty": "intermediate",
+    "type": "spelling",
+    "question": "【拼字解鎖】聽音並依提示「乾燥的；擦乾」拼出正確英文單字：d _ _",
+    "media": null,
+    "options": [
+      {
+        "id": "0",
+        "text": "d"
+      },
+      {
+        "id": "1",
+        "text": "r"
+      },
+      {
+        "id": "2",
+        "text": "y"
+      },
+      {
+        "id": "3",
+        "text": "i"
+      },
+      {
+        "id": "4",
+        "text": "e"
+      },
+      {
+        "id": "5",
+        "text": "a"
+      }
+    ],
+    "answer": {
+      "acceptableText": [
+        "dry"
+      ]
+    },
+    "hint": "只有三個字母：子音群 dr- ＋ 發 /aɪ/ 的字尾字母！",
+    "explanation": {
+      "summary": "d-r-y → dry /draɪ/。",
+      "steps": [
+        "子音 dr /dr/ ＋ y /aɪ/ ＝ dry。"
+      ],
+      "whyCorrect": "記住單音節 /aɪ/ 在字尾常由字母 y 拼出。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "dry"
+        },
+        "caption": "拼字規則：dry"
+      },
+      "similarQuestion": {
+        "prompt": "「哭泣」的三個字母單字怎麼拼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "cry"
+          },
+          {
+            "id": "B",
+            "text": "cri"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! c-r-y = cry!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "dry"
+  },
+  {
+    "id": "ENGL-U01-Q008",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "字尾 -y 拼字應用",
+    "difficulty": "intermediate",
+    "type": "spelling",
+    "question": "【拼字解鎖】「晴朗的」：今天是個大晴天！請拼出正確單字（5 個字母）：",
+    "media": null,
+    "options": [
+      {
+        "id": "0",
+        "text": "s"
+      },
+      {
+        "id": "1",
+        "text": "u"
+      },
+      {
+        "id": "2",
+        "text": "n"
+      },
+      {
+        "id": "3",
+        "text": "n"
+      },
+      {
+        "id": "4",
+        "text": "y"
+      },
+      {
+        "id": "5",
+        "text": "a"
+      },
+      {
+        "id": "6",
+        "text": "i"
+      }
+    ],
+    "answer": {
+      "acceptableText": [
+        "sunny"
+      ]
+    },
+    "hint": "sun 加上重複一個 n，再加上發 /i/ 的字尾 y！",
+    "explanation": {
+      "summary": "sun 變成形容詞時須重複字尾 n 再加 y → s-u-n-n-y。",
+      "steps": [
+        "s-u-n → 短母音單子音結尾重複 n → s-u-n-n-y。"
+      ],
+      "whyCorrect": "雙音節名詞轉形容詞發 /i/ 音拼寫重點。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "sunny"
+        },
+        "caption": "拼字規則：sunny"
+      },
+      "similarQuestion": {
+        "prompt": "「有趣的、滑稽的」正確拼法是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "funny"
+          },
+          {
+            "id": "B",
+            "text": "funy"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Very good! f-u-n-n-y!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "sunny"
+  },
+  {
+    "id": "ENGL-U01-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "字尾 -y 辨音分類",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "找出下列四個單字中，字尾 -y 發音「與其他三個不同」的選項：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "puppy"
+      },
+      {
+        "id": "B",
+        "text": "party"
+      },
+      {
+        "id": "C",
+        "text": "family"
+      },
+      {
+        "id": "D",
+        "text": "why"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把四個字分別大聲唸出來，哪一個發 /aɪ/ 而不是 /i/？",
+    "explanation": {
+      "summary": "why 發 /waɪ/（結尾 /aɪ/），puppy, party, family 結尾皆發 /i/。",
+      "steps": [
+        "why → /aɪ/",
+        "puppy, party, family → /i/。"
+      ],
+      "whyCorrect": "這正是 Phonics 常見「挑出不同發音」測驗題。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 辨音分類"
+        },
+        "caption": "字尾 -y 辨音分類"
+      },
+      "similarQuestion": {
+        "prompt": "「try / baby / happy / sorry」中哪一個發音與其他三個不同？",
+        "options": [
+          {
+            "id": "A",
+            "text": "try"
+          },
+          {
+            "id": "B",
+            "text": "sorry"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Bingo! try 發 /aɪ/!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "why, puppy, party, family"
+  },
+  {
+    "id": "ENGL-U01-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "句型重組與 Phonics 單字",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "【句子重組開鎖】請將單字排成正確通順的英文句子：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "Birds"
+      },
+      {
+        "id": "2",
+        "text": "can fly"
+      },
+      {
+        "id": "3",
+        "text": "high"
+      },
+      {
+        "id": "4",
+        "text": "in the sky."
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "主詞 Birds → 助動詞動詞 can fly → 地點放最後 (in the sky)！",
+    "explanation": {
+      "summary": "Birds can fly high in the sky.（鳥兒能在高空飛翔。）",
+      "steps": [
+        "主詞(Birds) + 動詞(can fly) + 副詞(high) + 地點介系詞片語(in the sky)。"
+      ],
+      "whyCorrect": "這句同時運用了兩個 -y 發 /aɪ/ 的字：fly 與 sky！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-dialogue",
+        "params": {
+          "sentence": "Birds can fly high in the sky.（鳥兒能在高空飛翔。）"
+        },
+        "caption": "英文句型語序重組"
+      },
+      "similarQuestion": {
+        "prompt": "「The baby is happy.」中一共有幾個字尾 -y 發 /i/ 的字？",
+        "options": [
+          {
+            "id": "A",
+            "text": "2 個（baby, happy）"
+          },
+          {
+            "id": "B",
+            "text": "1 個"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great! baby 和 happy 都是 /i/！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Birds can fly high in the sky."
+  },
+  {
+    "id": "ENGL-U01-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "對話單字填空",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "對話填空：Sister: \"Don’t ____, little puppy. Let’s play together!\"（填入意為「哭泣」的單字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "cry"
+      ]
+    },
+    "hint": "三個字母，與 dry、fly 同樣是字尾 -y 發 /aɪ/ 音！",
+    "explanation": {
+      "summary": "Don’t cry.（別哭了。）",
+      "steps": [
+        "祈使句 Don’t 後接原形動詞 cry。"
+      ],
+      "whyCorrect": "將 Phonics 單字直接放進真實對話中應用。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "cry"
+        },
+        "caption": "拼字規則：cry"
+      },
+      "similarQuestion": {
+        "prompt": "「別害羞！」英文怎麼說？Don’t be _____.",
+        "options": [
+          {
+            "id": "A",
+            "text": "shy"
+          },
+          {
+            "id": "B",
+            "text": "sky"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! Don’t be shy!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Don’t cry, my baby. Be happy!"
+  },
+  {
+    "id": "ENGL-U01-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "雙音節與三音節 -y 發音",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "數字「twenty (20)、thirty (30)、forty (40)」字尾的 -y 都是發哪一種音？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "短音 /i/"
+      },
+      {
+        "id": "B",
+        "text": "長音 /aɪ/"
+      },
+      {
+        "id": "C",
+        "text": "長音 /oʊ/"
+      },
+      {
+        "id": "D",
+        "text": "完全不發音"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "唸唸看 twenty，結尾是「提」還是「泰」？",
+    "explanation": {
+      "summary": "這類雙音節數字字尾 -ty 均發輕快的 /ti/（即 -y 發 /i/）。",
+      "steps": [
+        "twenty /ˈtwenti/、thirty /ˈθɜːrti/、forty /ˈfɔːrti/。"
+      ],
+      "whyCorrect": "之後學價錢時也會一直用到 twenty, thirty 等字！",
+      "wrongOptionsReason": {
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "雙音節與三音節 -y 發音"
+        },
+        "caption": "雙音節與三音節 -y 發音"
+      },
+      "similarQuestion": {
+        "prompt": "「fifty (50)」字尾的 -y 也是發 /i/ 嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "是的，發 /i/"
+          },
+          {
+            "id": "B",
+            "text": "不是，發 /aɪ/"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Exactly right!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "twenty, thirty, forty"
+  },
+  {
+    "id": "ENGL-U01-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "字尾 -y 雙發音韻文閱讀",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "【尋寶閱讀挑戰】上段短文中，字尾「-y」發 /aɪ/ 音的單字總共有幾個？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "2 個（sunny, Billy）"
+      },
+      {
+        "id": "B",
+        "text": "6 個（包含所有 -y 結尾的字）"
+      },
+      {
+        "id": "C",
+        "text": "3 個（sky, fly, sunny）"
+      },
+      {
+        "id": "D",
+        "text": "4 個（sky, fly, cry, shy）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把每個有 y 結尾的字列出來檢查：sunny, Billy, sky, fly, cry, shy — 仔細區分每個字是幾個音節！",
+    "explanation": {
+      "summary": "sunny、Billy 為雙音節發 /i/；sky、fly、cry、shy 共 4 個單音節字發 /aɪ/。",
+      "steps": [
+        "標記全部 -y 字：sunny(/i/), Billy(/i/), sky(/aɪ/), fly(/aɪ/), cry(/aɪ/), shy(/aɪ/)。",
+        "統計發 /aɪ/ 者共 4 個。"
+      ],
+      "whyCorrect": "這道題考驗在真實短文閱讀中快速切換辨識兩種 -y 發音的能力。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 雙發音韻文閱讀"
+        },
+        "caption": "字尾 -y 雙發音韻文閱讀"
+      },
+      "similarQuestion": {
+        "prompt": "承上段短文，哪兩個字字尾是發 /i/ 音？",
+        "options": [
+          {
+            "id": "A",
+            "text": "sunny 和 Billy"
+          },
+          {
+            "id": "B",
+            "text": "fly 和 sky"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Awesome! 兩類完全分清了！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "On a sunny day, Billy looks at the blue sky. He wants to fly his kite high, so he does not cry when the wind is shy.",
+    "audioText": "On a sunny day, Billy looks at the blue sky. He wants to fly his kite high, so he does not cry when the wind is shy."
+  },
+  {
+    "id": "ENGL-U01-Q014",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-i",
+    "knowledgePointName": "字尾 -y 詞性與音節規則推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "為什麼把「sun（太陽）」加上 -y 變成「sunny（晴朗的）」時，字尾 y 發 /i/ 而不是 /aɪ/？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為只要是形容詞就絕對不能發 /aɪ/"
+      },
+      {
+        "id": "B",
+        "text": "其實任何字加上 y 都還是只有一個音節"
+      },
+      {
+        "id": "C",
+        "text": "因為加上字尾形成雙音節形容詞，字尾 -y 通常在非重音節發短音 /i/"
+      },
+      {
+        "id": "D",
+        "text": "因為太陽只能在白天出現所以要唸小聲一點"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "想想原本 sun 是一個音節，加上 -y 後變成 sun-ny 幾個音節？重音在哪裡？",
+    "explanation": {
+      "summary": "加了字尾變成雙音節詞後，重音在前（SUN-ny），非重音字尾 -y 發輕短的 /i/（例外如 shy 則是單音節重音字）。",
+      "steps": [
+        "注意音節數量從 1 變成 2。",
+        "非重音結尾 -y → /i/。"
+      ],
+      "whyCorrect": "理解發音背後的音節重音邏輯，就不用死背單字！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "字尾 -y 詞性與音節規則推論"
+        },
+        "caption": "字尾 -y 詞性與音節規則推論"
+      },
+      "similarQuestion": {
+        "prompt": "依相同規則，cloud 加上 -y 變成 cloudy 後，-y 發什麼音？",
+        "options": [
+          {
+            "id": "A",
+            "text": "/i/"
+          },
+          {
+            "id": "B",
+            "text": "/aɪ/"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Excellent! cloudy /ˈklaʊdi/!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    }
+  },
+  {
+    "id": "ENGL-U01-Q015",
+    "subjectId": "english",
+    "unitId": "english-unit-01",
+    "knowledgePointId": "en-y-ai",
+    "knowledgePointName": "雙發音聽辨應用",
+    "difficulty": "challenge",
+    "type": "listening",
+    "question": "【聽力破關】聽完整句英文句子，請問句子裡「最後一個」出現的字尾 -y 單字發什麼音？（註：先聽清楚最後一個字是什麼）",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "是 sunny，字尾 -y 發 /aɪ/"
+      },
+      {
+        "id": "B",
+        "text": "是 sky，字尾 -y 發 /aɪ/"
+      },
+      {
+        "id": "C",
+        "text": "是 happy，字尾 -y 發 /i/"
+      },
+      {
+        "id": "D",
+        "text": "是 puppy，字尾 -y 發 /aɪ/"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "再點一次播放鍵，專心聽句子最後一個字：...under the sunny ____!",
+    "explanation": {
+      "summary": "句尾單字為 sky，屬於單音節 -y 發 /aɪ/ 音。",
+      "steps": [
+        "聽取句尾：...under the sunny sky.",
+        "確認最後一字是 sky → /aɪ/。"
+      ],
+      "whyCorrect": "聽力專注力結合 Phonics 辨音，完美符合逃脫尋寶任務！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "雙發音聽辨應用"
+        },
+        "caption": "雙發音聽辨應用"
+      },
+      "similarQuestion": {
+        "prompt": "這句話中除了 sky 之外，前面還有哪個字發 /aɪ/ 音？",
+        "options": [
+          {
+            "id": "A",
+            "text": "My"
+          },
+          {
+            "id": "B",
+            "text": "happy"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Bingo! My /maɪ/!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Phonics Fun 3：-y 的兩種發音",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Look! My little puppy is very happy under the sunny sky."
+  }
+]

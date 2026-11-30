@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "ENGL-U04-Q001",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "How much 價格問答",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "如果想問「這個筆記本多少錢？」，下列哪一個問句是完全正確的？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How many is the notebook?"
+      },
+      {
+        "id": "B",
+        "text": "How old is the notebook?"
+      },
+      {
+        "id": "C",
+        "text": "Where much is the notebook?"
+      },
+      {
+        "id": "D",
+        "text": "How much is the notebook?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "問「價錢」要使用 How much，而且一個筆記本是單數！",
+    "explanation": {
+      "summary": "詢問單數物品價格：How much is + 單數名詞?",
+      "steps": [
+        "價錢用 How much（不可數概念）。",
+        "單數物品搭配 is。"
+      ],
+      "whyCorrect": "How many 用於問可數物品的「數量」，不可用來直接問「多少錢」。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "How much 價格問答"
+        },
+        "caption": "How much 價格問答"
+      },
+      "similarQuestion": {
+        "prompt": "如果想問「這支鋼筆多少錢？」怎麼問？",
+        "options": [
+          {
+            "id": "A",
+            "text": "How much is the pen?"
+          },
+          {
+            "id": "B",
+            "text": "How many is the pen?"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! How much is the pen?"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "How much is the notebook? It is forty dollars."
+  },
+  {
+    "id": "ENGL-U04-Q002",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-quantity",
+    "knowledgePointName": "How many 數量問答",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "問「你需要幾顆蘋果？」時，空格應該填什麼？\"_____ _____ apples do you need?\"",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How long"
+      },
+      {
+        "id": "B",
+        "text": "What time"
+      },
+      {
+        "id": "C",
+        "text": "How many"
+      },
+      {
+        "id": "D",
+        "text": "How much"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "apples 是可以一顆一顆數的複數名詞喔！",
+    "explanation": {
+      "summary": "詢問可數複數名詞數量用：How many + 複數名詞...?",
+      "steps": [
+        "確認名詞為可數複數 apples。",
+        "搭配 How many。"
+      ],
+      "whyCorrect": "區分 How many（可數數量）與 How much（價錢／不可數）。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "How many 數量問答"
+        },
+        "caption": "How many 數量問答"
+      },
+      "similarQuestion": {
+        "prompt": "答句「我需要三杯果汁」：I need three ______ of juice.",
+        "options": [
+          {
+            "id": "A",
+            "text": "glasses"
+          },
+          {
+            "id": "B",
+            "text": "glass"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Good! three 後面 glass 要加複數 -es (glasses)!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "How many apples do you need? I need five apples."
+  },
+  {
+    "id": "ENGL-U04-Q003",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "單複數價格問答",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "店員回答：「They are two hundred dollars.（兩百元）」，請問客人剛剛最可能是問哪一件東西的價格？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How many pens do you have?"
+      },
+      {
+        "id": "B",
+        "text": "How much are the sneakers?（這雙球鞋多少錢？）"
+      },
+      {
+        "id": "C",
+        "text": "How much is the hat?（這頂帽子多少錢？）"
+      },
+      {
+        "id": "D",
+        "text": "How much is this eraser?（這塊橡皮擦多少錢？）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "注意店員回答主詞是「They are...」，代表問的商品是「複數」！",
+    "explanation": {
+      "summary": "問複數或成對物品（如 sneakers, socks, glasses）要用 How much are...？回答用 They are...。",
+      "steps": [
+        "從答句 They are 反推問句主詞必須是複數（加 s 的商品）。"
+      ],
+      "whyCorrect": "it is 對應單數；they are 對應複數。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "單複數價格問答"
+        },
+        "caption": "單複數價格問答"
+      },
+      "similarQuestion": {
+        "prompt": "「這些書多少錢？」的正確問句是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "How much are these books?"
+          },
+          {
+            "id": "B",
+            "text": "How much is these books?"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Correct! books 是複數所以用 are!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "How much are the shoes? They are nine hundred dollars."
+  },
+  {
+    "id": "ENGL-U04-Q004",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "百位以上價錢英文",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "數字「350 元」的英文說法是 \"three hundred and fifty dollars\"。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "True / 正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "False / 錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "hundred 後面就算 3 百多，hundred 本身需要加 s 嗎？（不用喔！）",
+    "explanation": {
+      "summary": "True！確切數字幾百時，「hundred」維持單數不加 s，寫作 three hundred (and) fifty dollars。",
+      "steps": [
+        "百位數：three hundred",
+        "十位數：fifty",
+        "幣別複數：dollars。"
+      ],
+      "whyCorrect": "dollar 在超過 1 元時要加 s 變 dollars，但 hundred 不加 s。",
+      "wrongOptionsReason": {
+        "F": "three hundred and fifty dollars 完全符合標準英文金額說法！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "百位以上價錢英文"
+        },
+        "caption": "百位以上價錢英文"
+      },
+      "similarQuestion": {
+        "prompt": "「五百元」正確的英文說法是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "five hundred dollars"
+          },
+          {
+            "id": "B",
+            "text": "five hundreds dollar"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Perfect! hundred 不加 s、dollar 要加 s!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "one hundred and fifty dollars"
+  },
+  {
+    "id": "ENGL-U04-Q005",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "價錢聽力辨識",
+    "difficulty": "basic",
+    "type": "listening",
+    "question": "【聽力結帳】聽店員說總金額是多少錢？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "$58 (fifty-eight dollars)"
+      },
+      {
+        "id": "B",
+        "text": "$18 (eighteen dollars)"
+      },
+      {
+        "id": "C",
+        "text": "$80 (eighty dollars)"
+      },
+      {
+        "id": "D",
+        "text": "$85 (eighty-five dollars)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "專心聽結尾：eighty（80）還是 eighteen（18）？後面還有 five 喔！",
+    "explanation": {
+      "summary": "eighty-five ＝ 85。",
+      "steps": [
+        "區分 -ty（幾十）與 -teen（十幾）：eighty = 80, + five = 85。"
+      ],
+      "whyCorrect": "金額聽力最容易搞混 15/50 或 18/80，要仔細聽重音！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "價錢聽力辨識"
+        },
+        "caption": "價錢聽力辨識"
+      },
+      "similarQuestion": {
+        "prompt": "店員說「It’s sixty dollars.」，你應該付多少元？",
+        "options": [
+          {
+            "id": "A",
+            "text": "60 元"
+          },
+          {
+            "id": "B",
+            "text": "16 元"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! sixty = 60!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "That will be eighty-five dollars."
+  },
+  {
+    "id": "ENGL-U04-Q006",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-quantity",
+    "knowledgePointName": "數量計算與英文對話",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "一個三明治 40 元，一杯紅茶 25 元。如果買 2 個三明治和 1 杯紅茶，英文對話說一共要付 \"It is _____ dollars.\" 應填入哪個金額英文？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ninety-five"
+      },
+      {
+        "id": "B",
+        "text": "one hundred and fifteen"
+      },
+      {
+        "id": "C",
+        "text": "one hundred and five"
+      },
+      {
+        "id": "D",
+        "text": "sixty-five"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "先算數學：40 × 2 ＋ 25 ＝ 105 元！再找出 105 的英文！",
+    "explanation": {
+      "summary": "40 × 2 ＋ 25 ＝ 105 → one hundred and five dollars。",
+      "steps": [
+        "計算總價：80 ＋ 25 ＝ 105。",
+        "轉為英文：one hundred and five。"
+      ],
+      "whyCorrect": "跨科結合數學計算與英語金額表達！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "數量計算與英文對話"
+        },
+        "caption": "數量計算與英文對話"
+      },
+      "similarQuestion": {
+        "prompt": "如果再多買一杯 25 元紅茶，總價變成 130 元，英文是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "one hundred and thirty"
+          },
+          {
+            "id": "B",
+            "text": "one hundred and thirteen"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great! 30 is thirty!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "I want two sandwiches and one juice."
+  },
+  {
+    "id": "ENGL-U04-Q007",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "價格問句重組",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "【句子重組開鎖】請排成正確英文問句（那些青蘋果多少錢？）：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "How much"
+      },
+      {
+        "id": "2",
+        "text": "are"
+      },
+      {
+        "id": "3",
+        "text": "those green"
+      },
+      {
+        "id": "4",
+        "text": "apples?"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "疑問詞片語 How much → be動詞 are → 指示詞與名詞片語 those green apples?",
+    "explanation": {
+      "summary": "How much are those green apples?",
+      "steps": [
+        "注意 apples 是複數，搭配 those 與 are。"
+      ],
+      "whyCorrect": "確保掌握複數商品價格提問語序。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-dialogue",
+        "params": {
+          "sentence": "How much are those green apples?"
+        },
+        "caption": "英文句型語序重組"
+      },
+      "similarQuestion": {
+        "prompt": "如果要回答「它們 120 元」，開頭要說？",
+        "options": [
+          {
+            "id": "A",
+            "text": "They are..."
+          },
+          {
+            "id": "B",
+            "text": "It is..."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes, They are!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "How much are those green apples?"
+  },
+  {
+    "id": "ENGL-U04-Q008",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-quantity",
+    "knowledgePointName": "可數與不可數數量詞",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "問「水」有多少量（水是不可數名詞，沒有問價格喔）：\"How _____ water do you need?\"（只填一個英文單字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "much"
+      ]
+    },
+    "hint": "不可數名詞（water, milk, juice）問「多少量」不能用 many，要用……？",
+    "explanation": {
+      "summary": "How much + 不可數名詞（water, milk, bread, money）！",
+      "steps": [
+        "water 為不可數名詞 → 必須用 much，不可寫 waters。"
+      ],
+      "whyCorrect": "這是 Topic 2 最關鍵的文法區分點！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "much"
+        },
+        "caption": "拼字規則：much"
+      },
+      "similarQuestion": {
+        "prompt": "若改問「瓶裝水幾瓶」，bottles 可以數，要用哪一個？____ _____ bottles of water?",
+        "options": [
+          {
+            "id": "A",
+            "text": "How many"
+          },
+          {
+            "id": "B",
+            "text": "How much"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Super! 有容器 bottles 可數後就可以用 How many!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "How much water do you need? Two bottles of water."
+  },
+  {
+    "id": "ENGL-U04-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "購物議價與找零對話",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在商店結帳時，店員把多付的「找零」拿給你並說 \"Here is your ______.\"，空格應填哪個字？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "price"
+      },
+      {
+        "id": "B",
+        "text": "menu"
+      },
+      {
+        "id": "C",
+        "text": "count"
+      },
+      {
+        "id": "D",
+        "text": "change"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "這個單字當動詞是「改變」，當名詞在結帳時就是「零錢、找零」！",
+    "explanation": {
+      "summary": "Here is your change. 意為「這是找您的零錢。」",
+      "steps": [
+        "熟悉日常購物常用名詞 change。"
+      ],
+      "whyCorrect": "實用的結帳生活英文用語。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "購物議價與找零對話"
+        },
+        "caption": "購物議價與找零對話"
+      },
+      "similarQuestion": {
+        "prompt": "如果你想問「請問有打折／特價嗎？」通常會留意商店標示哪個字？",
+        "options": [
+          {
+            "id": "A",
+            "text": "On sale"
+          },
+          {
+            "id": "B",
+            "text": "Too expensive"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! On sale 就是特價中！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Here is five hundred dollars. Here is your change, sixty dollars."
+  },
+  {
+    "id": "ENGL-U04-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "金額單字拼寫",
+    "difficulty": "intermediate",
+    "type": "spelling",
+    "question": "【拼字解鎖】小心陷阱！請拼出數字「40（四十）」的正確英文（提示：跟 four 不一樣，裡面沒有字母 u 喔！）：",
+    "media": null,
+    "options": [
+      {
+        "id": "0",
+        "text": "f"
+      },
+      {
+        "id": "1",
+        "text": "o"
+      },
+      {
+        "id": "2",
+        "text": "r"
+      },
+      {
+        "id": "3",
+        "text": "t"
+      },
+      {
+        "id": "4",
+        "text": "y"
+      },
+      {
+        "id": "5",
+        "text": "u"
+      },
+      {
+        "id": "6",
+        "text": "e"
+      }
+    ],
+    "answer": {
+      "acceptableText": [
+        "forty"
+      ]
+    },
+    "hint": "只有 5 個字母：f-o-r-t-y！千萬別多寫 u！",
+    "explanation": {
+      "summary": "4 是 four，14 是 fourteen，但 40 是 f-o-r-t-y（沒有 u）！",
+      "steps": [
+        "f-o-r-t-y = 40。"
+      ],
+      "whyCorrect": "這是國小到國中英文拼字錯題率最高的前三名陷阱字！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "forty"
+        },
+        "caption": "拼字規則：forty"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪一組數字拼法「全部正確」？",
+        "options": [
+          {
+            "id": "A",
+            "text": "four / fourteen / forty"
+          },
+          {
+            "id": "B",
+            "text": "four / forteen / fourty"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "記得 14 有 u (fourteen)，40 沒有 u (forty)!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "forty"
+  },
+  {
+    "id": "ENGL-U04-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-quantity",
+    "knowledgePointName": "數量容器詞配對",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "下列哪一組「食物與容器數量單位」的英文搭配最合理？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "a pair of juice（一雙果汁）"
+      },
+      {
+        "id": "B",
+        "text": "a cup of tea（一杯茶）／ a bag of rice（一袋米）"
+      },
+      {
+        "id": "C",
+        "text": "a cup of cookies（一杯餅乾湯）"
+      },
+      {
+        "id": "D",
+        "text": "a bottle of hamburgers（一瓶漢堡）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想想 bottle（瓶子）裝液體、pair（雙）指成對物品（鞋/襪）！",
+    "explanation": {
+      "summary": "a cup of tea（一杯熱茶）與 a bag of rice（一袋米）搭配最正確。",
+      "steps": [
+        "檢查常識合理性：漢堡不會裝在瓶子、果汁沒有左右一雙。"
+      ],
+      "whyCorrect": "建立正確英文量詞搭配習慣。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "數量容器詞配對"
+        },
+        "caption": "數量容器詞配對"
+      },
+      "similarQuestion": {
+        "prompt": "要點「兩片披薩」怎麼說？Two _____ of pizza.",
+        "options": [
+          {
+            "id": "A",
+            "text": "slices / pieces"
+          },
+          {
+            "id": "B",
+            "text": "pairs"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great! two slices/pieces of pizza!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "a box of cookies, a bottle of water, a cup of tea"
+  },
+  {
+    "id": "ENGL-U04-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "對話上下文推論金額",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "聽讀對話：\"A: How much is this T-shirt? B: It is 300 dollars. A: Great! I’ll take two.\" 請問客人 A 總共要付多少錢？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "six hundred dollars ($600)"
+      },
+      {
+        "id": "B",
+        "text": "three hundred dollars ($300)"
+      },
+      {
+        "id": "C",
+        "text": "one hundred and fifty dollars ($150)"
+      },
+      {
+        "id": "D",
+        "text": "two hundred dollars ($200)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "留意最後一句 \"I’ll take two!\" 他要買幾件 T-shirt？",
+    "explanation": {
+      "summary": "單件 300 元，買 2 件共 600 元（six hundred dollars）。",
+      "steps": [
+        "擷取單價 300。",
+        "擷取數量 two (2)。",
+        "300 × 2 = 600。"
+      ],
+      "whyCorrect": "這是英文購物對話聽力與閱讀最常考的計算陷阱！",
+      "wrongOptionsReason": {
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "對話上下文推論金額"
+        },
+        "caption": "對話上下文推論金額"
+      },
+      "similarQuestion": {
+        "prompt": "如果客人只帶了 $500 元夠不夠買兩件？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不夠，還差 $100 元"
+          },
+          {
+            "id": "B",
+            "text": "剛剛好"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Correct! 500 < 600!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Excuse me, how much is this T-shirt? It is three hundred dollars. That is great! I will take two."
+  },
+  {
+    "id": "ENGL-U04-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "商店特價圖表閱讀計算",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "Amy 想買「1 本筆記本 (Notebook)、3 枝原子筆 (Pens) 和 1 把尺 (Ruler)」，利用特價優惠結帳，她最少只需要付多少錢？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "100 dollars ($100)"
+      },
+      {
+        "id": "B",
+        "text": "70 dollars ($70)"
+      },
+      {
+        "id": "C",
+        "text": "95 dollars ($95)"
+      },
+      {
+        "id": "D",
+        "text": "85 dollars ($85)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "特別注意原子筆的特價規則：「Buy 2 get 1 free（買二送一）」！要拿 3 枝筆只需付幾枝的錢？",
+    "explanation": {
+      "summary": "Notebook $35 ＋ 2 枝筆送 1 枝共 3 枝 ($15×2=$30) ＋ Ruler $20 ＝ $85！",
+      "steps": [
+        "Notebook = $35",
+        "3 pens 使用 Buy 2 get 1 free = 只需付 2 枝筆 $30",
+        "Ruler = $20",
+        "35 + 30 + 20 = 85 dollars。"
+      ],
+      "whyCorrect": "讀懂商業標語「Buy 2 get 1 free」並結合價格計算是高年級實用英語能力。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "商店特價圖表閱讀計算"
+        },
+        "caption": "商店特價圖表閱讀計算"
+      },
+      "similarQuestion": {
+        "prompt": "如果改用英文說總價 85 元，正確讀法是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "eighty-five dollars"
+          },
+          {
+            "id": "B",
+            "text": "fifty-eight dollars"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Awesome!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "【Fun Store Price List】\n• Notebook: $35 each\n• Pen: $15 each (Special: Buy 2 pens, get 1 pen FREE!)\n• Ruler: $20 each\n• Backpack: $450 each",
+    "audioText": "Welcome to Fun Store! Notebook: 35 dollars. Pen: 15 dollars. Ruler: 20 dollars. Special offer: Buy 2 pens, get 1 free!"
+  },
+  {
+    "id": "ENGL-U04-Q014",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-quantity",
+    "knowledgePointName": "對話填空與數量文法",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "請為對話中的 (1) 與 (2) 依序選出最正確的字彙組合：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "(1) much / (2) much"
+      },
+      {
+        "id": "B",
+        "text": "(1) many / (2) many"
+      },
+      {
+        "id": "C",
+        "text": "(1) much / (2) many"
+      },
+      {
+        "id": "D",
+        "text": "(1) many / (2) much"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "第(1)題問價錢（一盒餅乾多少錢）；第(2)題問「盒子裡有幾片餅乾（cookies 可數複數）」！",
+    "explanation": {
+      "summary": "(1) 問價格用 How much；(2) 問可數複數名詞數量用 How many。",
+      "steps": [
+        "判斷 (1) 價格 → much。",
+        "判斷 (2) cookies (複數名詞) → many。"
+      ],
+      "whyCorrect": "同一段對話精準切換 much 與 many 的雙重用法。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "對話填空與數量文法"
+        },
+        "caption": "對話填空與數量文法"
+      },
+      "similarQuestion": {
+        "prompt": "如果 Tom 買兩盒餅乾，一共會有幾片餅乾、要付幾元？",
+        "options": [
+          {
+            "id": "A",
+            "text": "24 cookies / 240 dollars"
+          },
+          {
+            "id": "B",
+            "text": "12 cookies / 120 dollars"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Double them! 24 cookies & 240 dollars!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "Clerk: Can I help you?\nTom: Yes, please. How (1)____ is a box of cookies?\nClerk: It’s 120 dollars.\nTom: Okay. How (2)____ cookies are there in one box?\nClerk: There are 12 cookies."
+  },
+  {
+    "id": "ENGL-U04-Q015",
+    "subjectId": "english",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "en-how-much",
+    "knowledgePointName": "聽力結帳預算判斷",
+    "difficulty": "challenge",
+    "type": "listening",
+    "question": "【聽力推論破關】聽完這段購物計畫，買完「兩個三明治和一杯果昔」後，身上還會剩下多少錢？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "0 dollars (剛好花光)"
+      },
+      {
+        "id": "B",
+        "text": "90 dollars (剩下 90 元)"
+      },
+      {
+        "id": "C",
+        "text": "150 dollars (剩下 150 元)"
+      },
+      {
+        "id": "D",
+        "text": "210 dollars (剩下 210 元)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "總共帶了 $300。三明治一個 $60（買兩個），果昔一杯 $90（買一杯），算算花了多少？",
+    "explanation": {
+      "summary": "總預算 $300 － ($60×2 ＋ $90) ＝ $300 － $210 ＝ $90。",
+      "steps": [
+        "預算：$300",
+        "花費：$120 + $90 = $210",
+        "餘額：$300 - $210 = $90。"
+      ],
+      "whyCorrect": "在純英語聽力條件下同時擷取價格、數量並做加減驗證。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "聽力結帳預算判斷"
+        },
+        "caption": "聽力結帳預算判斷"
+      },
+      "similarQuestion": {
+        "prompt": "剩下的錢還夠再買一杯 $90 元的果昔嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "剛好夠再買一杯！"
+          },
+          {
+            "id": "B",
+            "text": "不夠"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! $90 is just enough!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：數量與價錢",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "I have three hundred dollars. One sandwich is sixty dollars, and one smoothie is ninety dollars. I buy two sandwiches and one smoothie."
+  }
+]

@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "SOCI-U05-Q001",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "民主法治、投票與多數決原則",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "民主社會最核心的理念是「主權在民」（人民作主）。在公民投票選出民意代表或市長時，每一張選票的價值通常符合什麼原則？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "考試分數越高的人可以投越多張票"
+      },
+      {
+        "id": "B",
+        "text": "住在豪宅裡的人一張票算十張"
+      },
+      {
+        "id": "C",
+        "text": "只准男生投票女生不能投"
+      },
+      {
+        "id": "D",
+        "text": "人人平等的一人一票（普通、平等、直接、無記名）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "不論職業、性別、貧富，滿法定年齡的公民都是一人幾票？",
+    "explanation": {
+      "summary": "平等原則是現代民主選舉的基石：每人一票、票票等值，且採秘密無記名投票保障自由意志。",
+      "steps": [
+        "認識選舉四大核心原則：普通、平等、直接、無記名。"
+      ],
+      "whyCorrect": "這是最基本且重要的民主制度常識。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "民主法治、投票與多數決原則"
+        },
+        "caption": "策略分析：民主法治、投票與多數決原則"
+      },
+      "similarQuestion": {
+        "prompt": "為什麼投票一定要設在秘密圈票處「無記名」蓋章？",
+        "options": [
+          {
+            "id": "A",
+            "text": "讓選民不受他人脅迫或人情壓力，自由投給真正支持的對象"
+          },
+          {
+            "id": "B",
+            "text": "怕選票上面的墨水被太陽曬乾"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！「秘密投票」才能保護真實心意不被威脅！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q002",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "多數決與尊重少數",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "班會表決校慶園遊會要賣「紅茶」還是「玉米濃湯」時，表決結果是 18 票比 10 票決定賣紅茶。根據民主精神，接下來「最完整正確」的態度是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "投玉米濃湯的 10 人拒絕參加園遊會並在旁邊倒掉紅茶"
+      },
+      {
+        "id": "B",
+        "text": "以後只要意見不同就通通不要辦班會"
+      },
+      {
+        "id": "C",
+        "text": "少數服從多數（全班配合賣紅茶），同時多數也要尊重少數的想法與感受（例如不嘲笑投濃湯的同學，甚至思考下次活動再採用）"
+      },
+      {
+        "id": "D",
+        "text": "多數的 18 人可以嘲笑那 10 個同學沒眼光，並罰他們洗全部杯子"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "民主不只是「多數人贏了算」，還有後半句同樣重要：「多數尊重＿＿」！",
+    "explanation": {
+      "summary": "「服從多數，尊重少數」是民主決策的完整精神，少數意見不該被打壓或羞辱。",
+      "steps": [
+        "確認前半：少數服從多數執行結果。",
+        "確認後半：多數尊重少數意見與人權。"
+      ],
+      "whyCorrect": "避免落入「多數暴力」的錯誤民主理解！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "多數決與尊重少數"
+        },
+        "caption": "策略分析：多數決與尊重少數"
+      },
+      "similarQuestion": {
+        "prompt": "就算超過 90% 的同學投票決定「把座號最後一名的同學鎖在掃具間」，這樣的多數決可以執行嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "絕對不行！多數決不能侵害基本人權與安全"
+          },
+          {
+            "id": "B",
+            "text": "可以，因為超過半數了"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超讚的判斷！人權與尊嚴永遠不可被多數決剝奪！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q003",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-civic-action",
+    "knowledgePointName": "理性溝通與社區公共參與",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一種屬於小學生也能夠參與的「社區或校園公共事務」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "把班費偷偷拿去買自己的零食"
+      },
+      {
+        "id": "B",
+        "text": "參與班會討論訂定班規、參加社區淨灘或向學校反映危險通學步道改善建議"
+      },
+      {
+        "id": "C",
+        "text": "每天只待在家裡打電玩不看周邊環境"
+      },
+      {
+        "id": "D",
+        "text": "在公園牆壁隨手噴漆塗鴉留名"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "只要關心身邊生活環境並提出建設性改善，就是公民參與喔！",
+    "explanation": {
+      "summary": "公共參與不一定要等成年投票！從班級自治、環保志工到參與式預算提案都是珍貴參與。",
+      "steps": [
+        "列出學生可實踐的校園與社區行動。"
+      ],
+      "whyCorrect": "讓學生感受到自己現在就是社會上有力量的一分子。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "理性溝通與社區公共參與"
+        },
+        "caption": "策略分析：理性溝通與社區公共參與"
+      },
+      "similarQuestion": {
+        "prompt": "現在許多縣市推動「校園或社區參與式預算」，這是讓民眾怎麼參與？",
+        "options": [
+          {
+            "id": "A",
+            "text": "由居民或學生自己提案討論並投票決定部分公共經費怎麼用"
+          },
+          {
+            "id": "B",
+            "text": "所有人都必須把零用錢全部交出來"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！參與式預算讓想法真的有機會實現！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q004",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "開會程序與議事規則",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "召開班會或社區會議時，請主席維持秩序、大家舉手經同意後再發言，並由紀錄寫下決議，這樣可以讓討論更有效率且保障每個人說話的機會。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "沒有規矩不成方圓！要是大家搶著一起大喊，誰聽得見彼此說什麼？",
+    "explanation": {
+      "summary": "True！民主會議需要主席、紀錄與舉手發言等議事規則，才能讓多元意見和平充分表達。",
+      "steps": [
+        "認識班會角色分工：主席、司儀、紀錄、討論成員。"
+      ],
+      "whyCorrect": "將民主程序具體落實到班會演練中。",
+      "wrongOptionsReason": {
+        "F": "明確的開會規則能確保安靜內向的同學也能有公平發言權喔！"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "開會程序與議事規則"
+        },
+        "caption": "知識競技卡：開會程序與議事規則"
+      },
+      "similarQuestion": {
+        "prompt": "當班會中有人已經發言重複太多次或偏離主題時，誰應該溫和提醒大家回到討論焦點？",
+        "options": [
+          {
+            "id": "A",
+            "text": "會議主席"
+          },
+          {
+            "id": "B",
+            "text": "隔壁班路過的同學"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！主席負責掌握流程與公平發言機會！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q005",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "政府權力制衡認識",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "民主政府為了避免單一機構權力過大變成獨裁專制，會把「制定法律、執行政策、審判裁判」等權力分開並互相監督，這種設計的主要目的是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "讓政府人員可以互相推卸責任都不做事"
+      },
+      {
+        "id": "B",
+        "text": "為了多蓋幾棟氣派辦公大樓比較好看"
+      },
+      {
+        "id": "C",
+        "text": "規定每個機關互相不能說真話"
+      },
+      {
+        "id": "D",
+        "text": "權力分立與互相制衡，防止濫權並保障人民自由權益"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "如果「制定規則的人、執行的人、和判定誰犯錯的裁判」全是同一人，容易發生什麼事？",
+    "explanation": {
+      "summary": "分權制衡防止權力集中腐敗，守護人民基本自由。",
+      "steps": [
+        "想像棒球比賽：球員、聯盟制定者與裁判分開才能公平比賽。"
+      ],
+      "whyCorrect": "為高年級建立淺顯明確的憲政分權概念。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "政府權力制衡認識"
+        },
+        "caption": "策略分析：政府權力制衡認識"
+      },
+      "similarQuestion": {
+        "prompt": "新聞媒體與公民團體監督政府施政、揭露弊端，常被稱為什麼角色？",
+        "options": [
+          {
+            "id": "A",
+            "text": "監督政府的「第四權」力量"
+          },
+          {
+            "id": "B",
+            "text": "只負責報天氣的工具"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超專業！媒體監督讓政府更透明負責任！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q006",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-civic-action",
+    "knowledgePointName": "志願服務精神",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "社區裡的「導護志工爸爸媽媽」清晨風雨無阻站在學校路口協助學生安全過馬路，這種不計報酬主動協助社區的行為展現了什麼精神？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "被迫接受處罰的強迫勞動"
+      },
+      {
+        "id": "B",
+        "text": "純粹站在路邊擋住汽車前進"
+      },
+      {
+        "id": "C",
+        "text": "熱心公益的志願服務精神與社區互助情懷"
+      },
+      {
+        "id": "D",
+        "text": "為了向每個過馬路的小朋友收過路費"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "「志願」主動、不求金錢回報地守護孩子安全！",
+    "explanation": {
+      "summary": "志工服務能凝聚社區溫暖情感，彌補公部門人力不足，讓社會更安全美好。",
+      "steps": [
+        "感恩日常身邊的志工奉獻並思考自己能幫什麼忙。"
+      ],
+      "whyCorrect": "連結民主社會中的互助文化。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "志願服務精神"
+        },
+        "caption": "策略分析：志願服務精神"
+      },
+      "similarQuestion": {
+        "prompt": "經過導護志工身邊時，我們一個簡單的行動就能給予他們大大的鼓勵，那是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "微笑揮手並大聲說「早安／謝謝！」"
+          },
+          {
+            "id": "B",
+            "text": "低頭快速跑過還故意推擠同學"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "一句早安謝謝會讓志工叔叔阿姨開心一整天！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q007",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "民主對話與妥協藝術",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "校慶運動會究竟要穿「紅色的班服」還是「藍色的班服」，兩派剛好各佔一半 14 票比 14 票！依照民主精神，下列哪一個解方最具合作創意？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "最後直接抽籤並強迫輸的一半人當天不准進教室"
+      },
+      {
+        "id": "B",
+        "text": "討論折衷方案：例如採用藍白相間搭配紅色星形圖案，或正面設計與背面融合兩色元素"
+      },
+      {
+        "id": "C",
+        "text": "全班乾脆拆成兩個敵對小團體永遠不說話"
+      },
+      {
+        "id": "D",
+        "text": "由班長一人偷偷把票數改掉宣布紅隊贏了"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "民主不只是投票拚輸贏！當票數僵持或意見對立時，還有「溝通、協商與折衷共識」這張王牌！",
+    "explanation": {
+      "summary": "好的民主運作會先透過充分討論找出雙贏折衷方案（如結合兩種顏色元素），讓大家都感到被納入。",
+      "steps": [
+        "排除竄改票數（違法）與分裂對立（傷感情），尋求包容性整合。"
+      ],
+      "whyCorrect": "扭轉「民主＝只會表決對立」的迷思，教導「審議與協商」的價值。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "民主對話與妥協藝術"
+        },
+        "caption": "策略分析：民主對話與妥協藝術"
+      },
+      "similarQuestion": {
+        "prompt": "這種「先經過充分對話互相理解、共同修改出大家都能接受方案」的民主過程，重視的是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "理性溝通與凝聚共識"
+          },
+          {
+            "id": "B",
+            "text": "誰音量大就聽誰的"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！凝聚共識比硬拚輸贏更暖心！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q008",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-civic-action",
+    "knowledgePointName": "合理陳情與建議管道",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "六年級同學發現學校旁邊的人行道地磚破損凸起、下雨常積水滑倒。同學們想向市政府反映請工務局來修繕，下列哪一種方式最合法且有效？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "拍照記錄地點與損壞情形，請師長陪同或透過市長信箱／1999 市民專線正式反映"
+      },
+      {
+        "id": "B",
+        "text": "大家半夜自己搬水泥去把整條馬路挖開"
+      },
+      {
+        "id": "C",
+        "text": "在社群網站上亂罵學校警衛為什麼不把地板變平"
+      },
+      {
+        "id": "D",
+        "text": "用立可白在破損地磚旁邊寫髒話抗議"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "運用政府正式設立的「市民服務專線」或「市政信箱」，加上具體照片證據！",
+    "explanation": {
+      "summary": "附上具體位置照片透過 1999 專線、首長信箱或向民意代表陳情，是公民參與並改善居住環境的正確管道。",
+      "steps": [
+        "準備清楚事實線索（地點＋照片）。",
+        "選擇合法申訴受理窗口。"
+      ],
+      "whyCorrect": "教導學生真實可用的公民問題解決工具。",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "合理陳情與建議管道"
+        },
+        "caption": "策略分析：合理陳情與建議管道"
+      },
+      "similarQuestion": {
+        "prompt": "這件事提醒我們向公部門提出建議時，準備什麼資料最能幫助他們迅速處理？",
+        "options": [
+          {
+            "id": "A",
+            "text": "確切路段位置、問題照片與具體危險說明"
+          },
+          {
+            "id": "B",
+            "text": "只有三個字的生氣貼圖"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超有效率！事實與具體證據最重要！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q009",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "人民參政與監督權利",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "民主國家中，除了「選舉」出喜歡的民意代表與首長之外，當已當選的公職人員嚴重失職不稱職時，人民也可以依法定程序行使「＿＿權」讓其提前下台。（請填兩個中文字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "罷免"
+      ]
+    },
+    "hint": "憲法保障人民的參政四權：選舉、＿＿、創制、複決！",
+    "explanation": {
+      "summary": "「選舉」選賢與能，「罷免」監督汰換失職公職人員，兩者共同落實主權在民。",
+      "steps": [
+        "複習公民四項直接參政權概念。"
+      ],
+      "whyCorrect": "認識民主社會不只投票當天有效，當選後仍有監督機制。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "人民參政與監督權利"
+        },
+        "caption": "公民策略筆記：人民參政與監督權利"
+      },
+      "similarQuestion": {
+        "prompt": "如果人民想直接對某項重大全國議題或法律案表達贊成或反對，可以參與哪一種投票？",
+        "options": [
+          {
+            "id": "A",
+            "text": "公民投票（公投）"
+          },
+          {
+            "id": "B",
+            "text": "猜拳大賽"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！公民投票就是直接民權的展現！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q010",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-civic-action",
+    "knowledgePointName": "校園自治提案行動步驟",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "如果你和同學想在學校推動「增加下課借用羽毛球拍數量」的提案，請排出最符合民主自治運作的步驟：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "【調查現況】先觀察下課器材室常借不到球拍的人數與損壞原因。"
+      },
+      {
+        "id": "2",
+        "text": "【撰寫提案】與夥伴討論預算與保管規則（例如損壞賠補與登記制度）。"
+      },
+      {
+        "id": "3",
+        "text": "【公開提案】在班會或兒童朝會／自治會提出方案並說明理由聽取質疑。"
+      },
+      {
+        "id": "4",
+        "text": "【討論表決與試辦】經代表與師長研議通過後試辦，定期檢討執行成果。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "先蒐集證據理由(1) → 擬定完整保管配套(2) → 會議公開說明(3) → 表決試辦並檢討(4)！",
+    "explanation": {
+      "summary": "有調查依據與配套方案的民主提案，遠比單純喊口號更容易成功獲得支持。",
+      "steps": [
+        "遵循「調研 → 方案 → 審議 → 實踐檢討」的公民提案邏輯。"
+      ],
+      "whyCorrect": "讓學生體驗從想法到落實政策的完整民主訓練。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "校園自治提案行動步驟"
+        },
+        "caption": "社會策略決策流程"
+      },
+      "similarQuestion": {
+        "prompt": "在第(2)步中，為什麼提案不能只寫「請學校買 50 支球拍」，還要附上「保管規則」？",
+        "options": [
+          {
+            "id": "A",
+            "text": "展現提案的負責任與永續性，回應他人對球拍容易遺失的擔心"
+          },
+          {
+            "id": "B",
+            "text": "為了讓字數看起來像武俠小說"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "思考超周全！好的提案必須幫大家想到後續配套！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q011",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "認識不同意見與媒體識讀",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "選舉期間，不同候選人對同一條捷運要不要從這條街經過，提出了截然不同的政見。身為有智慧的公民，我們應該如何評估投票對象？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只要收了候選人私下送的一千元現金就答應投票給他"
+      },
+      {
+        "id": "B",
+        "text": "查閱各候選人完整政見說明、可行性與過去表現，不輕信造謠抹黑或只看買票贈品"
+      },
+      {
+        "id": "C",
+        "text": "誰發的扇子和麵條比較好看就立刻投給誰"
+      },
+      {
+        "id": "D",
+        "text": "因為朋友說他長得帥就不看政見直接蓋章"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "投票選的是未來幾年的城市建設與誠信領袖！記得不能收賄買票喔（賄選犯法！）",
+    "explanation": {
+      "summary": "拒絕賄選買票與抹黑假消息，理性檢視政見與誠信能力，民主政治才會越來越好。",
+      "steps": [
+        "排除金錢賄選與外貌偏見，聚焦實質政見與誠信紀錄。"
+      ],
+      "whyCorrect": "培養未來的優質選民素養。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "認識不同意見與媒體識讀"
+        },
+        "caption": "策略分析：認識不同意見與媒體識讀"
+      },
+      "similarQuestion": {
+        "prompt": "若遇到有人私下塞紅包要求選舉時投給特定候選人，這是什麼違法行為？",
+        "options": [
+          {
+            "id": "A",
+            "text": "賄選（買票），應拒絕並檢舉"
+          },
+          {
+            "id": "B",
+            "text": "熱心環保公益"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！乾淨選舉從拒絕賄選開始！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q012",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-civic-action",
+    "knowledgePointName": "民主文化與包容度",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在一次民主投票中，支持 A 方案的人輸給了支持 B 方案的人。以下哪一種反應最能體現成熟的「民主風度」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "坦然接受投票結果並恭喜對方，同時保持理性監督與合作，期待方案順利幫助大家"
+      },
+      {
+        "id": "B",
+        "text": "在走廊把支持 B 方案的人的海報全部撕破丟進垃圾桶"
+      },
+      {
+        "id": "C",
+        "text": "號召朋友從今天起只要是投給 B 的人都不借他橡皮擦"
+      },
+      {
+        "id": "D",
+        "text": "直接宣布因為自己輸了所以剛剛那場投票不算數"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "勝不驕、敗不餒！輸贏只是一時意見選擇，大家還是同班同學與同一社區的夥伴！",
+    "explanation": {
+      "summary": "「輸得起、願意合作與和平監督」正是許多民主國家最珍貴的成熟公民風度。",
+      "steps": [
+        "辨識民主政治最重要的軟實力：尊重結果、和平交接與持續合作。"
+      ],
+      "whyCorrect": "民主不只是選舉投票的制度，更是一種日常生活相處的氣度。",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "民主文化與包容度"
+        },
+        "caption": "策略分析：民主文化與包容度"
+      },
+      "similarQuestion": {
+        "prompt": "反之，勝選的一方在獲得多數支持後應保持什麼態度？",
+        "options": [
+          {
+            "id": "A",
+            "text": "謙虛傾聽反對意見中的合理提醒，照顧全體成員利益"
+          },
+          {
+            "id": "B",
+            "text": "把沒投給自己的人全部排除在服務之外"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太讚了！勝選後更要服務所有人！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U05-Q013",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "公共預算分配大策略",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "預算只夠優先徹底解決兩項核心需求，從民主社會的「公共安全」與「正義照顧弱勢」原則出發，哪個分配決策最合適？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "全部 100 萬拿去買頂級音響放歌，路口和長輩摔倒再說"
+      },
+      {
+        "id": "B",
+        "text": "三項都不做，把錢平分發給社區裡跑得最快的人"
+      },
+      {
+        "id": "C",
+        "text": "優先換高級音響，只留 1 千元買兩支指揮棒放路口"
+      },
+      {
+        "id": "D",
+        "text": "優先投資 (1) 路口安全號誌與斑馬線，以及 (3) 長輩無障礙坡道與扶手，並先清潔圖書館冷氣濾網維持基本功能"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "在有限的公共預算下，應該先滿足「生命安全」與「基本無障礙需求」，還是「豪華娛樂」？",
+    "explanation": {
+      "summary": "資源有限時，公共決策應優先保障生命安全（交通號誌）與弱勢基本權益（無障礙環境），再談娛樂加值。",
+      "steps": [
+        "依急迫性與基本權益排序三項需求：安全(1)與無障礙(3) ＞ 音響升級(2)。"
+      ],
+      "whyCorrect": "這道題完整呼應競技場「資源分配與價值排序」的核心能力！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "公共預算分配大策略"
+        },
+        "caption": "策略分析：公共預算分配大策略"
+      },
+      "similarQuestion": {
+        "prompt": "如果後來經費充裕了想升級圖書館，還可以用什麼方式決定大家最想要圖書館添購什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "對各年齡層居民做需求問卷並公開投票"
+          },
+          {
+            "id": "B",
+            "text": "主委自己猜大家喜歡什麼直接買"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完美！需求問卷＋公開決策讓每一分錢都花在刀口上！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    },
+    "readingPassage": "【六年級公民策略競技場：社區經費 100 萬元分配任務】\n社區目前有三項緊急需求：\n1. 學校門口十字路口無號誌、常險象環生（安全危機）\n2. 社區圖書館冷氣稍微不涼，想換最新頂級音響（娛樂加分）\n3. 社區獨居長輩共用餐廳需要增設無障礙坡道與防滑扶手（弱勢照顧）"
+  },
+  {
+    "id": "SOCI-U05-Q014",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-civic-action",
+    "knowledgePointName": "公民不實資訊與群眾決策",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "從民主品質的角度來看，這個案例揭示了什麼重大危機？要如何讓未來的公共投票更健康？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只要投票結果出來了，就算背後全靠騙人的假情報也值得鼓勵"
+      },
+      {
+        "id": "B",
+        "text": "應該立刻把社區裡所有的樹木和花朵都砍光省得麻煩"
+      },
+      {
+        "id": "C",
+        "text": "假訊息會操弄恐懼進而扭曲真實的民主決定；未來應要求公開專業檢驗報告、舉行事前事實說明會與查核機制"
+      },
+      {
+        "id": "D",
+        "text": "表示任何事都不需要投票，直接讓散播假消息的人當鎮長就好"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "民主的品質取決於選民是否掌握「真實正確的資訊」！如果大家是被假情報嚇到投票，結果會好嗎？",
+    "explanation": {
+      "summary": "健康民主建立在「充分正確的公開資訊」之上；打擊假訊息與舉辦專業事實說明會是維持民主品質的防線。",
+      "steps": [
+        "連結單元三媒體識讀（假訊息查證）與單元四民主投票（知情決定）。"
+      ],
+      "whyCorrect": "整合社會科兩大單元知識的壓軸深度思考題！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "公民不實資訊與群眾決策"
+        },
+        "caption": "策略分析：公民不實資訊與群眾決策"
+      },
+      "similarQuestion": {
+        "prompt": "因此公民在投下公共議題重要一票前，最重要的自我期許是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "查證客觀事實與正反論據，不被恐慌煽動而草率做決定"
+          },
+          {
+            "id": "B",
+            "text": "閉上眼睛隨便蓋在最順眼的那個字上面"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太棒了！有查證習慣的公民，是民主社會最堅固的基石！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    },
+    "readingPassage": "某社區表決「要不要砍掉百年老榕樹改建停車格」前一天，有人在網路散播假消息說「老榕樹裡面有有毒毒蛇晚上會咬人」，導致許多沒查證的居民在恐慌下投了贊成砍樹票。"
+  },
+  {
+    "id": "SOCI-U05-Q015",
+    "subjectId": "social",
+    "unitId": "social-unit-05",
+    "knowledgePointId": "soc-democracy",
+    "knowledgePointName": "校園與社會民主實踐總結",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "下列哪一個情境同時展現了「法治保障權益」、「民主多數尊重少數」與「公共參與責任」三項素養？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "完全沒問任何學生意見，也不考慮行動不便同學能不能上下車就出發"
+      },
+      {
+        "id": "B",
+        "text": "六年級各班先依校規擬定畢業旅行草案，經公開討論聽取身障生無障礙需求並修改路線後表決，最後全體共同遵守集合安全約定"
+      },
+      {
+        "id": "C",
+        "text": "少數兩位同學說服不了大家就偷偷把遊覽車輪胎放氣取消活動"
+      },
+      {
+        "id": "D",
+        "text": "表決贏的同學要求沒投票給同一地點的同學全部自己走路去"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "找出同時包含「守規則、考量少數需求調整方案、公平表決、共同守約」的完整流程！",
+    "explanation": {
+      "summary": "聽取身障同儕需求納入路線修正（尊重少數＋基本權益）、表決通過並遵守安全約定（法治與責任），完美展現公民素養。",
+      "steps": [
+        "檢查四要素：法規依據、聽取弱勢需求、多數表決、守約責任。"
+      ],
+      "whyCorrect": "為社會科五個單元做出圓滿收束與實踐示範！",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "校園與社會民主實踐總結"
+        },
+        "caption": "策略分析：校園與社會民主實踐總結"
+      },
+      "similarQuestion": {
+        "prompt": "在這個故事裡，考量身障同學無障礙需求而微調旅遊路線，展現了什麼價值？",
+        "options": [
+          {
+            "id": "A",
+            "text": "平等共融與尊重少數權益"
+          },
+          {
+            "id": "B",
+            "text": "浪費大家討論時間"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "恭喜破關！你已經具備超優秀的現代小公民智慧了！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元四第二課：民主社會的運作",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  }
+]

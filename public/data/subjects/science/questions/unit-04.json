@@ -1,0 +1,1105 @@
+[
+  {
+    "id": "SCIE-U04-Q001",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-compass",
+    "knowledgePointName": "指北針受地磁與磁鐵影響",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在沒有其他磁鐵與通電電線干擾的情況下，把指北針水平擺在桌面上靜止後，指針的箭頭（N極，通常塗有顏色）通常會指向哪個方位？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "東方（太陽升起方向）"
+      },
+      {
+        "id": "B",
+        "text": "西方"
+      },
+      {
+        "id": "C",
+        "text": "一直不停旋轉無法停下"
+      },
+      {
+        "id": "D",
+        "text": "北方（受地球磁場地磁影響）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "它的名字就叫「指『北』針」喔！地球本身就像一個大磁鐵。",
+    "explanation": {
+      "summary": "地球是一個巨大的磁體，指北針受地磁吸引，靜止時 N 極大致指向北方、S 極指向南方。",
+      "steps": [
+        "認識地磁基本現象與指北針基準方向（北）。"
+      ],
+      "whyCorrect": "做後面「通電導線使磁針偏轉」實驗前，必先確定基準方向！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "指北針受地磁與磁鐵影響"
+        },
+        "caption": "科學觀察圖示：指北針受地磁與磁鐵影響"
+      },
+      "similarQuestion": {
+        "prompt": "操作指北針時發現指針不管怎麼轉都固定指向旁邊的鐵製鉛筆盒，為什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "受到鐵製品或磁鐵干擾（實驗時桌邊應清空鐵製品與磁鐵）"
+          },
+          {
+            "id": "B",
+            "text": "指北針壞掉沒電了"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超棒！這就是實驗守則第一條：清除周邊磁性金屬干擾物！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q002",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "通電導線產生磁場與偏轉方向",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "將一條筆直電線「南北向」拉直放在指北針的正上方，當接通電池形成通路（電流通過）的瞬間，指北針會有什麼反應？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "指針會瞬間融化不見"
+      },
+      {
+        "id": "B",
+        "text": "指針完全紋絲不動"
+      },
+      {
+        "id": "C",
+        "text": "指北針的指針會立刻發生偏轉"
+      },
+      {
+        "id": "D",
+        "text": "指北針會發出清脆的音樂聲"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "奧斯特 (Oersted) 發現的電與磁神奇關聯：通電的電線周圍會產生什麼？",
+    "explanation": {
+      "summary": "通電導線周圍會產生磁場（電流磁效應），使原本指向北方的磁針偏轉。",
+      "steps": [
+        "確認核心現象：通路電流 → 產生磁場 → 磁針偏轉。"
+      ],
+      "whyCorrect": "這正是進入電磁學世界最震撼的起點實驗！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "通電導線產生磁場與偏轉方向"
+        },
+        "caption": "科學觀察圖示：通電導線產生磁場與偏轉方向"
+      },
+      "similarQuestion": {
+        "prompt": "如果把電池拿掉或開關打開形成「斷路（沒有電流）」，偏轉的磁針會怎麼樣？",
+        "options": [
+          {
+            "id": "A",
+            "text": "磁場消失，磁針慢慢轉回指向原本的北方"
+          },
+          {
+            "id": "B",
+            "text": "永遠停在偏轉角度不動"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！斷電後磁場消失，地磁就會把指針帶回北方！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q003",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "電線方向與偏轉觀察",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "為什麼在開始「通電電線使指北針偏轉」實驗時，老師通常會要求把電線的方向先拉成與靜止指針平行的「南北方向」，而不是「東西方向」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "為了讓電流跑得比較慢一點"
+      },
+      {
+        "id": "B",
+        "text": "因為電線產生的磁場方向與電線垂直；若電線原本是南北向，產生的磁場就會把指針明顯往東或往西推開，最容易觀察到大幅偏轉"
+      },
+      {
+        "id": "C",
+        "text": "因為電線在東西方向絕對無法通電"
+      },
+      {
+        "id": "D",
+        "text": "因為電池規定只能朝向南方擺放"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "通電電線產生的磁力線會把指針推向和電線「垂直」的方向！如果原本指針就指向北方，電線也排南北向，一通電就會往左(西)或右(東)明顯擺開喔！",
+    "explanation": {
+      "summary": "導線與靜止磁針平行（皆南北向）時，導線產生的東西向磁場能產生最大最清楚的偏轉角度。",
+      "steps": [
+        "比較導線「平行於指針」vs「垂直於指針」的推力效果。"
+      ],
+      "whyCorrect": "很多學生照做實驗卻不懂為什麼要先「對齊南北向」，這題幫你徹底打通原理！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "電線方向與偏轉觀察"
+        },
+        "caption": "科學觀察圖示：電線方向與偏轉觀察"
+      },
+      "similarQuestion": {
+        "prompt": "若把通電電線故意排成「東西方向」放在指北針正上方，看到的偏轉通常會比較大還是幾乎看不出偏轉？",
+        "options": [
+          {
+            "id": "A",
+            "text": "幾乎不偏轉或只微弱晃動（因磁場本來就朝南北向）"
+          },
+          {
+            "id": "B",
+            "text": "會偏轉 3600 度"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "實驗現象抓得超級準！這就是擺對方向的重要性！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q004",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "實驗安全與短路提醒",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "進行「直導線通電讓磁針偏轉」實驗時，因為導線直接連接電池兩極形成接近「短路」的大電流狀態，所以每測完一次應該立刻斷開電源，不可長時間接通，避免電池與電線發燙危險。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "記不記得科學實驗安全守則？直接把電線接在電池正負極而不經燈泡會發生什麼事？",
+    "explanation": {
+      "summary": "True！單純導線直接接電池電阻極小，電流很大且電線電池會迅速發燙消耗電力，必須點放測試、隨手斷電！",
+      "steps": [
+        "牢記電學實驗鐵則：觀察偏轉後立即放開開關或接線，嚴防過熱燙傷。"
+      ],
+      "whyCorrect": "這完全呼應 SRS 第 13.2.5 節「安全實驗守則」要求！",
+      "wrongOptionsReason": {
+        "F": "導線直接短接電池真的很快會發燙！實驗時一定要測量完馬上斷電喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "實驗安全與短路提醒"
+        },
+        "caption": "科學觀察圖示：實驗安全與短路提醒"
+      },
+      "similarQuestion": {
+        "prompt": "如果在實驗時發現電池和電線手摸覺得很燙了，第一步該怎麼處理？",
+        "options": [
+          {
+            "id": "A",
+            "text": "立刻斷開電源停止通電並讓電池冷卻"
+          },
+          {
+            "id": "B",
+            "text": "多加三顆電池並聯繼續緊握不放"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "安全觀念滿分！立刻斷電降溫保護自己與器材！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q005",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "電流方向對偏轉的影響",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "保持電線在指北針「正上方」，本來電池正極朝北時指針順時針偏轉。如果我們把「電池的正負極方向反過來接」，指北針會發生什麼變化？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "指針依然往一模一樣的順時針方向偏轉"
+      },
+      {
+        "id": "B",
+        "text": "指針會瞬間停住指向東方永遠不動"
+      },
+      {
+        "id": "C",
+        "text": "電池會把指北針吸到天花板"
+      },
+      {
+        "id": "D",
+        "text": "指針會往「相反方向（逆時針）」偏轉"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "電池反接代表「電流方向顛倒」了！電流方向改變，磁場方向也會……。",
+    "explanation": {
+      "summary": "電流方向反轉，導線周圍的磁場方向隨之反轉，導致磁針偏轉方向相反。",
+      "steps": [
+        "記憶規則：電線位置不變，電流反向 → 磁針偏轉方向反向。"
+      ],
+      "whyCorrect": "操縱變因（電流方向）對結果的影響是必考核心！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "電流方向對偏轉的影響"
+        },
+        "caption": "科學觀察圖示：電流方向對偏轉的影響"
+      },
+      "similarQuestion": {
+        "prompt": "如果實驗中同時把「電池反接」，又同時把電線「從上方移到指北針下方」呢？（負負得正原理！）",
+        "options": [
+          {
+            "id": "A",
+            "text": "兩次反向相抵，偏轉方向反而跟原來相同"
+          },
+          {
+            "id": "B",
+            "text": "指針直接消失"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "哇！連續反轉兩次就會變回原方向，邏輯超強！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q006",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-compass",
+    "knowledgePointName": "指北針使用注意",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在使用指北針判斷方位時，應該怎麼擺放指北針讀數才最準確？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "放在正在通電的大電磁鐵旁邊讀數"
+      },
+      {
+        "id": "B",
+        "text": "邊跑跳邊上下甩動指北針"
+      },
+      {
+        "id": "C",
+        "text": "將指北針平放於水平桌面或手掌心，遠離磁鐵與鐵製品等干擾物"
+      },
+      {
+        "id": "D",
+        "text": "把指北針垂直立起來貼在鐵門上"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "水平靜止＋遠離磁性金屬干擾！",
+    "explanation": {
+      "summary": "水平放置避免指針卡住，遠離鐵磁物質才能正確感應微弱地磁。",
+      "steps": [
+        "列舉正確操作步驟。"
+      ],
+      "whyCorrect": "培養良好的科學測量工具操作習慣。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "指北針使用注意"
+        },
+        "caption": "科學觀察圖示：指北針使用注意"
+      },
+      "similarQuestion": {
+        "prompt": "把指北針放在「實木書桌」上跟放在「鐵皮櫃」上，哪個地方指北針比較準？",
+        "options": [
+          {
+            "id": "A",
+            "text": "實木書桌（非鐵磁性材質不干擾地磁）"
+          },
+          {
+            "id": "B",
+            "text": "鐵皮櫃上"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！木頭和塑膠都不會干擾指北針！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q007",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "導線上下位置改變的影響",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在同一組通路（電池方向完全不變）下，原本電線放在指北針「上方」時，指針 N 極向東偏轉；現在不改電池正負極，只是把電線改放到指北針的「下方」，指針 N 極會怎麼偏轉？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "改指向正南方"
+      },
+      {
+        "id": "B",
+        "text": "向西偏轉（與原本相反方向）"
+      },
+      {
+        "id": "C",
+        "text": "一樣向東偏轉"
+      },
+      {
+        "id": "D",
+        "text": "完全停止在正北方不動"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "電流就像一條河流繞出圈圈的磁場，在電線上面水往東流，在電線底下磁場就會往……？",
+    "explanation": {
+      "summary": "通電導線產生環繞導線的圓形磁場，因此導線「上方」與「下方」的磁場方向正好相反！",
+      "steps": [
+        "想像磁場環繞電線：上方磁針向右推、下方磁針便被向左推。"
+      ],
+      "whyCorrect": "這幫助學生理解磁場是立體環繞在電線周圍，而非只有單一方向。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "導線上下位置改變的影響"
+        },
+        "caption": "科學觀察圖示：導線上下位置改變的影響"
+      },
+      "similarQuestion": {
+        "prompt": "因此若想在「電線放在下方」時也看到「和電線在上方時一樣向東偏」，可以配合改動哪個設定？",
+        "options": [
+          {
+            "id": "A",
+            "text": "同時將電池正負極反接"
+          },
+          {
+            "id": "B",
+            "text": "把電池拿走不接電"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！上下互換＋正負反接＝回到原偏轉方向！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q008",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "電線與磁針距離及電池數量對偏轉角度的影響",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "想讓指北針偏轉得「更明顯（偏轉角度更大）」，在實驗操作上可以採用下列哪一種方法？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "把電線更貼近指北針，或「串聯」兩顆電池增強電流（或將電線繞成多圈線圈）"
+      },
+      {
+        "id": "B",
+        "text": "把電線拿高到距離指北針一公尺遠的空中"
+      },
+      {
+        "id": "C",
+        "text": "把電池數量減少成零顆"
+      },
+      {
+        "id": "D",
+        "text": "把電線剪斷形成斷路"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "磁場強弱取決於「距離越近越強」以及「電流越大／線圈數越多磁場越強」！",
+    "explanation": {
+      "summary": "縮短距離、串聯增加電池數（加大電流）、繞成多匝線圈都能增強磁場，讓指針偏轉角度變大。",
+      "steps": [
+        "歸納三大增幅變因：近距離、大電流（串聯電池）、多線圈。"
+      ],
+      "whyCorrect": "這正好為下一課製作強力「電磁鐵」預埋伏筆！",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "電線與磁針距離及電池數量對偏轉角度的影響"
+        },
+        "caption": "科學觀察圖示：電線與磁針距離及電池數量對偏轉角度的影響"
+      },
+      "similarQuestion": {
+        "prompt": "把單一條電線改成「同一方向繞成 10 圈的線圈」罩住指北針並通電，偏轉角度會？",
+        "options": [
+          {
+            "id": "A",
+            "text": "明顯比單一條電線大非常多"
+          },
+          {
+            "id": "B",
+            "text": "完全變成 0 度"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！10 圈的磁場疊加起來效果超強！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q009",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-compass",
+    "knowledgePointName": "指北針偏轉角度上限探討",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "當只用單一條通電直導線（南北向）放在指北針上方並逐步加大電流時，指針偏轉角度最多會從 0° 接近偏轉到「＿＿」度（即完全垂直於原本南北向的東西向），而不會一直轉到 180° 指往正南方。（填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "90",
+        "90度"
+      ]
+    },
+    "hint": "地磁往「北」拉，電線磁場往「東（或西）」拉，當電線磁場強到壓過地磁時，角度最多跟北方夾幾度（垂直角）？",
+    "explanation": {
+      "summary": "東西向垂直於南北向，因此直導線磁場再強最多只能使磁針接近偏轉 90°（與電線垂直方向）。",
+      "steps": [
+        "分析合力方向：地磁向北 + 導線磁場向東 → 合力介於 0° 到 90° 之間。"
+      ],
+      "whyCorrect": "這是不死背課本也能想通的向量合力概念！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "指北針偏轉角度上限探討"
+        },
+        "caption": "科學觀察圖示：指北針偏轉角度上限探討"
+      },
+      "similarQuestion": {
+        "prompt": "如果觀察到通電後磁針偏轉了 45°，代表此時這位置「地磁力」和「電線磁力」誰比較強或相當？",
+        "options": [
+          {
+            "id": "A",
+            "text": "兩個互相垂直的磁力大小差不多相當"
+          },
+          {
+            "id": "B",
+            "text": "地磁突然消失變成零"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "物理直覺太厲害了！45 度剛好代表向北與向東兩股力量一樣大！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q010",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "電線使磁針偏轉控制變因實驗",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "如果要進行「探討電池串聯顆數（1 顆 vs 2 顆）是否影響磁針偏轉角度」的實驗，請排出科學嚴謹的操作順序：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "固定指北針平放桌面，保持電線與指針平行且緊貼玻璃上方（控制變因一致）。"
+      },
+      {
+        "id": "2",
+        "text": "先接通 1 顆新電池電源，迅速讀取並記錄指北針最大偏轉角度後斷電。"
+      },
+      {
+        "id": "3",
+        "text": "不移動指北針與電線位置，改串聯 2 顆相同新電池（操縱變因改變）。"
+      },
+      {
+        "id": "4",
+        "text": "接通電源觀察並比較兩次偏轉角度紀錄，完成後馬上斷開電池防止發燙。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "先固定控制變因(1) → 測單顆基準組(2) → 僅改變電池數(3) → 比對結果並安全斷電(4)！",
+    "explanation": {
+      "summary": "每次實驗只改變一項「操縱變因（電池數）」，其餘電線距離、方向、電池新舊全部維持不變！",
+      "steps": [
+        "確認控制變因與操縱變因分離原則。"
+      ],
+      "whyCorrect": "培養高年級正確設計科學對比實驗的能力。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "電線使磁針偏轉控制變因實驗"
+        },
+        "caption": "科學觀察圖示：電線使磁針偏轉控制變因實驗"
+      },
+      "similarQuestion": {
+        "prompt": "在步驟(3)中，如果一邊增加電池數量，同時又把電線拿高 10 公分，這樣能準確推論是誰影響了角度嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不能！同時改變兩個變因會讓結果無法判斷因果"
+          },
+          {
+            "id": "B",
+            "text": "可以，變動越多越準確"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常標準的科學素養！一次只能變動一個操縱變因！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q011",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-compass",
+    "knowledgePointName": "指北針與磁鐵交互作用",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "如果我們不接通任何電線，直接拿一根磁鐵的「N 極」慢慢靠近桌上靜止指北針的「N 極（箭頭尖端）」，會觀察到什麼現象？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "磁鐵 N 極會讓指北針玻璃蓋變成磁鐵"
+      },
+      {
+        "id": "B",
+        "text": "磁鐵 N 極會把指北針的 N 極推開（同極相斥），同時吸引另一端的 S 極轉過來"
+      },
+      {
+        "id": "C",
+        "text": "磁鐵 N 極會把指北針 N 極緊緊吸住不放"
+      },
+      {
+        "id": "D",
+        "text": "指北針會直接停止並指回正北方不受影響"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "複習四年級學過的磁極定律：同極相＿、異極相＿！",
+    "explanation": {
+      "summary": "指北針的指針本身就是一塊可自由轉動的小磁鐵，因此遵守「同極相斥、異極相吸」。",
+      "steps": [
+        "N 對 N → 相斥推開；N 對 S → 相吸轉向。"
+      ],
+      "whyCorrect": "理解磁針本身就是輕巧小磁鐵，就能推導出它跟地球和磁鐵互動的所有行為！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "指北針與磁鐵交互作用"
+        },
+        "caption": "科學觀察圖示：指北針與磁鐵交互作用"
+      },
+      "similarQuestion": {
+        "prompt": "照「異極相吸」的道理，既然指北針的「N 極」總是指向地理的北方，那麼地球「地理北方」附近的地磁磁極相當於大磁鐵的哪一極？",
+        "options": [
+          {
+            "id": "A",
+            "text": "地磁的 S 極（異極吸引磁針 N 極向北）"
+          },
+          {
+            "id": "B",
+            "text": "地磁的 N 極"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "哇！！你連這個地球磁場小祕密都推想出來了，超強！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q012",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "並聯與串聯電池比較預習",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "若用兩顆電量相同的全新電池，「串聯」接通導線和「並聯」接通同一位置的導線相比，哪一種接法能讓指北針偏轉角度明顯更大？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "串聯兩顆電池（提供兩倍電壓與更大電流，磁場較強）"
+      },
+      {
+        "id": "B",
+        "text": "並聯兩顆電池偏轉比較大"
+      },
+      {
+        "id": "C",
+        "text": "串聯和並聯都會讓磁針角度變成 0°"
+      },
+      {
+        "id": "D",
+        "text": "把電池倒過來放偏轉最大"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "回憶一下電池「串聯」會讓燈泡更亮、電流更大；「並聯」電流大小和單顆一樣喔！",
+    "explanation": {
+      "summary": "電池串聯電流增強使磁場變大、指針偏轉角度更大；並聯雖較持久但電流與單顆相近，偏轉幅度近似 1 顆電池。",
+      "steps": [
+        "連結電路學（串並聯電流大小）與電磁學（電流大小決定磁力大小）。"
+      ],
+      "whyCorrect": "防止學生把「兩顆電池」一概認為一定變強，而不分串聯或並聯！",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "並聯與串聯電池比較預習"
+        },
+        "caption": "科學觀察圖示：並聯與串聯電池比較預習"
+      },
+      "similarQuestion": {
+        "prompt": "為了延長這套實驗裝置不發燙又安全地觀察較久，除了控制時間，電路裡可串聯一個什麼元件限流保護（如果只是觀察微弱偏轉）？",
+        "options": [
+          {
+            "id": "A",
+            "text": "小燈泡（既能限流防止完全短路，還能同步顯示有無通電）"
+          },
+          {
+            "id": "B",
+            "text": "再加十條裸銅線"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超實用的實驗小撇步！串接小燈泡能防過熱又能當通電指示燈！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q013",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "未知電池極性與方向偵測推理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "請用科學邏輯推論：神秘黑盒子現在送出的電流在電線裡是往哪個方向流動？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "由「南往北」流（與標準方向相同）"
+      },
+      {
+        "id": "B",
+        "text": "由「東往西」橫切過去"
+      },
+      {
+        "id": "C",
+        "text": "盒子裡根本沒有電池、電線是斷路狀態"
+      },
+      {
+        "id": "D",
+        "text": "由「北往南」流（與標準測試方向相反）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "電線位置都保持在「正上方」沒有移動！只是磁針偏轉從「向西」變成了相反的「向東」，代表電流方向……？",
+    "explanation": {
+      "summary": "電線與指針相對位置不變，磁針偏轉方向相反（西→東），故電流方向必然相反（由北往南流）！",
+      "steps": [
+        "固定位置（電線在上方）。",
+        "觀察結果（西→東，反向）。",
+        "反推電流方向相反（由南往北 → 由北往南）。"
+      ],
+      "whyCorrect": "真正像偵探與科學家一樣，用已知規則反推看不見的電流方向！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "未知電池極性與方向偵測推理"
+        },
+        "caption": "科學觀察圖示：未知電池極性與方向偵測推理"
+      },
+      "similarQuestion": {
+        "prompt": "這道機關其實就等同生活中哪一種基礎電表的核心運作原理？",
+        "options": [
+          {
+            "id": "A",
+            "text": "檢流計（利用微弱電流讓指針偏轉方向與大小來偵測電流方向）"
+          },
+          {
+            "id": "B",
+            "text": "水銀溫度計"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！你剛剛親手用邏輯模擬了一台簡易檢流計！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    },
+    "readingPassage": "【實驗室密室解鎖機關】\n桌上有一組被黑膠帶包住正負極的電池盒，只知道電線平放在指北針「正上方」（電線為南北向）。通電前我們曾先記住測試標準：「當電流由南往北流過指北針正上方時，磁針 N 極會向西（左）偏轉」。\n現在接通神秘黑盒子，我們看到指北針 N 極向「東（右）」偏轉了！"
+  },
+  {
+    "id": "SCIE-U04-Q014",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-current-magnet",
+    "knowledgePointName": "跨高度位置與方向雙變因判斷",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "繼續上一個規則：「電線在指北針正上方、電流由南向北時，指針 N 極向西偏」。現在有位同學把「電池反向（改成由北向南流）」並且把電線「移到指北針正下方」。通電瞬間指針 N 極會朝哪個方向偏轉？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "完全不會動維持正北"
+      },
+      {
+        "id": "B",
+        "text": "轉 180° 指向正南"
+      },
+      {
+        "id": "C",
+        "text": "依然向「西」偏轉"
+      },
+      {
+        "id": "D",
+        "text": "向「東」偏轉"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "把原本狀態想像成「＋1」，變換電流方向乘以「－1」，把電線從上方移到下方再乘以「－1」！結果是……？",
+    "explanation": {
+      "summary": "電流方向反轉（使方向反一次：西→東），位置上下對調（再反一次：東→西），負負得正仍向西偏！",
+      "steps": [
+        "基準：上方＋南向北 ＝ 西偏。",
+        "條件1改電流為北向南 → 變東偏。",
+        "條件2改電線到下方 → 又反回西偏！"
+      ],
+      "whyCorrect": "這類雙重變因切換是自然考試中最常考倒粗心同學的大魔王題，掌握分步反推法就絕對不會錯！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "跨高度位置與方向雙變因判斷"
+        },
+        "caption": "科學觀察圖示：跨高度位置與方向雙變因判斷"
+      },
+      "similarQuestion": {
+        "prompt": "如果要從這個「向西偏」的狀態再變成「向東偏」，只要再做幾次反轉調整？",
+        "options": [
+          {
+            "id": "A",
+            "text": "只反轉其中「一項」條件（只換電池方向，或只移回電線上方）"
+          },
+          {
+            "id": "B",
+            "text": "兩項同時再各換一次"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！單次改變才會翻轉結果！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U04-Q015",
+    "subjectId": "science",
+    "unitId": "science-unit-04",
+    "knowledgePointId": "sci-compass",
+    "knowledgePointName": "雙導線磁場抵銷情境題",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "如果我們把一條「來回對折平行靠在一起」的雙股電線（電流一條往北、緊鄰的另一條往南，兩股電流大小相等方向相反）放在指北針正上方通電，指北針會有什麼驚奇反應？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "指針會飛出盤面指向上空"
+      },
+      {
+        "id": "B",
+        "text": "幾乎不會偏轉（兩股相反方向電流產生的相反磁場互相抵銷了）"
+      },
+      {
+        "id": "C",
+        "text": "磁力加倍變成 200 倍把指北針炸開"
+      },
+      {
+        "id": "D",
+        "text": "會同時往東又往西分裂成兩根針"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "一股水流把針往東推、同時緊靠著的另一股相反電流把針用一樣大的力氣往西推！合起來會如何？",
+    "explanation": {
+      "summary": "兩條緊鄰且大小相等、方向相反的電流會產生完全相反的磁場而互相抵銷（這正是精密電子線材用雙絞線抗磁場干擾的原理！）。",
+      "steps": [
+        "推演兩股電流磁場方向：一推東、一推西 → 力大小相等方向相反 → 合力為零。"
+      ],
+      "whyCorrect": "從基礎實驗延伸到生活抗磁干擾物理應用，超精彩！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-compass",
+        "params": {
+          "topic": "雙導線磁場抵銷情境題"
+        },
+        "caption": "科學觀察圖示：雙導線磁場抵銷情境題"
+      },
+      "similarQuestion": {
+        "prompt": "如果兩條電線電流方向「完全相同（同時都往北流）」靠在一起，結果又會變成什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "磁場疊加變強（偏轉更明顯）"
+          },
+          {
+            "id": "B",
+            "text": "互相抵銷不偏轉"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太強了！同方向疊加就是下一課電磁鐵線圈的核心秘密！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "四-1：指北針",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "daily_main_unit",
+    "title": "每日主力單元挑戰",
+    "description": "完成 1 個單元關卡練習（至少答完該難度題組）",
+    "category": "mainUnit",
+    "target": 1,
+    "rewardCoins": 250,
+    "rewardXp": 120,
+    "rewardStars": 2
+  },
+  {
+    "id": "daily_wrong_review",
+    "title": "錯題溫故知新",
+    "description": "前往「錯題本」複習 2 題舊錯題並確認理解（若無錯題可直接領取勉勵獎勵或完成短複習）",
+    "category": "wrongReview",
+    "target": 2,
+    "rewardCoins": 200,
+    "rewardXp": 100,
+    "rewardStars": 1
+  },
+  {
+    "id": "daily_short_review",
+    "title": "每日知識快充 5 題",
+    "description": "今天累積回答 5 道以上任何科目的題目",
+    "category": "shortReview",
+    "target": 5,
+    "rewardCoins": 180,
+    "rewardXp": 90,
+    "rewardStars": 1
+  },
+  {
+    "id": "daily_comprehensive",
+    "title": "考前衝刺綜合挑戰",
+    "description": "完成 1 次跨單元模擬考或挑戰（★★★）難度練習",
+    "category": "comprehensive",
+    "target": 1,
+    "rewardCoins": 320,
+    "rewardXp": 150,
+    "rewardStars": 3
+  }
+]

@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "ENGL-U05-Q001",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "點餐常用問答",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "餐廳服務生問你 \"What would you like to eat?\"，下列哪一個回答最自然有禮貌？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I am twelve years old."
+      },
+      {
+        "id": "B",
+        "text": "Yes, it is a yellow dog."
+      },
+      {
+        "id": "C",
+        "text": "Good night, see you tomorrow."
+      },
+      {
+        "id": "D",
+        "text": "I’d like some noodles, please."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "問「你想吃點什麼？」，要用「I would like... / I’d like...（我想要…）」並加上食物名稱！",
+    "explanation": {
+      "summary": "What would you like to eat? → I’d like + 餐點 + please.",
+      "steps": [
+        "I’d like ＝ I would like（我想要）。"
+      ],
+      "whyCorrect": "Topic 2 最核心的禮貌點餐對話句型。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "點餐常用問答"
+        },
+        "caption": "點餐常用問答"
+      },
+      "similarQuestion": {
+        "prompt": "如果想問「你想喝點什麼？」，把最後的 eat 換成什麼字？",
+        "options": [
+          {
+            "id": "A",
+            "text": "drink"
+          },
+          {
+            "id": "B",
+            "text": "sleep"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! What would you like to drink?"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "What would you like to eat? I would like some noodles, please."
+  },
+  {
+    "id": "ENGL-U05-Q002",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-food-vocab",
+    "knowledgePointName": "餐點與飲料單字",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在餐廳點套餐時，想點「玉米濃湯」和「紅茶」，英文對應哪一組單字？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ice cream and water"
+      },
+      {
+        "id": "B",
+        "text": "beef noodles and orange juice"
+      },
+      {
+        "id": "C",
+        "text": "corn soup and black tea"
+      },
+      {
+        "id": "D",
+        "text": "fried rice and milk"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "corn（玉米）、soup（湯）、black tea（紅茶，注意英文不說 red tea 喔！）",
+    "explanation": {
+      "summary": "紅茶英文是 black tea（因茶葉呈深褐色），綠茶才是 green tea；玉米濃湯為 corn soup。",
+      "steps": [
+        "corn(玉米)+soup(湯)",
+        "紅茶＝black tea。"
+      ],
+      "whyCorrect": "「black tea 紅茶」是台灣學生超容易直譯成 red tea 的必考重點！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "餐點與飲料單字"
+        },
+        "caption": "餐點與飲料單字"
+      },
+      "similarQuestion": {
+        "prompt": "英文裡的「green tea」是指哪種茶？",
+        "options": [
+          {
+            "id": "A",
+            "text": "綠茶"
+          },
+          {
+            "id": "B",
+            "text": "青草茶"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Correct! green tea is 綠茶!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "fried chicken, French fries, corn soup, black tea"
+  },
+  {
+    "id": "ENGL-U05-Q003",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "內用或外帶問答",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "結帳時店員常問 \"For here or to go?\"，如果你要把餐點「帶回家吃（外帶）」，應該回答？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I don’t have a pen."
+      },
+      {
+        "id": "B",
+        "text": "To go, please."
+      },
+      {
+        "id": "C",
+        "text": "For here, please."
+      },
+      {
+        "id": "D",
+        "text": "You’re welcome."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "在這裡吃是 For here；要帶走（go）就是……？",
+    "explanation": {
+      "summary": "For here（內用），To go（外帶）。",
+      "steps": [
+        "here(這裡)→內用；go(帶走)→外帶。"
+      ],
+      "whyCorrect": "出國與日常餐廳點餐必備高頻對話。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "內用或外帶問答"
+        },
+        "caption": "內用或外帶問答"
+      },
+      "similarQuestion": {
+        "prompt": "如果想「在店裡面享用」，要怎麼回答？",
+        "options": [
+          {
+            "id": "A",
+            "text": "For here, please."
+          },
+          {
+            "id": "B",
+            "text": "To go, please."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! For here, please!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "For here or to go? To go, please."
+  },
+  {
+    "id": "ENGL-U05-Q004",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "點餐禮貌回答",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "當店員問 \"Would you like some French fries?\"（你要來點薯條嗎？），如果不需要時，比較有禮貌的說法是 \"No, thank you.\"。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "True / 正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "False / 錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "拒絕別人好意時加上 thank you 會很有禮貌喔！",
+    "explanation": {
+      "summary": "True！接受用 \"Yes, please.\"，婉拒用 \"No, thank you.\"（或 No, thanks.）。",
+      "steps": [
+        "肯定禮貌：Yes, please.",
+        "否定禮貌：No, thank you."
+      ],
+      "whyCorrect": "培養跨文化禮貌對話習慣。",
+      "wrongOptionsReason": {
+        "F": "在英語對話中 \"No, thank you.\" 正是最標準有禮貌的婉拒方式喔！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "點餐禮貌回答"
+        },
+        "caption": "點餐禮貌回答"
+      },
+      "similarQuestion": {
+        "prompt": "如果要接受對方的提議，應該說？",
+        "options": [
+          {
+            "id": "A",
+            "text": "Yes, please."
+          },
+          {
+            "id": "B",
+            "text": "No, please."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Right! Yes, please!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Would you like some fries with that? Yes, please."
+  },
+  {
+    "id": "ENGL-U05-Q005",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-food-vocab",
+    "knowledgePointName": "餐點聽力選擇",
+    "difficulty": "basic",
+    "type": "listening",
+    "question": "【聽力點餐】聽聽看客人點了哪兩樣東西？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "熱狗堡 ＋ 柳橙汁"
+      },
+      {
+        "id": "B",
+        "text": "義大利麵 ＋ 牛奶"
+      },
+      {
+        "id": "C",
+        "text": "炸雞塊 ＋ 紅茶"
+      },
+      {
+        "id": "D",
+        "text": "起司漢堡 ＋ 蘋果汁"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "專心聽兩個名詞：cheese-burger 和 apple ____!",
+    "explanation": {
+      "summary": "cheeseburger（起司漢堡）與 apple juice（蘋果汁）。",
+      "steps": [
+        "聽辨單字 cheeseburger 與 apple juice。"
+      ],
+      "whyCorrect": "生活聽力點餐直接應用。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "餐點聽力選擇"
+        },
+        "caption": "餐點聽力選擇"
+      },
+      "similarQuestion": {
+        "prompt": "如果想點「柳橙汁」，只要把 apple 換成？",
+        "options": [
+          {
+            "id": "A",
+            "text": "orange"
+          },
+          {
+            "id": "B",
+            "text": "corn"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes, orange juice!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "I would like a cheeseburger and apple juice."
+  },
+  {
+    "id": "ENGL-U05-Q006",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-food-vocab",
+    "knowledgePointName": "日常餐點單字",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一個英文單字的意思是「牛排」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "noodles"
+      },
+      {
+        "id": "B",
+        "text": "sandwich"
+      },
+      {
+        "id": "C",
+        "text": "steak"
+      },
+      {
+        "id": "D",
+        "text": "salad"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "st- 開頭，煎得香噴噴的肉排……。",
+    "explanation": {
+      "summary": "steak /steɪk/ 是牛排；salad 是沙拉；noodles 是麵條；sandwich 是三明治。",
+      "steps": [
+        "辨別常見西式主餐單字。"
+      ],
+      "whyCorrect": "補充菜單常見主食字彙。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "日常餐點單字"
+        },
+        "caption": "日常餐點單字"
+      },
+      "similarQuestion": {
+        "prompt": "「義大利麵」的英文單字是？",
+        "options": [
+          {
+            "id": "A",
+            "text": "spaghetti"
+          },
+          {
+            "id": "B",
+            "text": "soup"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yum! Spaghetti!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "spaghetti, salad, steak, pie"
+  },
+  {
+    "id": "ENGL-U05-Q007",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "點餐句型重組",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "【對話重組開鎖】排成服務生主動來點餐時說的話（我現在可以幫您點餐了嗎？）：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "May I"
+      },
+      {
+        "id": "2",
+        "text": "take"
+      },
+      {
+        "id": "3",
+        "text": "your order"
+      },
+      {
+        "id": "4",
+        "text": "now?"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "禮貌徵詢 May I ＋ 動詞 take ＋ 受詞 your order ＋ 時間 now?",
+    "explanation": {
+      "summary": "May I take your order now?",
+      "steps": [
+        "May I ＋ 原形動詞片語 take your order..."
+      ],
+      "whyCorrect": "服務生招呼點餐的核心固定句型。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-dialogue",
+        "params": {
+          "sentence": "May I take your order now?"
+        },
+        "caption": "英文句型語序重組"
+      },
+      "similarQuestion": {
+        "prompt": "如果客人還沒決定好想點什麼，可以回答？",
+        "options": [
+          {
+            "id": "A",
+            "text": "Just a minute, please."
+          },
+          {
+            "id": "B",
+            "text": "Good morning!"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great! Just a minute, please (請等我一下)!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "May I take your order now?"
+  },
+  {
+    "id": "ENGL-U05-Q008",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "點餐句型填空",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "對話填空：Waiter: \"What _____ you like to drink?\" Customer: \"A cup of hot cocoa, please.\"（填入一個助動詞）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "would"
+      ]
+    },
+    "hint": "表達「想要…」的禮貌客氣用法：What _____ you like...",
+    "explanation": {
+      "summary": "What would you like...? 是點餐與招待客人最標準的禮貌問句。",
+      "steps": [
+        "記憶固定搭配 would like（＝ want 的禮貌說法）。"
+      ],
+      "whyCorrect": "掌握 would like 的問答與縮寫 I’d like。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "would"
+        },
+        "caption": "拼字規則：would"
+      },
+      "similarQuestion": {
+        "prompt": "「I’d like」是哪兩個字的縮寫？",
+        "options": [
+          {
+            "id": "A",
+            "text": "I would"
+          },
+          {
+            "id": "B",
+            "text": "I did"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Correct! I’d = I would!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "What would you like to drink?"
+  },
+  {
+    "id": "ENGL-U05-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-food-vocab",
+    "knowledgePointName": "飲料食物拼寫",
+    "difficulty": "intermediate",
+    "type": "spelling",
+    "question": "【拼字解鎖】果汁（j _ _ c _，5 個字母）：",
+    "media": null,
+    "options": [
+      {
+        "id": "0",
+        "text": "j"
+      },
+      {
+        "id": "1",
+        "text": "u"
+      },
+      {
+        "id": "2",
+        "text": "i"
+      },
+      {
+        "id": "3",
+        "text": "c"
+      },
+      {
+        "id": "4",
+        "text": "e"
+      },
+      {
+        "id": "5",
+        "text": "a"
+      },
+      {
+        "id": "6",
+        "text": "s"
+      }
+    ],
+    "answer": {
+      "acceptableText": [
+        "juice"
+      ]
+    },
+    "hint": "注意 u 和 i 的順序：先 u 再 i，最後 ce 發 /s/！",
+    "explanation": {
+      "summary": "j-u-i-c-e ＝ juice /dʒuːs/。",
+      "steps": [
+        "j + ui + ce = juice。"
+      ],
+      "whyCorrect": "「ui」的拼法很容易誤寫成 iu，特別加強記憶！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "word": "juice"
+        },
+        "caption": "拼字規則：juice"
+      },
+      "similarQuestion": {
+        "prompt": "相同有「ui」拼法的單字「水果」怎麼拼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "fruit"
+          },
+          {
+            "id": "B",
+            "text": "friut"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! f-r-u-i-t!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "juice"
+  },
+  {
+    "id": "ENGL-U05-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "客製化點餐對話",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "天氣有點涼，你想點「去冰（無冰塊）的冰紅茶」，英文怎麼和店員說？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Please give me twenty ice cubes."
+      },
+      {
+        "id": "B",
+        "text": "No black tea, only snow, please."
+      },
+      {
+        "id": "C",
+        "text": "I’d like black tea with no ice, please."
+      },
+      {
+        "id": "D",
+        "text": "I’d like hot soup with extra ice."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "「沒有冰塊」就是 with no ice！",
+    "explanation": {
+      "summary": "with no ice（去冰）、less ice（少冰）、no sugar（無糖）是非常實用的客製化英文！",
+      "steps": [
+        "飲品名稱 ＋ with no ice / less sugar。"
+      ],
+      "whyCorrect": "讓英文不只是課本背誦，也能在手搖飲店實際開口點餐！",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "客製化點餐對話"
+        },
+        "caption": "客製化點餐對話"
+      },
+      "similarQuestion": {
+        "prompt": "如果想要「少糖」，怎麼說？",
+        "options": [
+          {
+            "id": "A",
+            "text": "less sugar"
+          },
+          {
+            "id": "B",
+            "text": "more salt"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! less sugar (少糖)!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Can I have iced tea with less ice? Sure, no problem."
+  },
+  {
+    "id": "ENGL-U05-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-food-vocab",
+    "knowledgePointName": "日常問候與用餐禮儀",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "服務生將餐點端上桌時，對客人微笑說：\"Enjoy your meal!\" 這句話的意思是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "請你自己去廚房端湯！"
+      },
+      {
+        "id": "B",
+        "text": "請慢用！（祝您用餐愉快）"
+      },
+      {
+        "id": "C",
+        "text": "快點吃光光別浪費！"
+      },
+      {
+        "id": "D",
+        "text": "今天的餐點全部賣完了！"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "enjoy 是「享受」，meal 是「一餐」。合起來祝人家……？",
+    "explanation": {
+      "summary": "Enjoy your meal! ＝ 請慢用！",
+      "steps": [
+        "組合字義：享受您的這一餐。"
+      ],
+      "whyCorrect": "熟悉餐桌實用禮儀句。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "日常問候與用餐禮儀"
+        },
+        "caption": "日常問候與用餐禮儀"
+      },
+      "similarQuestion": {
+        "prompt": "吃完飯稱讚「真好吃！」，哪一句英文最適合？",
+        "options": [
+          {
+            "id": "A",
+            "text": "It’s delicious!"
+          },
+          {
+            "id": "B",
+            "text": "It’s terrible!"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! delicious 就是美味的！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Enjoy your meal! Thank you."
+  },
+  {
+    "id": "ENGL-U05-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "對話配對邏輯",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "店員在最後確認時問 \"Anything else?（還要點別的嗎？）\"，如果你已經點完所有想吃的東西了，最適合回答什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "No, that’s all. Thank you."
+      },
+      {
+        "id": "B",
+        "text": "Yes, for here, please."
+      },
+      {
+        "id": "C",
+        "text": "It is one hundred dollars."
+      },
+      {
+        "id": "D",
+        "text": "My favorite color is blue."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "就這樣了（全部就這些），謝謝！英文是 that’s all！",
+    "explanation": {
+      "summary": "No, that’s all.（不，就這些了。）是點餐結束的標準收尾。",
+      "steps": [
+        "判斷問句意圖：確認是否還有加點。",
+        "回覆已完成全部點餐。"
+      ],
+      "whyCorrect": "完整建立從開頭、點主餐、飲料到結束結帳的連貫對話能力。",
+      "wrongOptionsReason": {
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "對話配對邏輯"
+        },
+        "caption": "對話配對邏輯"
+      },
+      "similarQuestion": {
+        "prompt": "如果突然想起來還要「一塊蘋果派」，改用肯定回答怎麼接？",
+        "options": [
+          {
+            "id": "A",
+            "text": "Yes, an apple pie, please."
+          },
+          {
+            "id": "B",
+            "text": "No, that’s all."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Great!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "Anything else? No, that’s all. Thank you."
+  },
+  {
+    "id": "ENGL-U05-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "長篇點餐對話閱讀理解",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "閱讀完這段餐廳對話，選出「完全符合對話內容」的正確敘述：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Lisa 點了炸雞塊和紅茶，準備外帶回家吃"
+      },
+      {
+        "id": "B",
+        "text": "這頓飯總共花了 310 元，而且 Lisa 沒點任何湯品"
+      },
+      {
+        "id": "C",
+        "text": "店員忘記問 Lisa 要內用還是外帶"
+      },
+      {
+        "id": "D",
+        "text": "Lisa 點了雞肉三明治、玉米濃湯和一杯水，選擇內用，共 130 元"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "核對五個關鍵線索：主餐(chicken sandwich)、湯(corn soup)、飲料(water)、用餐方式(For here)、金額(130)！",
+    "explanation": {
+      "summary": "對話完全整合本單元點餐問答、食物名稱、內用外帶與價格計算。",
+      "steps": [
+        "逐項核對對話細節是否一致。"
+      ],
+      "whyCorrect": "訓練在真實長對話中快速抓取多項關鍵資訊的能力。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "C": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "長篇點餐對話閱讀理解"
+        },
+        "caption": "長篇點餐對話閱讀理解"
+      },
+      "similarQuestion": {
+        "prompt": "Lisa 最後喝的飲料需要額外加糖嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不用，她點的是開水（a glass of water）"
+          },
+          {
+            "id": "B",
+            "text": "要，她點了熱可可"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "讀得非常仔細！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "Waiter: Welcome to Sunny Cafe. May I take your order?\nLisa: Yes. I’d like a chicken sandwich and a bowl of corn soup.\nWaiter: What would you like to drink?\nLisa: Just a glass of water, please.\nWaiter: For here or to go?\nLisa: For here. How much is it?\nWaiter: It’s one hundred and thirty dollars.",
+    "audioText": "Waiter: Welcome to Sunny Cafe. May I take your order? Lisa: Yes. I would like a chicken sandwich and a bowl of corn soup. Waiter: What would you like to drink? Lisa: Just a glass of water, please. Waiter: For here or to go? Lisa: For here. How much is it? Waiter: One hundred and thirty dollars."
+  },
+  {
+    "id": "ENGL-U05-Q014",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-food-vocab",
+    "knowledgePointName": "菜單搭配與條件篩選",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "根據條件：Ben 不吃牛肉 (doesn’t eat beef)，想要喝湯 (wants soup)，且身上只有 140 元 ($140)。他應該點哪一份套餐？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Combo C（180 元超支也沒有湯）"
+      },
+      {
+        "id": "B",
+        "text": "三個套餐全部都不符合"
+      },
+      {
+        "id": "C",
+        "text": "Combo B（沙拉＋玉米濃湯＋果汁，130 元）"
+      },
+      {
+        "id": "D",
+        "text": "Combo A（有牛肉漢堡且 150 元超支）"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "逐一比對三個條件：①無牛肉 ②有湯 (Soup) ③價格 ≦ 140！",
+    "explanation": {
+      "summary": "只有 Combo B 同時符合「無牛肉、含玉米濃湯、價格 $130 ≦ $140」三大條件。",
+      "steps": [
+        "Combo A：含 Beef 且 $150 > $140（淘汰）。",
+        "Combo C：$180 > $140 且無湯（淘汰）。",
+        "Combo B：完全符合！"
+      ],
+      "whyCorrect": "英語菜單讀圖與多條件邏輯篩選能力。",
+      "wrongOptionsReason": {
+        "A": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "B": "仔細聽發音或檢查問句與答句的主詞、單複數！",
+        "D": "仔細聽發音或檢查問句與答句的主詞、單複數！"
+      },
+      "visualDiagram": {
+        "kind": "english-phonics",
+        "params": {
+          "pattern": "菜單搭配與條件篩選"
+        },
+        "caption": "菜單搭配與條件篩選"
+      },
+      "similarQuestion": {
+        "prompt": "Ben 點完 Combo B 之後，他還會剩下幾元？",
+        "options": [
+          {
+            "id": "A",
+            "text": "10 dollars"
+          },
+          {
+            "id": "B",
+            "text": "20 dollars"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "$140 - $130 = $10!"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "readingPassage": "【Happy Combo Menu】\n• Combo A ($150): Beef Burger + Fries + Soda\n• Combo B ($130): Salad + Corn Soup + Juice\n• Combo C ($180): Spaghetti + Steak + Black Tea\nNote: Ben doesn’t eat beef. He wants soup and has $140."
+  },
+  {
+    "id": "ENGL-U05-Q015",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "en-ordering-dialogue",
+    "knowledgePointName": "完整對話流程邏輯排列",
+    "difficulty": "challenge",
+    "type": "ordering",
+    "question": "【逃脫終極排序】請將這四句餐廳對話依「合理發生先後順序」排列正確：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "Clerk: Welcome! May I take your order?"
+      },
+      {
+        "id": "2",
+        "text": "Guest: Yes. I’d like two slices of pizza and a cola, please."
+      },
+      {
+        "id": "3",
+        "text": "Clerk: Sure. For here or to go?"
+      },
+      {
+        "id": "4",
+        "text": "Guest: To go, please. Thank you!"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "招呼點餐 → 客人點食物 → 店員問內用外帶 → 客人回答外帶並道謝！",
+    "explanation": {
+      "summary": "完整呈現標準餐廳交談順序。",
+      "steps": [
+        "分辨 Clerk（店員）與 Guest（客人）的一來一往。"
+      ],
+      "whyCorrect": "能組裝完整對話流程，代表已真正掌握英語點餐溝通。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "english-dialogue",
+        "params": {
+          "sentence": "完整呈現標準餐廳交談順序。"
+        },
+        "caption": "英文句型語序重組"
+      },
+      "similarQuestion": {
+        "prompt": "這段對話結束後，店員接下來通常會告知什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "餐點總金額並結帳"
+          },
+          {
+            "id": "B",
+            "text": "詢問客人小學幾年級"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，接下來就是告知金額結帳囉！"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 8",
+      "grade": 6,
+      "unit": "Topic 2：餐點及日常對話",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+    },
+    "audioText": "May I take your order? Yes, I would like some pizza, please. For here or to go? To go, please."
+  }
+]

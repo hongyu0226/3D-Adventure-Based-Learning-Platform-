@@ -1,0 +1,1111 @@
+[
+  {
+    "id": "MATH-U05-Q001",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "兩端都種間隔問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "馬路長 100 公尺，每隔 10 公尺種一棵樹，「兩端都種」，一共需要種幾棵樹？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "10 棵"
+      },
+      {
+        "id": "B",
+        "text": "9 棵"
+      },
+      {
+        "id": "C",
+        "text": "12 棵"
+      },
+      {
+        "id": "D",
+        "text": "11 棵"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "間隔數 ＝ 100 ÷ 10 ＝ 10 個。",
+    "explanation": {
+      "summary": "正確答案為 11 棵。",
+      "steps": [
+        "間隔數 ＝ 100 ÷ 10 ＝ 10 個。",
+        "兩端都種：棵數 ＝ 間隔數 ＋ 1 ＝ 11 棵。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q002",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "兩端都不放間隔問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "走廊長 60 公尺，每隔 12 公尺擺一盆花，「兩端都不擺」，一共要擺幾盆花？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "6 盆"
+      },
+      {
+        "id": "B",
+        "text": "3 盆"
+      },
+      {
+        "id": "C",
+        "text": "4 盆"
+      },
+      {
+        "id": "D",
+        "text": "5 盆"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "間隔數 ＝ 60 ÷ 12 ＝ 5 個。",
+    "explanation": {
+      "summary": "正確答案為 4 盆。",
+      "steps": [
+        "間隔數 ＝ 60 ÷ 12 ＝ 5 個。",
+        "兩端都不擺：數量 ＝ 間隔數 － 1 ＝ 4 盆。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q003",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "封閉環狀間隔問題",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "圓形池塘周長 80 公尺，每隔 10 公尺插一根旗子，封閉圈一共需要幾根旗子？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "10 根"
+      },
+      {
+        "id": "B",
+        "text": "8 根"
+      },
+      {
+        "id": "C",
+        "text": "9 根"
+      },
+      {
+        "id": "D",
+        "text": "7 根"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "封閉圓形（等同只種一端）：數量 ＝ 間隔數 ＝ 80 ÷ 10 ＝ 8 根。",
+    "explanation": {
+      "summary": "正確答案為 8 根。",
+      "steps": [
+        "封閉圓形（等同只種一端）：數量 ＝ 間隔數 ＝ 80 ÷ 10 ＝ 8 根。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q004",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-pattern",
+    "knowledgePointName": "等差數列規律",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "找規律：2、5、8、11、14、( ? )，括號內應該填入哪個數字？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "17"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      },
+      {
+        "id": "C",
+        "text": "18"
+      },
+      {
+        "id": "D",
+        "text": "15"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "後項減前項每次都 ＋3。",
+    "explanation": {
+      "summary": "正確答案為 17。",
+      "steps": [
+        "後項減前項每次都 ＋3。",
+        "14 ＋ 3 ＝ 17。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q005",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-pattern",
+    "knowledgePointName": "週期重複規律",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "依序排列彩燈：「紅、黃、藍、綠、紅、黃、藍、綠……」，第 18 盞燈是什麼顏色？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "紅色"
+      },
+      {
+        "id": "B",
+        "text": "藍色"
+      },
+      {
+        "id": "C",
+        "text": "綠色"
+      },
+      {
+        "id": "D",
+        "text": "黃色"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "每 4 盞一循環。",
+    "explanation": {
+      "summary": "正確答案為 黃色。",
+      "steps": [
+        "每 4 盞一循環。",
+        "18 ÷ 4 ＝ 4 餘 2。",
+        "餘數為 2，對應第 2 個「黃色」。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q006",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "分段與切割次數",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "將一根長木頭鋸成 5 段，一共需要鋸 5 次。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "F"
+    },
+    "hint": "試著畫一條線段，切 1 刀變幾段？切 2 刀變幾段？",
+    "explanation": {
+      "summary": "錯誤！鋸成 5 段只需要鋸 4 次。",
+      "steps": [
+        "剪或鋸成 N 段時，切割次數是 N － 1 次。",
+        "鋸成 5 段只需鋸 4 次。"
+      ],
+      "whyCorrect": "切割次數比段數少 1，就像兩端都不種樹。",
+      "wrongOptionsReason": {
+        "T": "最後一段不需要再鋸，因為前面已經切開了！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 5,
+          "mode": "cut"
+        },
+        "caption": "5 段木頭只需要 4 個切點"
+      },
+      "similarQuestion": {
+        "prompt": "將彩帶剪成 8 段，要剪幾刀？",
+        "options": [
+          {
+            "id": "A",
+            "text": "7 刀"
+          },
+          {
+            "id": "B",
+            "text": "8 刀"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "8 － 1 ＝ 7 刀！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q007",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "由數量反推總長",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "沿著跑道一側插了 15 支旗子（頭尾兩端都插），每兩支旗子間隔 6 公尺，這條跑道全長幾公尺？（填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "84"
+      ]
+    },
+    "hint": "兩端都放：間隔數 ＝ 15 － 1 ＝ 14 個。",
+    "explanation": {
+      "summary": "正確答案為 84。",
+      "steps": [
+        "兩端都放：間隔數 ＝ 15 － 1 ＝ 14 個。",
+        "全長 ＝ 6 × 14 ＝ 84 公尺。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q008",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-pattern",
+    "knowledgePointName": "圖形火柴棒數形規律",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "用火柴棒排相連的正方形：1 個正方形用 4 根，2 個相連用 7 根，3 個相連用 10 根。排 10 個相連正方形需要幾根火柴棒？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "31 根"
+      },
+      {
+        "id": "B",
+        "text": "40 根"
+      },
+      {
+        "id": "C",
+        "text": "30 根"
+      },
+      {
+        "id": "D",
+        "text": "34 根"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "每多 1 個正方形多 3 根：規則為 3 × n ＋ 1。",
+    "explanation": {
+      "summary": "正確答案為 31 根。",
+      "steps": [
+        "每多 1 個正方形多 3 根：規則為 3 × n ＋ 1。",
+        "n ＝ 10 時：3 × 10 ＋ 1 ＝ 31 根。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q009",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "爬樓梯層數間隔",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小琪從 1 樓走到 4 樓花了 36 秒，用同樣的速度從 1 樓走到 7 樓需要多少秒？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "63 秒"
+      },
+      {
+        "id": "B",
+        "text": "84 秒"
+      },
+      {
+        "id": "C",
+        "text": "60 秒"
+      },
+      {
+        "id": "D",
+        "text": "72 秒"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "1 樓到 4 樓共走 4 － 1 ＝ 3 層樓梯，每層花 36 ÷ 3 ＝ 12 秒。",
+    "explanation": {
+      "summary": "正確答案為 72 秒。",
+      "steps": [
+        "1 樓到 4 樓共走 4 － 1 ＝ 3 層樓梯，每層花 36 ÷ 3 ＝ 12 秒。",
+        "1 樓到 7 樓要走 7 － 1 ＝ 6 層。",
+        "12 × 6 ＝ 72 秒。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q010",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-pattern",
+    "knowledgePointName": "餐桌座位規律",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "把正方形桌子橫著排成一排，1 張桌子坐 4 人，2 張併排坐 6 人，3 張併排坐 8 人。請問 12 張併排可以坐幾人？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "24 人"
+      },
+      {
+        "id": "B",
+        "text": "28 人"
+      },
+      {
+        "id": "C",
+        "text": "26 人"
+      },
+      {
+        "id": "D",
+        "text": "48 人"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "每多 1 張桌子多 2 人：規則為 2 × n ＋ 2。",
+    "explanation": {
+      "summary": "正確答案為 26 人。",
+      "steps": [
+        "每多 1 張桌子多 2 人：規則為 2 × n ＋ 2。",
+        "12 張桌子 ＝ 2 × 12 ＋ 2 ＝ 26 人。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q011",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "雙側植樹間隔問題",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "在長 120 公尺的街道「兩旁」種樹，每隔 15 公尺種 1 棵，「兩端都種」，一共要準備幾棵樹？（注意是兩旁！填數字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "18"
+      ]
+    },
+    "hint": "單邊間隔數 ＝ 120 ÷ 15 ＝ 8 個。",
+    "explanation": {
+      "summary": "正確答案為 18。",
+      "steps": [
+        "單邊間隔數 ＝ 120 ÷ 15 ＝ 8 個。",
+        "單邊兩端都種 ＝ 8 ＋ 1 ＝ 9 棵。",
+        "兩旁一共 ＝ 9 × 2 ＝ 18 棵。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q012",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-pattern",
+    "knowledgePointName": "平方數形規律",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "觀察數列：1、4、9、16、25、( ? )，第六個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "36"
+      },
+      {
+        "id": "B",
+        "text": "34"
+      },
+      {
+        "id": "C",
+        "text": "35"
+      },
+      {
+        "id": "D",
+        "text": "49"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "這是平方數規律：1×1, 2×2, 3×3, 4×4, 5×5。",
+    "explanation": {
+      "summary": "正確答案為 36。",
+      "steps": [
+        "這是平方數規律：1×1, 2×2, 3×3, 4×4, 5×5。",
+        "第 6 個是 6 × 6 ＝ 36。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q013",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-pattern",
+    "knowledgePointName": "方陣外框計算",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "用正方形花片排成空心大正方形外框，如果每邊都排 8 個花片（四個角落共用），總共用了多少個花片？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "32 個"
+      },
+      {
+        "id": "B",
+        "text": "24 個"
+      },
+      {
+        "id": "C",
+        "text": "30 個"
+      },
+      {
+        "id": "D",
+        "text": "28 個"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "每邊 8 個乘以 4 邊 ＝ 32，但 4 個角落被重複算了 1 次。",
+    "explanation": {
+      "summary": "正確答案為 28 個。",
+      "steps": [
+        "每邊 8 個乘以 4 邊 ＝ 32，但 4 個角落被重複算了 1 次。",
+        "32 － 4 ＝ 28 個（或 (8 － 1) × 4 ＝ 28 個）。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q014",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-interval",
+    "knowledgePointName": "雙重間隔轉換問題",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "一段路原本每隔 20 公尺設一盞路燈（兩端都設），共設了 16 盞。現在想改成每隔 15 公尺設一盞（兩端仍設），需要重新準備幾盞路燈？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "19 盞"
+      },
+      {
+        "id": "B",
+        "text": "22 盞"
+      },
+      {
+        "id": "C",
+        "text": "21 盞"
+      },
+      {
+        "id": "D",
+        "text": "20 盞"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "全長 ＝ (16 － 1) × 20 ＝ 300 公尺。",
+    "explanation": {
+      "summary": "正確答案為 21 盞。",
+      "steps": [
+        "全長 ＝ (16 － 1) × 20 ＝ 300 公尺。",
+        "新間隔數 ＝ 300 ÷ 15 ＝ 20 個。",
+        "兩端都設 ＝ 20 ＋ 1 ＝ 21 盞。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "B": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  },
+  {
+    "id": "MATH-U05-Q015",
+    "subjectId": "math",
+    "unitId": "math-unit-05",
+    "knowledgePointId": "math-pattern",
+    "knowledgePointName": "三角數累加規律",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "三角形點點圖：第 1 層 1 點、第 2 層共 3 點 (1+2)、第 3 層共 6 點 (1+2+3)……，請問第 8 個三角形點點圖一共有幾個點？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "32 個"
+      },
+      {
+        "id": "B",
+        "text": "36 個"
+      },
+      {
+        "id": "C",
+        "text": "28 個"
+      },
+      {
+        "id": "D",
+        "text": "45 個"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "1 ＋ 2 ＋ 3 ＋ 4 ＋ 5 ＋ 6 ＋ 7 ＋ 8 ＝ (1 ＋ 8) × 8 ÷ 2 ＝ 36 個。",
+    "explanation": {
+      "summary": "正確答案為 36 個。",
+      "steps": [
+        "1 ＋ 2 ＋ 3 ＋ 4 ＋ 5 ＋ 6 ＋ 7 ＋ 8 ＝ (1 ＋ 8) × 8 ÷ 2 ＝ 36 個。"
+      ],
+      "whyCorrect": "分辨清楚間隔數與物件數的＋1、－1或相等關係，或找出數形遞增規律。",
+      "wrongOptionsReason": {
+        "A": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "C": "記得先畫前 3 項小圖或確認兩端是否放置物品！",
+        "D": "記得先畫前 3 項小圖或確認兩端是否放置物品！"
+      },
+      "visualDiagram": {
+        "kind": "math-interval",
+        "params": {
+          "items": 6,
+          "mode": "tree"
+        },
+        "caption": "間隔數與物品數量關係圖"
+      },
+      "similarQuestion": {
+        "prompt": "長 50 公尺走廊每隔 10 公尺放一張椅子（兩端都放），需要幾張椅子？",
+        "options": [
+          {
+            "id": "A",
+            "text": "6 張"
+          },
+          {
+            "id": "B",
+            "text": "5 張"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "50 ÷ 10 ＋ 1 ＝ 6 張！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "8-1、8-2：間隔問題、數形規則",
+      "version": "1.2.0",
+      "reviewStatus": "Verified",
+      "verifiedBy": "公式程式驗算通過"
+    }
+  }
+]

@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "SOCI-U02-Q001",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "傳統能源與再生能源比較",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一種發電方式屬於可以生生不息、不會用盡的「再生能源」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "燃煤火力發電"
+      },
+      {
+        "id": "B",
+        "text": "石油發電"
+      },
+      {
+        "id": "C",
+        "text": "天然氣火力發電"
+      },
+      {
+        "id": "D",
+        "text": "太陽能發電與風力發電"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "陽光和風會因為今天用了明天就從地球上徹底挖光消失嗎？",
+    "explanation": {
+      "summary": "太陽能、風力、水力、地熱皆屬可自然補充的再生能源；煤、石油、天然氣屬會耗盡的化石燃料。",
+      "steps": [
+        "區分化石燃料（不可再生、排碳高）vs 再生能源（永續、低碳）。"
+      ],
+      "whyCorrect": "能源分類是本課最基礎核心知識。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "傳統能源與再生能源比較"
+        },
+        "caption": "策略分析：傳統能源與再生能源比較"
+      },
+      "similarQuestion": {
+        "prompt": "台灣海峽風力強勁，非常適合發展哪一種再生能源？",
+        "options": [
+          {
+            "id": "A",
+            "text": "離岸風力發電"
+          },
+          {
+            "id": "B",
+            "text": "煤礦開採"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！台灣西部外海是世界級的優良風場！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q002",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "火力發電環境影響",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "大量燃燒煤炭、石油等化石燃料來發電，最容易造成哪一種全球性環境問題加劇？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "導致全球海平面大幅下降變成沙漠"
+      },
+      {
+        "id": "B",
+        "text": "讓太陽光的溫度下降"
+      },
+      {
+        "id": "C",
+        "text": "溫室氣體（二氧化碳）增加，加劇全球暖化與空氣汙染"
+      },
+      {
+        "id": "D",
+        "text": "讓地球臭氧層突然變得太厚"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "燒煤炭排出的二氧化碳就像幫地球蓋了越來越厚的棉被！",
+    "explanation": {
+      "summary": "燃燒化石燃料產生大量二氧化碳及細懸浮微粒，加劇全球暖化與極端氣候。",
+      "steps": [
+        "連結因果：燃煤 → 二氧化碳 → 溫室效應增強 → 全球暖化。"
+      ],
+      "whyCorrect": "這是推動能源轉型的最主要原因。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "火力發電環境影響"
+        },
+        "caption": "策略分析：火力發電環境影響"
+      },
+      "similarQuestion": {
+        "prompt": "全球暖化造成兩極冰川融化，可能帶來什麼危機？",
+        "options": [
+          {
+            "id": "A",
+            "text": "海平面上升淹沒低窪沿海地區與極端暴雨乾旱"
+          },
+          {
+            "id": "B",
+            "text": "北極熊每天變得更涼快"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！暖化危機影響全球生態與人類家園。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q003",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-sustainability",
+    "knowledgePointName": "節能減碳行動",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "日常生活中落實「節能減碳」，下列哪一個習慣最有幫助？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "出門不管距離多近都要一人開一台大汽車"
+      },
+      {
+        "id": "B",
+        "text": "隨手關燈、多搭乘大眾運輸或騎腳踏車、使用節能標章電器"
+      },
+      {
+        "id": "C",
+        "text": "夏天冷氣開 16°C 再穿厚棉被蓋著睡覺"
+      },
+      {
+        "id": "D",
+        "text": "為了省電把冰箱插頭每天拔掉三個小時讓食物腐敗"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "從食衣住行中減少不必要的電力與汽油浪費！",
+    "explanation": {
+      "summary": "隨手關燈、搭乘大眾運輸工具與選購節能一級能效家電能有效省電減碳。",
+      "steps": [
+        "檢視行動是否真正減少能源消耗而不損害生活品質。"
+      ],
+      "whyCorrect": "節能是每個人每天都能立刻做到的減碳行動。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "節能減碳行動"
+        },
+        "caption": "策略分析：節能減碳行動"
+      },
+      "similarQuestion": {
+        "prompt": "購買冷氣機或電冰箱時，挑選貼有哪種標章的產品最省電？",
+        "options": [
+          {
+            "id": "A",
+            "text": "能源效率 1 級或節能標章"
+          },
+          {
+            "id": "B",
+            "text": "越重越耗電標章"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，能源效率 1 級最省電！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q004",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "再生能源的限制認識",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "太陽能發電與風力發電雖然乾淨環保，但仍然可能受到「日夜天氣變化」或「季節風力強弱」影響，發電量不完全穩定。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "晚上下雨沒有太陽的時候，太陽能板還能發電嗎？",
+    "explanation": {
+      "summary": "True！綠能高度依賴自然天候條件，因此常需搭配「儲能電池系統」或多元能源互補。",
+      "steps": [
+        "客觀認識再生能源優點（乾淨永續）與限制（看天吃飯）。"
+      ],
+      "whyCorrect": "學會客觀比較每種能源的優缺點，才能做資源配置策略！",
+      "wrongOptionsReason": {
+        "F": "綠能雖然乾淨，但遇到陰天或無風日確實會影響發電量喔！"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "再生能源的限制認識"
+        },
+        "caption": "知識競技卡：再生能源的限制認識"
+      },
+      "similarQuestion": {
+        "prompt": "為了克服太陽能晚上無法發電的缺點，電網可以搭配什麼設施？",
+        "options": [
+          {
+            "id": "A",
+            "text": "大型儲能電池系統（把白天多餘電存起來）"
+          },
+          {
+            "id": "B",
+            "text": "在晚上用放大鏡照太陽能板"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，儲能技術是綠能的黃金搭檔！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q005",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-sustainability",
+    "knowledgePointName": "環保 3R / 4R 原則",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "環保行動強調「減少使用 (Reduce)、重複使用 (Reuse)、回收再利用 (Recycle)」，以下哪一種行為屬於最優先鼓勵的「減少使用 (Reduce)」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "每天買十杯手搖飲再把十個塑膠杯全部拿去資源回收"
+      },
+      {
+        "id": "B",
+        "text": "把喝完的塑膠袋丟進一般垃圾桶燒掉"
+      },
+      {
+        "id": "C",
+        "text": "買十雙全新球鞋放在櫃子裡展示"
+      },
+      {
+        "id": "D",
+        "text": "自備環保杯與環保袋，從源頭不拿一次性塑膠杯與塑膠袋"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "「回收」很好，但連垃圾都不製造出來（源頭減量）更好！",
+    "explanation": {
+      "summary": "減量 (Reduce) 是最上游、最省能源的環保做法：減少製造一次性的浪費。",
+      "steps": [
+        "排序環保效益：減量 Reduce ＞ 重複使用 Reuse ＞ 回收 Recycle。"
+      ],
+      "whyCorrect": "提醒學生「做好回收」之外，更要先做到「減少消費與一次性用品」。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "環保 3R / 4R 原則"
+        },
+        "caption": "策略分析：環保 3R / 4R 原則"
+      },
+      "similarQuestion": {
+        "prompt": "把洗乾淨的玻璃果醬瓶拿來裝文具或小零件，這是屬於 3R 中的哪一項？",
+        "options": [
+          {
+            "id": "A",
+            "text": "重複使用 (Reuse)"
+          },
+          {
+            "id": "B",
+            "text": "焚燒處理"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！物盡其用就是 Reuse！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q006",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "地熱與水力發電",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "台灣擁有很多溫泉區與火山地質資源（例如大屯山、宜蘭清水），這特別適合用來發展哪一種再生能源？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "石油開採發電"
+      },
+      {
+        "id": "B",
+        "text": "沙漠熱風發電"
+      },
+      {
+        "id": "C",
+        "text": "地熱發電"
+      },
+      {
+        "id": "D",
+        "text": "潮汐冰山發電"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "利用地球「地底下」滾燙的熱水蒸氣來推動發電機！",
+    "explanation": {
+      "summary": "地熱發電利用地下高溫熱水與蒸氣推動渦輪發電，不受天氣陰晴影響，是非常穩定的基載綠能！",
+      "steps": [
+        "連結台灣地理特色：板塊交界地熱資源豐富。"
+      ],
+      "whyCorrect": "認識在地多元再生能源潛力。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "地熱與水力發電"
+        },
+        "caption": "策略分析：地熱與水力發電"
+      },
+      "similarQuestion": {
+        "prompt": "地熱發電相較於太陽能發電，有一個很大的優點是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "24 小時全天候都能穩定發電，不受陰天黑夜影響"
+          },
+          {
+            "id": "B",
+            "text": "完全不需要任何管線設備"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "很厲害！地熱是可以日夜不停發電的綠能！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q007",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-sustainability",
+    "knowledgePointName": "碳足跡與食物里程",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "小翔在超市買水果時，決定優先選擇「台灣在地當季生產的橘子」，而不買搭飛機從幾千公里外空運來的進口水果。他這麼做主要是想減少什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "自己走到超市的步數"
+      },
+      {
+        "id": "B",
+        "text": "食物里程與運輸過程產生的碳足跡"
+      },
+      {
+        "id": "C",
+        "text": "水果上面的天然維生素"
+      },
+      {
+        "id": "D",
+        "text": "在地農民的收入"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "飛機長途冷凍運送食物會消耗大量航空燃油，排放大量二氧化碳！",
+    "explanation": {
+      "summary": "選購「在地當季」食材能大幅縮短食物里程，減少冷藏與長途貨運排放的碳足跡。",
+      "steps": [
+        "理解「食物里程」與「碳足跡」定義。",
+        "比較在地當季 vs 長途空運的能源消耗。"
+      ],
+      "whyCorrect": "飲食習慣也能成為最實際的減碳行動卡。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "碳足跡與食物里程"
+        },
+        "caption": "策略分析：碳足跡與食物里程"
+      },
+      "similarQuestion": {
+        "prompt": "產品包裝上印有一顆綠腳印標示「多少公克 CO₂e」，這稱為什麼標籤？",
+        "options": [
+          {
+            "id": "A",
+            "text": "碳足跡標籤"
+          },
+          {
+            "id": "B",
+            "text": "營養熱量表"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，碳足跡標籤記錄產品從原料到丟棄產生的溫室氣體量！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q008",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "能源組合與發電比較",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "如果一個城市決定「只靠太陽能發電、廢除所有其他電廠與儲能設備」，那麼在什麼時候整座城市會面臨最嚴重的缺電危機？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "傍晚太陽下山後、用電尖峰時段或連續數天豪雨陰天時"
+      },
+      {
+        "id": "B",
+        "text": "正中午太陽最大、晴空萬里時"
+      },
+      {
+        "id": "C",
+        "text": "完全不會，因為夜晚月亮的亮度夠發一樣多電"
+      },
+      {
+        "id": "D",
+        "text": "只有禮拜六和禮拜天才會停電"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "太陽能什麼時候沒有陽光照射？什麼時候家家戶戶都在開冷氣做飯？",
+    "explanation": {
+      "summary": "能源配比必須多元互補並建設儲能設施，單靠間歇性綠能無法應對夜間或陰雨尖峰。",
+      "steps": [
+        "分析供電曲線（正午高峰）與用電曲線（傍晚夜間仍高）的落差。"
+      ],
+      "whyCorrect": "培養理性務實的能源系統規劃思維。",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "能源組合與發電比較"
+        },
+        "caption": "策略分析：能源組合與發電比較"
+      },
+      "similarQuestion": {
+        "prompt": "這說明國家規劃電力供給時，通常需要採取什麼策略？",
+        "options": [
+          {
+            "id": "A",
+            "text": "多元能源互補搭配儲能與節電管理"
+          },
+          {
+            "id": "B",
+            "text": "把雞蛋全部放在同一個籃子裡"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！多元搭配與儲能是穩定供電的關鍵！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q009",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-sustainability",
+    "knowledgePointName": "淨零排放目標",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "為了阻止地球暖化持續惡化，全球許多國家設定在 2050 年達成「＿＿排放（Net Zero）」，意思是把人為排出的溫室氣體減到最少，並用植樹與碳捕捉技術完全抵銷剩餘碳排。（填兩個中文字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "淨零",
+        "零碳"
+      ]
+    },
+    "hint": "排出量減去吸收量剛好歸零：＿＿排放。",
+    "explanation": {
+      "summary": "「淨零排放（Net Zero）」並非完全零活動，而是透過綠能與碳匯讓淨排放歸零。",
+      "steps": [
+        "認識國際氣候治理重要名詞：淨零。"
+      ],
+      "whyCorrect": "接軌全球永續發展議題。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "淨零排放目標"
+        },
+        "caption": "公民策略筆記：淨零排放目標"
+      },
+      "similarQuestion": {
+        "prompt": "種樹與保護紅樹林濕地為什麼有助於達成淨零目標？",
+        "options": [
+          {
+            "id": "A",
+            "text": "植物行光合作用能吸收並儲存二氧化碳（碳匯）"
+          },
+          {
+            "id": "B",
+            "text": "樹葉會擋住電線桿"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太棒了！這就是自然碳匯的力量！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q010",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "循環經濟流程順序",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "請將符合「循環經濟（讓資源重複循環而不是用完就丟）」理念的產品生命週期排列出來：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "【綠色設計】設計產品時使用單一可回收材質與容易拆卸維修的零件。"
+      },
+      {
+        "id": "2",
+        "text": "【清潔生產】工廠使用再生能源與省水製程降低製造汙染。"
+      },
+      {
+        "id": "3",
+        "text": "【延長壽命】消費者購買後透過維修保養或二手交換延長使用年限。"
+      },
+      {
+        "id": "4",
+        "text": "【再生回流】產品壽終後分類拆解，材料重製成新原料再度投入生產。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "從一開始的「設計階段」→「工廠製造」→「使用維修」→「拆解再生」！",
+    "explanation": {
+      "summary": "循環經濟從源頭設計就考慮未來的拆解與再生，取代傳統線性「開採—製造—丟棄」模式。",
+      "steps": [
+        "按產品生命週期時序排列。"
+      ],
+      "whyCorrect": "了解高階環保策略不只是分類垃圾，更包含產品設計思維。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "循環經濟流程順序"
+        },
+        "caption": "社會策略決策流程"
+      },
+      "similarQuestion": {
+        "prompt": "相對於循環經濟，把資源挖出來做成一次性商品用完立刻燒掉或掩埋，稱為什麼模式？",
+        "options": [
+          {
+            "id": "A",
+            "text": "線性經濟"
+          },
+          {
+            "id": "B",
+            "text": "分享經濟"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！從線性走向循環正是全球趨勢！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q011",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-sustainability",
+    "knowledgePointName": "環境保護與經濟發展平衡",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "某座山城想開發大型觀光飯店，但會砍伐大面積保護林地並影響水土保持。下列哪一個態度最符合「永續發展」的核心理念？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "把整座森林砍光鋪成柏油賽車場"
+      },
+      {
+        "id": "B",
+        "text": "評估環境承載量，改以保留山林的生態低碳小旅行與環境教育代替大規模開發"
+      },
+      {
+        "id": "C",
+        "text": "只要能多賺一點錢，山林土石流沒關係"
+      },
+      {
+        "id": "D",
+        "text": "為了保護石頭，連原本合法居住的農民也全部趕走不准耕種"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "「永續發展」是要同時顧及當代人的生活需要，又不犧牲後代子孫享有的環境資源！",
+    "explanation": {
+      "summary": "永續發展追求「環境保護、經濟發展與社會公平」三者平衡，而非走極端。",
+      "steps": [
+        "排除只顧短期暴利不顧水土保持的選項，選出兼顧生計與生態的做法。"
+      ],
+      "whyCorrect": "呼應策略競技場的「資源分配與決策取捨」。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "環境保護與經濟發展平衡"
+        },
+        "caption": "策略分析：環境保護與經濟發展平衡"
+      },
+      "similarQuestion": {
+        "prompt": "「既滿足當代人需求，又不損及後代滿足其需求之發展」是哪個重要詞彙的定義？",
+        "options": [
+          {
+            "id": "A",
+            "text": "永續發展"
+          },
+          {
+            "id": "B",
+            "text": "過度開發"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完美定義！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q012",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "電動交通與能源本質",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "有人說：「開電動車完全零汙染，所以可以隨便浪費開長途車沒關係！」如果用社會科分析卡檢查這個說法，哪個地方說得不夠完整？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "電動車充電所需的「電力」如果仍大部分來自燃煤火力發電，間接還是會產生碳排，且製造電池也需耗能資源"
+      },
+      {
+        "id": "B",
+        "text": "電動車其實根本不需要任何電池也不會消耗電"
+      },
+      {
+        "id": "C",
+        "text": "只有紅色車殼的電動車才會排出黑煙"
+      },
+      {
+        "id": "D",
+        "text": "電動車不能走柏油路只能在水上開"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "思考一個關鍵問題：「電動車插座裡的電是哪裡發來的？」",
+    "explanation": {
+      "summary": "電動車本身尾氣零排放，但整體減碳效果仍取決於「電力來源乾淨度（綠電比例）」與節約乘車習慣。",
+      "steps": [
+        "追本溯源檢視能源生命週期。"
+      ],
+      "whyCorrect": "訓練不盲信表面宣傳口號的獨立查證分析力！",
+      "wrongOptionsReason": {
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "電動交通與能源本質"
+        },
+        "caption": "策略分析：電動交通與能源本質"
+      },
+      "similarQuestion": {
+        "prompt": "搭配什麼樣的電力系統，才能真正發揮電動公車的極致減碳效果？",
+        "options": [
+          {
+            "id": "A",
+            "text": "提高太陽能與風力等再生能源供電比例"
+          },
+          {
+            "id": "B",
+            "text": "全部改用煤炭與重油發電"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "思考邏輯超清晰！綠電配電動車才是完美組合！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q013",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-energy-types",
+    "knowledgePointName": "城市能源資源分配模擬",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "運用你的策略「行動卡」，哪一組政策組合既能安全降低燃煤依賴，又不會在轉型期突然斷電？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "明天早上八點立刻炸毀所有燃煤電廠，即使學校與醫院停電也無所謂"
+      },
+      {
+        "id": "B",
+        "text": "取消所有環保法規，多蓋三座燃煤電廠讓空氣變得更糟"
+      },
+      {
+        "id": "C",
+        "text": "叫全城市民晚上六點後全部禁止開燈和煮飯"
+      },
+      {
+        "id": "D",
+        "text": "分階段在公有屋頂設太陽能板＋興建儲能電池＋推動建築節能降載，待綠電穩定後逐步減煤"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "好的公共政策必須做到「循序漸進、先建後拆、開源（綠能＋儲能）與節流（節電）並行」！",
+    "explanation": {
+      "summary": "能源轉型是系統工程，須先擴建再生能源、儲能電網並推動深度節能，再穩健替換高汙染電廠。",
+      "steps": [
+        "檢視能源安全（不斷電）與環保目標（減空汙）雙重指標。"
+      ],
+      "whyCorrect": "完美呈現社會科「知識技能競技場」的政策權衡考驗。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "城市能源資源分配模擬"
+        },
+        "caption": "策略分析：城市能源資源分配模擬"
+      },
+      "similarQuestion": {
+        "prompt": "這項計畫同時推動「屋頂太陽能（開源）」和「建築節能降載（節流）」，還缺少什麼能讓晚上也用得安心？",
+        "options": [
+          {
+            "id": "A",
+            "text": "儲能設備與智慧電網調度"
+          },
+          {
+            "id": "B",
+            "text": "多買一萬支手電筒"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "非常專業的能源政策視角！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    },
+    "readingPassage": "【時光城市能源情境】\n城市目前有 50% 電力來自老舊燃煤電廠，導致空氣品質不良。市政府考慮四個方案，目標在 5 年內改善空汙且維持醫院與學校不斷電。"
+  },
+  {
+    "id": "SOCI-U02-Q014",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-sustainability",
+    "knowledgePointName": "鄰避效應與公共溝通",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "政府規劃在某處興建符合嚴格環保標準的綠能焚化發電廠或風機時，當地居民仍擔心噪音與景觀而反對（稱為「鄰避效應」）。此時政府最適合怎麼回應？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "直接罵居民自私不懂環保，強行扣留社區預算"
+      },
+      {
+        "id": "B",
+        "text": "乾脆把全鎮垃圾全部丟進海裡不再處理"
+      },
+      {
+        "id": "C",
+        "text": "公開環境影響評估數據、邀請居民參與監督、改善隔音防汙設計並提供社區回饋機制"
+      },
+      {
+        "id": "D",
+        "text": "半夜偷偷開怪手施工，不讓當地居民知道任何資訊"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "把「只靠強壓」換成「透明公開資訊＋安全承諾＋共同參與監督」！",
+    "explanation": {
+      "summary": "化解鄰避衝突需要資訊透明、科學安全把關、傾聽民意與公平補償回饋。",
+      "steps": [
+        "理解「鄰避現象」（大家都需要設施，但不想蓋在自家旁）。",
+        "以民主溝通與技術改善化解擔憂。"
+      ],
+      "whyCorrect": "連結環境議題與民主公共溝通實踐。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "B": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "鄰避效應與公共溝通"
+        },
+        "caption": "策略分析：鄰避效應與公共溝通"
+      },
+      "similarQuestion": {
+        "prompt": "在計畫定案前舉辦「公聽會」的主要目的是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "收集居民疑問與地方知識，讓方案更周全透明"
+          },
+          {
+            "id": "B",
+            "text": "單純念完已經印好的廣告"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！公聽會是雙向對話的重要管道！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  },
+  {
+    "id": "SOCI-U02-Q015",
+    "subjectId": "social",
+    "unitId": "social-unit-02",
+    "knowledgePointId": "soc-sustainability",
+    "knowledgePointName": "日常減碳優先序判斷",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "比較四個班級為了響應地球日提出的行動計畫，哪一個班級最確實抓到了「長期系統減碳」而非「一次性做秀」的重點？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "六年三班：把走廊全部日光燈拆掉導致同學在樓梯跌倒受傷"
+      },
+      {
+        "id": "B",
+        "text": "六年四班：全學期落實冷氣 26-28°C 搭配電風扇、午休確實關螢幕、建立回收分類站與自備餐具"
+      },
+      {
+        "id": "C",
+        "text": "六年一班：在教室開著 18°C 冷氣吹整天，同時每人寫一張「我愛地球」海報紙"
+      },
+      {
+        "id": "D",
+        "text": "六年二班：全班特地搭遊覽車開兩小時去買每人一杯一次性塑膠環保飲料拍照"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "誰做到了「真正省電減廢、安全可行、且能長期持續」？",
+    "explanation": {
+      "summary": "環保實踐看重長期真實減量效果與生活安全可行性，而非口號與形式。",
+      "steps": [
+        "計算各方案實際消耗與節省的碳排。"
+      ],
+      "whyCorrect": "培養孩子辨別「真環保」與「漂綠形式主義」的能力。",
+      "wrongOptionsReason": {
+        "A": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "C": "請以公民權益、法治原則與社會永續角度重新思考。",
+        "D": "請以公民權益、法治原則與社會永續角度重新思考。"
+      },
+      "visualDiagram": {
+        "kind": "social-civic",
+        "params": {
+          "topic": "日常減碳優先序判斷"
+        },
+        "caption": "策略分析：日常減碳優先序判斷"
+      },
+      "similarQuestion": {
+        "prompt": "什麼是企業界常被批評的「漂綠 (Greenwashing)」行為？",
+        "options": [
+          {
+            "id": "A",
+            "text": "口頭打環保廣告卻沒有實際減少汙染或改善製程"
+          },
+          {
+            "id": "B",
+            "text": "把白色制服染成綠色"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！看重實際行動勝過口號非常重要！"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "單元三第二課：能源科技與環保",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "翰林六上社會課綱暨臺灣國小社會定期評量高頻考點彙整（待核對實體課本頁碼）"
+    }
+  }
+]

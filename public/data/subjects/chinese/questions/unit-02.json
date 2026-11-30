@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "CHIN-U02-Q001",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-strategy",
+    "knowledgePointName": "計策與因果推論",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "在三國「赤壁之戰」的著名情節中，是誰向曹操獻上「連環計」，把戰船用鐵鍊鎖在一起？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "黃蓋"
+      },
+      {
+        "id": "B",
+        "text": "關羽"
+      },
+      {
+        "id": "C",
+        "text": "趙雲"
+      },
+      {
+        "id": "D",
+        "text": "龐統"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "他號稱「鳳雛」，假意投奔曹營並以「治暈船」為由提出建議。",
+    "explanation": {
+      "summary": "龐統針對北方曹軍不習慣水上晃動暈船的弱點，獻上連環計鎖船。",
+      "steps": [
+        "辨識三國角色分工：周瑜主帥、黃蓋苦肉計詐降、龐統獻連環計。"
+      ],
+      "whyCorrect": "龐統巧妙利用曹軍怕暈船的心理，促成日後火攻成功。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "計策與因果推論"
+        },
+        "caption": "線索解析：計策與因果推論"
+      },
+      "similarQuestion": {
+        "prompt": "在赤壁之戰中，親自假裝投降並帶頭點火衝向曹軍船隊的是哪位老將？",
+        "options": [
+          {
+            "id": "A",
+            "text": "黃蓋"
+          },
+          {
+            "id": "B",
+            "text": "龐統"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了，黃蓋使用苦肉計詐降火攻！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q002",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-strategy",
+    "knowledgePointName": "計策與因果推論",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "為什麼曹軍把戰船用鐵鍊連在一起後，反而替孫劉聯軍的「火攻」製造了大好機會？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "船隻變輕所以更容易被水沖走"
+      },
+      {
+        "id": "B",
+        "text": "船員可以更快跳到聯軍船上作戰"
+      },
+      {
+        "id": "C",
+        "text": "船隻連成一片無法迅速分開逃離，火勢一燒起來就會延燒全軍"
+      },
+      {
+        "id": "D",
+        "text": "鐵鍊會自動發出火花點燃船帆"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "原本怕風浪顛簸才鎖船，但如果其中一艘著火了會發生什麼事？",
+    "explanation": {
+      "summary": "戰船鎖在一起無法疏散撤離，一旦起火便全面延燒。",
+      "steps": [
+        "連環船優點：行船平穩不暈船。",
+        "致命缺點：缺乏機動性，無法閃避火船。"
+      ],
+      "whyCorrect": "計策的妙處就在於把對手的「防禦方案」轉化成致命弱點。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "計策與因果推論"
+        },
+        "caption": "線索解析：計策與因果推論"
+      },
+      "similarQuestion": {
+        "prompt": "火燒連環船除了戰船相連外，還需要藉助哪項關鍵自然條件才會順風延燒曹軍？",
+        "options": [
+          {
+            "id": "A",
+            "text": "東南風"
+          },
+          {
+            "id": "B",
+            "text": "暴風雪"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！「萬事俱備，只欠東風」指的就是東南風！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q003",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-proverb",
+    "knowledgePointName": "諺語與語意應用",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "俗語「三個臭皮匠，勝過一個諸葛亮」主要是想表達什麼道理？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "人多的時候意見分歧一定會失敗"
+      },
+      {
+        "id": "B",
+        "text": "集結眾人的智慧與力量，往往能想出比單打獨鬥更好的辦法"
+      },
+      {
+        "id": "C",
+        "text": "製鞋匠的力氣一定比軍師還要大"
+      },
+      {
+        "id": "D",
+        "text": "做事情不需要動腦思考只要碰運氣"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "諸葛亮代表很有智慧的人，但三個平凡人合作也能超越他！",
+    "explanation": {
+      "summary": "這句諺語強調「團結合作、集思廣益」的重要性。",
+      "steps": [
+        "理解比喻：臭皮匠（平凡人）vs 諸葛亮（絕頂聰明者）。",
+        "三人齊心思考勝過一人。"
+      ],
+      "whyCorrect": "鼓勵團隊討論與合作互助。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "諺語與語意應用"
+        },
+        "caption": "線索解析：諺語與語意應用"
+      },
+      "similarQuestion": {
+        "prompt": "哪一句成語與「三個臭皮匠，勝過一個諸葛亮」意思最接近？",
+        "options": [
+          {
+            "id": "A",
+            "text": "集思廣益"
+          },
+          {
+            "id": "B",
+            "text": "孤掌難鳴"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "「集思廣益」就是集合眾人智慧！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q004",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-proverb",
+    "knowledgePointName": "諺語與語意應用",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "諺語「萬事俱備，只欠東風」現在常比喻：所有準備工作都已經完成，只差最後一個關鍵條件就能成功。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "源自周瑜和諸葛亮準備火攻時，就等風向轉為東南風！",
+    "explanation": {
+      "summary": "正確！這個典故源自赤壁之戰前夕的準備。",
+      "steps": [
+        "回想赤壁火攻需要東風把火吹向北岸曹營。",
+        "引申為萬全準備中僅缺最後關鍵契機。"
+      ],
+      "whyCorrect": "這是生活中最常見的三國諺語之一。",
+      "wrongOptionsReason": {
+        "F": "這個典故真的正是從赤壁之戰流傳下來的喔！"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "諺語與語意應用"
+        },
+        "caption": "偵探線索筆記：諺語與語意應用"
+      },
+      "similarQuestion": {
+        "prompt": "若校慶表演服裝、音樂與走位都排練好了，只等天候放晴，適合用哪句話形容？",
+        "options": [
+          {
+            "id": "A",
+            "text": "萬事俱備，只欠東風"
+          },
+          {
+            "id": "B",
+            "text": "畫蛇添足"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太貼切了！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q005",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-character",
+    "knowledgePointName": "三國人物性格",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "從周瑜、黃蓋與諸葛亮共同設計攻破曹軍的過程中，最能看出他們具備哪項特質？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "衝動魯莽、只靠蠻力正面硬拚"
+      },
+      {
+        "id": "B",
+        "text": "猶豫不決、沒有任何作戰計畫"
+      },
+      {
+        "id": "C",
+        "text": "驕傲輕敵、拒絕接受他人意見"
+      },
+      {
+        "id": "D",
+        "text": "足智多謀、善於觀察對手弱點與合作"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "曹軍人數比孫劉多很多，聯軍靠什麼以少勝多？",
+    "explanation": {
+      "summary": "在兵力懸殊下，他們靠冷靜觀察天候與敵軍弱點，以智謀取勝。",
+      "steps": [
+        "敵我兵力對比：曹軍兵多但不擅水戰。",
+        "聯軍善用天時（東風）與心理計策。"
+      ],
+      "whyCorrect": "「智謀與協作」是這課刻劃人物的核心特質。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "三國人物性格"
+        },
+        "caption": "線索解析：三國人物性格"
+      },
+      "similarQuestion": {
+        "prompt": "哪句形容詞最適合描述善於策劃謀略的人？",
+        "options": [
+          {
+            "id": "A",
+            "text": "神機妙算"
+          },
+          {
+            "id": "B",
+            "text": "愚公移山"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "神機妙算就是稱讚謀略高明！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q006",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-proverb",
+    "knowledgePointName": "諺語與語意應用",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "「周瑜打黃蓋——一個願打，一個願挨」這句歇後語比喻什麼情況？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "打人的力氣太小沒有效果"
+      },
+      {
+        "id": "B",
+        "text": "完全出乎雙方意料之外的意外"
+      },
+      {
+        "id": "C",
+        "text": "雙方都心甘情願配合做某件事"
+      },
+      {
+        "id": "D",
+        "text": "兩個人感情非常不好每天吵架"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "還記得苦肉計嗎？黃蓋為了讓曹操相信才配合周瑜演戲！",
+    "explanation": {
+      "summary": "比喻雙方事前有默契、兩廂情願配合達成目的。",
+      "steps": [
+        "典故：黃蓋自願受責打好讓曹操相信他是真心投降。",
+        "引申為兩方均自願配合。"
+      ],
+      "whyCorrect": "這句歇後語把三國故事與生活語意緊密結合。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "諺語與語意應用"
+        },
+        "caption": "線索解析：諺語與語意應用"
+      },
+      "similarQuestion": {
+        "prompt": "與「劉備借荊州」相連的歇後語後半句通常是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "一借永不還"
+          },
+          {
+            "id": "B",
+            "text": "馬上還三倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，就是「有借無還」的意思！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q007",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-character",
+    "knowledgePointName": "三國人物性格",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "曹操起初面對龐統的建議，為什麼沒有看出連環計的危險，反而十分高興地採納？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "龐統用武力威脅曹操必須鎖船"
+      },
+      {
+        "id": "B",
+        "text": "他太想盡快解決士兵暈船問題，且因兵力龐大而有些輕敵大意"
+      },
+      {
+        "id": "C",
+        "text": "曹操根本看不懂戰船是如何建造的"
+      },
+      {
+        "id": "D",
+        "text": "曹操當時生病昏迷沒有親自決定"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "龐統的說法正好解決了曹操眼前最大的煩惱，加上曹軍人數占上風……。",
+    "explanation": {
+      "summary": "曹操急於解決北方士兵水土不服的暈船困境，又過度自信水軍數量龐大，忽略了火攻隱患。",
+      "steps": [
+        "分析人物當下的需求：解決暈船才能開戰。",
+        "分析人物心態：兵多將廣容易驕傲輕敵。"
+      ],
+      "whyCorrect": "人的「急迫需求」加上「驕傲大意」往往會成為被計策突破的缺口。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "三國人物性格"
+        },
+        "caption": "線索解析：三國人物性格"
+      },
+      "similarQuestion": {
+        "prompt": "故事中「驕兵必敗」常用來提醒領導者注意什麼性格缺點？",
+        "options": [
+          {
+            "id": "A",
+            "text": "過度自滿輕敵而忽略危機"
+          },
+          {
+            "id": "B",
+            "text": "太過小心謹慎確認細節"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！過度驕傲輕敵很容易吃虧。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q008",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-strategy",
+    "knowledgePointName": "計策與因果推論",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "請將「赤壁火攻連環船」的計策推進順序排列正確：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "周瑜與黃蓋合演苦肉計，向曹操傳遞假投降的訊息。"
+      },
+      {
+        "id": "2",
+        "text": "龐統獻上連環計，使曹軍將戰船以鐵鍊相扣。"
+      },
+      {
+        "id": "3",
+        "text": "東南風起，黃蓋率領裝滿火油乾柴的戰船順風駛近。"
+      },
+      {
+        "id": "4",
+        "text": "火船引燃連環船隊，曹軍戰船無法疏散而大敗。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "先取得詐降信任與鎖住敵船，最後等東風來臨發動火攻！",
+    "explanation": {
+      "summary": "苦肉計詐降(1)與連環計鎖船(2)為鋪陳，東風發動(3)引燃連環船(4)為結果。",
+      "steps": [
+        "鋪陳條件：詐降、鎖船。",
+        "觸發條件：東南風起。",
+        "最終結果：火燒連環船。"
+      ],
+      "whyCorrect": "這呈現了一環扣一環的計謀因果鏈。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "計策與因果推論"
+        },
+        "caption": "文章脈絡與結構排序"
+      },
+      "similarQuestion": {
+        "prompt": "若把最後一步「火燒連環船」放在故事最開頭先寫出來，這叫做什麼寫作順序？",
+        "options": [
+          {
+            "id": "A",
+            "text": "倒敘法"
+          },
+          {
+            "id": "B",
+            "text": "順敘法"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "先寫結果再回頭寫原因，就是倒敘法！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q009",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-proverb",
+    "knowledgePointName": "諺語與語意應用",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "在赤壁之戰中，因為東吳軍隊以少勝多、趁亂火攻，事後常用成語「以＿＿擊＿＿」的智慧，形容不硬碰硬而是用計策以弱勝強。（提示：一、二空可填「寡、眾」，請填寫完整四字成語）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "以寡擊眾",
+        "以少勝多"
+      ]
+    },
+    "hint": "「寡」是少數，「眾」是多數。四字成語：以＿擊＿。",
+    "explanation": {
+      "summary": "「以寡擊眾」形容用少數兵力擊敗數量龐大的敵軍。",
+      "steps": [
+        "比對雙方人數差距，辨別「寡＝少、眾＝多」。"
+      ],
+      "whyCorrect": "赤壁之戰正是中國歷史上著名的以寡擊眾戰役。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "諺語與語意應用"
+        },
+        "caption": "語文偵探推論：諺語與語意應用"
+      },
+      "similarQuestion": {
+        "prompt": "下列哪個成語形容人數極少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "寡不敵眾"
+          },
+          {
+            "id": "B",
+            "text": "人山人海"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對，「寡」指少數人！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q010",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-character",
+    "knowledgePointName": "三國人物性格",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "曹操在赤壁前夕曾橫槊賦詩，認為天下大局已定，這展現了他性格中的哪一面？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只愛讀詩不想打仗"
+      },
+      {
+        "id": "B",
+        "text": "對士兵完全毫無信心"
+      },
+      {
+        "id": "C",
+        "text": "雄才大略卻也夾帶自負驕傲"
+      },
+      {
+        "id": "D",
+        "text": "膽小怕事、隨時想撤退"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "一方面文武雙全充滿氣勢，另一方面卻因此看輕了孫劉聯軍……。",
+    "explanation": {
+      "summary": "文學才能與氣魄令人讚嘆，但過度自負也埋下戰敗伏筆。",
+      "steps": [
+        "肯定才情氣勢。",
+        "察覺「大局已定」背後的輕敵危機。"
+      ],
+      "whyCorrect": "好的文學作品人物往往不是單面向，而是兼有優點與弱點。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "三國人物性格"
+        },
+        "caption": "線索解析：三國人物性格"
+      },
+      "similarQuestion": {
+        "prompt": "評估故事人物性格時，應該怎麼看最客觀？",
+        "options": [
+          {
+            "id": "A",
+            "text": "同時觀察他的言行、優點與盲點"
+          },
+          {
+            "id": "B",
+            "text": "只看他最後贏或輸"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯，從言行細節立體剖析人物性格最準確！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q011",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-proverb",
+    "knowledgePointName": "插敘法與人物形象烘托",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在寫人記事的作品（如《我愛藍影子》）中，主角正與朋友討論現在的訓練時，中間穿插一段「上星期二在操場跌倒受傷卻不哭泣」的往事，之後再接回原本的情節。這種寫作技法稱為什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "條列大綱法，只列出物品購買清單"
+      },
+      {
+        "id": "B",
+        "text": "插敘法，用來補充背景並從側面烘托人物性格"
+      },
+      {
+        "id": "C",
+        "text": "首尾呼應法，用來重複第一段最後一句"
+      },
+      {
+        "id": "D",
+        "text": "頂真修辭，只把最後一個字當下一句開頭"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "原本故事正在往下進行，中間「插」進一段過去的插曲，之後又接回來！",
+    "explanation": {
+      "summary": "在順敘過程中臨時穿插相關往事以補充原因或襯托人物性格，稱為「插敘法」。",
+      "steps": [
+        "比較「倒敘」（一開頭就寫結局或現在畫面）與「插敘」（寫到一半穿插過去小故事）。",
+        "確認其功能為解釋原因或讓角色形象更立體。"
+      ],
+      "whyCorrect": "六年級常考順敘、倒敘與插敘三種敘事順序辨別。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "插敘法與人物形象烘托"
+        },
+        "caption": "線索解析：插敘法與人物形象烘托"
+      },
+      "similarQuestion": {
+        "prompt": "「亡羊補牢」用來比喻當我們發現讀書習慣或計策出現漏洞時應該怎麼做？",
+        "options": [
+          {
+            "id": "A",
+            "text": "趕快修正補救，防止更大的失誤"
+          },
+          {
+            "id": "B",
+            "text": "把門鎖起來不要告訴任何人"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！及時補救才是「亡羊補牢」的正解！"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上國語第九課單元經典課文《我愛藍影子》（桂文亞）敘事手法考點"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q012",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-strategy",
+    "knowledgePointName": "計策與因果推論",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在「草船借箭」與「火燒連環船」兩個計策中，軍師們都共同利用了什麼關鍵因素來達成目標？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "精準預測天氣變化（大霧、東南風）與掌握敵方心理"
+      },
+      {
+        "id": "B",
+        "text": "購買比對手貴十倍的盔甲武器"
+      },
+      {
+        "id": "C",
+        "text": "秘密挖掘長達十公里的地下隧道"
+      },
+      {
+        "id": "D",
+        "text": "請求外國軍隊搭乘熱氣球支援"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "一個看準了「江上大霧」，一個算準了「冬季轉東南風」與敵將性格！",
+    "explanation": {
+      "summary": "善用天文氣象知識與對方心理（多疑、急躁），是智謀成功的核心。",
+      "steps": [
+        "回想草船借箭：利用大霧＋曹操多疑不敢出兵。",
+        "回想火燒連環船：利用東南風＋曹操想治暈船。"
+      ],
+      "whyCorrect": "「知己知彼、順應天時」是兩則故事共通的智慧。",
+      "wrongOptionsReason": {
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "計策與因果推論"
+        },
+        "caption": "線索解析：計策與因果推論"
+      },
+      "similarQuestion": {
+        "prompt": "兩則計策都告訴我們面對困難任務時什麼能力很重要？",
+        "options": [
+          {
+            "id": "A",
+            "text": "觀察環境條件並靈活運用智慧"
+          },
+          {
+            "id": "B",
+            "text": "只能用人數硬碰硬"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！觀察與思考往往能創造奇蹟。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q013",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-character",
+    "knowledgePointName": "證詞對比與人物推理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "偵探綜合甲、乙兩份證詞，最合理的推理是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "這位訪客真的走投無路，隨手畫了錯誤的地圖"
+      },
+      {
+        "id": "B",
+        "text": "主帥早就看穿一切但假裝沒看到草圖"
+      },
+      {
+        "id": "C",
+        "text": "證人甲與證人乙看見的完全不是同一天的人"
+      },
+      {
+        "id": "D",
+        "text": "這位訪客是故意演戲取得信任，有備而來想讓主帥中計"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把甲看見的「假裝委屈」和乙看見的「早有準備藏好草圖」連起來看！",
+    "explanation": {
+      "summary": "「演戲取得信任」加上「預先備妥草圖」，證明訪客蓄意設局誘敵入甕。",
+      "steps": [
+        "比對「故意壓低聲音、裝委屈」＝ 演戲博同情。",
+        "比對「早把草圖藏袖中、順勢獻計」＝ 預謀已久。"
+      ],
+      "whyCorrect": "合併不同角度證詞推論真實動機，是閱讀理解的高階技巧。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "證詞對比與人物推理"
+        },
+        "caption": "線索解析：證詞對比與人物推理"
+      },
+      "similarQuestion": {
+        "prompt": "這段描寫最接近歷史故事中的哪一個橋段？",
+        "options": [
+          {
+            "id": "A",
+            "text": "龐統或黃蓋假意投誠獻計"
+          },
+          {
+            "id": "B",
+            "text": "桃園三結義"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "推論超強！正是假投誠以獻計的計謀。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    },
+    "readingPassage": "證人甲說：「那位訪客進帳時故意壓低聲音，裝作受盡委屈，只說自己因為沒帶水戰圖才被敵將驅逐。」\n證人乙說：「其實他背後早把防風鐵環的草圖藏在袖子裡，只等主帥開口詢問便順勢獻計。」"
+  },
+  {
+    "id": "CHIN-U02-Q014",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-proverb",
+    "knowledgePointName": "諺語情境判斷",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "班上分組討論園遊會攤位時，明明大家有很多好點子，小威卻說：「聽我的就好，你們這些普通想法不用討論了！」如果你要用一句三國相關諺語勸導小威，哪一句最合適？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "打草驚蛇"
+      },
+      {
+        "id": "B",
+        "text": "司馬昭之心，路人皆知"
+      },
+      {
+        "id": "C",
+        "text": "三個臭皮匠，勝過一個諸葛亮"
+      },
+      {
+        "id": "D",
+        "text": "賠了夫人又折兵"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "提醒他不要輕視大家的建議，合作討論往往能想出更好的主意！",
+    "explanation": {
+      "summary": "勸人尊重團隊意見、發揮集體智慧，最適合「三個臭皮匠，勝過一個諸葛亮」。",
+      "steps": [
+        "判斷情境關鍵：個人獨斷 vs 團隊集思廣益。",
+        "挑選傳達「多人智慧勝過一人」的諺語。"
+      ],
+      "whyCorrect": "語境判斷必須精準吻合對話雙方的需求。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "B": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "諺語情境判斷"
+        },
+        "caption": "線索解析：諺語情境判斷"
+      },
+      "similarQuestion": {
+        "prompt": "如果想形容某人做事反覆思考卻弄巧成拙、損失更多，該用哪句？",
+        "options": [
+          {
+            "id": "A",
+            "text": "賠了夫人又折兵"
+          },
+          {
+            "id": "B",
+            "text": "三個臭皮匠"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！「賠了夫人又折兵」比喻雙重損失。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  },
+  {
+    "id": "CHIN-U02-Q015",
+    "subjectId": "chinese",
+    "unitId": "chinese-unit-02",
+    "knowledgePointId": "zh-strategy",
+    "knowledgePointName": "因果與批判思考",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "有人說：「連環船會失敗，完全是因為鐵匠把鐵鍊做得太堅固了。」從課文情節來看，你認為這個說法合理嗎？為什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "不合理，因為船隻根本不是用鐵鍊連起來的"
+      },
+      {
+        "id": "B",
+        "text": "不合理，真正失敗主因是戰船相連失去閃避空間，又忽略東風與火攻威脅"
+      },
+      {
+        "id": "C",
+        "text": "非常合理，如果鐵鍊容易斷掉就完全不會起火"
+      },
+      {
+        "id": "D",
+        "text": "非常合理，鐵匠其實是孫權派來的秘密間諜"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "思考真正造成戰船全毀的「系統原因」是什麼，而不只是鐵鍊本身。",
+    "explanation": {
+      "summary": "失敗的主因在於「缺乏防火與機動作戰預案」及「輕敵大意」，而非鐵鍊堅固。",
+      "steps": [
+        "檢視因果：即使鐵鍊斷開，火船貼近時木船仍極易延燒。",
+        "找出根本原因：連環部署限制了調度，且主帥未提防火攻與風向轉變。"
+      ],
+      "whyCorrect": "能區分表象因素與根本原因，是高年級閱讀推論的關鍵能力。",
+      "wrongOptionsReason": {
+        "A": "請再回想上下文語氣與作者寫作目的。",
+        "C": "請再回想上下文語氣與作者寫作目的。",
+        "D": "請再回想上下文語氣與作者寫作目的。"
+      },
+      "visualDiagram": {
+        "kind": "chinese-story",
+        "params": {
+          "topic": "因果與批判思考"
+        },
+        "caption": "線索解析：因果與批判思考"
+      },
+      "similarQuestion": {
+        "prompt": "這件事提醒我們做重大決定時，應該注意什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "解決一個缺點的同時，也要評估是否產生新風險"
+          },
+          {
+            "id": "B",
+            "text": "只要看起來整齊就一定安全"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "完全正確！全面評估風險才是明智決策。"
+      }
+    },
+    "source": {
+      "textbook": "南一",
+      "grade": 6,
+      "unit": "第九課：火燒連環船與經典人物課文",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "南一六上課綱與臺灣國小國語段考高頻考點彙整（待對照實體課本複審）"
+    }
+  }
+]

@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "SCIE-U03-Q001",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "恆溫動物與變溫動物",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一組動物全部都是「體溫能維持在固定範圍內（不受環境冷熱劇烈變化）」的恆溫動物？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "青蛙、蛇、蝴蝶"
+      },
+      {
+        "id": "B",
+        "text": "吳郭魚、綠蠵龜、企鵝"
+      },
+      {
+        "id": "C",
+        "text": "台灣獼猴、蜥蜴、金魚"
+      },
+      {
+        "id": "D",
+        "text": "麻雀、海豚、台灣黑熊"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "記住黃金口訣：只有「鳥類」和「哺乳類」才是恆溫動物！魚類、兩生類、爬蟲類、昆蟲都是變溫動物！",
+    "explanation": {
+      "summary": "麻雀（鳥類）、海豚（哺乳類）、台灣黑熊（哺乳類）皆屬恆溫動物。",
+      "steps": [
+        "檢查選項是否全屬「鳥類」或「哺乳類」。"
+      ],
+      "whyCorrect": "這是單元三-3 最核心的分類考題！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "恆溫動物與變溫動物"
+        },
+        "caption": "科學觀察圖示：恆溫動物與變溫動物"
+      },
+      "similarQuestion": {
+        "prompt": "南極冰天雪地裡的「企鵝」屬於哪一類動物？是恆溫還是變溫？",
+        "options": [
+          {
+            "id": "A",
+            "text": "鳥類，屬於恆溫動物"
+          },
+          {
+            "id": "B",
+            "text": "魚類，屬於變溫動物"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "Yes! 企鵝是不會飛的鳥類，是恆溫動物！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q002",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "變溫動物體溫調節行為",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "清晨太陽剛升起時，常會看見「蜥蜴或烏龜」爬到石頭上曬太陽，中午太熱又躲回石縫陰影處。牠們這樣做主要是為了什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "其實烏龜需要用殼行光合作用製造澱粉"
+      },
+      {
+        "id": "B",
+        "text": "牠們在等待郵差送早餐"
+      },
+      {
+        "id": "C",
+        "text": "牠們是變溫動物，必須靠曬太陽或躲陰涼來調節體溫以維持活動能力"
+      },
+      {
+        "id": "D",
+        "text": "單純想把外殼曬成古銅色比較好看"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "爬蟲類體溫會跟著外界環境升降，太冷時肌肉會動得很慢，需要外界熱源幫忙！",
+    "explanation": {
+      "summary": "變溫動物（如爬蟲類、兩生類）無法靠體內產熱恆定體溫，因此常透過環境行為調節體溫。",
+      "steps": [
+        "識別蜥蜴、烏龜為爬蟲類（變溫動物）。",
+        "解釋趨溫行為背後科學原因。"
+      ],
+      "whyCorrect": "把日常生態觀察跟恆溫/變溫原理相連結。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "變溫動物體溫調節行為"
+        },
+        "caption": "科學觀察圖示：變溫動物體溫調節行為"
+      },
+      "similarQuestion": {
+        "prompt": "有些變溫動物（如青蛙、蛇）到了寒冷的冬天會躲進泥洞不吃不動減少能量消耗，這稱為什麼行為？",
+        "options": [
+          {
+            "id": "A",
+            "text": "冬眠"
+          },
+          {
+            "id": "B",
+            "text": "遷徙飛行"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "答對了！冬眠幫助牠們省能量度過寒冬！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q003",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-reproduction",
+    "knowledgePointName": "卵生與胎生生殖方式",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一種動物是「胎生」且出生後會由母體「分泌乳汁哺育」的動物？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "鮭魚"
+      },
+      {
+        "id": "B",
+        "text": "蝙蝠（與鯨豚、貓、人）"
+      },
+      {
+        "id": "C",
+        "text": "企鵝"
+      },
+      {
+        "id": "D",
+        "text": "綠蠵龜"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "絕大多數「哺乳類」都是胎生且會哺乳；別被「會飛的蝙蝠」或「會游的鯨豚」騙了喔！",
+    "explanation": {
+      "summary": "哺乳類（含蝙蝠、鯨魚、海豚、人類）為胎生並哺育母乳（除鴨嘴獸、針鼴等少數例外）。",
+      "steps": [
+        "確認生物分類：企鵝(鳥/卵生)、綠蠵龜(爬蟲/卵生)、鮭魚(魚/卵生)、蝙蝠(哺乳/胎生)。"
+      ],
+      "whyCorrect": "辨別「胎生 vs 卵生」且打破外貌（有翅膀/住水中）迷思。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "卵生與胎生生殖方式"
+        },
+        "caption": "科學觀察圖示：卵生與胎生生殖方式"
+      },
+      "similarQuestion": {
+        "prompt": "下面哪一種動物雖然名字有個「魚」字，卻是「胎生」用肺呼吸？",
+        "options": [
+          {
+            "id": "A",
+            "text": "鯨魚（海豚）"
+          },
+          {
+            "id": "B",
+            "text": "小丑魚"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！鯨魚是胎生的海洋哺乳類！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q004",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "恆溫動物保暖與散熱機制",
+    "difficulty": "basic",
+    "type": "trueFalse",
+    "question": "恆溫動物在寒冷環境常靠「羽毛、毛髮或厚脂肪層」保暖；在炎熱時則透過流汗或像狗伸舌頭喘氣散熱來維持穩定體溫。",
+    "media": null,
+    "options": [
+      {
+        "id": "T",
+        "text": "正確 (O)"
+      },
+      {
+        "id": "F",
+        "text": "錯誤 (X)"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "T"
+    },
+    "hint": "想想天冷發抖、穿羽絨衣（鳥羽），天熱小狗吐舌頭流口水散熱！",
+    "explanation": {
+      "summary": "True！鳥類與哺乳類具有羽毛、毛髮、皮下脂肪及汗腺等體溫調節構造。",
+      "steps": [
+        "核對保暖機制（羽毛/毛髮/皮下脂肪）與散熱機制（排汗/喘氣）。"
+      ],
+      "whyCorrect": "說明恆溫動物能適應全球極地到沙漠廣泛分布的原因。",
+      "wrongOptionsReason": {
+        "F": "鳥類的羽毛和哺乳類的毛髮皮下脂肪確實都是維持恆溫的重要幫手喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "恆溫動物保暖與散熱機制"
+        },
+        "caption": "科學觀察圖示：恆溫動物保暖與散熱機制"
+      },
+      "similarQuestion": {
+        "prompt": "寒冷時人類會起「雞皮疙瘩」和發抖，科學上發抖有什麼作用？",
+        "options": [
+          {
+            "id": "A",
+            "text": "肌肉快速微小收縮產生熱能維持體溫"
+          },
+          {
+            "id": "B",
+            "text": "把毛孔變大讓冷風吹進來"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！發抖是身體自動產熱的自救小馬達！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q005",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-reproduction",
+    "knowledgePointName": "親代育幼行為",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "下列哪一種動物在產下後代後，通常「會花很長時間親自餵食、保護與教導幼體」，展現明顯的育幼行為？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "海龜媽媽（產卵埋沙後游回大海）"
+      },
+      {
+        "id": "B",
+        "text": "鮭魚與多數淡水魚類"
+      },
+      {
+        "id": "C",
+        "text": "蝴蝶與蚊子"
+      },
+      {
+        "id": "D",
+        "text": "白頭翁鳥類與台灣黑熊"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "一次只生少數幾隻寶寶、蛋很少顆的動物（鳥類與哺乳類），通常需要花大量心力撫養；一次產幾百上千顆卵的常靠數量取勝！",
+    "explanation": {
+      "summary": "鳥類築巢孵蛋餵雛、哺乳類哺乳護幼教導求生，能大幅提高少量後代的存活率。",
+      "steps": [
+        "比較「產卵數極多但少照顧（海龜、多數魚昆蟲）」vs「產卵/胎數少但用心育幼（鳥、哺乳類）」。"
+      ],
+      "whyCorrect": "理解動物界兩種不同卻各有智慧的繁衍策略。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "親代育幼行為"
+        },
+        "caption": "科學觀察圖示：親代育幼行為"
+      },
+      "similarQuestion": {
+        "prompt": "雖然「大肚魚」或「孔雀魚」一次會生下幾十隻小魚看似「胎生」？不對，這其實是受精卵留在母體內孵化後生出小魚（卵胎生），母魚通常也會親自餵奶嗎？",
+        "options": [
+          {
+            "id": "A",
+            "text": "不會，小魚出生後馬上自行游動覓食"
+          },
+          {
+            "id": "B",
+            "text": "會開魚奶瓶餵奶"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "區分得很清楚！不會像哺乳類哺乳育幼！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q006",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-reproduction",
+    "knowledgePointName": "求偶與繁衍行為",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "雄孔雀展開華麗尾羽、夏夜雄蛙鼓起鳴囊大聲鳴叫、螢火蟲在草叢間閃爍發光，這些生物行為最主要的共通目的是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "通知其他獵食者來抓自己"
+      },
+      {
+        "id": "B",
+        "text": "練習在黑暗中看清課本文字"
+      },
+      {
+        "id": "C",
+        "text": "吸引異性「求偶」，以進行交配繁衍下一代"
+      },
+      {
+        "id": "D",
+        "text": "單純在辦晚會消遣娛樂"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "春天與夏天萬物繁衍旺季，動物紛紛展示最醒目的聲音、色彩或光亮吸引伴侶！",
+    "explanation": {
+      "summary": "展現羽色（視覺）、鳴叫（聽覺）、發光（光訊號）與氣味皆屬於動物常見的求偶訊息。",
+      "steps": [
+        "歸納孔雀開屏、蛙鳴、螢火蟲閃光的共同生物意義：求偶繁衍。"
+      ],
+      "whyCorrect": "認識生命延續的豐富行為。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "求偶與繁衍行為"
+        },
+        "caption": "科學觀察圖示：求偶與繁衍行為"
+      },
+      "similarQuestion": {
+        "prompt": "某些蛾類會釋放獨特「費洛蒙」氣味吸引數公里外的雄蛾前來，這屬於哪一種感官求偶訊息？",
+        "options": [
+          {
+            "id": "A",
+            "text": "嗅覺（化學氣味）訊號"
+          },
+          {
+            "id": "B",
+            "text": "電報訊號"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！氣味傳情也是大自然超高明的溝通術！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q007",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "恆溫與變溫的能量消耗差異",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在同樣寒冷的冬天裡，體型差不多的「一隻麻雀（恆溫）」和「一隻青蛙（變溫）」相比，哪一隻需要吃進更多食物來維持生命、不容易餓死？為什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "麻雀冬天不需要吃東西只要晒太陽就夠熱"
+      },
+      {
+        "id": "B",
+        "text": "麻雀需要吃進更多食物；因為恆溫動物必須不斷消耗養分產生熱能以維持體溫"
+      },
+      {
+        "id": "C",
+        "text": "青蛙需要吃更多，因為牠冬眠每天都在吃大餐"
+      },
+      {
+        "id": "D",
+        "text": "兩者需要的能量永遠一模一樣，因為體重相同"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "就像冷天室內要開暖氣維持 25 度需要一直耗電，不開暖氣讓溫度隨室外變冷幾乎不耗電喔！",
+    "explanation": {
+      "summary": "恆溫動物像「24小時開著恆溫暖氣」，耗能極高因此冬天必須積極覓食或遷徙避寒；變溫動物能量消耗極低。",
+      "steps": [
+        "比較「產熱維持固定體溫（高耗能）」vs「不產熱隨環境降溫冬眠（低耗能）」。"
+      ],
+      "whyCorrect": "用物理能量守恆觀點深度理解恆溫與變溫策略的代價與優勢！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "恆溫與變溫的能量消耗差異"
+        },
+        "caption": "科學觀察圖示：恆溫與變溫的能量消耗差異"
+      },
+      "similarQuestion": {
+        "prompt": "這也能解釋為什麼有些北極鳥類或黑面琵鷺冬天要飛幾千公里南下到台灣過冬（遷徙）？",
+        "options": [
+          {
+            "id": "A",
+            "text": "避開嚴寒並到溫暖處尋找充足食物以補充高熱量消耗"
+          },
+          {
+            "id": "B",
+            "text": "因為台灣冬天有免費魚飼料工廠"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "因果連貫滿分！台灣正是黑面琵鷺超棒的度冬飯店！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q008",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-reproduction",
+    "knowledgePointName": "動物築巢育幼與保護行為",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "觀察企鵝爸爸把蛋放在腳背上並用腹部的「育兒袋皮褶」緊緊蓋住，在暴風雪中站立數十天不進食；而白腹秧雞或部分鳥類發現掠食者靠近巢穴時會假裝翅膀斷掉飛走把敵人引開。這些行為稱為？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "護卵、孵卵與護幼（親代撫育與保護後代）行為"
+      },
+      {
+        "id": "B",
+        "text": "無情拋棄小孩行為"
+      },
+      {
+        "id": "C",
+        "text": "單純翅膀真的摔斷抽筋"
+      },
+      {
+        "id": "D",
+        "text": "互相搶食物吃"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "為了讓還沒孵出來或剛出生的寶寶平安長大，親代做出的犧牲保護！",
+    "explanation": {
+      "summary": "擬傷誘敵（引開天敵）與極寒孵卵都展現高度的親代護幼本能。",
+      "steps": [
+        "理解親代撫育行為對提升低產卵數物種存活率的關鍵性。"
+      ],
+      "whyCorrect": "體會生命延續的奇妙與親子保護連結。",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "動物築巢育幼與保護行為"
+        },
+        "caption": "科學觀察圖示：動物築巢育幼與保護行為"
+      },
+      "similarQuestion": {
+        "prompt": "母雞孵蛋後小雞出生毛茸茸就能自己走動跟隨媽媽（早熟性），而剛出生閉眼沒毛的麻雀寶寶卻全靠親鳥口對口餵食（晚熟性）。這兩種寶寶誰較依賴親鳥在巢中長時間餵養？",
+        "options": [
+          {
+            "id": "A",
+            "text": "麻雀雛鳥（晚熟性）"
+          },
+          {
+            "id": "B",
+            "text": "小鴨小雞"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "觀察力與分類能力非常棒！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q009",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-reproduction",
+    "knowledgePointName": "少見特殊哺乳類例外",
+    "difficulty": "intermediate",
+    "type": "fillBlank",
+    "question": "大多數哺乳類都是胎生，但世界上有一種住在澳洲、長著像鴨子的扁嘴巴、會產卵孵蛋但孵出寶寶後依然「哺乳」的奇特動物，牠的名字叫「＿＿＿」。（填三個中文字）",
+    "media": null,
+    "options": [],
+    "answer": {
+      "acceptableText": [
+        "鴨嘴獸"
+      ]
+    },
+    "hint": "長著「鴨嘴」的奇特卵生哺乳動物：「＿＿獸」！",
+    "explanation": {
+      "summary": "鴨嘴獸與針鼴是極少數「卵生」卻依然屬於哺乳類（恆溫、有毛、哺乳）的動物。",
+      "steps": [
+        "認識生物界規則之外的珍貴演化活化石例外。"
+      ],
+      "whyCorrect": "滿足高年級自然對特殊物種的好奇心並避免絕對化敘述！",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "少見特殊哺乳類例外"
+        },
+        "caption": "科學觀察圖示：少見特殊哺乳類例外"
+      },
+      "similarQuestion": {
+        "prompt": "儘管鴨嘴獸是下蛋（卵生），為什麼生物學家還是把牠歸類在「哺乳類」而非鳥類或爬蟲類？",
+        "options": [
+          {
+            "id": "A",
+            "text": "因為牠是恆溫、全身有毛且雌獸會分泌乳汁哺育幼獸"
+          },
+          {
+            "id": "B",
+            "text": "因為牠很喜歡吃麵包"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "沒錯！「哺乳」正是哺乳類最核心的特徵！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q010",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "變溫動物隨季節變化生活順序",
+    "difficulty": "intermediate",
+    "type": "ordering",
+    "question": "請將一隻溫帶池塘邊的「青蛙」從溫暖夏秋進入寒冬再回到春暖的季節適應順序排列出來：",
+    "media": null,
+    "options": [
+      {
+        "id": "1",
+        "text": "【夏末初秋】趁天氣溫暖積極捕食昆蟲，在體內累積足夠脂肪養分。"
+      },
+      {
+        "id": "2",
+        "text": "【深秋降溫】氣溫驟降，活動力減弱，開始尋找泥洞或落葉深處避寒。"
+      },
+      {
+        "id": "3",
+        "text": "【嚴冬休眠】心跳與呼吸降到極慢進入「冬眠」，靠儲存養分低耗能度冬。"
+      },
+      {
+        "id": "4",
+        "text": "【春暖甦醒】氣溫回升，鑽出泥洞恢復活動並在池塘鳴叫求偶繁衍。"
+      }
+    ],
+    "answer": {
+      "orderedIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hint": "照季節推演：夏秋儲能(1) → 秋涼找洞(2) → 寒冬休眠(3) → 春天醒來求偶(4)！",
+    "explanation": {
+      "summary": "季節溫度與動物生理（冬眠→甦醒繁衍）緊密相扣。",
+      "steps": [
+        "遵循夏秋→深秋→嚴冬→春暖的時序因果。"
+      ],
+      "whyCorrect": "連結環境溫度變化與動物行為適應。",
+      "wrongOptionsReason": {},
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "變溫動物隨季節變化生活順序"
+        },
+        "caption": "科學觀察圖示：變溫動物隨季節變化生活順序"
+      },
+      "similarQuestion": {
+        "prompt": "青蛙在冬眠完全不吃東西的三個月裡，靠體內什麼支撐極微弱的生命活動？",
+        "options": [
+          {
+            "id": "A",
+            "text": "事先儲存好的體內脂肪養分"
+          },
+          {
+            "id": "B",
+            "text": "夢裡想像食物"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "對！所以秋天多吃一點存脂肪非常重要！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q011",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-reproduction",
+    "knowledgePointName": "群體社會生活行為",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "蜜蜂、螞蟻、狼群、大象這類「群居社會性動物」，合作生活除了方便一起抵禦強敵外，在繁衍與生存上還有什麼重大優勢？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "方便一起去學人類的數學跑酷"
+      },
+      {
+        "id": "B",
+        "text": "能夠明確分工合作（覓食、放哨警戒、共同育幼照顧老弱幼小），提高整個群體的存活率"
+      },
+      {
+        "id": "C",
+        "text": "聚在一起比較容易搶同一顆石頭吵架"
+      },
+      {
+        "id": "D",
+        "text": "讓獵食者一次可以找到更多目標把牠們全吃掉"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想一想：「放哨的狐獴」負責站高高看老鷹，其他同伴才安心挖蟲吃！",
+    "explanation": {
+      "summary": "群居動物透過警戒分工、集體狩獵（如狼群）與合作護幼，大幅提高整體存活機會。",
+      "steps": [
+        "舉例分工合作對抗天敵與覓食效率提升。"
+      ],
+      "whyCorrect": "展現動物界高度的社會行為。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "群體社會生活行為"
+        },
+        "caption": "科學觀察圖示：群體社會生活行為"
+      },
+      "similarQuestion": {
+        "prompt": "在群體覓食的狐獴中，總有一隻輪流站在高處觀察四周是否有老鷹靠近，這種行為稱為什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "警戒（放哨）分工行為"
+          },
+          {
+            "id": "B",
+            "text": "睡午覺行為"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超可愛又聰明的團隊合作！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q012",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "動物與人類生活及保育",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "人類為了鋪設快速道路貫穿森林，常讓穿山甲、石虎或螃蟹等動物在過馬路時遭到車輛路殺。在科學與生態工程上，可以用什麼設施安全解決這個問題？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "在動物經常遷徙的路徑設置「生態廊道（地下涵洞或樹冠空中天橋）」搭配兩側引導圍網"
+      },
+      {
+        "id": "B",
+        "text": "規定野生動物自己要學會看紅綠燈和舉手過馬路"
+      },
+      {
+        "id": "C",
+        "text": "把剩餘的整座森林全部鋪成柏油停車場就沒動物會過馬路了"
+      },
+      {
+        "id": "D",
+        "text": "每天派人拿鞭炮把所有穿山甲全部趕跑"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "讓車子走原本的路，幫動物開一條安全不跟車子相遇的「專屬通道」！",
+    "explanation": {
+      "summary": "「生態廊道（如墾丁護蟹廊道、苗栗石虎涵洞與高公局紫斑蝶防護網）」能有效減少路殺，讓開發與生態共存。",
+      "steps": [
+        "思考人與動物共處的友善環境解方。"
+      ],
+      "whyCorrect": "將動物行為知識應用在真實台灣生態保育工程！",
+      "wrongOptionsReason": {
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "動物與人類生活及保育"
+        },
+        "caption": "科學觀察圖示：動物與人類生活及保育"
+      },
+      "similarQuestion": {
+        "prompt": "春天「紫斑蝶」北返遷徙飛越國道高速公路時，高公局在特定路段架設防護網甚至視情況封閉外側車道，目的為何？",
+        "options": [
+          {
+            "id": "A",
+            "text": "讓氣流把蝴蝶往上引導安全飛越車流上方，避免撞車死亡"
+          },
+          {
+            "id": "B",
+            "text": "想用網子把蝴蝶全部抓起來做標本"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太棒了！台灣國道讓路給紫斑蝶是世界知名的友善保育行動！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q013",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "動物分類檢索表邏輯設計",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "以下哪一個二分法分類步驟，能夠最精準無誤地逐步將這四種動物分開？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "第 1 步依「會不會在星期二吃午餐」來分，把所有動物混在一起"
+      },
+      {
+        "id": "B",
+        "text": "第 1 步依「是否用肺呼吸」把錦鯉和台灣黑熊分在同一組"
+      },
+      {
+        "id": "C",
+        "text": "第 1 步依「有幾根羽毛」將青蛙與黑熊分在一起"
+      },
+      {
+        "id": "D",
+        "text": "第 1 步依「恆溫與否」分兩群（恆溫：黑熊、五色鳥 ／ 變溫：樹蛙、錦鯉）；恆溫群再依「卵生或胎生」分開；變溫群再依「成體是否主要用鰓在水下呼吸」分開"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "檢查每個分類標準是不是都能「清清楚楚分成兩邊、沒有任何模糊灰色地帶」！",
+    "explanation": {
+      "summary": "利用「恆溫/變溫」、「胎生/卵生（或有無羽毛）」與「呼吸器官構造」建立科學二分檢索表最客觀嚴謹。",
+      "steps": [
+        "測試第一刀（恆溫 vs 變溫）：{黑熊,五色鳥} vs {樹蛙,錦鯉}。",
+        "測試第二刀：黑熊(哺乳胎生) vs 五色鳥(鳥類卵生)；樹蛙(成體肺皮膚) vs 錦鯉(魚鰓)。"
+      ],
+      "whyCorrect": "把三-1 到三-3 所有動物特徵整合進科學分類檢索實戰！",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "動物分類檢索表邏輯設計"
+        },
+        "caption": "科學觀察圖示：動物分類檢索表邏輯設計"
+      },
+      "similarQuestion": {
+        "prompt": "設計科學「二分法分類檢索表」最重要的原則是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "必須依據客觀、不易改變的形態或生理特徵分兩類（例如有沒有羽毛、幾隻腳）"
+          },
+          {
+            "id": "B",
+            "text": "必須看動物現在是不是很可愛"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "太準確了！可愛與否太主觀，只有客觀生物特徵才能正確分類！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    },
+    "readingPassage": "實驗桌上需要一個二分法檢索表來分辨四種動物：\n「台灣黑熊、五色鳥、台北樹蛙、錦鯉」"
+  },
+  {
+    "id": "SCIE-U03-Q014",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-reproduction",
+    "knowledgePointName": "生殖策略與環境壓力推理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "綠蠵龜媽媽一次在沙灘挖洞產下約 100 多顆蛋，蓋好沙子就遊回大海不再照顧，最後只有極少數小海龜能活到長大；而大象媽媽懷孕近兩年才生下 1 隻小象，全象群保護牠好幾年。為甚麼兩種截然不同的策略都能讓物種延續下來？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為小海龜一出生就能自己打敗大鯊魚"
+      },
+      {
+        "id": "B",
+        "text": "因為大象其實不知道怎麼挖洞埋蛋"
+      },
+      {
+        "id": "C",
+        "text": "海龜採取「以量取勝」策略，靠大量產卵分散天敵捕食風險；大象採取「精緻育幼」策略，靠長輩全力護幼確保高存活率"
+      },
+      {
+        "id": "D",
+        "text": "因為海龜媽媽忘記自己把蛋埋在哪個沙灘上"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "比較一下「生很多但不照顧」和「只生一個但全家死命保護」各自的生存算盤！",
+    "explanation": {
+      "summary": "這是生態學中兩種經典繁衍對策，皆是在長期演化下適應不同天敵壓力與體型限制的聰明策略。",
+      "steps": [
+        "比較能量分配（把能量拆成一百顆卵 vs 把全部能量集中在保護一隻大寶寶）。"
+      ],
+      "whyCorrect": "深化對動物生殖與生活適應的理解層次。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "B": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "生殖策略與環境壓力推理"
+        },
+        "caption": "科學觀察圖示：生殖策略與環境壓力推理"
+      },
+      "similarQuestion": {
+        "prompt": "因此若人類在沙灘上開沙灘車或夜間開強光路燈，會同時嚴重破壞剛孵出的小海龜哪個關鍵生存步驟？",
+        "options": [
+          {
+            "id": "A",
+            "text": "強光會讓小海龜誤認成月光海面而往內陸爬行迷路死亡，車輪也會壓壞沙下卵窩"
+          },
+          {
+            "id": "B",
+            "text": "幫小海龜照亮路線去找商店"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "超級重要！海邊晚上不開強光與不開沙灘車能救活好多小海龜！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  },
+  {
+    "id": "SCIE-U03-Q015",
+    "subjectId": "science",
+    "unitId": "science-unit-03",
+    "knowledgePointId": "sci-temperature",
+    "knowledgePointName": "氣候異常對恆溫與變溫生物影響",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "如果某一年發生劇烈「暖冬」（冬天溫度異常偏高），正準備進入冬眠的變溫動物（如蛙類或部分蛇類、昆蟲）最可能遇到什麼生存危機？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "因為太暖和牠們可以每天去海邊衝浪完全沒任何危機"
+      },
+      {
+        "id": "B",
+        "text": "體溫偏高無法順利深度冬眠，一直消耗體內有限養分，但冬天其實又缺乏充足昆蟲食物可吃，導致體力耗盡"
+      },
+      {
+        "id": "C",
+        "text": "暖冬會讓蛇和青蛙全部瞬間演化變成恆溫哺乳類"
+      },
+      {
+        "id": "D",
+        "text": "暖冬會讓植物在零下五十度結冰"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "想一想「冷眠」能把體內能源消耗關成省電模式；如果冬天不夠冷一直處在「半清醒待命耗電」卻找不到東西吃，會發生什麼事？",
+    "explanation": {
+      "summary": "暖冬會打亂變溫動物的冬眠生理節律與植物開花時序，導致能量耗盡與生態食物鏈錯位。",
+      "steps": [
+        "推導暖冬 → 代謝率降不下來（持續消耗養分）＋ 冬季獵物仍稀少 ＝ 餓死危機。"
+      ],
+      "whyCorrect": "將單元知識直接連結到真實全球氣候變遷挑戰。",
+      "wrongOptionsReason": {
+        "A": "回想實驗觀察到的現象與科學因果關係喔！",
+        "C": "回想實驗觀察到的現象與科學因果關係喔！",
+        "D": "回想實驗觀察到的現象與科學因果關係喔！"
+      },
+      "visualDiagram": {
+        "kind": "science-animal",
+        "params": {
+          "topic": "氣候異常對恆溫與變溫生物影響"
+        },
+        "caption": "科學觀察圖示：氣候異常對恆溫與變溫生物影響"
+      },
+      "similarQuestion": {
+        "prompt": "反之，如果原本該回暖的春天突然遭遇「極端寒流」，剛出洞的變溫動物又會面臨什麼困境？",
+        "options": [
+          {
+            "id": "A",
+            "text": "動作變得僵硬遲緩、無力覓食或逃避天敵甚至凍死"
+          },
+          {
+            "id": "B",
+            "text": "跑得比平常還要快五倍"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "因果推論無懈可擊！你真是自然觀察大師！"
+      }
+    },
+    "source": {
+      "textbook": "康軒",
+      "grade": 6,
+      "unit": "三-3：動物與生活",
+      "version": "1.2.0",
+      "reviewStatus": "Pending",
+      "verifiedBy": "康軒六上自然第三、四單元課綱暨國小定期評量實驗探究題彙整（待核對實體課本實驗細節）"
+    }
+  }
+]

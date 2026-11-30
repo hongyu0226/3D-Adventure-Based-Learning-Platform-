@@ -1,0 +1,84 @@
+[
+  {
+    "id": "ach_first_step",
+    "title": "知識探險起點",
+    "description": "累計完成 5 道學習題目，開啟你的冒險篇章！",
+    "category": "exploration",
+    "target": 5,
+    "metric": "questionsAnswered",
+    "rewardCoins": 200,
+    "rewardXp": 80,
+    "icon": "compass"
+  },
+  {
+    "id": "ach_quiz_master_30",
+    "title": "勤學小星星",
+    "description": "累計完成 30 道不同難度的學習題目。",
+    "category": "learning",
+    "target": 30,
+    "metric": "questionsAnswered",
+    "rewardCoins": 450,
+    "rewardXp": 180,
+    "rewardItemId": "hat_wizard_star",
+    "icon": "star"
+  },
+  {
+    "id": "ach_unit_pioneer",
+    "title": "單元征服者",
+    "description": "成功通過任意 3 個課程單元關卡。",
+    "category": "mastery",
+    "target": 3,
+    "metric": "unitsCompleted",
+    "rewardCoins": 500,
+    "rewardXp": 220,
+    "icon": "flag"
+  },
+  {
+    "id": "ach_unit_champion",
+    "title": "全能六年級生",
+    "description": "累計通過 10 個課程單元關卡。",
+    "category": "mastery",
+    "target": 10,
+    "metric": "unitsCompleted",
+    "rewardCoins": 1000,
+    "rewardXp": 500,
+    "rewardItemId": "hat_math_crown",
+    "icon": "crown"
+  },
+  {
+    "id": "ach_wrong_conqueror",
+    "title": "錯題剋星",
+    "description": "在錯題本成功重新複習並掌握 3 道曾答錯的題目。",
+    "category": "persistence",
+    "target": 3,
+    "metric": "wrongFixed",
+    "rewardCoins": 350,
+    "rewardXp": 150,
+    "rewardItemId": "acc_round_glasses",
+    "icon": "notebook"
+  },
+  {
+    "id": "ach_island_designer",
+    "title": "夢幻島建築師",
+    "description": "在個人夢幻島嶼上擺設至少 4 件裝飾或獎盃。",
+    "category": "exploration",
+    "target": 4,
+    "metric": "islandItems",
+    "rewardCoins": 300,
+    "rewardXp": 120,
+    "rewardItemId": "furn_star_fountain",
+    "icon": "island"
+  },
+  {
+    "id": "ach_boss_slayer",
+    "title": "魔王關勇者",
+    "description": "挑戰並通過任意科目的期末魔王關卡！",
+    "category": "mastery",
+    "target": 1,
+    "metric": "bossCleared",
+    "rewardCoins": 600,
+    "rewardXp": 300,
+    "rewardItemId": "bag_wing_pack",
+    "icon": "trophy"
+  }
+]

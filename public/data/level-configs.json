@@ -1,0 +1,26 @@
+{
+  "passAccuracyThreshold": 60,
+  "starThresholds": {
+    "oneStar": 60,
+    "twoStars": 80,
+    "threeStars": 93
+  },
+  "difficultyRewards": {
+    "basic": { "xpPerCorrect": 18, "coinsPerCorrect": 25, "clearBonusCoins": 60 },
+    "intermediate": { "xpPerCorrect": 24, "coinsPerCorrect": 35, "clearBonusCoins": 90 },
+    "challenge": { "xpPerCorrect": 32, "coinsPerCorrect": 50, "clearBonusCoins": 120 },
+    "full": { "xpPerCorrect": 22, "coinsPerCorrect": 30, "clearBonusCoins": 180 },
+    "boss": { "xpPerCorrect": 40, "coinsPerCorrect": 65, "clearBonusCoins": 300 }
+  },
+  "chestRewards": {
+    "unitChestCoins": 120,
+    "unitChestStars": 2
+  },
+  "examStages": [
+    { "stage": 1, "minDays": 45, "name": "第一階段：教材範圍盤點", "tip": "先瀏覽五科單元地圖，標記尚未挑戰的課次，建立全面視野。" },
+    { "stage": 2, "minDays": 28, "name": "第二階段：單元觀念建立", "tip": "循序完成各單元基礎與進階關卡，扎實理解核心公式與文意。" },
+    { "stage": 3, "minDays": 14, "name": "第三階段：錯題加強", "tip": "開啟錯題本專攻紅燈知識點，透過完整解說與相似題徹底訂正。" },
+    { "stage": 4, "minDays": 5, "name": "第四階段：跨單元模擬考", "tip": "挑戰魔王關與學習中心的跨單元模擬測驗，訓練綜合解題節奏。" },
+    { "stage": 5, "minDays": 0, "name": "第五階段：考前弱點複習", "tip": "聚焦弱點知識點快速複習，保持充足睡眠與自信迎接期末考！" }
+  ]
+}

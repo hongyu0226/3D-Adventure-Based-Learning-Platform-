@@ -1,0 +1,98 @@
+[
+  {
+    "id": "chinese-unit-01",
+    "subjectId": "chinese",
+    "order": 1,
+    "title": "第八課：飢渴好「火」伴",
+    "subtitle": "荒野求生情緒轉折、內心獨白、形音義",
+    "textbookLesson": "南一六上・第八課《飢渴好「火」伴》",
+    "knowledgePoints": [
+      { "id": "zh-emotion", "name": "人物情緒變化" },
+      { "id": "zh-monologue", "name": "內心獨白手法" },
+      { "id": "zh-success", "name": "成功要素歸納" }
+    ],
+    "storyIntro": "墜機後的荒野中，布萊恩手裡緊握著手斧與樺樹皮！請追蹤他在絕望哭泣後的冷靜轉折與取火關鍵，找出求生成功的秘密。",
+    "questionFile": "data/subjects/chinese/questions/unit-01.json",
+    "estimatedMinutes": 8
+  },
+  {
+    "id": "chinese-unit-02",
+    "subjectId": "chinese",
+    "order": 2,
+    "title": "第九課：火燒連環船與藍影子",
+    "subtitle": "火燒連環船計策、人物性格、插敘與諺語",
+    "textbookLesson": "南一六上・第九課《火燒連環船》與經典人物課文",
+    "knowledgePoints": [
+      { "id": "zh-strategy", "name": "計策與因果推論" },
+      { "id": "zh-character", "name": "三國人物性格" },
+      { "id": "zh-proverb", "name": "諺語與語意應用" }
+    ],
+    "storyIntro": "長江夜色裡藏著連環戰船與巧計的秘密！透過龐統與周瑜的謀略與經典歇後語，識破計策並活用成語。",
+    "questionFile": "data/subjects/chinese/questions/unit-02.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "chinese-unit-03",
+    "subjectId": "chinese",
+    "order": 3,
+    "title": "語文天地三＋讀寫練功房 2",
+    "subtitle": "小說類型、筆記策略、文章結構、修改潤飾",
+    "textbookLesson": "南一六上・語文天地三＋讀寫練功房 2",
+    "knowledgePoints": [
+      { "id": "zh-novel-type", "name": "小說類型辨識" },
+      { "id": "zh-note-structure", "name": "筆記策略與文章結構" },
+      { "id": "zh-editing", "name": "文章修改與潤飾" }
+    ],
+    "storyIntro": "魔法寫作工坊的原稿出現多處語病與結構錯置，運用九宮格筆記與潤飾技巧幫作者修復手稿！",
+    "questionFile": "data/subjects/chinese/questions/unit-03.json",
+    "estimatedMinutes": 8
+  },
+  {
+    "id": "chinese-unit-04",
+    "subjectId": "chinese",
+    "order": 4,
+    "title": "第十課：少年筆耕",
+    "subtitle": "感官摹寫、首尾呼應、倒敘與親情",
+    "textbookLesson": "南一六上・第十課《少年筆耕》",
+    "knowledgePoints": [
+      { "id": "zh-imagery", "name": "感官畫面摹寫" },
+      { "id": "zh-echo", "name": "首尾呼應與倒敘法" },
+      { "id": "zh-feeling", "name": "感受抒發與主旨" }
+    ],
+    "storyIntro": "深夜書桌的煤油燈下，敘里奧偷偷替父親抄寫郵件訂單！辨識課文中的感官摹寫、多音字與倒敘呼應來還原溫馨親情。",
+    "questionFile": "data/subjects/chinese/questions/unit-04.json",
+    "estimatedMinutes": 8
+  },
+  {
+    "id": "chinese-unit-05",
+    "subjectId": "chinese",
+    "order": 5,
+    "title": "第十一、十二課＋語文天地四",
+    "subtitle": "明智的抉擇、夢幻全壘打、古典詩文",
+    "textbookLesson": "南一六上・第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+    "knowledgePoints": [
+      { "id": "zh-perspective", "name": "不同觀點與立場" },
+      { "id": "zh-classical", "name": "古典詩文意涵" },
+      { "id": "zh-trait", "name": "行為推論人物性格" }
+    ],
+    "storyIntro": "花農摘除花苞的捨與得、棒球場上的夢幻全壘打，結合古典詩文與語文常識，釐清議論文證與不同視角！",
+    "questionFile": "data/subjects/chinese/questions/unit-05.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "chinese-unit-06",
+    "subjectId": "chinese",
+    "order": 6,
+    "title": "閱讀充電站 1、2：黃蓉智退霍都",
+    "subtitle": "職業內容、文章架構、武俠小說特色",
+    "textbookLesson": "南一六上・閱讀充電站 1、2（《黃蓉智退霍都》與職人架構）",
+    "knowledgePoints": [
+      { "id": "zh-career", "name": "職業訪談與資料擷取" },
+      { "id": "zh-outline", "name": "文章架構分析" },
+      { "id": "zh-wuxia", "name": "武俠小說特色" }
+    ],
+    "storyIntro": "圖書館密室收錄了各行各業職人檔案與武林秘笈！分析文章架構並指出武俠小說的經典特色。",
+    "questionFile": "data/subjects/chinese/questions/unit-06.json",
+    "estimatedMinutes": 9
+  }
+]
