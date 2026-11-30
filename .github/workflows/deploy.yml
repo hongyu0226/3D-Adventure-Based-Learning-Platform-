@@ -1,4 +1,4 @@
-# 自動建置與部署至 GitHub Pages 工作流程
+# 自動建置與部署至 GitHub Pages 工作流程（原生 Node.js 24 版本）
 name: 部署至 GitHub Pages
 
 on:
@@ -22,13 +22,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 取得程式碼
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: 安裝 Node.js 環境
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: 22
+          node-version: '24'
           cache: npm
+
+      - name: 設定 GitHub Pages 環境
+        uses: actions/configure-pages@v6
 
       - name: 安裝相依套件
         run: npm ci
@@ -40,7 +43,7 @@ jobs:
         run: npm run build
 
       - name: 上傳 GitHub Pages 產出成品
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
 
@@ -53,4 +56,4 @@ jobs:
     steps:
       - name: 發布至 GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
