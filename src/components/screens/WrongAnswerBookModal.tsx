@@ -8,6 +8,7 @@ import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { MenuPillIcon } from '../ui/MascotIllustrations';
 import { VisualDiagramCard } from '../ui/Diagrams';
+import { MathScratchpad } from '../ui/MathScratchpad';
 
 // 錯題本畫面（記錄一/二作答、提示、解說、複習狀態，並支援當場重練此題）
 export const WrongAnswerBookModal: React.FC = () => {
@@ -18,6 +19,7 @@ export const WrongAnswerBookModal: React.FC = () => {
   const [practicingEntry, setPracticingEntry] = useState<WrongAnswerEntry | null>(null);
   const [loadedQ, setLoadedQ] = useState<QuestionItem | null>(null);
   const [selectedOpt, setSelectedOpt] = useState('');
+  const [orderedSelection, setOrderedSelection] = useState<string[]>([]);
   const [textInput, setTextInput] = useState('');
   const [practiceFeedback, setPracticeFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
 
@@ -34,6 +36,7 @@ export const WrongAnswerBookModal: React.FC = () => {
     SoundService.playClick();
     setPracticingEntry(entry);
     setSelectedOpt('');
+    setOrderedSelection([]);
     setTextInput('');
     setPracticeFeedback(null);
     const q = await QuestionRepository.findQuestionById(entry.subjectId, entry.unitId, entry.questionId);
@@ -42,8 +45,10 @@ export const WrongAnswerBookModal: React.FC = () => {
 
   const submitRetry = () => {
     if (!loadedQ || !practicingEntry) return;
-    const val = loadedQ.type === 'fillBlank' || loadedQ.type === 'spelling' ? textInput : selectedOpt;
-    if (!val.trim()) return;
+    const val: string | string[] = loadedQ.type === 'fillBlank' || loadedQ.type === 'spelling'
+      ? textInput
+      : loadedQ.type === 'ordering' ? orderedSelection : selectedOpt;
+    if (Array.isArray(val) ? val.length !== loadedQ.options.length : !val.trim()) return;
     const { isCorrect } = evaluateQuestionAnswer(loadedQ, val);
     if (isCorrect) {
       SoundService.playCorrect();
@@ -94,6 +99,8 @@ export const WrongAnswerBookModal: React.FC = () => {
             )}
             <h3 className="text-base md:text-lg font-black text-[#3B2308]">{loadedQ.question}</h3>
 
+            {loadedQ.subjectId === 'math' && <MathScratchpad questionId={loadedQ.id} />}
+
             {loadedQ.type === 'fillBlank' || loadedQ.type === 'spelling' ? (
               <input
                 type="text"
@@ -102,21 +109,28 @@ export const WrongAnswerBookModal: React.FC = () => {
                 placeholder="輸入重練答案…"
                 className="w-full px-4 py-2.5 rounded-2xl bg-[#FFFDF8] border-2 border-[#DDB674] font-black"
               />
+            ) : loadedQ.type === 'ordering' ? (
+              <div className="space-y-2">
+                <p className="text-xs font-bold text-[#8A6530]">依照正確順序點選選項；再次點選已選項目可取消。</p>
+                <div className="rounded-xl bg-[#FFF6DC] p-3 text-sm font-black text-[#4B2C08]">
+                  目前順序：{orderedSelection.map((id) => loadedQ.options.find((o) => o.id === id)?.text || id).join(' → ') || '尚未選擇'}
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  {loadedQ.options.map((opt) => {
+                    const selectedIndex = orderedSelection.indexOf(opt.id);
+                    return <button key={opt.id} type="button" onClick={() => setOrderedSelection((prev) => prev.includes(opt.id) ? prev.filter((id) => id !== opt.id) : [...prev, opt.id])}
+                      className={`text-left p-3 rounded-xl border-2 text-xs md:text-sm font-bold ${selectedIndex >= 0 ? 'bg-[#FFEBA3] border-[#D9880C]' : 'bg-[#FFFDF8] border-[#E5C996]'}`}>
+                      <span className="font-black mr-1.5">{selectedIndex >= 0 ? `${selectedIndex + 1}.` : '＋'}</span>{opt.text}
+                    </button>;
+                  })}
+                </div>
+              </div>
             ) : (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 {loadedQ.options.map((opt) => (
-                  <button
-                    key={opt.id}
-                    type="button"
-                    onClick={() => setSelectedOpt(opt.id)}
-                    className={`text-left p-3 rounded-xl border-2 text-xs md:text-sm font-bold cursor-pointer ${
-                      selectedOpt === opt.id
-                        ? 'bg-[#FFEBA3] border-[#D9880C]'
-                        : 'bg-[#FFFDF8] border-[#E5C996]'
-                    }`}
-                  >
-                    <span className="font-black mr-1.5">{opt.id}.</span>
-                    {opt.text}
+                  <button key={opt.id} type="button" onClick={() => setSelectedOpt(opt.id)}
+                    className={`text-left p-3 rounded-xl border-2 text-xs md:text-sm font-bold cursor-pointer ${selectedOpt === opt.id ? 'bg-[#FFEBA3] border-[#D9880C]' : 'bg-[#FFFDF8] border-[#E5C996]'}`}>
+                    <span className="font-black mr-1.5">{opt.id}.</span>{opt.text}
                   </button>
                 ))}
               </div>

@@ -36,6 +36,8 @@ import {
   summarizeSubjects,
 } from '../services/AnalyticsService';
 import { SoundService } from '../services/SoundService';
+import { QuestionRepository } from '../services/QuestionRepository';
+import { resolveEggyStageConfig } from '../data/eggyStageMatrix';
 
 // 進行中關卡工作階段設定
 export interface ActiveQuizSession {
@@ -159,6 +161,9 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [loadError, setLoadError] = useState<string | null>(null);
 
   const [save, setSave] = useState<PlayerSaveData | null>(null);
+  const saveRef = useRef<PlayerSaveData | null>(null);
+  const quizSettlementClaimedRef = useRef(false);
+  useEffect(() => { saveRef.current = save; }, [save]);
   const [localProfiles, setLocalProfiles] = useState(() => LocalDatabase.listLocalProfiles());
   const [screen, setScreen] = useState<AppScreen>('loading');
   const [modal, setModal] = useState<OverlayModal>(null);
@@ -180,15 +185,21 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   // 將最新存檔同步寫入瀏覽器 IndexedDB 與 localStorage
   const commitSave = useCallback((updater: (prev: PlayerSaveData) => PlayerSaveData) => {
-    setSave((prev) => {
-      if (!prev) return prev;
-      const next = updater(prev);
-      next.profile = { ...next.profile, lastActiveAt: new Date().toISOString() };
-      LocalDatabase.savePlayerData(next).then(() => {
-        setLocalProfiles(LocalDatabase.listLocalProfiles());
-      });
-      SoundService.setConfig(next.settings.sfxEnabled, next.settings.speechRate);
-      return next;
+    const current = saveRef.current;
+    if (!current) return;
+    const updated = updater(current);
+    const next: PlayerSaveData = {
+      ...updated,
+      profile: { ...updated.profile, lastActiveAt: new Date().toISOString() },
+    };
+    // 先同步 ref，避免同一個事件迴圈內連續操作讀到舊存檔；React updater 保持純函式。
+    saveRef.current = next;
+    setSave(next);
+    SoundService.setConfig(next.settings.sfxEnabled, next.settings.speechRate, next.settings.bgmEnabled, next.settings.bgmVolume ?? 0.22);
+    void LocalDatabase.savePlayerData(next).then(() => {
+      setLocalProfiles(LocalDatabase.listLocalProfiles());
+    }).catch((error) => {
+      console.error('玩家存檔寫入失敗：', error);
     });
   }, []);
 
@@ -228,7 +239,8 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
             mergedIds.length !== loaded.inventoryIds.length
               ? { ...loaded, inventoryIds: mergedIds }
               : loaded;
-          SoundService.setConfig(hydratedSave.settings.sfxEnabled, hydratedSave.settings.speechRate);
+          SoundService.setConfig(hydratedSave.settings.sfxEnabled, hydratedSave.settings.speechRate, hydratedSave.settings.bgmEnabled, hydratedSave.settings.bgmVolume ?? 0.22);
+          saveRef.current = hydratedSave;
           setSave(hydratedSave);
           // 略作優雅過場進入 3D 大廳
           setTimeout(() => setScreen('lobby'), 450);
@@ -242,6 +254,8 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, []);
 
   useEffect(() => {
+    // 進入網頁時先依預設啟動音效與背景音樂設定，首次點擊或按鍵即刻喚醒播放
+    SoundService.setConfig(true, 0.95, true, 0.22);
     bootstrap();
   }, [bootstrap]);
 
@@ -299,7 +313,14 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
       await LocalDatabase.savePlayerData(newSave);
       LocalDatabase.setActiveProfileId(id);
+      SoundService.setConfig(
+        newSave.settings.sfxEnabled,
+        newSave.settings.speechRate,
+        newSave.settings.bgmEnabled,
+        newSave.settings.bgmVolume ?? 0.22
+      );
       setLocalProfiles(LocalDatabase.listLocalProfiles());
+      saveRef.current = newSave;
       setSave(newSave);
       setScreen('lobby');
       setModal('tutorial');
@@ -316,26 +337,30 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const hydrated =
       mergedIds.length !== loaded.inventoryIds.length ? { ...loaded, inventoryIds: mergedIds } : loaded;
     LocalDatabase.setActiveProfileId(profileId);
-    SoundService.setConfig(hydrated.settings.sfxEnabled, hydrated.settings.speechRate);
+    SoundService.setConfig(hydrated.settings.sfxEnabled, hydrated.settings.speechRate, hydrated.settings.bgmEnabled, hydrated.settings.bgmVolume ?? 0.22);
+    saveRef.current = hydrated;
     setSave(hydrated);
     setScreen('lobby');
     setModal(null);
   }, [rewardsCatalog]);
 
   const importRestoredSave = useCallback(async (restored: PlayerSaveData) => {
-    await LocalDatabase.savePlayerData(restored);
-    LocalDatabase.setActiveProfileId(restored.profile.id);
-    SoundService.setConfig(restored.settings.sfxEnabled, restored.settings.speechRate);
+    const normalized = LocalDatabase.normalizeLoadedSave(restored);
+    await LocalDatabase.savePlayerData(normalized);
+    LocalDatabase.setActiveProfileId(normalized.profile.id);
+    SoundService.setConfig(normalized.settings.sfxEnabled, normalized.settings.speechRate, normalized.settings.bgmEnabled, normalized.settings.bgmVolume ?? 0.22);
     setLocalProfiles(LocalDatabase.listLocalProfiles());
-    setSave(restored);
+    saveRef.current = normalized;
+    setSave(normalized);
     setScreen('lobby');
-    setModal(null);
+    // 不主動關閉彈窗：設定頁需要留在畫面上顯示匯入成功訊息。
   }, []);
 
   const deleteLocalProfile = useCallback(async (profileId: string) => {
     await LocalDatabase.deletePlayerData(profileId);
     setLocalProfiles(LocalDatabase.listLocalProfiles());
     if (save?.profile.id === profileId) {
+      saveRef.current = null;
       setSave(null);
       setScreen('profileSetup');
     }
@@ -477,15 +502,22 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     [commitSave]
   );
 
+  // 切換主畫面時自動清除任何殘留的「按 E 或點擊進入」靠近提示狀態
+  useEffect(() => {
+    setNearbyTarget(null);
+  }, [screen]);
+
   const enterSubjectWorld = useCallback((subjectId: SubjectId) => {
-    SoundService.playClick();
+    SoundService.playPortalTransition(subjectId);
+    setNearbyTarget(null);
     setSelectedSubjectId(subjectId);
     setModal(null);
     setScreen('subjectWorld');
   }, []);
 
   const openChapterMap = useCallback((subjectId: SubjectId) => {
-    SoundService.playClick();
+    SoundService.playPortalTransition('map');
+    setNearbyTarget(null);
     setSelectedSubjectId(subjectId);
     setModal(null);
     setScreen('chapterMap');
@@ -495,8 +527,12 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     async (subjectId: SubjectId, unit: UnitInfo, mode: DifficultyLevel | 'full') => {
       const all = await ContentLoader.loadQuestionsByPath(unit.questionFile);
       const selected = mode === 'full' ? all : all.filter((q) => q.difficulty === mode);
+      const stageCfg = resolveEggyStageConfig(subjectId, unit.order, mode, false);
+      SoundService.playStageIntroCue(subjectId, unit.order, stageCfg.layoutStyle, false);
+      setNearbyTarget(null);
       setSelectedSubjectId(subjectId);
       setSelectedUnit(unit);
+      quizSettlementClaimedRef.current = false;
       setActiveQuiz({
         subjectId,
         unit,
@@ -513,8 +549,11 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const startBossQuiz = useCallback(async (subjectId: SubjectId) => {
     const bossQs = await ContentLoader.loadBossQuestions(subjectId);
     const sub = subjects.find((s) => s.id === subjectId);
+    SoundService.playStageIntroCue(subjectId, 6, 'circular_turntable', true);
+    setNearbyTarget(null);
     setSelectedSubjectId(subjectId);
     setSelectedUnit(null);
+    quizSettlementClaimedRef.current = false;
     setActiveQuiz({
       subjectId,
       unit: null,
@@ -545,24 +584,15 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const startMockExam = useCallback(
     async (subjectFilter: SubjectId | 'all') => {
       const weakIds = kpStats.filter((k) => k.isWeak).map((k) => k.knowledgePointId);
-      const subjectsToPull: SubjectId[] =
-        subjectFilter === 'all' ? ['chinese', 'english', 'math', 'social', 'science'] : [subjectFilter];
-      const pool: QuestionItem[] = [];
-      for (const s of subjectsToPull) {
-        for (const u of allUnits[s] || []) {
-          const qs = await ContentLoader.loadQuestionsByPath(u.questionFile);
-          pool.push(...qs);
-        }
-      }
-      const weak = pool.filter((q) => weakIds.includes(q.knowledgePointId));
-      const others = pool.filter((q) => !weakIds.includes(q.knowledgePointId));
-      const shuffle = <T,>(arr: T[]) => [...arr].sort(() => Math.random() - 0.5);
-      const picked = [...shuffle(weak).slice(0, 5), ...shuffle(others)].slice(0, 10);
-
-      setSelectedSubjectId(subjectFilter === 'all' ? 'math' : subjectFilter);
+      const picked = await QuestionRepository.buildMockExamQuestions(subjectFilter, weakIds, 10);
+      const targetSub = subjectFilter === 'all' ? 'math' : subjectFilter;
+      SoundService.playStageIntroCue(targetSub, 1, 'circular_turntable', false);
+      setNearbyTarget(null);
+      setSelectedSubjectId(targetSub);
       setSelectedUnit(null);
+      quizSettlementClaimedRef.current = false;
       setActiveQuiz({
-        subjectId: subjectFilter === 'all' ? 'math' : subjectFilter,
+        subjectId: targetSub,
         unit: null,
         difficulty: 'mock',
         questions: picked,
@@ -577,6 +607,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const exitQuizToChapterOrLobby = useCallback(() => {
     const isMock = activeQuiz?.isMockExam;
+    setNearbyTarget(null);
     setActiveQuiz(null);
     setScreen(isMock ? 'lobby' : 'chapterMap');
   }, [activeQuiz]);
@@ -662,9 +693,14 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
       totalQuestions: number;
       studySeconds: number;
     }) => {
+      // 結算入口集中防重：即使 UI 因連點或其他呼叫端重複呼叫，也只會發放一次獎勵。
+      if (quizSettlementClaimedRef.current) {
+        return { earnedXp: 0, earnedCoins: 0, earnedStars: 0, leveledUp: false };
+      }
       if (!save || !activeQuiz || !levelConfig) {
         return { earnedXp: 0, earnedCoins: 0, earnedStars: 0, leveledUp: false };
       }
+      quizSettlementClaimedRef.current = true;
       const modeKey = activeQuiz.difficulty;
       const cfg = levelConfig.difficultyRewards[modeKey] || levelConfig.difficultyRewards.basic;
       const passed = payload.accuracyPercent >= levelConfig.passAccuracyThreshold;
@@ -678,6 +714,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
           : 0;
 
       const earnedXp = Math.max(15, payload.firstTryCorrectCount * cfg.xpPerCorrect + (passed ? 25 : 10));
+      let displayedEarnedStars = earnedStars;
       const earnedCoins = Math.max(20, payload.firstTryCorrectCount * cfg.coinsPerCorrect + (passed ? cfg.clearBonusCoins : 15));
       let didLevelUp = false;
 
@@ -721,6 +758,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
           const newStars = Math.max(prevRec.bestStars, earnedStars);
           const starDelta = Math.max(0, newStars - prevRec.bestStars);
+          displayedEarnedStars = starDelta;
 
           nextProgress[unitId] = {
             ...prevRec,
@@ -808,7 +846,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         return working;
       });
 
-      return { earnedXp, earnedCoins, earnedStars, leveledUp: didLevelUp };
+      return { earnedXp, earnedCoins, earnedStars: displayedEarnedStars, leveledUp: didLevelUp };
     },
     [save, activeQuiz, levelConfig, allUnits, commitSave]
   );

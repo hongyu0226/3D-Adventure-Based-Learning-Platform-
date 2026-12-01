@@ -24,12 +24,12 @@ export const CartoonModal: React.FC<{
     >
       <div className={`modal-card relative w-full ${maxWidthClass} max-h-[90vh] flex flex-col rounded-[30px] overflow-hidden`}>
         {/* 頂部木牌／奶油漸層標題列 */}
-        <div className="flex items-center justify-between gap-3 px-5 py-4 bg-gradient-to-b from-[#FFF4D6] to-[#F7DEAC] border-b-3 border-[#DFB571]">
-          <div className="flex items-center gap-3 min-w-0">
+        <div className="flex items-center justify-between gap-4 px-5 md:px-7 py-4 md:py-5 bg-gradient-to-b from-[#FFF4D6] to-[#F7DEAC] border-b-3 border-[#DFB571]">
+          <div className="flex items-center gap-3.5 min-w-0">
             {icon && <div className="shrink-0">{icon}</div>}
-            <div className="min-w-0">
-              <h2 className="text-lg md:text-2xl font-black text-[#4B2C08] truncate">{title}</h2>
-              {subtitle && <p className="text-xs md:text-sm font-bold text-[#8A5A20] truncate">{subtitle}</p>}
+            <div className="min-w-0 space-y-1">
+              <h2 className="text-xl md:text-2xl font-black text-[#4B2C08] tracking-wide truncate">{title}</h2>
+              {subtitle && <p className="text-xs md:text-sm font-bold text-[#8A5A20] tracking-wide leading-relaxed truncate">{subtitle}</p>}
             </div>
           </div>
           <div className="flex items-center gap-2 shrink-0">
@@ -48,7 +48,7 @@ export const CartoonModal: React.FC<{
         </div>
 
         {/* 內容區域 */}
-        <div className="flex-1 overflow-y-auto custom-scroll p-4 md:p-6">{children}</div>
+        <div className="flex-1 overflow-y-auto custom-scroll p-5 md:p-7 space-y-5">{children}</div>
       </div>
     </div>
   );

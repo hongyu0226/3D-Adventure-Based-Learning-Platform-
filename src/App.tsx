@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ArrowLeft, Map } from 'lucide-react';
 import { GameProvider, useGame } from './state/GameContext';
-import { SoundService } from './services/SoundService';
+import { BgmTrackId, SoundService } from './services/SoundService';
+import { resolveEggyStageConfig } from './data/eggyStageMatrix';
 import { MainLobbyScene } from './components/three/MainLobbyScene';
 import { SubjectWorldScene } from './components/three/SubjectWorldScene';
 import { MainLobbyHUD } from './components/screens/MainLobbyHUD';
@@ -23,6 +24,7 @@ import { IslandCustomizationScreen } from './components/screens/IslandCustomizat
 import { ProfileModal } from './components/screens/ProfileModal';
 import { SettingsModal } from './components/screens/SettingsModal';
 import { VirtualJoystick } from './components/ui/VirtualJoystick';
+import { SweetAlertProvider } from './components/ui/SweetAlert';
 
 // 3D 場景錯誤邊界保護（防止低階裝置 WebGL 異常導致整個學習平台白屏）
 class SceneErrorBoundary extends React.Component<
@@ -74,10 +76,43 @@ const AppContent: React.FC = () => {
     setModal,
     subjects,
     selectedSubjectId,
+    activeQuiz,
     openChapterMap,
     videoLessonQuestion,
     setVideoLessonQuestion,
   } = useGame();
+
+  // 依據目前所在大廳、科目世界與蛋仔關卡模式，自動切換對應主題背景配樂
+  useEffect(() => {
+    let track: BgmTrackId = 'lobby';
+    if (screen === 'subjectWorld' || screen === 'chapterMap') {
+      track = selectedSubjectId;
+    } else if (screen === 'islandCustomization') {
+      track = 'stage_sky_islands';
+    } else if (screen === 'quizMode' && activeQuiz) {
+      if (activeQuiz.isBoss) {
+        track = 'stage_boss';
+      } else if (activeQuiz.isMockExam) {
+        track = 'stage_turntable';
+      } else {
+        const stageCfg = resolveEggyStageConfig(
+          activeQuiz.subjectId,
+          activeQuiz.unit?.order || 1,
+          activeQuiz.difficulty,
+          activeQuiz.isBoss
+        );
+        const layoutTrackMap: Record<typeof stageCfg.layoutStyle, BgmTrackId> = {
+          candy_race: 'stage_candy_race',
+          factory_conveyor: 'stage_conveyor',
+          hex_survival: 'stage_hex_survival',
+          island_zigzag: 'stage_sky_islands',
+          circular_turntable: 'stage_turntable',
+        };
+        track = layoutTrackMap[stageCfg.layoutStyle] || 'stage_candy_race';
+      }
+    }
+    SoundService.setBgmTrack(track);
+  }, [screen, selectedSubjectId, activeQuiz]);
 
   const currentSubject = subjects.find((s) => s.id === selectedSubjectId);
 
@@ -165,7 +200,9 @@ const AppContent: React.FC = () => {
 export default function App() {
   return (
     <GameProvider>
-      <AppContent />
+      <SweetAlertProvider>
+        <AppContent />
+      </SweetAlertProvider>
     </GameProvider>
   );
 }

@@ -1,20 +1,17 @@
 @import "tailwindcss";
 
-/* 全域字型與平滑抗鋸齒設定，放大全站字級讓六年級學生閱讀更輕鬆清晰 */
+/* 全域字型與平滑抗鋸齒設定：採用台灣繁中專屬圓體粉圓 (Huninn) 與昭源環方 (Chiron GoRound TC)，拉寬字距與行高提供舒適閱讀感 */
 @layer base {
   :root {
-    --font-display: 'Fredoka', 'Zen Maru Gothic', 'Noto Sans TC', 'PingFang TC', 'Hiragino Maru Gothic ProN', sans-serif;
-    --font-body: 'Zen Maru Gothic', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    --font-display: 'Fredoka', 'Huninn', 'Chiron GoRound TC', 'PingFang TC', sans-serif;
+    --font-body: 'Huninn', 'Chiron GoRound TC', 'Fredoka', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
   }
 
   html {
-    font-size: 18px;
-  }
-
-  @media (min-width: 1024px) {
-    html {
-      font-size: 19.5px;
-    }
+    /* 以視窗寬度連續縮放字級，兼顧手機清楚不擠與桌機大氣好讀 */
+    font-size: clamp(14.5px, calc(12.5px + 0.5vw), 19.5px);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   html,
@@ -22,13 +19,33 @@
   #root {
     width: 100%;
     height: 100%;
+    min-height: 100%;
     margin: 0;
     padding: 0;
     overflow: hidden;
+    overscroll-behavior: none;
     font-family: var(--font-body);
     color: #2c241b;
+    letter-spacing: 0.03em;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
     user-select: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: 0.04em;
+    line-height: 1.42;
+  }
+
+  p,
+  li {
+    line-height: 1.72;
+    letter-spacing: 0.025em;
   }
 }
 
@@ -227,4 +244,458 @@
 
 .custom-scroll::-webkit-scrollbar-thumb:hover {
   background: rgba(180, 125, 45, 0.85);
+}
+
+
+/* ─────────────────────────────────────────────
+   全裝置響應式基礎：手機／平板／桌機
+   ───────────────────────────────────────────── */
+#root {
+  min-height: 100svh;
+  min-height: 100dvh;
+}
+
+button,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.modal-card {
+  max-width: min(100%, calc(100vw - 1.25rem));
+}
+
+@media (max-width: 1023px) {
+  .modal-card {
+    max-height: calc(100dvh - 1.25rem);
+  }
+}
+
+@media (max-width: 767px) {
+  .lobby-hud {
+    padding-top: max(0.5rem, env(safe-area-inset-top));
+    padding-right: max(0.55rem, env(safe-area-inset-right));
+    padding-bottom: max(0.55rem, env(safe-area-inset-bottom));
+    padding-left: max(0.55rem, env(safe-area-inset-left));
+  }
+
+  .lobby-hud-top {
+    gap: 0.35rem;
+  }
+
+  .lobby-hud-top > div:first-child {
+    max-width: 62%;
+    gap: 0.35rem;
+  }
+
+  .lobby-hud-top > div:last-child {
+    gap: 0.25rem;
+    margin-left: auto;
+  }
+
+  .lobby-hud-menu {
+    gap: 0.35rem;
+    transform: scale(0.88);
+    transform-origin: left center;
+  }
+
+  .lobby-hud-bottom {
+    gap: 0.35rem;
+    padding-bottom: 0.15rem;
+  }
+
+  .lobby-hud-bottom > div {
+    gap: 0.45rem;
+  }
+
+  .lobby-hud-bottom .speech-bubble {
+    display: none;
+  }
+
+  .modal-card {
+    border-width: 3px;
+    border-radius: 1.25rem;
+  }
+
+  .custom-scroll::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+}
+
+@media (max-width: 420px) {
+  html { font-size: 14px; }
+
+  .lobby-hud-top > div:first-child {
+    max-width: 58%;
+  }
+
+  .lobby-hud-menu {
+    transform: scale(0.78);
+  }
+
+  .lobby-hud-bottom .gold-cta {
+    padding: 0.55rem 0.85rem;
+    gap: 0.35rem;
+  }
+}
+
+@media (max-height: 560px) and (max-width: 1023px) {
+  .lobby-hud-menu {
+    transform: scale(0.72);
+  }
+
+  .lobby-hud-bottom .speech-bubble,
+  .lobby-hud-bottom .promo-card {
+    display: none;
+  }
+}
+
+/* 自製 SweetAlert：奶油金立體卡片，與 LEARNIVERSE 遊戲 UI 一致 */
+.sweetalert-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: max(1rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  background: rgba(17, 31, 65, 0.62);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  animation: sweetAlertFadeIn 160ms ease-out both;
+}
+
+.sweetalert-panel {
+  position: relative;
+  width: min(100%, 27rem);
+  max-height: min(90dvh, 38rem);
+  overflow-y: auto;
+  padding: 2rem 1.75rem 1.5rem;
+  text-align: center;
+  border: 4px solid #e2bc7d;
+  border-radius: 2rem;
+  background: linear-gradient(180deg, #fffefa 0%, #fff6e4 100%);
+  box-shadow: inset 0 3px 0 rgba(255,255,255,.95), 0 9px 0 #c6954c, 0 24px 65px rgba(8, 20, 48, .42);
+  animation: sweetAlertPop 220ms cubic-bezier(.2, 1.35, .45, 1) both;
+}
+
+.sweetalert-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 2px solid white;
+  border-radius: 999px;
+  color: white;
+  background: linear-gradient(180deg, #ff8989, #e94e59);
+  box-shadow: 0 2px 0 #a62b35;
+}
+
+.sweetalert-icon {
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin: 0 auto 1rem;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 5px 0 rgba(93, 67, 28, .18), inset 0 2px 5px rgba(255,255,255,.6);
+}
+.sweetalert-icon-warning { color: #9a6208; background: linear-gradient(180deg, #fff0a6, #ffc43d); }
+.sweetalert-icon-danger { color: #fff; background: linear-gradient(180deg, #ff9b9b, #ed5262); }
+.sweetalert-icon-info { color: #fff; background: linear-gradient(180deg, #83cfff, #438ce8); }
+.sweetalert-title { margin: 0; color: #4b2c08; font-size: 1.45rem; line-height: 1.3; font-weight: 1000; }
+.sweetalert-description { margin: .65rem auto 1.5rem; max-width: 24rem; color: #79582b; font-size: .95rem; line-height: 1.75; font-weight: 700; }
+.sweetalert-actions { display: flex; justify-content: center; gap: .7rem; flex-wrap: wrap; }
+.sweetalert-actions button { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-width: 8rem; padding: .72rem 1.1rem; border-radius: 999px; font-size: .9rem; font-weight: 900; transition: transform .14s ease, filter .14s ease; }
+.sweetalert-actions button:hover { transform: translateY(-2px); filter: brightness(1.04); }
+.sweetalert-cancel { color: #6a4a1d; border: 2px solid #d9bd8d; background: linear-gradient(180deg, #fffefa, #f3e4c8); box-shadow: 0 3px 0 #c8a875; }
+.sweetalert-confirm { color: #4a2805; border: 2px solid #fff4c4; background: linear-gradient(180deg, #fff08c, #ffb52c); box-shadow: 0 4px 0 #b86c0a; }
+
+@keyframes sweetAlertFadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sweetAlertPop { from { opacity: 0; transform: translateY(12px) scale(.92); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+@media (max-width: 480px) {
+  .sweetalert-panel { padding: 1.7rem 1.1rem 1.2rem; border-width: 3px; border-radius: 1.45rem; }
+  .sweetalert-icon { width: 3.8rem; height: 3.8rem; }
+  .sweetalert-title { font-size: 1.25rem; }
+  .sweetalert-description { font-size: .88rem; }
+  .sweetalert-actions { gap: .55rem; }
+  .sweetalert-actions button { flex: 1 1 7.5rem; min-width: 0; }
+}
+
+/* 虛擬搖桿與蛋仔動作技能按鈕：桌機（滑鼠拖曳）與觸控平板手機皆完整顯示並可互動 */
+.touch-device-control {
+  display: flex;
+}
+
+/* -------------------------------------------------------------------------- */
+/* 第二張參考圖風格：半透明圓點點陣底盤 ＋ 移動時明顯發亮之圓形滾輪            */
+/* -------------------------------------------------------------------------- */
+.egg-joystick-base {
+  position: relative;
+  /* 柔和半透明白圓盤搭配整齊均勻白色圓點陣列（Polka-dot 格網） */
+  background-color: rgba(255, 255, 255, 0.14);
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.56) 2.2px, transparent 2.5px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.42) 2.2px, transparent 2.5px);
+  background-size: 18px 18px;
+  background-position: 0 0, 9px 9px;
+  border: 2px solid rgba(255, 255, 255, 0.36);
+  box-shadow:
+    inset 0 0 18px rgba(255, 255, 255, 0.14),
+    0 4px 18px rgba(15, 23, 42, 0.14);
+  backdrop-filter: blur(2.5px);
+  -webkit-backdrop-filter: blur(2.5px);
+  touch-action: none;
+  overflow: hidden;
+  /* 平常未觸碰維持偏透明但看得到的低存在感狀態 */
+  opacity: 0.48;
+  transition: opacity 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+  cursor: grab;
+}
+.egg-joystick-base:hover {
+  opacity: 0.68;
+}
+.egg-joystick-base.is-active {
+  opacity: 0.88;
+  cursor: grabbing;
+  background-color: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.72);
+  box-shadow:
+    inset 0 0 22px rgba(255, 255, 255, 0.26),
+    0 6px 24px rgba(15, 23, 42, 0.22);
+}
+
+/* 外圈淡淡的內縮圓弧反光 */
+.egg-joystick-base::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  pointer-events: none;
+}
+
+/* 移動滾輪：靜止時柔和半透明；移動拖曳時變得十分明顯、亮白立體！ */
+.egg-joystick-knob {
+  position: relative;
+  z-index: 2;
+  background: radial-gradient(
+    circle at 35% 32%,
+    rgba(255, 255, 255, 0.86) 0%,
+    rgba(255, 255, 255, 0.66) 65%,
+    rgba(232, 240, 255, 0.52) 100%
+  );
+  border: 1.5px solid rgba(255, 255, 255, 0.68);
+  box-shadow:
+    0 2px 10px rgba(15, 23, 42, 0.16),
+    0 0 10px rgba(255, 255, 255, 0.28);
+  opacity: 0.62;
+  will-change: transform, opacity;
+  pointer-events: none;
+  transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.egg-joystick-knob.is-active {
+  /* 拖曳移動時移除過渡延遲，緊跟指尖／滑鼠並明顯亮白發光 */
+  transition: opacity 0.1s ease, box-shadow 0.1s ease, background 0.1s ease;
+  opacity: 1;
+  background: radial-gradient(
+    circle at 34% 28%,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.96) 62%,
+    rgba(235, 244, 255, 0.92) 100%
+  );
+  border: 2px solid #ffffff;
+  box-shadow:
+    inset 0 2px 6px rgba(255, 255, 255, 1),
+    0 0 0 4px rgba(255, 255, 255, 0.26),
+    0 0 22px rgba(255, 255, 255, 0.92),
+    0 6px 16px rgba(15, 23, 42, 0.26);
+}
+
+/* -------------------------------------------------------------------------- */
+/* 第一張與新參考圖風格：蛋仔雙環透亮玻璃動作按鈕（明確 1:1 正圓寬高鎖定）     */
+/* -------------------------------------------------------------------------- */
+.egg-action-wheel {
+  position: fixed;
+  right: max(0.75rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: block;
+  width: 15rem;
+  height: 17rem;
+  pointer-events: none;
+}
+
+.egg-action-pad-btn {
+  display: block;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  border-radius: 9999px;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  /* 通透微亮質感搭配極淡對角速度紋，不加厚重色塊遮擋 3D 場景 */
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.06) 0px,
+      rgba(255, 255, 255, 0.06) 5px,
+      transparent 5px,
+      transparent 10px
+    ),
+    radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04) 68%, rgba(255, 255, 255, 0.09) 100%);
+  border: 1.8px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    inset 0 0 12px rgba(255, 255, 255, 0.14),
+    0 4px 14px rgba(15, 23, 42, 0.16),
+    0 0 12px rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(2.5px);
+  -webkit-backdrop-filter: blur(2.5px);
+  touch-action: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+  transition: transform 0.11s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+
+.egg-btn-main {
+  position: absolute;
+  width: 6.2rem;
+  height: 6.2rem;
+}
+
+.egg-btn-sat {
+  position: absolute;
+  width: 4.55rem;
+  height: 4.55rem;
+}
+
+.egg-btn-lobby {
+  position: relative;
+  width: 5.6rem;
+  height: 5.6rem;
+}
+
+.egg-pos-shield {
+  right: 1.25rem;
+  top: 0.35rem;
+}
+
+.egg-pos-interact {
+  left: 2.75rem;
+  top: 3.1rem;
+}
+
+.egg-pos-dash {
+  left: 1.65rem;
+  top: 10.25rem;
+}
+
+.egg-pos-jump {
+  right: 0;
+  top: 6.4rem;
+}
+
+@media (min-width: 640px) {
+  .egg-action-wheel {
+    right: max(1.5rem, env(safe-area-inset-right));
+    width: 17.8rem;
+    height: 19.8rem;
+  }
+  .egg-btn-main {
+    width: 7.45rem;
+    height: 7.45rem;
+  }
+  .egg-btn-sat {
+    width: 5.45rem;
+    height: 5.45rem;
+  }
+  .egg-btn-lobby {
+    width: 6.8rem;
+    height: 6.8rem;
+  }
+  .egg-pos-shield {
+    right: 1.5rem;
+    top: 0.4rem;
+  }
+  .egg-pos-interact {
+    left: 3.25rem;
+    top: 3.65rem;
+  }
+  .egg-pos-dash {
+    left: 2.2rem;
+    top: 11.75rem;
+  }
+  .egg-pos-jump {
+    right: 0;
+    top: 7.5rem;
+  }
+}
+
+.egg-action-pad-btn:hover {
+  border-color: rgba(255, 255, 255, 0.94);
+  box-shadow:
+    inset 0 0 18px rgba(255, 255, 255, 0.24),
+    0 6px 18px rgba(15, 23, 42, 0.2),
+    0 0 20px rgba(255, 255, 255, 0.34);
+}
+.egg-action-pad-btn:active,
+.egg-action-pad-btn.is-triggered {
+  transform: scale(0.9);
+  border-color: #ffffff;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.16) 0px,
+      rgba(255, 255, 255, 0.16) 5px,
+      transparent 5px,
+      transparent 10px
+    ),
+    radial-gradient(circle at 40% 35%, rgba(255, 255, 255, 0.42), rgba(220, 236, 255, 0.22) 65%, rgba(255, 255, 255, 0.2) 100%);
+  box-shadow:
+    inset 0 0 22px rgba(255, 255, 255, 0.45),
+    0 0 24px rgba(255, 255, 255, 0.65);
+}
+
+.egg-action-pad-btn.is-shield-active {
+  border-color: rgba(165, 243, 252, 0.98);
+  box-shadow:
+    inset 0 0 20px rgba(125, 232, 255, 0.42),
+    0 0 24px rgba(125, 232, 255, 0.72);
+}
+
+/* 讓內部動作插畫永遠依按鈕正圓邊界定位，不會產生垂直撐高迴圈 */
+.egg-action-pad-btn svg {
+  position: absolute;
+  inset: 3%;
+  width: 94%;
+  height: 94%;
+  display: block;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 3px rgba(15, 23, 42, 0.22));
+}
+
+/* 按鈕下方純淨懸浮微標字樣（移除背景區塊，僅保留柔和描邊白字） */
+.egg-action-pill {
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 11px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow:
+    0 1px 3px rgba(15, 23, 42, 0.85),
+    0 0 6px rgba(15, 23, 42, 0.55);
 }

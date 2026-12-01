@@ -7,6 +7,7 @@ import { CharacterAppearance, SubjectId, SubjectInfo } from '../../types/learniv
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { ChibiBeanMascot } from './ChibiBeanMascot';
+import { ResponsivePerspectiveCamera } from './ResponsivePerspectiveCamera';
 import { FloatingWoodenSign3D } from './FloatingWoodenSign3D';
 import { EggyBouncePad } from './EggyDecorProps3D';
 import {
@@ -433,6 +434,8 @@ const PlayerControllerAndCamera: React.FC<{
   const lastMouseRef = useRef({ x: 0, y: 0 });
   const facingRef = useRef(0); // 0 = 面向正前方鏡頭方向（如截圖展示姿態）
   const lastBounceRef = useRef(0);
+  const autoEnteredRef = useRef(false);
+  const lobbyElapsedRef = useRef(0);
   const [isMoving, setIsMoving] = useState(false);
 
   const { camera, gl } = useThree();
@@ -474,34 +477,56 @@ const PlayerControllerAndCamera: React.FC<{
   // 滑鼠拖曳旋轉 3D 鏡頭
   useEffect(() => {
     const dom = gl.domElement;
+    let activePointerId: number | null = null;
+    const previousTouchAction = dom.style.touchAction;
+    // 場景只允許單指旋轉；雙指縮放／捏合不交給鏡頭，避免誤觸造成 360 度亂轉。
+    dom.style.touchAction = 'none';
     const onPointerDown = (e: PointerEvent) => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (activePointerId !== null) {
+        // 第二根手指進入時立即取消本次旋轉，不累積雙指位移。
+        isDraggingRef.current = false;
+        activePointerId = null;
+        return;
+      }
+      activePointerId = e.pointerId;
       isDraggingRef.current = true;
       lastMouseRef.current = { x: e.clientX, y: e.clientY };
+      try { dom.setPointerCapture(e.pointerId); } catch { /* pointer may already be released */ }
     };
     const onPointerMove = (e: PointerEvent) => {
-      if (!isDraggingRef.current) return;
+      if (!isDraggingRef.current || activePointerId !== e.pointerId) return;
       const dx = e.clientX - lastMouseRef.current.x;
       const dy = e.clientY - lastMouseRef.current.y;
       lastMouseRef.current = { x: e.clientX, y: e.clientY };
-      yawRef.current -= dx * 0.0055;
-      pitchRef.current = THREE.MathUtils.clamp(pitchRef.current + dy * 0.004, 0.08, 0.65);
+      // 提高觸控鏡頭靈敏度，並限制每一影格最大位移，避免突然甩動。
+      const sensitivity = e.pointerType === 'touch' ? 0.009 : 0.008;
+      yawRef.current -= THREE.MathUtils.clamp(dx, -90, 90) * sensitivity;
+      pitchRef.current = THREE.MathUtils.clamp(pitchRef.current + THREE.MathUtils.clamp(dy, -70, 70) * 0.006, 0.08, 0.65);
     };
-    const onPointerUp = () => {
+    const onPointerUp = (e: PointerEvent) => {
+      if (activePointerId !== e.pointerId) return;
       isDraggingRef.current = false;
+      activePointerId = null;
     };
+    const onPointerCancel = (e: PointerEvent) => onPointerUp(e);
     dom.addEventListener('pointerdown', onPointerDown);
     window.addEventListener('pointermove', onPointerMove);
     window.addEventListener('pointerup', onPointerUp);
+    window.addEventListener('pointercancel', onPointerCancel);
     return () => {
+      dom.style.touchAction = previousTouchAction;
       dom.removeEventListener('pointerdown', onPointerDown);
       window.removeEventListener('pointermove', onPointerMove);
       window.removeEventListener('pointerup', onPointerUp);
+      window.removeEventListener('pointercancel', onPointerCancel);
     };
   }, [gl]);
 
-  useFrame(() => {
+  useFrame((_, delta) => {
     const body = bodyRef.current;
     if (!body) return;
+    lobbyElapsedRef.current += Math.min(0.05, delta);
 
     const pos = body.translation();
     const vel = body.linvel();
@@ -584,17 +609,30 @@ const PlayerControllerAndCamera: React.FC<{
     camera.position.lerp(new THREE.Vector3(camX, camY, camZ), 0.14);
     camera.lookAt(pos.x, pos.y + 1.65, pos.z - 8.5);
 
-    // 偵測玩家是否靠近五大科目底座、夢幻島嶼傳送門或公告板
+    // 偵測玩家是否靠近五大科目底座、夢幻島嶼傳送門或公告板（直接走近底座或光門自動進入並清除提示）
     let nextTarget: typeof nearbyTarget = null;
     for (const sub of subjects) {
       const p = pedestalPositions[sub.id];
       const d = Math.hypot(pos.x - p[0], pos.z - p[2]);
-      if (d < 2.75) {
+      if (d < 2.85) {
+        if (!modal && !autoEnteredRef.current && lobbyElapsedRef.current > 0.7 && d < 2.2) {
+          autoEnteredRef.current = true;
+          setNearbyTarget(null);
+          onInteractSubject(sub.id);
+          return;
+        }
         nextTarget = { kind: 'subject', id: sub.id, label: `${sub.name}・${sub.worldName}` };
         break;
       }
     }
-    if (!nextTarget && Math.hypot(pos.x - 8.6, pos.z - 3.6) < 2.6) {
+    const islandDist = Math.hypot(pos.x - 8.6, pos.z - 3.6);
+    if (!nextTarget && islandDist < 2.6) {
+      if (!modal && !autoEnteredRef.current && lobbyElapsedRef.current > 0.7 && islandDist < 1.8) {
+        autoEnteredRef.current = true;
+        setNearbyTarget(null);
+        onOpenIsland();
+        return;
+      }
       nextTarget = { kind: 'island', id: 'dream-island', label: '個人夢幻島嶼' };
     }
     if (!nextTarget && Math.hypot(pos.x + 8.6, pos.z - 3.6) < 2.6) {
@@ -664,6 +702,7 @@ export const MainLobbyScene: React.FC = () => {
         dpr={quality === 'high' ? [1, 2] : quality === 'balanced' ? [1, 1.5] : 1}
         camera={{ position: [0, 3.2, 10.6], fov: 46, near: 0.1, far: 160 }}
       >
+        <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={['#81CBFF']} />
         <fog attach="fog" args={['#CBEAFF', 30, 82]} />
 
@@ -740,7 +779,10 @@ export const MainLobbyScene: React.FC = () => {
               subjects={subjects}
               pedestalPositions={pedestalPositions}
               onInteractSubject={(id) => enterSubjectWorld(id)}
-              onOpenIsland={() => setScreen('islandCustomization')}
+              onOpenIsland={() => {
+                SoundService.playPortalTransition('island');
+                setScreen('islandCustomization');
+              }}
               onOpenTasks={() => setModal('dailyTasks')}
             />
           </Physics>

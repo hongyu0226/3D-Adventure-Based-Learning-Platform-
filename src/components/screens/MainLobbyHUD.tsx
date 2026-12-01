@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React from 'react';
 import { ChevronRight, Settings } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
@@ -23,22 +23,8 @@ export const MainLobbyHUD: React.FC = () => {
     setModal,
     setScreen,
     enterSubjectWorld,
-    examCountdown,
   } = useGame();
 
-  const [speechIdx, setSpeechIdx] = useState(0);
-
-  const speeches = useMemo(
-    () => [
-      { title: '加油！', line: '你今天也要變更強喔！' },
-      {
-        title: '小提醒！',
-        line: examCountdown ? `距離期末考還有 ${examCountdown.daysLeft} 天喔！` : '每天複習一點點最有效！',
-      },
-      { title: '試試看！', line: '用 WASD 走到喜歡科目底座前按 E 進入！' },
-    ],
-    [examCountdown]
-  );
 
   if (!save) return null;
 
@@ -71,15 +57,26 @@ export const MainLobbyHUD: React.FC = () => {
     }
   };
 
-  const curSpeech = speeches[speechIdx % speeches.length];
-
   return (
-    <div className="fixed inset-0 z-20 pointer-events-none flex flex-col justify-between p-3 sm:p-4 md:p-6">
+    <div className="lobby-hud fixed inset-0 z-20 pointer-events-none flex flex-col justify-between p-3 sm:p-4 md:p-6">
       {/* 頂部導覽列：左 LOGO / 中左玩家資料 / 右星星金幣設定 */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      <div className="lobby-hud-top flex flex-wrap items-start justify-between gap-3">
         {/* 左側區域：LOGO 與玩家頭像經驗膠囊 */}
         <div className="flex flex-wrap items-start gap-3 md:gap-5 pointer-events-auto">
-          <LearniverseLogo size="md" />
+          <div className="flex flex-col items-start gap-2">
+            <LearniverseLogo size="md" />
+            <button
+              onClick={() => {
+                SoundService.playClick();
+                setModal('learningCenter');
+              }}
+              className="pointer-events-auto promo-card relative flex items-center gap-2.5 pr-4 pl-2.5 py-2 rounded-2xl text-left cursor-pointer group max-w-[260px]"
+            >
+              <WizardMascotBannerIllustration className="w-12 h-12 shrink-0 drop-shadow-md group-hover:scale-105 transition" />
+              <span className="text-sm md:text-base font-black text-[#1E3B78] leading-relaxed tracking-wide">期末衝刺！<br />一起複習吧！</span>
+              <ChevronRight className="w-4 h-4 text-[#5A86E8] stroke-[3]" />
+            </button>
+          </div>
 
           {/* 玩家頭像等級與經驗條（點擊開啟個人檔案與換裝入口） */}
           <button
@@ -162,13 +159,13 @@ export const MainLobbyHUD: React.FC = () => {
       </div>
 
       {/* 中間左側：每日任務 / 成就 / 錯題本 直向奶油立體按鈕群 */}
-      <div className="my-auto flex flex-col items-start gap-2.5 md:gap-3 pointer-events-auto w-fit">
+      <div className="lobby-hud-menu my-auto flex flex-col items-start gap-3 md:gap-3.5 pointer-events-auto w-fit">
         <button
           onClick={() => {
             SoundService.playClick();
             setModal('dailyTasks');
           }}
-          className="cream-pill relative flex items-center gap-2.5 pl-3 pr-5 py-2.5 rounded-full min-w-[154px] md:min-w-[168px] cursor-pointer"
+          className="cream-pill relative flex items-center gap-3 pl-3.5 pr-5 py-2.5 rounded-full min-w-[162px] md:min-w-[176px] cursor-pointer tracking-wide"
         >
           <MenuPillIcon kind="tasks" className="w-8 h-8 shrink-0" />
           <span className="text-base md:text-lg font-black text-[#4B2C08]">每日任務</span>
@@ -184,7 +181,7 @@ export const MainLobbyHUD: React.FC = () => {
             SoundService.playClick();
             setModal('achievements');
           }}
-          className="cream-pill relative flex items-center gap-2.5 pl-3 pr-5 py-2.5 rounded-full min-w-[154px] md:min-w-[168px] cursor-pointer"
+          className="cream-pill relative flex items-center gap-3 pl-3.5 pr-5 py-2.5 rounded-full min-w-[162px] md:min-w-[176px] cursor-pointer tracking-wide"
         >
           <MenuPillIcon kind="achievements" className="w-8 h-8 shrink-0" />
           <span className="text-base md:text-lg font-black text-[#4B2C08]">成就</span>
@@ -200,7 +197,7 @@ export const MainLobbyHUD: React.FC = () => {
             SoundService.playClick();
             setModal('wrongAnswerBook');
           }}
-          className="cream-pill relative flex items-center gap-2.5 pl-3 pr-5 py-2.5 rounded-full min-w-[154px] md:min-w-[168px] cursor-pointer"
+          className="cream-pill relative flex items-center gap-3 pl-3.5 pr-5 py-2.5 rounded-full min-w-[162px] md:min-w-[176px] cursor-pointer tracking-wide"
         >
           <MenuPillIcon kind="wrongbook" className="w-8 h-8 shrink-0" />
           <span className="text-base md:text-lg font-black text-[#4B2C08]">錯題本</span>
@@ -212,74 +209,7 @@ export const MainLobbyHUD: React.FC = () => {
         </button>
       </div>
 
-      {/* 底部區域：左下期末衝刺活動卡 ＋ 右下對話泡泡與開始冒險主按鈕 */}
-      <div className="flex items-end justify-between gap-3">
-        {/* 左下角：期末衝刺！一起複習吧！ */}
-        <button
-          onClick={() => {
-            SoundService.playClick();
-            setModal('learningCenter');
-          }}
-          className="pointer-events-auto promo-card relative hidden sm:flex items-center gap-2 pr-4 pl-2 py-2 rounded-3xl text-left cursor-pointer group"
-        >
-          <WizardMascotBannerIllustration className="w-18 h-18 md:w-20 md:h-20 -mt-5 -mb-2 shrink-0 drop-shadow-md group-hover:scale-105 transition" />
-          <div className="pr-5">
-            <div className="text-base md:text-lg font-black text-[#1E3B78] leading-snug">期末衝刺！</div>
-            <div className="text-sm md:text-base font-black text-[#264D9C] leading-snug">一起複習吧！</div>
-          </div>
-          <span className="absolute right-2.5 bottom-2.5 w-6 h-6 rounded-full bg-[#5A86E8] text-white flex items-center justify-center shadow">
-            <ChevronRight className="w-4 h-4 stroke-[3]" />
-          </span>
-        </button>
-
-        {/* 手機小螢幕精簡版考前衝刺鈕 */}
-        <button
-          onClick={() => {
-            SoundService.playClick();
-            setModal('learningCenter');
-          }}
-          className="pointer-events-auto sm:hidden promo-card px-3 py-2 rounded-2xl text-xs font-black text-[#1E3B78]"
-        >
-          🧙 期末衝刺複習 ›
-        </button>
-
-        {/* 右下角：夥伴加油對話氣泡 ＋ 「開始冒險 >」金色大按鈕 */}
-        <div className="pointer-events-auto flex flex-col items-end gap-3 ml-auto">
-          {/* 可愛加油對話泡泡 */}
-          <button
-            onClick={() => {
-              SoundService.playClick();
-              setSpeechIdx((i) => i + 1);
-            }}
-            className="speech-bubble relative flex items-center gap-2.5 px-4 py-2.5 rounded-2xl max-w-[260px] text-left cursor-pointer hover:scale-[1.02] transition"
-          >
-            <div className="w-9 h-9 rounded-full bg-[#FFF2C4] border-2 border-[#EBC06E] shrink-0 overflow-hidden flex items-center justify-center">
-              <HeroBeanPortrait bodyColor={save.profile.appearance.bodyColor} showWizardStar={false} className="w-8 h-8" />
-            </div>
-            <div className="leading-tight">
-              <div className="text-sm font-black text-[#4B2C08]">{curSpeech.title}</div>
-              <div className="text-sm font-bold text-[#6E5025]">{curSpeech.line}</div>
-            </div>
-          </button>
-
-          {/* 主要大按鈕：開始冒險 > */}
-          <button
-            onClick={() => {
-              SoundService.playClick();
-              if (nearbyTarget?.kind === 'subject') {
-                enterSubjectWorld(nearbyTarget.id as Parameters<typeof enterSubjectWorld>[0]);
-              } else {
-                setModal('subjectHub');
-              }
-            }}
-            className="gold-cta flex items-center gap-2.5 pl-4 pr-6 py-3 md:py-3.5 rounded-full cursor-pointer"
-          >
-            <GlossyStarIcon className="w-8 h-8 md:w-9 md:h-9 animate-pulse-star" />
-            <span className="text-xl md:text-2xl font-black text-[#4A2805] tracking-wide">開始冒險</span>
-            <ChevronRight className="w-6 h-6 text-[#5C3408] stroke-[3.5]" />
-          </button>
-        </div>
-      </div>
+      {/* 底部保留給虛擬搖桿與場景操作，避免固定 CTA 與觸控控制重疊。 */}
 
       {/* 手機虛擬搖桿與靠近物件互動鈕 */}
       <VirtualJoystick onInteract={handleNearbyInteract} />

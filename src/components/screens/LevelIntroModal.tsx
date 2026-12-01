@@ -6,10 +6,12 @@ import { SoundService } from '../../services/SoundService';
 import { resolveEggyStageConfig } from '../../data/eggyStageMatrix';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { SubjectBadgeIcon } from '../ui/MascotIllustrations';
+import { useInputDevice } from '../../hooks/useInputDevice';
 
 // 關卡簡介與難度選擇彈窗（支援基礎 6題 / 進階 6題 / 挑戰 3題 / 全單元 15題）
 export const LevelIntroModal: React.FC = () => {
   const { selectedUnit, subjects, save, setModal, startUnitQuiz } = useGame();
+  const { isTouch } = useInputDevice();
 
   if (!selectedUnit || !save) return null;
   const subject = subjects.find((s) => s.id === selectedUnit.subjectId);
@@ -101,6 +103,30 @@ export const LevelIntroModal: React.FC = () => {
               本單元計分規則：答對 60% 即過關；答錯第 1 次看提示、第 2 次看完整教學與相似確認題。
             </span>
           </div>
+        </div>
+
+        {/* 依目前裝置顯示實際可用的操作方式 */}
+        <div className="rounded-2xl border-2 border-sky-200 bg-gradient-to-r from-sky-50 to-indigo-50 p-4 space-y-2">
+          <div className="flex items-center gap-2 text-sm font-black text-[#244477]">
+            <span className="text-lg">{isTouch ? '📱' : '⌨️'}</span>
+            <span>遊玩方式・{isTouch ? '觸控裝置' : '鍵盤／滑鼠'}</span>
+          </div>
+          {isTouch ? (
+            <>
+              <p className="text-sm font-bold leading-relaxed text-[#31517D]">使用畫面左下角的虛擬搖桿移動角色，右下角會顯示本關可用的動作按鈕；靠近關卡目標後點擊「進入謎題」即可開始作答，不需要按 E。單指拖曳場景可調整觀察視角，雙指手勢不會縮放鏡頭。</p>
+              <div className="flex flex-wrap gap-2 text-xs font-black text-[#244477]">
+                {['🕹️ 虛擬搖桿：移動', '⬆️ 二段跳', '🔥 滾動衝刺', '🫧 泡泡護盾', '✋ 進入謎題'].map((item) => <span key={item} className="rounded-full bg-white border border-sky-200 px-2.5 py-1">{item}</span>)}
+              </div>
+            </>
+          ) : (
+            <>
+              <p className="text-sm font-bold leading-relaxed text-[#31517D]">使用 WASD 或方向鍵移動角色，按住滑鼠左鍵拖曳可旋轉視角；使用下列快捷鍵施展動作，靠近關卡目標後按 E 或點擊「進入謎題」。</p>
+              <div className="flex flex-wrap gap-2 text-xs font-black text-[#244477]">
+                {['WASD／方向鍵：移動', 'Space：二段跳', 'Shift：滾動衝刺', 'F：泡泡護盾', 'E：進入謎題', '滑鼠拖曳：旋轉視角'].map((item) => <span key={item} className="rounded-full bg-white border border-sky-200 px-2.5 py-1">{item}</span>)}
+              </div>
+            </>
+          )}
+          <p className="text-xs font-bold text-[#54709A]">提示：進入關卡後，畫面會依此裝置顯示對應的操作按鈕或鍵盤快捷鍵。</p>
         </div>
 
         {/* 難度選擇網格 */}

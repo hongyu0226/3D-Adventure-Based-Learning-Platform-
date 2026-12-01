@@ -14,13 +14,11 @@ export type GameModeId =
 // 題目難度分級
 export type DifficultyLevel = 'basic' | 'intermediate' | 'challenge';
 
-// 題型定義（支援單選、多選、是非、填空、配對、排序、聽音選字、拼字）
+// 目前已完整實作的題型（單選、是非、填空、排序、聽音選字、拼字）
 export type QuestionType =
   | 'singleChoice'
-  | 'multipleChoice'
   | 'trueFalse'
   | 'fillBlank'
-  | 'matching'
   | 'ordering'
   | 'listening'
   | 'spelling';
@@ -114,10 +112,8 @@ export interface QuestionItem {
   options: QuestionOption[];
   answer: {
     correctOptionId?: string;
-    correctOptionIds?: string[];
     acceptableText?: string[];
     orderedIds?: string[];
-    pairs?: Array<{ left: string; right: string }>;
   };
   hint: string;
   explanation: QuestionExplanation;
@@ -328,6 +324,7 @@ export interface GameSettings {
   graphicsQuality: 'high' | 'balanced' | 'low';
   sfxEnabled: boolean;
   bgmEnabled: boolean;
+  bgmVolume?: number; // 0 ~ 0.35，舊版存檔缺少時使用預設值
   speechRate: number; // 0.75 ~ 1.15
   englishHintLanguage: 'bilingual' | 'english';
   unlockAllPreview: boolean;
@@ -359,10 +356,8 @@ export const QuestionSchema = z.object({
   difficulty: z.enum(['basic', 'intermediate', 'challenge']),
   type: z.enum([
     'singleChoice',
-    'multipleChoice',
     'trueFalse',
     'fillBlank',
-    'matching',
     'ordering',
     'listening',
     'spelling',
@@ -379,10 +374,8 @@ export const QuestionSchema = z.object({
   ),
   answer: z.object({
     correctOptionId: z.string().optional(),
-    correctOptionIds: z.array(z.string()).optional(),
     acceptableText: z.array(z.string()).optional(),
     orderedIds: z.array(z.string()).optional(),
-    pairs: z.array(z.object({ left: z.string(), right: z.string() })).optional(),
   }),
   hint: z.string().min(1),
   explanation: z.object({
@@ -446,6 +439,7 @@ export const BackupBundleSchema = z.object({
     graphicsQuality: z.enum(['high', 'balanced', 'low']),
     sfxEnabled: z.boolean(),
     bgmEnabled: z.boolean(),
+    bgmVolume: z.number().min(0).max(0.35).optional(),
     speechRate: z.number(),
     englishHintLanguage: z.enum(['bilingual', 'english']),
     unlockAllPreview: z.boolean(),

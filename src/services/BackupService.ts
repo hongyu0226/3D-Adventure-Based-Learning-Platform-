@@ -1,6 +1,6 @@
 import { LearniverseBackupBundle } from '../types/learniverse';
 import { validateBackupBundle } from './JsonValidator';
-import { PlayerSaveData } from './LocalDatabase';
+import { LocalDatabase, PlayerSaveData } from './LocalDatabase';
 
 const BACKUP_SCHEMA_VERSION = 'learniverse-backup-1.2';
 
@@ -57,23 +57,41 @@ export function parseAndValidateBackup(rawJsonText: string): {
     return { ok: false, errorMessage: '檔案內容不是合法的 JSON 格式，請確認您選擇的檔案正確無誤。' };
   }
 
-  const check = validateBackupBundle(parsedJson);
+  if (!parsedJson || typeof parsedJson !== 'object' || !('profile' in parsedJson)) {
+    return { ok: false, errorMessage: '備份檔缺少玩家資料，無法還原。' };
+  }
+
+  // 先以共用遷移器補齊舊版備份新增的欄位，再進行完整結構驗證。
+  const source = parsedJson as Record<string, unknown>;
+  const rawProfile = source.profile as Record<string, unknown> | null;
+  if (!rawProfile || typeof rawProfile !== 'object' || (!rawProfile.id && !rawProfile.name)) {
+    return { ok: false, errorMessage: '備份檔的玩家識別資料不完整，無法還原。' };
+  }
+  const normalized = LocalDatabase.normalizeLoadedSave(source as unknown as PlayerSaveData);
+  const candidate = {
+    ...normalized,
+    schemaVersion: typeof source.schemaVersion === 'string' ? source.schemaVersion : 'legacy-backup',
+    exportedAt: typeof source.exportedAt === 'string' ? source.exportedAt : new Date().toISOString(),
+  };
+  const check = validateBackupBundle(candidate);
   if (!check.ok || !check.data) {
     return { ok: false, errorMessage: check.errorMessage };
   }
 
   const b = check.data;
-  const restored: PlayerSaveData = {
-    profile: b.profile,
-    settings: b.settings,
-    progress: b.progress as PlayerSaveData['progress'],
-    answerRecords: b.answerRecords as PlayerSaveData['answerRecords'],
-    wrongAnswers: b.wrongAnswers as PlayerSaveData['wrongAnswers'],
-    inventoryIds: b.inventoryIds,
-    islandLayout: b.islandLayout as PlayerSaveData['islandLayout'],
-    claimedAchievements: b.claimedAchievements,
-    rewardTransactions: b.rewardTransactions as PlayerSaveData['rewardTransactions'],
-    dailyTaskState: b.dailyTaskState as PlayerSaveData['dailyTaskState'],
+  return {
+    ok: true,
+    data: {
+      profile: b.profile,
+      settings: b.settings,
+      progress: b.progress as PlayerSaveData['progress'],
+      answerRecords: b.answerRecords as PlayerSaveData['answerRecords'],
+      wrongAnswers: b.wrongAnswers as PlayerSaveData['wrongAnswers'],
+      inventoryIds: b.inventoryIds,
+      islandLayout: b.islandLayout as PlayerSaveData['islandLayout'],
+      claimedAchievements: b.claimedAchievements,
+      rewardTransactions: b.rewardTransactions as PlayerSaveData['rewardTransactions'],
+      dailyTaskState: b.dailyTaskState as PlayerSaveData['dailyTaskState'],
+    },
   };
-  return { ok: true, data: restored };
 }

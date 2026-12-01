@@ -7,6 +7,7 @@ import { buildChineseAll } from './builders/chinese-questions.mjs';
 import { buildEnglishAll } from './builders/english-questions.mjs';
 import { buildSocialAll } from './builders/social-questions.mjs';
 import { buildScienceAll } from './builders/science-questions.mjs';
+import { enrichQuestionWrongReasons } from './enrich-wrong-reasons.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -40,6 +41,9 @@ function main() {
   let totalBoss = 0;
 
   for (const [subjectId, payload] of Object.entries(builders)) {
+    for (const questions of [...Object.values(payload.units), payload.boss]) {
+      for (const question of questions) enrichQuestionWrongReasons(question, subjectId);
+    }
     writeSubjectData(subjectId, payload);
     const unitKeys = Object.keys(payload.units);
     totalUnits += unitKeys.length;

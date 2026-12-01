@@ -4,6 +4,7 @@ import { IslandLayout, IslandPlacedItem } from '../../types/learniverse';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { DreamIsland3D } from '../three/DreamIsland3D';
+import { VirtualJoystick } from '../ui/VirtualJoystick';
 
 const ROOF_COLORS = ['#5C8DF6', '#FF6B8B', '#FFBE2E', '#5AC476', '#9370F0'];
 const WALL_COLORS = ['#FFF7E8', '#FFE8F0', '#E8F4FF', '#EAF9EE'];
@@ -140,7 +141,7 @@ export const IslandCustomizationScreen: React.FC = () => {
         </div>
 
         {(placingItemId || selectedInstanceId || saveNotice) && (
-          <div className="absolute bottom-4 left-1/2 -translate-x-1/2 px-4 py-2 rounded-full bg-white/95 border-2 border-[#E3BE7B] shadow-lg text-xs font-black text-[#4B2C08] whitespace-nowrap">
+          <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-white/95 border-2 border-[#E3BE7B] shadow-lg text-xs font-black text-[#4B2C08] whitespace-nowrap">
             {saveNotice
               ? saveNotice
               : placingItemId
@@ -148,6 +149,9 @@ export const IslandCustomizationScreen: React.FC = () => {
               : '👆 點擊其他空地可移動此物品，或使用右側旋轉／收回鈕'}
           </div>
         )}
+
+        {/* 左方 3D 島嶼區內嵌虛擬搖桿與跳躍按鈕，讓玩家在自家島嶼也能散步與跳高高 */}
+        <VirtualJoystick contained onInteract={handleSaveIsland} />
       </div>
 
       {/* 右側 / 下方島嶼編輯工具面板 */}
@@ -157,7 +161,9 @@ export const IslandCustomizationScreen: React.FC = () => {
             <Home className="w-5 h-5 text-[#2CA0D9]" />
             {save.profile.name} 的夢幻島嶼
           </h2>
-          <p className="text-xs font-bold text-[#8A6530]">拖曳左方畫面可 360° 旋轉欣賞，點選草地自由擺設！</p>
+          <p className="text-xs font-bold text-[#8A6530] leading-relaxed">
+            可用左下搖桿或 WASD＋空白鍵在自家島嶼自由散步跳躍！拖曳左方畫面可 360° 旋轉欣賞，點選草地擺放家具。
+          </p>
         </div>
 
         {/* 小屋外觀與地景主題 */}

@@ -5,11 +5,13 @@ import { parseAndValidateBackup } from '../../services/BackupService';
 import { SoundService } from '../../services/SoundService';
 import { LearniverseLogo } from '../ui/LearniverseLogo';
 import { GlossyCoinIcon, GlossyStarIcon, HeroBeanPortrait } from '../ui/MascotIllustrations';
+import { useSweetAlert } from '../ui/SweetAlert';
 
 // 本機個人檔案建立與選擇畫面（不需連線註冊登入，所有資料皆存於目前瀏覽器）
 export const ProfileSetupScreen: React.FC = () => {
   const { localProfiles, selectExistingProfile, deleteLocalProfile, importRestoredSave, setScreen } = useGame();
   const fileRef = useRef<HTMLInputElement>(null);
+  const { confirm } = useSweetAlert();
   const [importError, setImportError] = useState<string | null>(null);
 
   const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -106,9 +108,15 @@ export const ProfileSetupScreen: React.FC = () => {
                 <button
                   onClick={(e) => {
                     e.stopPropagation();
-                    if (window.confirm(`確定要刪除本機檔案「${p.name}」嗎？建議刪除前先匯出備份喔！`)) {
-                      deleteLocalProfile(p.id);
-                    }
+                    void confirm({
+                      title: '確定刪除冒險者？',
+                      text: `即將刪除「${p.name}」的本機冒險紀錄。建議先匯出備份，刪除後無法直接復原！`,
+                      confirmText: '刪除檔案',
+                      cancelText: '保留檔案',
+                      tone: 'danger',
+                    }).then((accepted) => {
+                      if (accepted) deleteLocalProfile(p.id);
+                    });
                   }}
                   title="刪除此本機檔案"
                   className="p-2 rounded-full text-slate-400 hover:text-rose-500 hover:bg-rose-50 transition"

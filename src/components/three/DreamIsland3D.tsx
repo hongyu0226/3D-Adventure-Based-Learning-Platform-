@@ -1,9 +1,13 @@
-import React, { Suspense, useRef } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
+import React, { Suspense, useEffect, useRef, useState } from 'react';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { OrbitControls, Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, IslandLayout, IslandPlacedItem } from '../../types/learniverse';
+import { useGame } from '../../state/GameContext';
+import { SoundService } from '../../services/SoundService';
 import { ChibiBeanMascot } from './ChibiBeanMascot';
+import { ResponsivePerspectiveCamera } from './ResponsivePerspectiveCamera';
+import { EggyBouncePad } from './EggyDecorProps3D';
 import {
   CandyAirship3D,
   CrystalGardenLamp3D,
@@ -217,14 +221,214 @@ const IslandItemMesh: React.FC<{
   );
 };
 
+/** 個人夢幻島嶼內可自由漫步、二段跳與滾動衝刺的玩家控制器（方向自動配合 360° 環繞視角） */
+const DreamIslandPlayer: React.FC<{
+  appearance: CharacterAppearance;
+  orbitRef: React.RefObject<React.ComponentRef<typeof OrbitControls> | null>;
+}> = ({ appearance, orbitRef }) => {
+  const posRef = useRef(new THREE.Vector3(0, 0.02, 1.5));
+  const velYRef = useRef(0);
+  const jumpsUsedRef = useRef(0);
+  const flipPitchRef = useRef(0);
+  const dashTimerRef = useRef(0);
+  const dashCooldownRef = useRef(0);
+  const spinPitchRef = useRef(0);
+  const lastBounceRef = useRef(0);
+  const facingRef = useRef(0);
+  const keysRef = useRef<Record<string, boolean>>({});
+  const dirTmpRef = useRef(new THREE.Vector3());
+  const [moving, setMoving] = useState(false);
+
+  const visualRef = useRef<THREE.Group>(null);
+  const mascotSpinRef = useRef<THREE.Group>(null);
+  const { camera } = useThree();
+  const { worldInputRef, modal } = useGame();
+
+  useEffect(() => {
+    const down = (e: KeyboardEvent) => {
+      if (modal) return;
+      const k = e.key.toLowerCase();
+      keysRef.current[k] = true;
+      if (k === ' ' || e.code === 'Space') {
+        e.preventDefault();
+        worldInputRef.current.jumpRequested = true;
+      }
+      if (k === 'shift' || e.key === 'Shift' || k === 'r') {
+        worldInputRef.current.dashRequested = true;
+      }
+    };
+    const up = (e: KeyboardEvent) => {
+      keysRef.current[e.key.toLowerCase()] = false;
+    };
+    window.addEventListener('keydown', down);
+    window.addEventListener('keyup', up);
+    return () => {
+      window.removeEventListener('keydown', down);
+      window.removeEventListener('keyup', up);
+    };
+  }, [modal, worldInputRef]);
+
+  useFrame(({ clock }, delta) => {
+    const dt = Math.min(0.05, delta);
+    const t = clock.getElapsedTime();
+    if (dashCooldownRef.current > 0) dashCooldownRef.current = Math.max(0, dashCooldownRef.current - dt);
+
+    const p = posRef.current;
+    const prevX = p.x;
+    const prevY = p.y;
+    const prevZ = p.z;
+
+    if (modal) {
+      if (moving) setMoving(false);
+    } else {
+      if (worldInputRef.current.dashRequested) {
+        worldInputRef.current.dashRequested = false;
+        if (dashCooldownRef.current <= 0 && dashTimerRef.current <= 0) {
+          dashTimerRef.current = 0.4;
+          dashCooldownRef.current = 1.1;
+          SoundService.playJump();
+        }
+      }
+      if (dashTimerRef.current > 0) {
+        dashTimerRef.current = Math.max(0, dashTimerRef.current - dt);
+        spinPitchRef.current += dt * 18;
+        if (dashTimerRef.current === 0) spinPitchRef.current = 0;
+      }
+
+      let ix = worldInputRef.current.moveX;
+      let iz = worldInputRef.current.moveY;
+      const k = keysRef.current;
+      if (k['a'] || k['arrowleft']) ix -= 1;
+      if (k['d'] || k['arrowright']) ix += 1;
+      if (k['w'] || k['arrowup']) iz += 1;
+      if (k['s'] || k['arrowdown']) iz -= 1;
+
+      const isDashing = dashTimerRef.current > 0;
+      const len = Math.hypot(ix, iz);
+
+      // 取得目前環繞攝影機的水平面朝向，使方向鍵與搖桿始終貼合螢幕視覺方向
+      camera.getWorldDirection(dirTmpRef.current);
+      const flatLen = Math.max(0.001, Math.hypot(dirTmpRef.current.x, dirTmpRef.current.z));
+      const fwdX = dirTmpRef.current.x / flatLen;
+      const fwdZ = dirTmpRef.current.z / flatLen;
+      const rightX = -fwdZ;
+      const rightZ = fwdX;
+
+      if (len > 0.08) {
+        const speed = isDashing ? 9.6 : 4.8;
+        const nxInput = ix / Math.max(1, len);
+        const nzInput = iz / Math.max(1, len);
+        const vx = (rightX * nxInput + fwdX * nzInput) * speed;
+        const vz = (rightZ * nxInput + fwdZ * nzInput) * speed;
+        p.x += vx * dt;
+        p.z += vz * dt;
+        facingRef.current = Math.atan2(vx, vz);
+        if (!moving) setMoving(true);
+      } else if (isDashing) {
+        p.x += Math.sin(facingRef.current) * 9.2 * dt;
+        p.z += Math.cos(facingRef.current) * 9.2 * dt;
+        if (!moving) setMoving(true);
+      } else if (moving) {
+        setMoving(false);
+      }
+
+      // 避開中央夢幻小屋牆體，並將蛋仔溫柔留在圓形浮空島嶼範圍內
+      if (p.y < 2.2 && p.x > -2.35 && p.x < 3.05 && p.z > -4.35 && p.z < -0.55) {
+        const dxL = Math.abs(p.x - -2.35);
+        const dxR = Math.abs(p.x - 3.05);
+        const dzF = Math.abs(p.z - -0.55);
+        const dzB = Math.abs(p.z - -4.35);
+        const m = Math.min(dxL, dxR, dzF, dzB);
+        if (m === dzF) p.z = -0.55;
+        else if (m === dzB) p.z = -4.35;
+        else if (m === dxL) p.x = -2.35;
+        else p.x = 3.05;
+      }
+
+      const distFromCenter = Math.hypot(p.x, p.z);
+      if (distFromCenter > 6.85) {
+        const clampRatio = 6.85 / distFromCenter;
+        p.x *= clampRatio;
+        p.z *= clampRatio;
+      }
+
+      // 跳躍與二段跳（含空中前空翻）
+      const floorY = 0.02;
+      if (worldInputRef.current.jumpRequested) {
+        worldInputRef.current.jumpRequested = false;
+        if (p.y <= floorY + 0.14) {
+          velYRef.current = 8.4;
+          jumpsUsedRef.current = 1;
+          SoundService.playJump();
+        } else if (jumpsUsedRef.current < 2) {
+          velYRef.current = 7.6;
+          jumpsUsedRef.current = 2;
+          flipPitchRef.current = Math.PI * 2;
+          SoundService.playJump();
+        }
+      }
+
+      // 左前方庭院粉紅果凍彈跳床互動
+      if (Math.hypot(p.x + 4.5, p.z - 2.3) < 1.15 && p.y <= 0.45 && t - lastBounceRef.current > 0.4) {
+        lastBounceRef.current = t;
+        velYRef.current = 11.8;
+        jumpsUsedRef.current = 1;
+        SoundService.playJump();
+      }
+
+      velYRef.current -= 20 * dt;
+      p.y += velYRef.current * dt;
+      if (p.y <= floorY) {
+        p.y = floorY;
+        velYRef.current = 0;
+        jumpsUsedRef.current = 0;
+        flipPitchRef.current = 0;
+      } else if (flipPitchRef.current > 0) {
+        flipPitchRef.current = Math.max(0, flipPitchRef.current - dt * 13);
+      }
+    }
+
+    if (visualRef.current) {
+      visualRef.current.position.copy(p);
+      visualRef.current.rotation.y = THREE.MathUtils.lerp(visualRef.current.rotation.y, facingRef.current, 0.22);
+    }
+    if (mascotSpinRef.current) {
+      mascotSpinRef.current.rotation.x = spinPitchRef.current + flipPitchRef.current;
+    }
+
+    // 讓環繞攝影機平滑跟隨角色移動位移，同時保留玩家自由拖曳旋轉的視角
+    const dx = p.x - prevX;
+    const dy = (p.y - prevY) * 0.45;
+    const dz = p.z - prevZ;
+    if ((Math.abs(dx) > 0.0001 || Math.abs(dy) > 0.0001 || Math.abs(dz) > 0.0001) && orbitRef.current) {
+      orbitRef.current.target.x += dx;
+      orbitRef.current.target.y += dy;
+      orbitRef.current.target.z += dz;
+      camera.position.x += dx;
+      camera.position.y += dy;
+      camera.position.z += dz;
+      orbitRef.current.update();
+    }
+  });
+
+  return (
+    <group ref={visualRef} position={[0, 0.02, 1.5]}>
+      <group ref={mascotSpinRef}>
+        <ChibiBeanMascot appearance={appearance} scale={0.92} isMoving={moving} />
+      </group>
+    </group>
+  );
+};
+
 // 個人夢幻島嶼浮動基地模型
 const IslandStage: React.FC<{
   layout: IslandLayout;
   appearance: CharacterAppearance;
   selectedInstanceId: string | null;
+  orbitRef: React.RefObject<React.ComponentRef<typeof OrbitControls> | null>;
   onSelectInstance: (id: string) => void;
   onPlaceOrMoveTo: (x: number, z: number) => void;
-}> = ({ layout, appearance, selectedInstanceId, onSelectInstance, onPlaceOrMoveTo }) => {
+}> = ({ layout, appearance, selectedInstanceId, orbitRef, onSelectInstance, onPlaceOrMoveTo }) => {
   const islandRef = useRef<THREE.Group>(null);
   useFrame(({ clock }) => {
     if (islandRef.current) {
@@ -316,8 +520,11 @@ const IslandStage: React.FC<{
       <WaterfallSkyIsland3D position={[13.5, 4.2, -11.5]} scale={0.74} phase={2.4} withTower={false} />
       <CandyAirship3D position={[9.2, 6.8, -11.5]} scale={0.68} />
 
-      {/* 玩家角色在自家門前歡迎 */}
-      <ChibiBeanMascot appearance={appearance} position={[0, 0, 0.4]} scale={0.92} isBouncing />
+      {/* 庭院左前方的蛋仔派對Ｑ彈果凍彈跳床 */}
+      <EggyBouncePad position={[-4.5, 0.02, 2.3]} color="#FF78B4" />
+
+      {/* 玩家角色可在個人夢幻島嶼自由走動、二段跳躍與彈跳 */}
+      <DreamIslandPlayer appearance={appearance} orbitRef={orbitRef} />
 
       {/* 已放置的家具與學習成就獎盃 */}
       {layout.placedItems.map((item) => (
@@ -339,15 +546,24 @@ export const DreamIsland3D: React.FC<{
   onSelectInstance: (id: string) => void;
   onPlaceOrMoveTo: (x: number, z: number) => void;
 }> = (props) => {
+  const orbitRef = useRef<React.ComponentRef<typeof OrbitControls>>(null);
+
   return (
     <Canvas shadows camera={{ position: [0, 6.2, 11.5], fov: 46 }}>
+      <ResponsivePerspectiveCamera baseFov={46} />
       <color attach="background" args={['#7EC8FF']} />
       <ambientLight intensity={0.62} color="#FFFDF5" />
       <hemisphereLight args={['#FFFDF0', '#96D48A', 1.0]} />
       <directionalLight position={[9, 15, 10]} intensity={1.25} castShadow shadow-bias={-0.0008} />
       <Suspense fallback={null}>
-        <IslandStage {...props} />
-        <OrbitControls enablePan={false} minDistance={6.5} maxDistance={18} maxPolarAngle={Math.PI * 0.46} />
+        <IslandStage {...props} orbitRef={orbitRef} />
+        <OrbitControls
+          ref={orbitRef}
+          enablePan={false}
+          minDistance={5.8}
+          maxDistance={18}
+          maxPolarAngle={Math.PI * 0.46}
+        />
       </Suspense>
     </Canvas>
   );

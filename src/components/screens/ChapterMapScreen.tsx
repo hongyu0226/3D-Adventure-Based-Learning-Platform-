@@ -100,7 +100,7 @@ export const ChapterMapScreen: React.FC = () => {
         </div>
 
         {/* 單元節點冒險路線 */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {units.map((u, idx) => {
             const rec = save.progress[u.id];
             const isUnlocked = idx === 0 || unlockPreview || Boolean(rec?.unlocked);
@@ -114,7 +114,7 @@ export const ChapterMapScreen: React.FC = () => {
             return (
               <div
                 key={u.id}
-                className={`relative rounded-[26px] border-3 p-4 md:p-5 transition ${
+                className={`relative rounded-[28px] border-3 p-5 md:p-6 transition space-y-2.5 ${
                   isUnlocked
                     ? 'bg-[#FFFDF8] border-[#E0BB7B] shadow-[0_6px_0_#C99A4E]'
                     : 'bg-slate-100/90 border-slate-300 opacity-85'

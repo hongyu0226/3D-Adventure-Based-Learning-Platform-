@@ -27,7 +27,8 @@ export const SettingsModal: React.FC = () => {
     }
     SoundService.playFanfare();
     await importRestoredSave(res.data);
-    setStatusMsg({ ok: true, text: '✅ 備份檔案驗證通過並成功還原！' });
+    setStatusMsg({ ok: true, text: '✅ 備份檔案驗證通過並成功還原！目前設定視窗會保持開啟。' });
+    if (fileRef.current) fileRef.current.value = '';
   };
 
   return (
@@ -87,7 +88,7 @@ export const SettingsModal: React.FC = () => {
           </div>
         </div>
 
-        {/* 音效與英文朗讀語速 */}
+        {/* 音效、背景音樂與英文朗讀語速 */}
         <div className="rounded-2xl bg-white border-2 border-[#E4BE7E] p-4 space-y-3">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 text-sm font-black text-[#4B2C08]">
@@ -104,6 +105,22 @@ export const SettingsModal: React.FC = () => {
             </button>
           </div>
 
+          <div className="flex items-center justify-between border-t border-slate-100 pt-3">
+            <div>
+              <div className="text-xs font-black text-[#4B2C08]">背景音樂</div>
+              <div className="text-xs font-bold text-[#8A6530]">柔和合成環境旋律；需在瀏覽器允許播放後啟動</div>
+            </div>
+            <button onClick={() => updateSettings({ bgmEnabled: !s.bgmEnabled })}
+              className={`px-4 py-1.5 rounded-full text-xs font-black ${s.bgmEnabled ? 'bg-emerald-500 text-white' : 'bg-slate-200 text-slate-600'}`}>
+              {s.bgmEnabled ? '背景音樂開啟' : '背景音樂關閉'}
+            </button>
+          </div>
+          <div className="flex items-center justify-between gap-3">
+            <span className="text-xs font-black text-[#6B4616]">背景音樂音量：{Math.round(((s.bgmVolume ?? 0.22) / 0.4) * 100)}%</span>
+            <input type="range" min="0" max="0.4" step="0.01" value={s.bgmVolume ?? 0.22}
+              onChange={(e) => updateSettings({ bgmVolume: Number(e.target.value) })}
+              disabled={!s.bgmEnabled} aria-label="背景音樂音量" className="w-40 accent-[#479BFF]" />
+          </div>
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="text-xs font-black text-[#6B4616]">英語發音朗讀語速：{s.speechRate}x</span>
             <input

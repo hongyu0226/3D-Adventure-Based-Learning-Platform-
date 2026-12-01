@@ -6,6 +6,7 @@ import { CharacterAppearance, SubjectId, SubjectInfo } from '../../types/learniv
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { ChibiBeanMascot } from './ChibiBeanMascot';
+import { ResponsivePerspectiveCamera } from './ResponsivePerspectiveCamera';
 import { FloatingWoodenSign3D } from './FloatingWoodenSign3D';
 import { EggyBouncePad } from './EggyDecorProps3D';
 import {
@@ -173,27 +174,58 @@ const SubjectLandmarks: React.FC<{ subjectId: SubjectId }> = ({ subjectId }) => 
   );
 };
 
-// 科目世界內可自由漫步的 3D 玩家與攝影機
+// 科目世界內可自由漫步、跳躍與走入傳送門自動進入下一關的 3D 玩家與攝影機
 const SubjectWorldPlayer: React.FC<{
+  subjectId: SubjectId;
   appearance: CharacterAppearance;
   onNearGate: (near: boolean) => void;
   onEnterGate: () => void;
-}> = ({ appearance, onNearGate, onEnterGate }) => {
+}> = ({ subjectId, appearance, onNearGate, onEnterGate }) => {
   const posRef = useRef(new THREE.Vector3(0, 0.02, 4.2));
+  const velYRef = useRef(0);
+  const jumpsUsedRef = useRef(0);
+  const flipPitchRef = useRef(0);
+  const dashTimerRef = useRef(0);
+  const dashCooldownRef = useRef(0);
+  const spinPitchRef = useRef(0);
+  const lastBounceRef = useRef(0);
+  const elapsedRef = useRef(0);
+  const enteredGateRef = useRef(false);
   const facingRef = useRef(0);
   const keysRef = useRef<Record<string, boolean>>({});
   const nearRef = useRef(false);
   const [moving, setMoving] = useState(false);
   const groupRef = useRef<THREE.Group>(null);
+  const mascotSpinRef = useRef<THREE.Group>(null);
   const { camera } = useThree();
   const { worldInputRef, modal } = useGame();
+
+  // 切換科目時重置出生位置與傳送防重入鎖
+  useEffect(() => {
+    posRef.current.set(0, 0.02, 4.2);
+    velYRef.current = 0;
+    jumpsUsedRef.current = 0;
+    flipPitchRef.current = 0;
+    dashTimerRef.current = 0;
+    enteredGateRef.current = false;
+    elapsedRef.current = 0;
+  }, [subjectId]);
 
   useEffect(() => {
     const down = (e: KeyboardEvent) => {
       if (modal) return;
       const k = e.key.toLowerCase();
       keysRef.current[k] = true;
-      if (k === 'e' && nearRef.current) {
+      if (k === ' ' || e.code === 'Space') {
+        e.preventDefault();
+        worldInputRef.current.jumpRequested = true;
+      }
+      if (k === 'shift' || e.key === 'Shift' || k === 'r') {
+        worldInputRef.current.dashRequested = true;
+      }
+      if (k === 'e' && nearRef.current && !enteredGateRef.current) {
+        enteredGateRef.current = true;
+        SoundService.playFanfare();
         onEnterGate();
       }
     };
@@ -206,11 +238,34 @@ const SubjectWorldPlayer: React.FC<{
       window.removeEventListener('keydown', down);
       window.removeEventListener('keyup', up);
     };
-  }, [modal, onEnterGate]);
+  }, [modal, worldInputRef, onEnterGate]);
 
-  useFrame((_, delta) => {
+  useFrame(({ clock }, delta) => {
     const dt = Math.min(0.05, delta);
-    if (!modal) {
+    const t = clock.getElapsedTime();
+    elapsedRef.current += dt;
+    if (dashCooldownRef.current > 0) dashCooldownRef.current = Math.max(0, dashCooldownRef.current - dt);
+
+    const p = posRef.current;
+
+    if (modal) {
+      if (moving) setMoving(false);
+    } else {
+      // 滾動衝刺（Shift / R / 衝刺按鈕）
+      if (worldInputRef.current.dashRequested) {
+        worldInputRef.current.dashRequested = false;
+        if (dashCooldownRef.current <= 0 && dashTimerRef.current <= 0) {
+          dashTimerRef.current = 0.42;
+          dashCooldownRef.current = 1.2;
+          SoundService.playJump();
+        }
+      }
+      if (dashTimerRef.current > 0) {
+        dashTimerRef.current = Math.max(0, dashTimerRef.current - dt);
+        spinPitchRef.current += dt * 18;
+        if (dashTimerRef.current === 0) spinPitchRef.current = 0;
+      }
+
       let ix = worldInputRef.current.moveX;
       let iz = worldInputRef.current.moveY;
       const k = keysRef.current;
@@ -219,38 +274,95 @@ const SubjectWorldPlayer: React.FC<{
       if (k['w'] || k['arrowup']) iz += 1;
       if (k['s'] || k['arrowdown']) iz -= 1;
 
+      const isDashing = dashTimerRef.current > 0;
       const len = Math.hypot(ix, iz);
       if (len > 0.08) {
-        const vx = (ix / Math.max(1, len)) * 5.2;
-        const vz = (-iz / Math.max(1, len)) * 5.2;
-        posRef.current.x = THREE.MathUtils.clamp(posRef.current.x + vx * dt, -9, 9);
-        posRef.current.z = THREE.MathUtils.clamp(posRef.current.z + vz * dt, -6.5, 6.5);
+        const speed = isDashing ? 10.8 : 5.4;
+        const vx = (ix / Math.max(1, len)) * speed;
+        const vz = (-iz / Math.max(1, len)) * speed;
+        p.x = THREE.MathUtils.clamp(p.x + vx * dt, -10.2, 10.2);
+        p.z = THREE.MathUtils.clamp(p.z + vz * dt, -7.5, 7.5);
         facingRef.current = Math.atan2(vx, vz);
+        if (!moving) setMoving(true);
+      } else if (isDashing) {
+        const vx = Math.sin(facingRef.current) * 10.4;
+        const vz = Math.cos(facingRef.current) * 10.4;
+        p.x = THREE.MathUtils.clamp(p.x + vx * dt, -10.2, 10.2);
+        p.z = THREE.MathUtils.clamp(p.z + vz * dt, -7.5, 7.5);
         if (!moving) setMoving(true);
       } else if (moving) {
         setMoving(false);
       }
+
+      // 跳躍與二段跳（支援鍵盤空白鍵 Space 及右下角蛋仔跳躍圓鈕）
+      const floorY = 0.02;
+      if (worldInputRef.current.jumpRequested) {
+        worldInputRef.current.jumpRequested = false;
+        if (p.y <= floorY + 0.14) {
+          velYRef.current = 8.4;
+          jumpsUsedRef.current = 1;
+          SoundService.playJump();
+        } else if (jumpsUsedRef.current < 2) {
+          velYRef.current = 7.6;
+          jumpsUsedRef.current = 2;
+          flipPitchRef.current = Math.PI * 2;
+          SoundService.playJump();
+        }
+      }
+
+      // 左右兩座蛋仔派對果凍彈床彈飛互動
+      const nearPad =
+        Math.hypot(p.x + 5.2, p.z - 4.4) < 1.15 || Math.hypot(p.x - 5.2, p.z - 4.4) < 1.15;
+      if (nearPad && p.y <= 0.45 && t - lastBounceRef.current > 0.4) {
+        lastBounceRef.current = t;
+        velYRef.current = 12.2;
+        jumpsUsedRef.current = 1;
+        SoundService.playJump();
+      }
+
+      velYRef.current -= 20 * dt;
+      p.y += velYRef.current * dt;
+      if (p.y <= floorY) {
+        p.y = floorY;
+        velYRef.current = 0;
+        jumpsUsedRef.current = 0;
+        flipPitchRef.current = 0;
+      } else if (flipPitchRef.current > 0) {
+        flipPitchRef.current = Math.max(0, flipPitchRef.current - dt * 13);
+      }
     }
 
     if (groupRef.current) {
-      groupRef.current.position.copy(posRef.current);
+      groupRef.current.position.copy(p);
       groupRef.current.rotation.y = THREE.MathUtils.lerp(groupRef.current.rotation.y, facingRef.current, 0.2);
     }
+    if (mascotSpinRef.current) {
+      mascotSpinRef.current.rotation.x = spinPitchRef.current + flipPitchRef.current;
+    }
 
-    const p = posRef.current;
-    camera.position.lerp(new THREE.Vector3(p.x * 0.65, 3.6, p.z + 6.8), 0.12);
-    camera.lookAt(p.x * 0.5, 1.3, p.z - 3.0);
+    camera.position.lerp(new THREE.Vector3(p.x * 0.65, 3.6 + p.y * 0.55, p.z + 6.8), 0.12);
+    camera.lookAt(p.x * 0.5, 1.3 + p.y * 0.4, p.z - 3.0);
 
-    const isNear = Math.hypot(p.x, p.z + 2.2) < 2.8;
+    const gateDist = Math.hypot(p.x, p.z + 2.2);
+    const isNear = gateDist < 2.9;
     if (isNear !== nearRef.current) {
       nearRef.current = isNear;
       onNearGate(isNear);
+    }
+
+    // 直接走進或跳進關卡傳送拱門光環（距離 < 2.25）立即自動跳轉至章節地圖！
+    if (!modal && !enteredGateRef.current && elapsedRef.current > 0.3 && gateDist < 2.25) {
+      enteredGateRef.current = true;
+      onNearGate(false);
+      onEnterGate();
     }
   });
 
   return (
     <group ref={groupRef} position={[0, 0.02, 4.2]}>
-      <ChibiBeanMascot appearance={appearance} scale={1.02} isMoving={moving} />
+      <group ref={mascotSpinRef}>
+        <ChibiBeanMascot appearance={appearance} scale={1.02} isMoving={moving} />
+      </group>
     </group>
   );
 };
@@ -261,6 +373,13 @@ export const SubjectWorldScene: React.FC<{
 }> = ({ subject, onEnterChapterMap }) => {
   const { save, setNearbyTarget } = useGame();
   const [npcDialogOpen, setNpcDialogOpen] = useState(false);
+
+  // 離開科目世界時立即清除靠近傳送提示狀態
+  useEffect(() => {
+    return () => {
+      setNearbyTarget(null);
+    };
+  }, [setNearbyTarget]);
 
   const guardianAppearance = useMemo<CharacterAppearance>(() => {
     switch (subject.id) {
@@ -282,6 +401,7 @@ export const SubjectWorldScene: React.FC<{
   return (
     <div className="fixed inset-0 z-0">
       <Canvas shadows={save.settings.graphicsQuality !== 'low'} camera={{ position: [0, 3.8, 10.6], fov: 46 }}>
+        <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={['#88CEFF']} />
         <fog attach="fog" args={['#D6EEFF', 28, 78]} />
         <hemisphereLight args={['#FFFFFF', subject.themeColor, 1.0]} />
@@ -321,8 +441,16 @@ export const SubjectWorldScene: React.FC<{
 
           <SubjectLandmarks subjectId={subject.id} />
 
-          {/* 科目關卡入口傳送拱門 */}
+          {/* 科目關卡入口傳送拱門（附地面光圈與走入自動傳送） */}
           <group position={[0, 0, -2.2]} onClick={onEnterChapterMap}>
+            <mesh position={[0, 0.035, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
+              <ringGeometry args={[1.15, 1.75, 32]} />
+              <meshStandardMaterial color={subject.accentColor} emissive={subject.themeColor} emissiveIntensity={0.65} />
+            </mesh>
+            <mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+              <circleGeometry args={[1.15, 32]} />
+              <meshBasicMaterial color={subject.themeColor} transparent opacity={0.32} />
+            </mesh>
             <mesh position={[0, 1.6, 0]}>
               <torusGeometry args={[1.65, 0.22, 12, 32, Math.PI]} />
               <meshStandardMaterial color={subject.themeColor} emissive={subject.glowColor} emissiveIntensity={0.6} />
@@ -336,6 +464,7 @@ export const SubjectWorldScene: React.FC<{
               position={[0, 3.65, 0]}
               scale={1.15}
               title="選擇單元關卡地圖"
+              subtitle="走進傳送門自動進入"
               subjectId={subject.id}
               variant="cream"
               onClick={() => {
@@ -372,11 +501,13 @@ export const SubjectWorldScene: React.FC<{
           </group>
 
           <SubjectWorldPlayer
+            subjectId={subject.id}
             appearance={save.profile.appearance}
-            onNearGate={(near) =>
-              setNearbyTarget(near ? { kind: 'gate', id: 'chapter-map', label: `${subject.name}單元地圖` } : null)
-            }
-            onEnterGate={onEnterChapterMap}
+            onNearGate={() => {}}
+            onEnterGate={() => {
+              setNearbyTarget(null);
+              onEnterChapterMap();
+            }}
           />
         </Suspense>
       </Canvas>

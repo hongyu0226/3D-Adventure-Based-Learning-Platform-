@@ -15,14 +15,6 @@ export function evaluateQuestionAnswer(
     return { isCorrect, normalizedText: arr.join(' → ') };
   }
 
-  if (question.type === 'multipleChoice') {
-    const arr = Array.isArray(submitted) ? [...submitted].sort() : [submitted];
-    const expected = [...(question.answer.correctOptionIds || [])].sort();
-    const isCorrect =
-      arr.length === expected.length && arr.every((val, idx) => val === expected[idx]);
-    return { isCorrect, normalizedText: arr.join(', ') };
-  }
-
   if (question.type === 'fillBlank' || question.type === 'spelling') {
     const raw = (Array.isArray(submitted) ? submitted[0] || '' : submitted).trim().toLowerCase();
     const acceptable = (question.answer.acceptableText || []).map((t) => t.trim().toLowerCase());
@@ -51,11 +43,7 @@ export function formatCorrectAnswerText(question: QuestionItem): string {
   if (question.type === 'fillBlank' || question.type === 'spelling') {
     return (question.answer.acceptableText || [])[0] || '';
   }
-  if (question.type === 'multipleChoice') {
-    return (question.answer.correctOptionIds || [])
-      .map((id) => question.options.find((o) => o.id === id)?.text || id)
-      .join('、');
-  }
+
   const opt = question.options.find((o) => o.id === question.answer.correctOptionId);
   return opt ? `${opt.id}. ${opt.text}` : question.answer.correctOptionId || '';
 }

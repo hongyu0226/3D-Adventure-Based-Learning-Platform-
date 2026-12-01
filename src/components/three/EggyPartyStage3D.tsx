@@ -7,12 +7,15 @@ import { EggyStageConfig } from '../../data/eggyStageMatrix';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { ChibiBeanMascot } from './ChibiBeanMascot';
+import { ResponsivePerspectiveCamera } from './ResponsivePerspectiveCamera';
 import { FloatingWoodenSign3D } from './FloatingWoodenSign3D';
 import {
   CandyBumperPillar,
+  EggyBoostArch,
   EggyBouncePad,
   EggyConveyorStrip,
   EggyFinishArch,
+  EggyStartLine,
   EggySweeperBar,
   EggyThemeScenery,
 } from './EggyDecorProps3D';
@@ -20,7 +23,6 @@ import {
   CandyAirship3D,
   GrandStarCastle3D,
   ObservatoryDomeBuilding3D,
-  SakuraTree3D,
   WaterfallSkyIsland3D,
 } from './FairytaleBuildings3D';
 import { CityBoulevard3D } from './CityRoadway3D';
@@ -75,6 +77,89 @@ interface SweeperZone {
   phase: number;
 }
 
+interface BoostArchZone {
+  x: number;
+  z: number;
+}
+
+interface ElevatorZone {
+  x: number;
+  z: number;
+  phase: number;
+  speed: number;
+}
+
+interface CloudBridgeZone {
+  x: number;
+  z: number;
+  radius: number;
+}
+
+interface HexTileZone {
+  id: string;
+  x: number;
+  z: number;
+  color: string;
+  isCheckpoint: boolean;
+}
+
+interface HexRuntimeState {
+  status: 'idle' | 'warning' | 'dropped';
+  timer: number;
+}
+
+/** 升降雲梯統一高度公式（視覺元件與角色立足物理共用，確保毫秒級精準同步） */
+const getElevatorHeight = (t: number, speed: number, phase: number): number =>
+  0.48 + Math.sin(t * speed + phase) * 0.62;
+
+/** 蜂巢生存戰單片可踩踏六角磚（支援安全警示閃爍與真實掉落重生） */
+const EggyHexTile3D: React.FC<{
+  tile: HexTileZone;
+  stateMapRef: React.MutableRefObject<Map<string, HexRuntimeState>>;
+}> = ({ tile, stateMapRef }) => {
+  const groupRef = useRef<THREE.Group>(null);
+  const matRef = useRef<THREE.MeshStandardMaterial>(null);
+  const baseColor = useMemo(() => new THREE.Color(tile.color), [tile.color]);
+  const warnColor = useMemo(() => new THREE.Color('#FF9F1C'), []);
+
+  useFrame(({ clock }) => {
+    if (!groupRef.current || !matRef.current) return;
+    const st = stateMapRef.current.get(tile.id);
+    if (!st || st.status === 'idle') {
+      groupRef.current.position.y = THREE.MathUtils.lerp(groupRef.current.position.y, -0.06, 0.28);
+      groupRef.current.scale.setScalar(THREE.MathUtils.lerp(groupRef.current.scale.x, 1, 0.25));
+      matRef.current.color.copy(baseColor);
+      matRef.current.emissive.set('#000000');
+      matRef.current.emissiveIntensity = 0;
+    } else if (st.status === 'warning') {
+      const pulse = Math.sin(clock.getElapsedTime() * 28) * 0.5 + 0.5;
+      groupRef.current.position.y = -0.08 + Math.sin(clock.getElapsedTime() * 38) * 0.03;
+      matRef.current.color.lerpColors(baseColor, warnColor, 0.45 + pulse * 0.55);
+      matRef.current.emissive.set('#FF7B00');
+      matRef.current.emissiveIntensity = 0.55 + pulse * 0.45;
+    } else {
+      groupRef.current.position.y = THREE.MathUtils.lerp(groupRef.current.position.y, -3.2, 0.2);
+      groupRef.current.scale.setScalar(THREE.MathUtils.lerp(groupRef.current.scale.x, 0.15, 0.2));
+      matRef.current.emissiveIntensity = 0;
+    }
+  });
+
+  return (
+    <group ref={groupRef} position={[tile.x, -0.06, tile.z]}>
+      <mesh receiveShadow>
+        <cylinderGeometry args={[1.56, 1.62, 0.26, 6]} />
+        <meshStandardMaterial ref={matRef} color={tile.color} roughness={0.42} />
+      </mesh>
+      {tile.isCheckpoint && (
+        <mesh position={[0, 0.14, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+          <ringGeometry args={[1.28, 1.52, 6]} />
+          <meshStandardMaterial color="#FFE14D" emissive="#FFA800" emissiveIntensity={0.45} />
+        </mesh>
+      )}
+    </group>
+  );
+};
+
 /** 沿途浮動旋轉的蛋仔派對金幣裝飾（碰觸會自動收集並發出金幣音效） */
 const CollectibleEggyCoin: React.FC<{
   position: [number, number, number];
@@ -96,29 +181,30 @@ const CollectibleEggyCoin: React.FC<{
   );
 };
 
-/** 升降浮空雲梯跳台元件 */
+/** 升降浮空雲梯跳台元件（與角色立足物理完全同步） */
 const MovingElevatorTile: React.FC<{
-  basePos: [number, number, number];
+  x: number;
+  z: number;
   speed: number;
   phase: number;
   color: string;
   trimColor: string;
-}> = ({ basePos, speed, phase, color, trimColor }) => {
+}> = ({ x, z, speed, phase, color, trimColor }) => {
   const ref = useRef<THREE.Group>(null);
   useFrame(({ clock }) => {
     if (ref.current) {
-      ref.current.position.y = basePos[1] + Math.sin(clock.getElapsedTime() * speed + phase) * 0.55;
+      ref.current.position.y = getElevatorHeight(clock.getElapsedTime(), speed, phase) - 0.19;
     }
   });
   return (
-    <group ref={ref} position={basePos}>
+    <group ref={ref} position={[x, 0.29, z]}>
       <mesh receiveShadow castShadow>
-        <boxGeometry args={[2.6, 0.38, 2.6]} />
+        <boxGeometry args={[3.2, 0.38, 3.2]} />
         <meshStandardMaterial color={color} roughness={0.45} />
       </mesh>
       <mesh position={[0, -0.1, 0]}>
-        <boxGeometry args={[2.72, 0.12, 2.72]} />
-        <meshStandardMaterial color={trimColor} emissive={trimColor} emissiveIntensity={0.25} />
+        <boxGeometry args={[3.36, 0.14, 3.36]} />
+        <meshStandardMaterial color={trimColor} emissive={trimColor} emissiveIntensity={0.32} />
       </mesh>
     </group>
   );
@@ -338,7 +424,7 @@ const SubjectStageMarker: React.FC<{
   );
 };
 
-/** 蛋仔派對核心場景控制器（統合果凍彈床、輸送帶、碰碰柱、擺錘與升降平台物理互動） */
+/** 蛋仔派對核心場景控制器（真實還原 5 大蛋仔派對玩法與物理互動） */
 const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   config,
   subjectId,
@@ -354,129 +440,289 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   const isArena = config.layoutStyle === 'circular_turntable';
   const isZigzag = config.layoutStyle === 'island_zigzag';
   const isHex = config.layoutStyle === 'hex_survival';
+  const isConveyorCourse = config.layoutStyle === 'factory_conveyor' || config.hasConveyors;
   const stageCount = Math.max(1, totalStages);
 
-  // 依據蛋仔地形版型計算每一關的座標、彈床區、輸送帶、碰碰柱、擺錘、木箱與踩踏開關
+  // 依據五種蛋仔版型嚴謹分配關卡座標與互不重疊的單純機關段
   const stageLayout = useMemo(() => {
     const spots: Array<[number, number, number]> = [];
     const bouncePads: BouncePadZone[] = [];
     const conveyors: ConveyorZone[] = [];
     const bumpers: BumperZone[] = [];
     const sweepers: SweeperZone[] = [];
+    const boostArches: BoostArchZone[] = [];
+    const elevators: ElevatorZone[] = [];
+    const cloudBridges: CloudBridgeZone[] = [];
+    const hexTiles: HexTileZone[] = [];
     const coinSpots: Array<[number, number, number]> = [];
     const crateSpots: Array<[number, number, number]> = [];
     const switchSpots: Array<[number, number, number]> = [];
 
+    // ====== 1. 圓形大轉盤競技場 ======
     if (isArena) {
+      const arenaRadius = 13.4;
       for (let i = 0; i < stageCount; i++) {
-        const ang = (i / Math.max(1, stageCount)) * Math.PI * 1.55 - Math.PI * 0.775;
-        spots.push([Math.sin(ang) * 5.8, 0, -Math.cos(ang) * 5.8 - 0.5]);
-        coinSpots.push([Math.sin(ang) * 3.8, 1.15, -Math.cos(ang) * 3.8 - 0.5]);
+        const norm = stageCount === 1 ? 0 : i / (stageCount - 1) - 0.5;
+        const ang = norm * Math.PI * 1.28;
+        const sx = Math.sin(ang) * 10.4;
+        const sz = -Math.cos(ang) * 10.4 - 0.5;
+        spots.push([sx, 0, sz]);
+        coinSpots.push([Math.sin(ang) * 8.9, 1.25, -Math.cos(ang) * 8.9 - 0.5]);
+
         if (i % 2 === 0) {
-          switchSpots.push([Math.sin(ang) * 4.4, 0, -Math.cos(ang) * 4.4 + 0.6]);
+          switchSpots.push([Math.sin(ang) * 6.5, 0, -Math.cos(ang) * 6.5 - 0.5]);
         } else {
-          crateSpots.push([Math.sin(ang) * 4.4, 0, -Math.cos(ang) * 4.4 - 0.2]);
+          crateSpots.push([Math.sin(ang) * 6.5, 0, -Math.cos(ang) * 6.5 - 0.5]);
         }
       }
+
       if (config.hasSweepers) {
-        sweepers.push({ pivotX: 0, pivotY: 0, pivotZ: -0.5, radius: 5.5, speed: config.obstacleSpeed * 1.05, phase: 0 });
-        if (isBoss || config.obstacleSpeed >= 1.5) {
+        sweepers.push({ pivotX: 0, pivotY: 0, pivotZ: -0.5, radius: 7.4, speed: config.obstacleSpeed * 0.95, phase: 0 });
+        if (isBoss || config.obstacleSpeed >= 1.45) {
           sweepers.push({
             pivotX: 0,
             pivotY: 0,
             pivotZ: -0.5,
-            radius: 3.4,
-            speed: -config.obstacleSpeed * 1.35,
+            radius: 4.9,
+            speed: -config.obstacleSpeed * 1.2,
             phase: Math.PI,
           });
         }
       }
+
       if (config.hasBumpers) {
         for (let b = 0; b < 4; b++) {
-          const a = (b / 4) * Math.PI * 2 + 0.4;
-          bumpers.push({ x: Math.cos(a) * 3.1, z: Math.sin(a) * 3.1 - 0.5, radius: 0.62 });
+          const a = (b / 4) * Math.PI * 2 + Math.PI / 4;
+          bumpers.push({ x: Math.cos(a) * 5.2, z: Math.sin(a) * 5.2 - 0.5, radius: 0.62 });
         }
       }
-      bouncePads.push({ x: -3.2, z: 3.8, y: 0, radius: 1.0 });
-      bouncePads.push({ x: 3.2, z: 3.8, y: 0, radius: 1.0 });
+
+      bouncePads.push({ x: -4.8, z: 7.6, y: 0, radius: 1.05 });
+      bouncePads.push({ x: 4.8, z: 7.6, y: 0, radius: 1.05 });
+      boostArches.push({ x: -7.6, z: 3.6 });
+      boostArches.push({ x: 7.6, z: 3.6 });
+
       return {
         spots,
         bouncePads,
         conveyors,
         bumpers,
         sweepers,
+        boostArches,
+        elevators,
+        cloudBridges,
+        hexTiles,
         coinSpots,
         crateSpots,
         switchSpots,
-        ballStart: [-1.8, 0.72, 2.8] as [number, number, number],
-        goalPos: [2.4, 0, 2.8] as [number, number, number],
-        minZ: -9.5,
-        span: 15,
+        ballStart: [-3.2, 0.72, 10.1] as [number, number, number],
+        goalPos: [3.2, 0, 10.1] as [number, number, number],
+        minZ: -15.5,
+        span: 25,
+        arenaRadius,
       };
     }
 
-    const stepZ = isZigzag ? 5.6 : 7.0;
+    // ====== 2. 蜂巢六角踩格子生存戰（真鏤空會警告與掉落） ======
+    if (isHex) {
+      const colXs = [-3.4, 0, 3.4];
+      const rowStep = 3.5;
+      const baseZ = 0.6;
+      const spotKeys = new Set<string>();
+
+      for (let i = 0; i < stageCount; i++) {
+        const rSpot = 1 + i * 3;
+        const cSpot = i % 3;
+        const zSpot = baseZ - rSpot * rowStep + (cSpot === 1 ? -1.15 : 0);
+        spots.push([colXs[cSpot], 0, zSpot]);
+        spotKeys.add(`${rSpot}_${cSpot}`);
+        coinSpots.push([colXs[(cSpot + 1) % 3], 1.25, zSpot + 1.6]);
+      }
+
+      const rowCount = stageCount * 3 + 1;
+      for (let r = 0; r < rowCount; r++) {
+        for (let c = 0; c < 3; c++) {
+          const tileZ = baseZ - r * rowStep + (c === 1 ? -1.15 : 0);
+          const isIceSide = config.decorTheme === 'iceFire' && c === 0;
+          const isFireSide = config.decorTheme === 'iceFire' && c === 2;
+          const tileColor = isIceSide
+            ? '#78DCFF'
+            : isFireSide
+            ? '#FF8C4C'
+            : (r + c) % 2 === 0
+            ? config.palette.floorMain
+            : config.palette.floorAlt;
+
+          const key = `${r}_${c}`;
+          hexTiles.push({
+            id: key,
+            x: colXs[c],
+            z: tileZ,
+            color: tileColor,
+            isCheckpoint: spotKeys.has(key) || (r === rowCount - 1 && c === 1),
+          });
+        }
+        if (config.hasBumpers && r % 3 === 2) {
+          const bx = r % 2 === 0 ? -1.7 : 1.7;
+          bumpers.push({ x: bx, z: baseZ - r * rowStep - 0.55, radius: 0.56 });
+        }
+      }
+
+      const endZ = baseZ - rowCount * rowStep - 1.6;
+      return {
+        spots,
+        bouncePads,
+        conveyors,
+        bumpers,
+        sweepers,
+        boostArches,
+        elevators,
+        cloudBridges,
+        hexTiles,
+        coinSpots,
+        crateSpots,
+        switchSpots,
+        ballStart: [1.3, 0.72, 4.3] as [number, number, number],
+        goalPos: [3.1, 0, 2.9] as [number, number, number],
+        minZ: endZ,
+        span: Math.abs(endZ) + 8,
+        arenaRadius: 0,
+      };
+    }
+
+    // ====== 3. 雲端梅花浮島／升降雲梯（真懸空跳躍＋跟隨升降台） ======
+    if (isZigzag) {
+      const stepZ = 10.6;
+      cloudBridges.push({ x: -1.35, z: 0.1, radius: 2.1 });
+      for (let i = 0; i < stageCount; i++) {
+        const z = -3.8 - i * stepZ;
+        const x = i % 2 === 0 ? -3.0 : 3.0;
+        spots.push([x, 0, z]);
+
+        const midZ = z - stepZ * 0.5;
+        if (i < stageCount - 1) {
+          if (config.hasElevators) {
+            elevators.push({
+              x: 0,
+              z: midZ,
+              speed: config.obstacleSpeed * 1.35,
+              phase: i * 1.25,
+            });
+            coinSpots.push([0, 2.05, midZ]);
+          } else {
+            cloudBridges.push({ x: 0, z: midZ, radius: 2.15 });
+            if (i % 2 === 0) {
+              bouncePads.push({ x: 0, z: midZ, y: 0, radius: 1.05 });
+              coinSpots.push([0, 2.25, midZ]);
+            } else {
+              coinSpots.push([0, 1.3, midZ]);
+            }
+          }
+        }
+      }
+
+      const lastZ = spots[spots.length - 1]?.[2] ?? -3.8;
+      const endZ = lastZ - 6.8;
+      cloudBridges.push({ x: (stageCount - 1) % 2 === 0 ? -1.5 : 1.5, z: lastZ - 3.2, radius: 2.15 });
+
+      return {
+        spots,
+        bouncePads,
+        conveyors,
+        bumpers,
+        sweepers,
+        boostArches,
+        elevators,
+        cloudBridges,
+        hexTiles,
+        coinSpots,
+        crateSpots,
+        switchSpots,
+        ballStart: [1.4, 0.72, 4.3] as [number, number, number],
+        goalPos: [3.1, 0, 2.8] as [number, number, number],
+        minZ: endZ,
+        span: Math.abs(endZ) + 8,
+        arenaRadius: 0,
+      };
+    }
+
+    // ====== 4 & 5. 直線糖果競速 / 齒輪輸送帶大挑戰（分段清爽不打架） ======
+    const stepZ = 12.2;
     for (let i = 0; i < stageCount; i++) {
-      const z = isZigzag ? 1.5 - i * stepZ : -(i + 1) * stepZ;
-      const x = isZigzag ? (i % 2 === 0 ? -2.6 : 2.6) : isHex ? (i % 3 === 0 ? -2.6 : i % 3 === 1 ? 0 : 2.6) : 0;
-      spots.push([x, 0, z]);
+      const z = -(i + 1) * stepZ;
+      spots.push([0, 0, z]);
 
-      const midZ = z + stepZ * 0.52;
-      const midX = isZigzag ? 0 : x * 0.5;
-      coinSpots.push([midX, 1.35, midZ]);
+      // 前段（靠近前一站）：加速拱門／雙線對向輸送帶／或箱子＋開關
+      const segZ1 = z + 7.9;
+      // 後段（中段）：彈床金幣拋物線／Ｑ彈碰碰柱／旋轉大擺錘
+      const segZ2 = z + 3.9;
 
-      if (i % 2 === 0) {
-        crateSpots.push([midX - 1.2, 0, midZ]);
-        crateSpots.push([midX + 1.2, 0, midZ]);
+      if (isConveyorCourse) {
+        const flip = i % 2 === 1;
+        conveyors.push({ x: -1.85, z: segZ1, halfW: 1.5, halfL: 2.35, dirZ: flip ? 1 : -1 });
+        conveyors.push({ x: 1.85, z: segZ1, halfW: 1.5, halfL: 2.35, dirZ: flip ? -1 : 1 });
+        coinSpots.push([flip ? 1.85 : -1.85, 1.25, segZ1]);
+      } else if (i % 2 === 0) {
+        boostArches.push({ x: 0, z: segZ1 });
+        crateSpots.push([-2.2, 0, segZ1]);
+        crateSpots.push([2.2, 0, segZ1]);
       } else {
-        switchSpots.push([midX + (i % 3 === 1 ? -1.8 : 1.8), 0, midZ]);
+        switchSpots.push([i % 4 === 1 ? -1.9 : 1.9, 0, segZ1]);
+        crateSpots.push([i % 4 === 1 ? 1.9 : -1.9, 0, segZ1]);
       }
 
-      if (config.hasConveyors && i % 2 === 0) {
-        conveyors.push({ x: midX, z: midZ, halfW: 1.7, halfL: 2.3, dirZ: -1 });
-      } else if (config.mechanic === 'bounce_rush' || i % 3 === 1) {
-        bouncePads.push({ x: midX, z: midZ, y: 0, radius: 1.05 });
-      }
-
-      if (config.hasBumpers && !isZigzag) {
-        bumpers.push({ x: i % 2 === 0 ? -1.35 : 1.35, z: midZ, radius: 0.58 });
-      }
-
-      if (config.hasSweepers && i < stageCount - 1 && i % 2 === 0) {
+      if (config.mechanic === 'bounce_rush' || (!config.hasBumpers && !config.hasSweepers) || i % 3 === 0) {
+        bouncePads.push({ x: 0, z: segZ2, y: 0, radius: 1.1 });
+        coinSpots.push([0, 1.6, segZ2 + 0.9]);
+        coinSpots.push([0, 2.5, segZ2]);
+        coinSpots.push([0, 1.6, segZ2 - 0.9]);
+      } else if (config.hasSweepers && i % 2 === 1) {
         sweepers.push({
           pivotX: 0,
           pivotY: 0,
-          pivotZ: midZ,
-          radius: 3.0,
-          speed: (i % 4 === 0 ? 1 : -1) * config.obstacleSpeed * 1.25,
+          pivotZ: segZ2,
+          radius: 3.1,
+          speed: (i % 4 === 1 ? 1 : -1) * config.obstacleSpeed * 1.18,
           phase: i * 1.1,
         });
+        coinSpots.push([0, 1.65, segZ2]);
+      } else {
+        bumpers.push({ x: -1.75, z: segZ2, radius: 0.58 });
+        bumpers.push({ x: 1.75, z: segZ2, radius: 0.58 });
+        coinSpots.push([0, 1.25, segZ2]);
       }
     }
 
-    const endZ = isZigzag ? 1.5 - stageCount * stepZ : -(stageCount + 1) * stepZ;
+    const endZ = -(stageCount * stepZ) - 5.2;
     return {
       spots,
       bouncePads,
       conveyors,
       bumpers,
       sweepers,
+      boostArches,
+      elevators,
+      cloudBridges,
+      hexTiles,
       coinSpots,
       crateSpots,
       switchSpots,
-      ballStart: [-1.4, 0.72, -1.8] as [number, number, number],
-      goalPos: [1.8, 0, -4.5] as [number, number, number],
+      ballStart: [1.8, 0.72, 2.6] as [number, number, number],
+      goalPos: [2.4, 0, -1.5] as [number, number, number],
       minZ: endZ,
-      span: Math.abs(endZ) + 6,
+      span: Math.abs(endZ) + 8,
+      arenaRadius: 0,
     };
-  }, [config, isArena, isZigzag, isHex, isBoss, stageCount]);
+  }, [config, isArena, isZigzag, isHex, isConveyorCourse, isBoss, stageCount]);
 
-  const startPos: [number, number, number] = isArena ? [0, 0.1, 6.2] : [0, 0.1, 3.2];
+  const startPos: [number, number, number] = isArena ? [0, 0.1, 11.4] : [0, 0.1, 4.6];
   const playerPos = useRef(new THREE.Vector3(...startPos));
   const velY = useRef(0);
   const jumpsUsedRef = useRef(0);
   const dashTimerRef = useRef(0);
   const dashCooldownRef = useRef(0);
+  const boostTimerRef = useRef(0);
+  const lastBoostArchRef = useRef(-5);
   const shieldTimerRef = useRef(0);
   const shieldCooldownRef = useRef(0);
   const spinPitchRef = useRef(0);
@@ -487,6 +733,8 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   const triggeredRef = useRef(-1);
   const lastBounceRef = useRef(0);
   const lastBumperRef = useRef(0);
+  const turntableRef = useRef<THREE.Group>(null);
+  const hexStateMapRef = useRef<Map<string, HexRuntimeState>>(new Map());
 
   const ballPosRef = useRef(new THREE.Vector3(...stageLayout.ballStart));
   const ballVelRef = useRef(new THREE.Vector2(0, 0));
@@ -509,6 +757,27 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   const mascotSpinRef = useRef<THREE.Group>(null);
   const { camera } = useThree();
   const { worldInputRef } = useGame();
+
+  useEffect(() => {
+    playerPos.current.set(...startPos);
+    velY.current = 0;
+    jumpsUsedRef.current = 0;
+    dashTimerRef.current = 0;
+    boostTimerRef.current = 0;
+    knockVec.current.set(0, 0);
+    triggeredRef.current = -1;
+    hexStateMapRef.current.clear();
+    ballPosRef.current.set(...stageLayout.ballStart);
+    ballVelRef.current.set(0, 0);
+    ballScoredRef.current = false;
+    collectedCoinsRef.current.clear();
+    brokenCratesRef.current.clear();
+    pressedSwitchesRef.current.clear();
+    setBallScored(false);
+    setCollectedCoins([]);
+    setBrokenCrates([]);
+    setPressedSwitches([]);
+  }, [stageLayout, isArena]);
 
   useEffect(() => {
     onActionStatsChange?.({
@@ -610,27 +879,43 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       if (k['s'] || k['arrowdown']) iz -= 1;
 
       const isDashing = dashTimerRef.current > 0;
+      const isBoosted = boostTimerRef.current > 0;
+      if (isBoosted) boostTimerRef.current = Math.max(0, boostTimerRef.current - dt);
+
       let vx = 0;
       let vz = 0;
       const len = Math.hypot(ix, iz);
       if (len > 0.08) {
-        const moveSpeed = isDashing ? 13.0 : 5.8;
+        const moveSpeed = isDashing ? 13.2 : isBoosted ? 11.2 : 6.1;
         vx = (ix / Math.max(1, len)) * moveSpeed;
         vz = (-iz / Math.max(1, len)) * moveSpeed;
         facing.current = Math.atan2(vx, vz);
         if (!moving) setMoving(true);
       } else if (isDashing) {
-        vx = Math.sin(facing.current) * 12.6;
-        vz = Math.cos(facing.current) * 12.6;
+        vx = Math.sin(facing.current) * 12.8;
+        vz = Math.cos(facing.current) * 12.8;
+        if (!moving) setMoving(true);
+      } else if (isBoosted) {
+        vx = Math.sin(facing.current) * 10.6;
+        vz = Math.cos(facing.current) * 10.6;
         if (!moving) setMoving(true);
       } else if (moving) {
         setMoving(false);
       }
 
-      // 蛋仔加速輸送帶推動力
+      // 蛋仔加速能量門環穿過觸發前衝加速
+      for (const arch of stageLayout.boostArches) {
+        if (Math.hypot(p.x - arch.x, p.z - arch.z) < 1.55 && p.y < 2.3 && t - lastBoostArchRef.current > 0.7) {
+          lastBoostArchRef.current = t;
+          boostTimerRef.current = 0.72;
+          SoundService.playCoin();
+        }
+      }
+
+      // 蛋仔輸送帶真實雙向推進力（藍色加速前進、粉色逆向考驗走位）
       for (const belt of stageLayout.conveyors) {
         if (Math.abs(p.x - belt.x) <= belt.halfW && Math.abs(p.z - belt.z) <= belt.halfL && p.y <= 0.35) {
-          vz += belt.dirZ * 3.1;
+          vz += belt.dirZ * 4.0;
         }
       }
 
@@ -640,26 +925,42 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       knockVec.current.multiplyScalar(0.86);
 
       if (isArena) {
-        const nx = p.x + vx * dt;
-        const nz = p.z + vz * dt;
+        // 圓形大轉盤中環真實旋轉角速度帶動（3.2m <= r <= 8.2m）
+        const turntableOmega = isBoss ? 0.36 : Math.min(0.42, 0.25 * config.obstacleSpeed);
+        if (turntableRef.current) {
+          turntableRef.current.rotation.y += turntableOmega * dt;
+        }
+        let nx = p.x + vx * dt;
+        let nz = p.z + vz * dt;
+        const dxCenter = nx;
+        const dzCenter = nz + 0.5;
+        const rCur = Math.hypot(dxCenter, dzCenter);
+        if (rCur >= 3.2 && rCur <= 8.2 && p.y <= 0.28) {
+          const dTheta = turntableOmega * dt;
+          const cosT = Math.cos(dTheta);
+          const sinT = Math.sin(dTheta);
+          nx = dxCenter * cosT + dzCenter * sinT;
+          nz = -dxCenter * sinT + dzCenter * cosT - 0.5;
+        }
+        const maxArenaR = stageLayout.arenaRadius - 0.55;
         const dist = Math.hypot(nx, nz + 0.5);
-        if (dist <= 8.5) {
+        if (dist <= maxArenaR) {
           p.x = nx;
           p.z = nz;
         } else {
           const ang = Math.atan2(nx, nz + 0.5);
-          p.x = Math.sin(ang) * 8.4;
-          p.z = Math.cos(ang) * 8.4 - 0.5;
+          p.x = Math.sin(ang) * maxArenaR;
+          p.z = Math.cos(ang) * maxArenaR - 0.5;
         }
       } else {
-        const maxHalfX = isHex ? 4.4 : isZigzag ? 4.4 : 3.2 * config.platformWidthScale;
+        const maxHalfX = isHex ? 4.8 : isZigzag ? 4.8 : 3.65 * config.platformWidthScale;
         p.x = THREE.MathUtils.clamp(p.x + vx * dt, -maxHalfX, maxHalfX);
 
         const minAllowedZ =
           subjectId === 'math' && !isBoss && currentStageIndex < stageLayout.spots.length
             ? stageLayout.spots[currentStageIndex][2] + 1.05
             : stageLayout.minZ;
-        p.z = THREE.MathUtils.clamp(p.z + vz * dt, minAllowedZ, 4.6);
+        p.z = THREE.MathUtils.clamp(p.z + vz * dt, minAllowedZ, 5.4);
       }
 
       // 互動 1：撞破可摧毀驚喜障礙箱（滾動衝刺／空中踩踏／護盾即可爆破！）
@@ -669,7 +970,7 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         const dz = p.z - cPos[2];
         const dist = Math.hypot(dx, dz);
         if (dist < 1.08 && p.y < 1.35) {
-          if (isDashing || velY.current < -0.5 || p.y > 0.35 || shieldTimerRef.current > 0) {
+          if (isDashing || isBoosted || velY.current < -0.5 || p.y > 0.35 || shieldTimerRef.current > 0) {
             brokenCratesRef.current.add(ci);
             SoundService.playCoin();
             velY.current = Math.max(velY.current, 4.2);
@@ -702,8 +1003,8 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         bv.set((bdx / Math.max(0.05, bdist)) * kickPower, (bdz / Math.max(0.05, bdist)) * kickPower);
         SoundService.playJump();
       }
-      bp.x = THREE.MathUtils.clamp(bp.x + bv.x * dt, -3.5, 3.5);
-      bp.z = THREE.MathUtils.clamp(bp.z + bv.y * dt, stageLayout.minZ + 1, 3.8);
+      bp.x = THREE.MathUtils.clamp(bp.x + bv.x * dt, isArena ? -9.5 : -3.8, isArena ? 9.5 : 3.8);
+      bp.z = THREE.MathUtils.clamp(bp.z + bv.y * dt, stageLayout.minZ + 1, isArena ? 11.5 : 4.8);
       bv.multiplyScalar(0.92);
 
       if (!ballScoredRef.current) {
@@ -768,26 +1069,68 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         }
       }
 
-      // 計算當下立足高度（支援雲端升降浮台即時載著蛋仔上下移動）
-      let activeFloorY = 0.08;
-      if (isZigzag && config.hasElevators) {
-        stageLayout.spots.forEach((sp, i) => {
-          if (i < stageCount - 1) {
-            const ez = sp[2] - 2.8;
-            if (Math.abs(p.x) <= 1.35 && Math.abs(p.z - ez) <= 1.35) {
-              const elevTop = 0.27 + Math.sin(t * config.obstacleSpeed * 1.4 + i * 1.3) * 0.55;
-              if (p.y >= elevTop - 0.36) {
-                activeFloorY = Math.max(activeFloorY, elevTop);
-              }
-            }
+      // 蜂巢六角地磚狀態機更新（警告閃爍 0.62 秒 -> 掉落 2.4 秒 -> 重新長回）
+      if (isHex) {
+        hexStateMapRef.current.forEach((st, id) => {
+          st.timer -= dt;
+          if (st.status === 'warning' && st.timer <= 0) {
+            st.status = 'dropped';
+            st.timer = 2.4;
+          } else if (st.status === 'dropped' && st.timer <= 0) {
+            hexStateMapRef.current.delete(id);
           }
         });
+      }
+
+      // 計算當下真實立足高度（支援懸空浮島、同步升降雲梯、以及可掉落蜂巢六角磚）
+      let activeFloorY = 0.08;
+      if (isHex) {
+        let onSupport = p.z >= 2.0 && Math.abs(p.x) <= 4.5;
+        if (p.z <= stageLayout.minZ + 2.7 && Math.abs(p.x) <= 4.5) onSupport = true;
+
+        for (const tile of stageLayout.hexTiles) {
+          const st = hexStateMapRef.current.get(tile.id);
+          if (st?.status === 'dropped') continue;
+          if (Math.hypot(p.x - tile.x, p.z - tile.z) <= 1.66) {
+            onSupport = true;
+            if (!tile.isCheckpoint && !st && p.y <= 0.24) {
+              hexStateMapRef.current.set(tile.id, { status: 'warning', timer: 0.62 });
+            }
+          }
+        }
+        activeFloorY = onSupport && p.y >= -0.35 ? 0.08 : -6.0;
+      } else if (isZigzag) {
+        let floorSupport = -6.0;
+        const onStartDeck = p.z >= 1.9 && Math.abs(p.x) <= 4.6;
+        const onFinishDeck = p.z <= stageLayout.minZ + 2.8 && Math.abs(p.x) <= 4.6;
+        if ((onStartDeck || onFinishDeck) && p.y >= -0.35) {
+          floorSupport = Math.max(floorSupport, 0.08);
+        }
+        for (const sp of stageLayout.spots) {
+          if (Math.hypot(p.x - sp[0], p.z - sp[2]) <= 2.68 && p.y >= -0.35) {
+            floorSupport = Math.max(floorSupport, 0.08);
+          }
+        }
+        for (const cb of stageLayout.cloudBridges) {
+          if (Math.hypot(p.x - cb.x, p.z - cb.z) <= cb.radius + 0.12 && p.y >= -0.35) {
+            floorSupport = Math.max(floorSupport, 0.08);
+          }
+        }
+        for (const elev of stageLayout.elevators) {
+          if (Math.abs(p.x - elev.x) <= 1.75 && Math.abs(p.z - elev.z) <= 1.75) {
+            const elevTop = getElevatorHeight(t, elev.speed, elev.phase);
+            if (p.y >= elevTop - 0.5) {
+              floorSupport = Math.max(floorSupport, elevTop);
+            }
+          }
+        }
+        activeFloorY = floorSupport;
       }
 
       // 支援「二段跳躍＋空中前空翻旋轉」！
       if (worldInputRef.current.jumpRequested) {
         worldInputRef.current.jumpRequested = false;
-        if (p.y <= activeFloorY + 0.16) {
+        if (p.y <= activeFloorY + 0.2) {
           velY.current = 8.4;
           jumpsUsedRef.current = 1;
           SoundService.playJump();
@@ -808,6 +1151,17 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         flipPitchRef.current = 0;
       } else if (flipPitchRef.current > 0) {
         flipPitchRef.current = Math.max(0, flipPitchRef.current - dt * 13);
+      }
+
+      // 懸空跌落安全雲朵救起機制：即時回到最近安全檢查點，好玩又不卡關！
+      if ((isHex || isZigzag) && p.y < -1.85) {
+        const safeIdx = Math.max(0, currentStageIndex - 1);
+        const safePos = currentStageIndex > 0 && stageLayout.spots[safeIdx] ? stageLayout.spots[safeIdx] : startPos;
+        p.set(safePos[0], 0.6, safePos[2]);
+        velY.current = 2.2;
+        jumpsUsedRef.current = 0;
+        knockVec.current.set(0, 0);
+        SoundService.playJump();
       }
 
       // 收集沿途金幣（以 Ref 同步去重避免連續幀重複觸發音效）
@@ -840,17 +1194,17 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
     }
 
     const nextTarget = stageLayout.spots[currentStageIndex] || [0, 0, -4];
-    camera.position.lerp(new THREE.Vector3(p.x * 0.52, p.y + 4.1, p.z + 7.1), 0.12);
+    camera.position.lerp(new THREE.Vector3(p.x * 0.5, p.y + 4.5, p.z + 8.0), 0.12);
     camera.lookAt(
       THREE.MathUtils.lerp(p.x, nextTarget[0], 0.28),
       p.y + 1.0,
-      THREE.MathUtils.lerp(p.z - 2.6, nextTarget[2], 0.35)
+      THREE.MathUtils.lerp(p.z - 2.8, nextTarget[2], 0.35)
     );
   });
 
   const { palette } = config;
-  const courseCenterZ = (4 + stageLayout.minZ) / 2;
-  const courseLen = Math.abs(stageLayout.minZ) + 10;
+  const courseCenterZ = (6.0 + stageLayout.minZ) / 2;
+  const courseLen = 6.0 - stageLayout.minZ + 2.0;
 
   return (
     <>
@@ -880,17 +1234,15 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         )}
       </group>
 
-      {/* 城市大道、斑馬線、雙側商店、紅綠燈、行道樹與巡航巴士背景 */}
+      {/* 下沉整齊排列的城市公園大道、斑馬線、商店、行道樹與巡航巴士背景 */}
       <CityBoulevard3D minZ={stageLayout.minZ} spanLength={stageLayout.span} isArena={isArena} />
 
-      {/* 各章節專屬豪華造景群＋遠方星願大城堡、櫻花與瀑布浮空島天際線 */}
-      <GrandStarCastle3D position={[0, -1.5, stageLayout.minZ - 16]} scale={0.92} />
-      <ObservatoryDomeBuilding3D position={[17, -1.2, stageLayout.minZ - 10]} scale={0.85} rotationY={-0.6} />
-      <WaterfallSkyIsland3D position={[-17, 5.2, stageLayout.minZ * 0.45 - 6]} scale={0.85} phase={0.4} withTower />
-      <WaterfallSkyIsland3D position={[17, 6.0, stageLayout.minZ * 0.55 - 8]} scale={0.8} phase={2.1} withTower={false} />
-      <CandyAirship3D position={[-12, 8.2, stageLayout.minZ * 0.35]} scale={0.78} />
-      <SakuraTree3D position={[-8.6, -0.5, 2.5]} scale={0.78} />
-      <SakuraTree3D position={[8.6, -0.5, 2.5]} scale={0.78} />
+      {/* 遠景天際線：星願大城堡、望遠天文圓頂、高空瀑布浮空島與飛船（全面退開主賽道，清爽不擋視線） */}
+      <GrandStarCastle3D position={[0, -2.35, stageLayout.minZ - 26]} scale={0.95} />
+      <ObservatoryDomeBuilding3D position={[24, -2.0, stageLayout.minZ - 14]} scale={0.84} rotationY={-0.6} />
+      <WaterfallSkyIsland3D position={[-23, 6.4, stageLayout.minZ * 0.45 - 6]} scale={0.85} phase={0.4} withTower />
+      <WaterfallSkyIsland3D position={[23, 7.0, stageLayout.minZ * 0.55 - 8]} scale={0.8} phase={2.1} withTower={false} />
+      <CandyAirship3D position={[-16, 10.6, stageLayout.minZ * 0.42]} scale={0.78} />
       <EggyThemeScenery
         decorTheme={config.decorTheme}
         palette={palette}
@@ -898,19 +1250,37 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         isArena={isArena}
       />
 
-      {/* ====== 版型 A：圓形大轉盤／旋轉擺錘／皇冠擂台 ====== */}
+      {/* ====== 版型 A：蛋仔圓形大轉盤／旋轉擺錘競技場 ====== */}
       {isArena && (
         <group>
+          {/* 外圍主圓盤底盤 */}
           <mesh position={[0, -0.35, -0.5]} receiveShadow>
-            <cylinderGeometry args={[9.0, 9.5, 0.7, 44]} />
+            <cylinderGeometry args={[stageLayout.arenaRadius, stageLayout.arenaRadius + 0.5, 0.7, 56]} />
             <meshStandardMaterial color={palette.floorMain} roughness={0.62} />
           </mesh>
-          <mesh position={[0, 0.02, -0.5]} rotation={[-Math.PI / 2, 0, 0]}>
-            <ringGeometry args={[5.4, 8.7, 44]} />
-            <meshStandardMaterial color={palette.floorAlt} roughness={0.5} />
-          </mesh>
+          {/* 動態旋轉中圈轉盤帶（可視化轉動與真實帶動玩家旋轉同步） */}
+          <group ref={turntableRef} position={[0, 0.02, -0.5]}>
+            <mesh rotation={[-Math.PI / 2, 0, 0]}>
+              <ringGeometry args={[3.2, 8.2, 56]} />
+              <meshStandardMaterial color={palette.floorAlt} roughness={0.5} />
+            </mesh>
+            {[0, 1, 2, 3, 4, 5].map((spokeIdx) => {
+              const ang = (spokeIdx / 6) * Math.PI * 2;
+              return (
+                <mesh
+                  key={`spoke_${spokeIdx}`}
+                  position={[Math.cos(ang) * 5.7, 0.015, Math.sin(ang) * 5.7]}
+                  rotation={[0, -ang, 0]}
+                >
+                  <boxGeometry args={[4.4, 0.02, 0.42]} />
+                  <meshStandardMaterial color="#FFFFFF" emissive="#FFFFFF" emissiveIntensity={0.22} />
+                </mesh>
+              );
+            })}
+          </group>
+          {/* 外圈霓虹發光護邊環 */}
           <mesh position={[0, 0.03, -0.5]} rotation={[-Math.PI / 2, 0, 0]}>
-            <ringGeometry args={[8.75, 9.05, 44]} />
+            <ringGeometry args={[stageLayout.arenaRadius - 0.35, stageLayout.arenaRadius, 56]} />
             <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.45} />
           </mesh>
           <ArenaCenterpiece
@@ -919,98 +1289,111 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
             isBoss={isBoss}
             extraMetric={extraMetric}
           />
-          <EggyFinishArch position={[0, 0, -9.2]} palette={palette} isBoss={isBoss} />
+          <EggyStartLine position={[0, 0.01, 11.4]} palette={palette} />
+          <EggyFinishArch position={[0, 0, -13.0]} palette={palette} isBoss={isBoss} />
         </group>
       )}
 
-      {/* ====== 版型 B：直線糖果競速 / 齒輪輸送工坊 ====== */}
+      {/* ====== 版型 B & E：直線糖果競速 / 齒輪輸送工坊 ====== */}
       {!isArena && !isZigzag && !isHex && (
         <group>
           <mesh position={[0, -0.3, courseCenterZ]} receiveShadow>
-            <boxGeometry args={[6.4 * config.platformWidthScale, 0.6, courseLen]} />
+            <boxGeometry args={[7.4 * config.platformWidthScale, 0.6, courseLen]} />
             <meshStandardMaterial color={palette.floorMain} roughness={0.62} />
           </mesh>
           <mesh position={[0, 0.02, courseCenterZ]} receiveShadow>
-            <boxGeometry args={[2.3, 0.04, courseLen - 2]} />
+            <boxGeometry args={[2.5, 0.04, courseLen - 2.4]} />
             <meshStandardMaterial color={palette.carpet} roughness={0.7} />
           </mesh>
           {/* 霓虹側邊亮條護邊 */}
-          <mesh position={[-3.2 * config.platformWidthScale, 0.05, courseCenterZ]}>
-            <boxGeometry args={[0.25, 0.14, courseLen]} />
+          <mesh position={[-3.7 * config.platformWidthScale, 0.05, courseCenterZ]}>
+            <boxGeometry args={[0.28, 0.16, courseLen]} />
             <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.35} />
           </mesh>
-          <mesh position={[3.2 * config.platformWidthScale, 0.05, courseCenterZ]}>
-            <boxGeometry args={[0.25, 0.14, courseLen]} />
+          <mesh position={[3.7 * config.platformWidthScale, 0.05, courseCenterZ]}>
+            <boxGeometry args={[0.28, 0.16, courseLen]} />
             <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.35} />
           </mesh>
-          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1]} palette={palette} isBoss={isBoss} />
+          <EggyStartLine position={[0, 0.02, 3.6]} palette={palette} />
+          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1.8]} palette={palette} isBoss={isBoss} />
         </group>
       )}
 
-      {/* ====== 版型 C：閃耀魔方踩格陣 ====== */}
+      {/* ====== 版型 C：蜂巢六角踩格子生存戰（移除底部假實心地板，真實懸空會警告並掉落！） ====== */}
       {isHex && (
         <group>
-          {/* 底部安全彩網平台避免視覺鏤空 */}
-          <mesh position={[0, -0.45, courseCenterZ]} receiveShadow>
-            <boxGeometry args={[10.2, 0.35, courseLen + 2]} />
-            <meshStandardMaterial color={palette.trimNeon} transparent opacity={0.25} />
+          {/* 起點寬敞出發廣場 */}
+          <mesh position={[0, -0.2, 4.0]} receiveShadow>
+            <boxGeometry args={[9.0, 0.42, 4.2]} />
+            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
           </mesh>
-          {Array.from({ length: stageCount * 2 + 2 }).map((_, rIdx) =>
-            [-2.8, 0, 2.8].map((colX, cIdx) => {
-              const tileZ = 3.2 - rIdx * 3.4;
-              const isIceSide = config.decorTheme === 'iceFire' && cIdx === 0;
-              const isFireSide = config.decorTheme === 'iceFire' && cIdx === 2;
-              const tileColor = isIceSide
-                ? '#78DCFF'
-                : isFireSide
-                ? '#FF8C4C'
-                : (rIdx + cIdx) % 2 === 0
-                ? palette.floorMain
-                : palette.floorAlt;
-              return (
-                <mesh key={`${rIdx}_${cIdx}`} position={[colX, -0.08, tileZ]} receiveShadow>
-                  <cylinderGeometry args={[1.42, 1.48, 0.24, 6]} />
-                  <meshStandardMaterial color={tileColor} roughness={0.45} />
-                </mesh>
-              );
-            })
-          )}
-          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1]} palette={palette} isBoss={isBoss} />
+          <EggyStartLine position={[0, 0.02, 3.6]} palette={palette} />
+
+          {/* 蜂巢可掉落六角磚矩陣 */}
+          {stageLayout.hexTiles.map((tile) => (
+            <EggyHexTile3D key={tile.id} tile={tile} stateMapRef={hexStateMapRef} />
+          ))}
+
+          {/* 終點頒獎安全廣場 */}
+          <mesh position={[0, -0.2, stageLayout.minZ + 1.1]} receiveShadow>
+            <boxGeometry args={[9.0, 0.42, 3.6]} />
+            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
+          </mesh>
+          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1.4]} palette={palette} isBoss={isBoss} />
         </group>
       )}
 
-      {/* ====== 版型 D：雲端梅花浮島 / 升降雲梯 / 披薩扇形島 ====== */}
+      {/* ====== 版型 D：雲端梅花浮島 / 升降雲梯 / 披薩扇形島（真實懸空浮島跳躍！） ====== */}
       {isZigzag && (
         <group>
-          <mesh position={[0, -0.45, courseCenterZ]} receiveShadow>
-            <boxGeometry args={[9.4, 0.35, courseLen + 2]} />
-            <meshStandardMaterial color={palette.floorMain} transparent opacity={0.55} />
+          {/* 起點出發雲島廣場 */}
+          <mesh position={[0, -0.2, 4.0]} receiveShadow>
+            <boxGeometry args={[9.2, 0.42, 4.2]} />
+            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
           </mesh>
+          <EggyStartLine position={[0, 0.02, 3.6]} palette={palette} />
+
+          {stageLayout.cloudBridges.map((cb, idx) => (
+            <mesh key={`cbridge_${idx}`} position={[cb.x, -0.14, cb.z]} receiveShadow>
+              <cylinderGeometry args={[cb.radius, cb.radius + 0.14, 0.36, 24]} />
+              <meshStandardMaterial color="#FFFFFF" roughness={0.45} />
+            </mesh>
+          ))}
+
           {stageLayout.spots.map((sp, i) => (
             <group key={`island_${i}`}>
               {config.decorTheme === 'sectors' ? (
-                <mesh position={[sp[0], -0.1, sp[2]]} rotation={[0, i % 2 === 0 ? -0.4 : 0.4, 0]} receiveShadow>
-                  <cylinderGeometry args={[2.25, 2.25, 0.42, 24, 1, false, 0, Math.PI * 0.88]} />
+                <mesh position={[sp[0], -0.14, sp[2]]} rotation={[0, i % 2 === 0 ? -0.4 : 0.4, 0]} receiveShadow>
+                  <cylinderGeometry args={[2.6, 2.6, 0.42, 26, 1, false, 0, Math.PI * 1.1]} />
                   <meshStandardMaterial color={i % 2 === 0 ? '#FF8B3D' : '#FFD243'} roughness={0.45} />
                 </mesh>
               ) : (
-                <mesh position={[sp[0], -0.1, sp[2]]} receiveShadow>
-                  <cylinderGeometry args={[2.1, 2.3, 0.4, 22]} />
+                <mesh position={[sp[0], -0.14, sp[2]]} receiveShadow>
+                  <cylinderGeometry args={[2.55, 2.7, 0.4, 26]} />
                   <meshStandardMaterial color={i % 2 === 0 ? palette.floorMain : palette.floorAlt} roughness={0.5} />
                 </mesh>
               )}
-              {config.hasElevators && i < stageCount - 1 && (
-                <MovingElevatorTile
-                  basePos={[0, 0.08, sp[2] - 2.8]}
-                  speed={config.obstacleSpeed * 1.4}
-                  phase={i * 1.3}
-                  color="#FFFFFF"
-                  trimColor={palette.trimNeon}
-                />
-              )}
             </group>
           ))}
-          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1]} palette={palette} isBoss={isBoss} />
+
+          {stageLayout.elevators.map((elev, idx) => (
+            <MovingElevatorTile
+              key={`elev_${idx}`}
+              x={elev.x}
+              z={elev.z}
+              speed={elev.speed}
+              phase={elev.phase}
+              color="#FFFFFF"
+              trimColor={palette.trimNeon}
+            />
+          ))}
+
+          {/* 終點頒獎雲端平台 */}
+          <mesh position={[0, -0.2, stageLayout.minZ + 1.2]} receiveShadow>
+            <boxGeometry args={[9.2, 0.42, 3.6]} />
+            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
+          </mesh>
+          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1.4]} palette={palette} isBoss={isBoss} />
         </group>
       )}
 
@@ -1026,7 +1409,11 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       <PushableStarBall3D ballPosRef={ballPosRef} ballVelRef={ballVelRef} scored={ballScored} />
       <GoalRingZone3D position={stageLayout.goalPos} scored={ballScored} />
 
-      {/* 互動機關可視實體：果凍彈床、輸送帶、碰碰柱與旋轉擺錘 */}
+      {/* 互動機關可視實體：加速能量門、果凍彈床、雙向輸送帶、碰碰柱與旋轉擺錘 */}
+      {stageLayout.boostArches.map((arch, i) => (
+        <EggyBoostArch key={`arch_${i}`} position={[arch.x, 0, arch.z]} accentColor={palette.trimNeon} />
+      ))}
+
       {stageLayout.bouncePads.map((pad, i) => (
         <EggyBouncePad key={`pad_${i}`} position={[pad.x, pad.y, pad.z]} color={palette.trimNeon} />
       ))}
@@ -1037,6 +1424,7 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
           position={[belt.x, 0.02, belt.z]}
           width={belt.halfW * 2}
           length={belt.halfL * 2}
+          dirZ={belt.dirZ}
           accentColor={palette.trimNeon}
         />
       ))}
@@ -1087,8 +1475,9 @@ export const EggyPartyStage3D: React.FC<EggyPartyStage3DProps> = (props) => {
   return (
     <div className="w-full h-full">
       <Canvas shadows camera={{ position: [0, 4.4, 10], fov: 46 }}>
+        <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={[props.config.palette.skyBg]} />
-        <fog attach="fog" args={[props.config.palette.fogColor, 30, 108]} />
+        <fog attach="fog" args={[props.config.palette.fogColor, 42, 138]} />
         <ambientLight intensity={0.68} />
         <hemisphereLight args={['#FFFFFF', props.config.palette.skyBg, 0.96]} />
         <directionalLight position={[10, 18, 12]} intensity={1.32} castShadow />

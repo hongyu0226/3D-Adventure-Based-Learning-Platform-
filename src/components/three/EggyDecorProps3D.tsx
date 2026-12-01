@@ -140,26 +140,31 @@ export const EggyBouncePad: React.FC<{
   );
 };
 
-/** 蛋仔加速輸送帶墊（附流動霓虹箭頭條紋） */
+/** 蛋仔加速輸送帶墊（依推進方向動態流動霓虹箭頭條紋） */
 export const EggyConveyorStrip: React.FC<{
   position: [number, number, number];
   width?: number;
   length?: number;
+  dirZ?: number;
   accentColor?: string;
-}> = ({ position, width = 3.2, length = 4.6, accentColor = '#55E0FF' }) => {
+}> = ({ position, width = 3.2, length = 4.6, dirZ = -1, accentColor = '#55E0FF' }) => {
   const arrowGroupRef = useRef<THREE.Group>(null);
+  const sign = dirZ <= 0 ? -1 : 1;
   useFrame(({ clock }) => {
     if (arrowGroupRef.current) {
-      const offset = (clock.getElapsedTime() * 2.2) % 1.2;
-      arrowGroupRef.current.position.z = -offset;
+      const offset = (clock.getElapsedTime() * 2.5) % 1.25;
+      arrowGroupRef.current.position.z = sign * offset;
     }
   });
+
+  const beltColor = dirZ <= 0 ? '#32487A' : '#5E3868';
+  const arrowColor = dirZ <= 0 ? accentColor : '#FF78A8';
 
   return (
     <group position={position}>
       <mesh position={[0, 0.04, 0]} receiveShadow>
         <boxGeometry args={[width, 0.1, length]} />
-        <meshStandardMaterial color="#384975" roughness={0.5} />
+        <meshStandardMaterial color={beltColor} roughness={0.48} />
       </mesh>
       <mesh position={[-width / 2 - 0.12, 0.07, 0]}>
         <boxGeometry args={[0.22, 0.16, length]} />
@@ -170,10 +175,10 @@ export const EggyConveyorStrip: React.FC<{
         <meshStandardMaterial color="#FFD23F" roughness={0.35} />
       </mesh>
       <group ref={arrowGroupRef}>
-        {[-1.5, -0.3, 0.9, 2.1].map((zOff, i) => (
-          <mesh key={i} position={[0, 0.11, zOff]} rotation={[0, Math.PI, 0]}>
-            <coneGeometry args={[width * 0.28, 0.55, 3]} />
-            <meshStandardMaterial color={accentColor} emissive={accentColor} emissiveIntensity={0.65} />
+        {[-1.5, -0.25, 1.0, 2.25].map((zOff, i) => (
+          <mesh key={i} position={[0, 0.11, zOff]} rotation={[0, sign < 0 ? Math.PI : 0, 0]}>
+            <coneGeometry args={[width * 0.25, 0.55, 3]} />
+            <meshStandardMaterial color={arrowColor} emissive={arrowColor} emissiveIntensity={0.68} />
           </mesh>
         ))}
       </group>
@@ -213,6 +218,67 @@ export const EggySweeperBar: React.FC<{
           <meshStandardMaterial color="#FFE14D" emissive="#FFA600" emissiveIntensity={0.3} />
         </mesh>
       </group>
+    </group>
+  );
+};
+
+/** 蛋仔派對經典起跑線地墊與兩側派對氣柱 */
+export const EggyStartLine: React.FC<{
+  position: [number, number, number];
+  palette: EggyPalette;
+}> = ({ position, palette }) => {
+  return (
+    <group position={position}>
+      {[-2.25, -1.35, -0.45, 0.45, 1.35, 2.25].map((x, ix) =>
+        [-0.4, 0.4].map((z, iz) => (
+          <mesh key={`start_${ix}_${iz}`} position={[x, 0.03, z]} receiveShadow>
+            <boxGeometry args={[0.9, 0.04, 0.8]} />
+            <meshStandardMaterial color={(ix + iz) % 2 === 0 ? '#FFFFFF' : '#324168'} />
+          </mesh>
+        ))
+      )}
+      {([-3.1, 3.1] as const).map((px) => (
+        <group key={`post_${px}`} position={[px, 0, 0]}>
+          <mesh position={[0, 0.75, 0]} castShadow>
+            <cylinderGeometry args={[0.16, 0.22, 1.5, 12]} />
+            <meshStandardMaterial color={palette.accent} roughness={0.35} />
+          </mesh>
+          <mesh position={[0, 1.65, 0]}>
+            <sphereGeometry args={[0.32, 14, 14]} />
+            <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.4} />
+          </mesh>
+        </group>
+      ))}
+    </group>
+  );
+};
+
+/** 蛋仔競速發光加速能量門環（穿過時給予歡樂往前加速衝刺） */
+export const EggyBoostArch: React.FC<{
+  position: [number, number, number];
+  accentColor?: string;
+}> = ({ position, accentColor = '#46E8FF' }) => {
+  const ringRef = useRef<THREE.Mesh>(null);
+  useFrame(({ clock }) => {
+    if (ringRef.current) {
+      ringRef.current.rotation.z = clock.getElapsedTime() * 1.8;
+    }
+  });
+
+  return (
+    <group position={position}>
+      <mesh position={[0, 0.04, 0]} receiveShadow>
+        <boxGeometry args={[3.4, 0.08, 1.4]} />
+        <meshStandardMaterial color="#38BDF8" emissive="#0EA5E9" emissiveIntensity={0.35} />
+      </mesh>
+      <mesh ref={ringRef} position={[0, 1.65, 0]}>
+        <torusGeometry args={[1.55, 0.16, 12, 28]} />
+        <meshStandardMaterial color={accentColor} emissive={accentColor} emissiveIntensity={0.65} roughness={0.2} />
+      </mesh>
+      <mesh position={[0, 1.65, 0]}>
+        <torusGeometry args={[1.28, 0.07, 10, 24]} />
+        <meshStandardMaterial color="#FFE14D" emissive="#FFB800" emissiveIntensity={0.55} />
+      </mesh>
     </group>
   );
 };
@@ -268,8 +334,8 @@ export const EggyThemeScenery: React.FC<{
   spanLength: number;
   isArena?: boolean;
 }> = ({ decorTheme, palette, spanLength, isArena = false }) => {
-  const count = Math.max(4, Math.min(8, Math.round(spanLength / 6)));
-  const sideOffset = isArena ? 10.2 : 5.1;
+  const count = Math.max(3, Math.min(6, Math.round(spanLength / 15)));
+  const sideOffset = isArena ? 15.8 : 7.8;
 
   // 空中旋轉風車葉片元件
   const WindTurbine: React.FC<{ pos: [number, number, number] }> = ({ pos }) => {
@@ -297,16 +363,18 @@ export const EggyThemeScenery: React.FC<{
 
   return (
     <group>
-      {/* 空中派對熱氣球點綴 */}
-      <FloatingPartyBalloon position={[-sideOffset - 3, 7.5, -4]} color={palette.accent} phase={0} />
-      <FloatingPartyBalloon position={[sideOffset + 3.5, 8.2, -spanLength * 0.5]} color={palette.trimNeon} phase={2} />
-      <FloatingPartyBalloon position={[-sideOffset - 2, 7.8, -spanLength + 2]} color="#FF8AB8" phase={4} />
+      {/* 高空派對熱氣球點綴（拉高與外移避免遮擋賽道視線） */}
+      <FloatingPartyBalloon position={[-sideOffset - 4.2, 10.6, -6]} color={palette.accent} phase={0} />
+      <FloatingPartyBalloon position={[sideOffset + 4.4, 11.4, -spanLength * 0.5]} color={palette.trimNeon} phase={2} />
+      <FloatingPartyBalloon position={[-sideOffset - 3.6, 10.8, -spanLength + 4]} color="#FF8AB8" phase={4} />
 
-      {/* 依章節主題呈現獨特大型立體造景 */}
+      {/* 依章節主題對稱寬距排列大型立體造景，完全退開主賽道邊界 */}
       {Array.from({ length: count }).map((_, i) => {
         const side = i % 2 === 0 ? -1 : 1;
-        const z = isArena ? Math.sin((i / count) * Math.PI * 2) * 10.5 : 2 - i * (spanLength / count);
-        const x = isArena ? Math.cos((i / count) * Math.PI * 2) * 10.5 : side * sideOffset;
+        const z = isArena
+          ? Math.sin((i / count) * Math.PI * 2) * 15.6 - 0.5
+          : -3 - i * (spanLength / Math.max(2, count));
+        const x = isArena ? Math.cos((i / count) * Math.PI * 2) * 15.6 : side * sideOffset;
 
         if (decorTheme === 'windTurbine') {
           return <WindTurbine key={i} pos={[x, 0, z]} />;

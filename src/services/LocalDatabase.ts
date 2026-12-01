@@ -26,6 +26,7 @@ export interface PlayerSaveData {
 const PROFILES_INDEX_KEY = 'learniverse_profiles_index_v1';
 const ACTIVE_PROFILE_KEY = 'learniverse_active_profile_id_v1';
 const SETTINGS_PREFIX = 'learniverse_settings_v1_';
+const BGM_DEFAULT_MIGRATED_KEY = 'learniverse_bgm_default_migrated_v1';
 const IDB_NAME = 'LearniverseLocalDB';
 const IDB_STORE = 'playerSaves';
 const IDB_VERSION = 1;
@@ -43,7 +44,8 @@ export function createDefaultSettings(): GameSettings {
     examDate: '2027-01-15',
     graphicsQuality: 'high',
     sfxEnabled: true,
-    bgmEnabled: false,
+    bgmEnabled: true,
+    bgmVolume: 0.22,
     speechRate: 0.95,
     englishHintLanguage: 'bilingual',
     unlockAllPreview: false,
@@ -177,7 +179,7 @@ class LocalDatabaseService {
         req.onerror = () => reject(req.error || new Error('讀取 IndexedDB 失敗'));
       });
       if (record?.payload) {
-        return this.normalizeLoadedSave(record.payload);
+        return this.normalizeLoadedSave(record.payload, profileId);
       }
     } catch {
       // 改由備援讀取
@@ -185,7 +187,7 @@ class LocalDatabaseService {
     try {
       const fallbackRaw = localStorage.getItem(`learniverse_fallback_${profileId}`);
       if (!fallbackRaw) return null;
-      return this.normalizeLoadedSave(JSON.parse(fallbackRaw) as PlayerSaveData);
+      return this.normalizeLoadedSave(JSON.parse(fallbackRaw) as PlayerSaveData, profileId);
     } catch {
       return null;
     }
@@ -213,25 +215,78 @@ class LocalDatabaseService {
     }
   }
 
-  // 若跨日則自動重設今日每日任務進度
-  private normalizeLoadedSave(save: PlayerSaveData): PlayerSaveData {
+  // 舊版存檔遷移：補齊新增欄位、修復缺失的巢狀物件，避免讀取舊資料時直接崩潰。
+  normalizeLoadedSave(input: PlayerSaveData, fallbackProfileId?: string): PlayerSaveData {
     const today = getTodayKey();
-    if (!save.dailyTaskState || save.dailyTaskState.dateKey !== today) {
-      save.dailyTaskState = createDefaultDailyTasks(today);
+    const raw = (input && typeof input === 'object' ? input : {}) as Partial<PlayerSaveData>;
+    const rawProfile = (raw.profile && typeof raw.profile === 'object' ? raw.profile : {}) as Partial<PlayerProfile>;
+    const rawAppearance = (rawProfile.appearance && typeof rawProfile.appearance === 'object'
+      ? rawProfile.appearance
+      : {}) as Partial<PlayerProfile['appearance']>;
+    const defaultAppearance: PlayerProfile['appearance'] = {
+      bodyColor: rawProfile.avatarColor || '#F5C84C',
+      outfitId: 'outfit_none',
+      hairId: 'hair_none',
+      hatId: 'hat_none',
+      accessoryId: 'accessory_none',
+      backpackId: 'backpack_none',
+      shoesId: 'shoes_none',
+      expressionId: 'happy',
+    };
+    const now = new Date().toISOString();
+    const profile: PlayerProfile = {
+      id: rawProfile.id || fallbackProfileId || `legacy_${Date.now()}`,
+      name: rawProfile.name || '小星星',
+      level: Math.max(1, Number(rawProfile.level) || 1),
+      xp: Math.max(0, Number(rawProfile.xp) || 0),
+      xpToNext: Math.max(1, Number(rawProfile.xpToNext) || 100),
+      stars: Math.max(0, Number(rawProfile.stars) || 0),
+      coins: Math.max(0, Number(rawProfile.coins) || 0),
+      avatarColor: rawProfile.avatarColor || rawAppearance.bodyColor || defaultAppearance.bodyColor,
+      appearance: { ...defaultAppearance, ...rawAppearance },
+      createdAt: rawProfile.createdAt || now,
+      lastActiveAt: rawProfile.lastActiveAt || now,
+      totalStudySeconds: Math.max(0, Number(rawProfile.totalStudySeconds) || 0),
+      completedTutorial: Boolean(rawProfile.completedTutorial),
+    };
+
+    const settings = { ...createDefaultSettings(), ...(raw.settings || {}) };
+    // 依玩家檔案獨立進行背景音樂與音量一次性升版遷移，確保老玩家一進遊戲就能清楚聽到背景音樂
+    try {
+      const v2Key = `${BGM_DEFAULT_MIGRATED_KEY}_v2_${profile.id}`;
+      if (typeof localStorage !== 'undefined' && !localStorage.getItem(v2Key)) {
+        settings.bgmEnabled = true;
+        if (!raw.settings?.bgmVolume || raw.settings.bgmVolume <= 0.14) {
+          settings.bgmVolume = 0.22;
+        }
+        localStorage.setItem(v2Key, '1');
+      }
+    } catch {
+      // 忽略無痕模式或受限環境
     }
-    if (!save.settings) {
-      save.settings = createDefaultSettings();
-    }
-    if (!save.islandLayout) {
-      save.islandLayout = createDefaultIslandLayout();
-    }
-    if (!save.profile.appearance.outfitId) {
-      save.profile.appearance.outfitId = 'outfit_none';
-    }
-    if (!save.profile.appearance.hairId) {
-      save.profile.appearance.hairId = 'hair_none';
-    }
-    return save;
+    const rawIsland = (raw.islandLayout && typeof raw.islandLayout === 'object' ? raw.islandLayout : {}) as Partial<IslandLayout>;
+    const islandLayout: IslandLayout = {
+      ...createDefaultIslandLayout(),
+      ...rawIsland,
+      placedItems: Array.isArray(rawIsland.placedItems) ? rawIsland.placedItems : createDefaultIslandLayout().placedItems,
+      updatedAt: rawIsland.updatedAt || now,
+    };
+    const dailyTaskState = raw.dailyTaskState?.dateKey === today && Array.isArray(raw.dailyTaskState.tasks)
+      ? raw.dailyTaskState
+      : createDefaultDailyTasks(today);
+
+    return {
+      profile,
+      settings,
+      progress: raw.progress && typeof raw.progress === 'object' ? raw.progress : {},
+      answerRecords: Array.isArray(raw.answerRecords) ? raw.answerRecords : [],
+      wrongAnswers: raw.wrongAnswers && typeof raw.wrongAnswers === 'object' ? raw.wrongAnswers : {},
+      inventoryIds: Array.isArray(raw.inventoryIds) ? raw.inventoryIds : [],
+      islandLayout,
+      claimedAchievements: Array.isArray(raw.claimedAchievements) ? raw.claimedAchievements : [],
+      rewardTransactions: Array.isArray(raw.rewardTransactions) ? raw.rewardTransactions : [],
+      dailyTaskState,
+    };
   }
 }
 

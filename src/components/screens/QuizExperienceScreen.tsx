@@ -18,8 +18,11 @@ import { evaluateQuestionAnswer, formatCorrectAnswerText } from '../../services/
 import { SoundService } from '../../services/SoundService';
 import { StarRatingRow } from '../ui/CartoonPrimitives';
 import { VisualDiagramCard } from '../ui/Diagrams';
+import { MathScratchpad } from '../ui/MathScratchpad';
 import { GlossyCoinIcon, GlossyStarIcon, SubjectBadgeIcon } from '../ui/MascotIllustrations';
 import { VirtualJoystick } from '../ui/VirtualJoystick';
+import { useInputDevice } from '../../hooks/useInputDevice';
+import { useSweetAlert } from '../ui/SweetAlert';
 import { EggyPartyStage3D } from '../three/EggyPartyStage3D';
 import { EggyActionStats } from '../three/EggyInteractables3D';
 import { resolveEggyStageConfig } from '../../data/eggyStageMatrix';
@@ -32,9 +35,11 @@ type QuizPhase = 'answering' | 'firstWrongHint' | 'fullExplanation' | 'correctNe
 
 // 統合五科代表遊戲模式與 SRS 兩次作答、提示、完整教學、相似題確認及結算流程的核心畫面
 export const QuizExperienceScreen: React.FC = () => {
+  const { isTouch } = useInputDevice();
   const {
     save,
     activeQuiz,
+    modal,
     subjects,
     recordQuestionOutcome,
     completeQuizSession,
@@ -42,6 +47,7 @@ export const QuizExperienceScreen: React.FC = () => {
     setVideoLessonQuestion,
   } = useGame();
 
+  const { confirm } = useSweetAlert();
   const [qIndex, setQIndex] = useState(0);
   const [phase, setPhase] = useState<QuizPhase>('answering');
   const [attemptCount, setAttemptCount] = useState<0 | 1 | 2>(0);
@@ -76,10 +82,16 @@ export const QuizExperienceScreen: React.FC = () => {
   const has3DLevelGame = Boolean(activeQuiz && !activeQuiz.isMockExam);
   const [stagePanelOpen, setStagePanelOpen] = useState<boolean>(!has3DLevelGame);
 
+  useEffect(() => {
+    settlementStartedRef.current = false;
+  }, [activeQuiz]);
+
   // 學習統計追蹤
   const [firstTryCorrectCount, setFirstTryCorrectCount] = useState(0);
   const [finalMasteredCount, setFinalMasteredCount] = useState(0);
   const [wrongKnowledgeNames, setWrongKnowledgeNames] = useState<string[]>([]);
+  const settlementStartedRef = useRef(false);
+
   const [resultSummary, setResultSummary] = useState<{
     earnedXp: number;
     earnedCoins: number;
@@ -105,7 +117,9 @@ export const QuizExperienceScreen: React.FC = () => {
     );
   }, [activeQuiz]);
 
-  // 切換題目時重設單題作答暫存
+  const lastAutoSpokenKeyRef = useRef<string>('');
+
+  // 切換題目時重設單題作答暫存，並中斷上一題尚未講完的語音
   useEffect(() => {
     setAttemptCount(0);
     setFirstAttemptStr('');
@@ -119,13 +133,35 @@ export const QuizExperienceScreen: React.FC = () => {
     setUsedCardsThisQ([]);
     setShieldActive(false);
     setPhase('answering');
+    lastAutoSpokenKeyRef.current = '';
+    SoundService.stopEnglishSpeech();
+  }, [qIndex, currentQ?.id]);
 
-    // 英語聽力或發音題進入時可自動溫和朗讀一次
-    if (currentQ?.type === 'listening' && currentQ.audioText) {
-      const t = setTimeout(() => SoundService.speakEnglish(currentQ.audioText!), 350);
-      return () => clearTimeout(t);
+  // 離開答題頁面時中斷尚未唸完的語音並恢復背景音樂音量
+  useEffect(() => {
+    return () => {
+      SoundService.stopEnglishSpeech();
+    };
+  }, []);
+
+  // 只有在「題目面板已正式打開」且處於作答階段時，才自動溫和播放聽力英語語音
+  useEffect(() => {
+    const isQuestionOpen = (!has3DLevelGame || stagePanelOpen) && modal !== 'levelIntro';
+    if (!isQuestionOpen) {
+      lastAutoSpokenKeyRef.current = '';
+      SoundService.stopEnglishSpeech();
+      return;
     }
-  }, [qIndex, currentQ?.id, currentQ?.type, currentQ?.audioText]);
+    if (phase !== 'answering' || currentQ?.type !== 'listening' || !currentQ.audioText) {
+      return;
+    }
+    const key = `${currentQ.id}_${qIndex}`;
+    if (lastAutoSpokenKeyRef.current === key) return;
+    lastAutoSpokenKeyRef.current = key;
+
+    const t = setTimeout(() => SoundService.speakEnglish(currentQ.audioText!), 350);
+    return () => clearTimeout(t);
+  }, [qIndex, currentQ?.id, currentQ?.type, currentQ?.audioText, has3DLevelGame, stagePanelOpen, modal, phase]);
 
   // 排序題預先洗牌顯示選項
   const shuffledOrderingOptions = useMemo(() => {
@@ -258,6 +294,8 @@ export const QuizExperienceScreen: React.FC = () => {
   const handleAdvanceNext = () => {
     SoundService.playClick();
     if (qIndex + 1 >= totalCount) {
+      if (settlementStartedRef.current) return;
+      settlementStartedRef.current = true;
       const studySeconds = Math.max(15, Math.round((Date.now() - sessionStartRef.current) / 1000));
       const accuracyPercent = Math.round((firstTryCorrectCount / totalCount) * 100);
       const rewardOut = completeQuizSession({
@@ -416,8 +454,8 @@ export const QuizExperienceScreen: React.FC = () => {
             isBoss={activeQuiz.isBoss}
             extraMetric={arenaResources.consensus}
             onActionStatsChange={setActionStats}
-            onTriggerStage={() => {
-              SoundService.playClick();
+            onTriggerStage={(stageIdx) => {
+              SoundService.playStageCheckpointCue(stageIdx, Boolean(activeQuiz.isBoss));
               setStagePanelOpen(true);
             }}
           />
@@ -474,9 +512,15 @@ export const QuizExperienceScreen: React.FC = () => {
           )}
           <button
             onClick={() => {
-              if (window.confirm('確定要離開目前關卡嗎？已回答完成的題目紀錄仍會安全保留喔！')) {
-                exitQuizToChapterOrLobby();
-              }
+              void confirm({
+                title: '要暫時離開冒險嗎？',
+                text: '已經完成的作答紀錄會安全保留，之後仍可繼續挑戰。',
+                confirmText: '離開關卡',
+                cancelText: '繼續挑戰',
+                tone: 'warning',
+              }).then((accepted) => {
+                if (accepted) exitQuizToChapterOrLobby();
+              });
             }}
             className="px-3 py-1.5 rounded-full bg-rose-500/80 hover:bg-rose-500 text-xs font-black inline-flex items-center gap-1"
           >
@@ -486,20 +530,20 @@ export const QuizExperienceScreen: React.FC = () => {
         </div>
       </div>
 
-      {/* 3D 關卡場景探索提示（顯示目前章節難度的蛋仔派對專屬玩法與精緻主題舞台） */}
+      {/* 3D 關卡場景探索提示（精簡清爽膠囊不遮擋蛋仔賽道全景） */}
       {has3DLevelGame && !stagePanelOpen && phase !== 'paused' && (
         <>
-          <div className="fixed top-20 left-1/2 -translate-x-1/2 z-20 px-5 py-2.5 rounded-3xl bg-white/95 border-3 border-[#FFB82E] shadow-xl text-sm md:text-base font-black text-[#4B2C08] flex flex-wrap items-center justify-center gap-3 max-w-[94vw]">
+          <div className="fixed top-[4.65rem] left-1/2 -translate-x-1/2 z-20 px-4 py-2 rounded-full bg-white/90 border-2 border-[#FFB82E] shadow-lg text-xs md:text-sm font-bold text-[#4B2C08] flex flex-wrap items-center justify-center gap-2.5 max-w-[94vw] backdrop-blur-sm">
             {eggyStageConfig && (
               <span className="px-3 py-1 rounded-full bg-gradient-to-r from-[#FF7DA8] to-[#FFBE2E] text-white text-xs md:text-sm font-black shadow-sm">
                 {eggyStageConfig.mechanicEmoji} {eggyStageConfig.stageName}｜{eggyStageConfig.mechanicLabel}
               </span>
             )}
-            <span className="px-2.5 py-1 rounded-full bg-sky-50 border border-sky-200 text-xs font-black text-sky-900">
-              📦 破箱 {actionStats.crates}・🔘 開關 {actionStats.switches}・⚽ 進球 {actionStats.goals}
+            <span className="px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-xs font-black text-sky-900">
+              📦 {actionStats.crates}・🔘 {actionStats.switches}・⚽ {actionStats.goals}
             </span>
-            <span className="text-xs md:text-sm">
-              按 <b>Shift</b> 滾動撞箱射門・<b>Space</b> 二段空翻跳・<b>F</b> 開泡泡護盾，或前往第 {qIndex + 1} 關目標按 <b>E</b> 作答！
+            <span className="text-xs md:text-sm tracking-wide hidden md:inline">
+              {isTouch ? eggyStageConfig?.gameplayTip : 'WASD／搖桿移動・Space 跳躍・Shift 衝刺・F 護盾'}
             </span>
             <button
               onClick={() => {
@@ -508,7 +552,7 @@ export const QuizExperienceScreen: React.FC = () => {
               }}
               className="gold-cta px-4 py-1.5 rounded-full text-xs md:text-sm font-black text-[#4A2805]"
             >
-              立即挑戰第 {qIndex + 1} 關
+              挑戰第 {qIndex + 1} 關
             </button>
           </div>
           <VirtualJoystick onInteract={() => setStagePanelOpen(true)} showActionSkills />
@@ -567,27 +611,27 @@ export const QuizExperienceScreen: React.FC = () => {
 
             {/* 閱讀短文或圖表框 */}
             {currentQ.readingPassage && (
-              <div className="rounded-2xl bg-[#FFFDF8] border-2 border-[#E2C287] p-4 mb-3.5 text-base font-bold text-[#3F2A10] whitespace-pre-line leading-relaxed">
+              <div className="rounded-2xl bg-[#FFFDF8] border-2 border-[#E2C287] p-5 mb-4 text-base md:text-[17px] font-bold text-[#3F2A10] whitespace-pre-line leading-[1.85] tracking-[0.025em]">
                 {currentQ.readingPassage}
               </div>
             )}
 
             {/* 題目主幹 */}
-            <div className="flex items-start justify-between gap-3 mb-3.5">
+            <div className="flex items-start justify-between gap-4 mb-5">
               <div>
-                <div className="flex flex-wrap items-center gap-1.5 mb-2">
-                  <span className="px-3 py-0.5 rounded-full text-xs font-black bg-[#3A569E] text-white">
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="px-3.5 py-1 rounded-full text-xs font-black tracking-wider bg-[#3A569E] text-white">
                     {currentQ.difficulty === 'basic'
                       ? '基礎 ★'
                       : currentQ.difficulty === 'intermediate'
                       ? '進階 ★★'
                       : '挑戰 ★★★'}
                   </span>
-                  <span className="px-3 py-0.5 rounded-full text-xs font-black bg-[#FFF2CE] text-[#6E4917] border border-[#E5C37C]">
+                  <span className="px-3.5 py-1 rounded-full text-xs font-black tracking-wide bg-[#FFF2CE] text-[#6E4917] border border-[#E5C37C]">
                     {currentQ.source.textbook}・{currentQ.source.reviewStatus === 'Verified' ? '✓ 公式驗算通過' : '待核對課本原頁'}
                   </span>
                 </div>
-                <h3 className="text-lg md:text-2xl font-black text-[#3B2308] leading-snug">{currentQ.question}</h3>
+                <h3 className="text-lg md:text-2xl font-black text-[#3B2308] leading-[1.55] tracking-[0.025em]">{currentQ.question}</h3>
               </div>
 
               {currentQ.audioText && currentQ.subjectId !== 'english' && (
@@ -601,14 +645,19 @@ export const QuizExperienceScreen: React.FC = () => {
               )}
             </div>
 
+            {/* 數學題專屬手寫計算方格白板（支援滑鼠、手指觸控與手寫筆列直式計算） */}
+            {currentQ.subjectId === 'math' && (phase === 'answering' || phase === 'firstWrongHint' || phase === 'fullExplanation') && (
+              <MathScratchpad questionId={currentQ.id} />
+            )}
+
             {/* 正在作答或第一次答錯重新思考中 */}
             {(phase === 'answering' || phase === 'firstWrongHint') && (
-              <div className="space-y-3">
+              <div className="space-y-4">
                 {/* 第一次答錯提示卡（不直接公布答案） */}
                 {(phase === 'firstWrongHint' || hintOpened) && (
-                  <div className="rounded-2xl bg-amber-50 border-2 border-amber-300 p-3.5 flex items-start gap-2.5">
+                  <div className="rounded-2xl bg-amber-50 border-2 border-amber-300 p-4 flex items-start gap-3">
                     <Sparkles className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
-                    <div className="text-sm md:text-base font-bold text-[#754806]">
+                    <div className="text-sm md:text-base font-bold text-[#754806] leading-relaxed tracking-wide">
                       <span className="font-black">
                         {phase === 'firstWrongHint' ? '再試一次！貼心方向提示：' : '💡 提示卡：'}
                       </span>
@@ -619,7 +668,7 @@ export const QuizExperienceScreen: React.FC = () => {
 
                 {/* 選擇題 / 是非題 / 聽音選字 */}
                 {(currentQ.type === 'singleChoice' || currentQ.type === 'trueFalse' || currentQ.type === 'listening') && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                     {currentQ.options.map((opt) => {
                       const isEliminated = eliminatedIds.includes(opt.id);
                       const isSelected = selectedOption === opt.id;
@@ -632,7 +681,7 @@ export const QuizExperienceScreen: React.FC = () => {
                             SoundService.playClick();
                             setSelectedOption(opt.id);
                           }}
-                          className={`text-left p-4 rounded-2xl border-2 font-bold text-base md:text-lg transition flex items-start gap-3 cursor-pointer ${
+                          className={`text-left p-4 md:p-5 rounded-2xl border-2 font-bold text-base md:text-lg transition flex items-start gap-3.5 cursor-pointer ${
                             isEliminated
                               ? 'bg-slate-100 border-slate-200 text-slate-400 line-through cursor-not-allowed'
                               : isSelected
@@ -641,13 +690,13 @@ export const QuizExperienceScreen: React.FC = () => {
                           }`}
                         >
                           <span
-                            className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 ${
+                            className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-black shrink-0 mt-0.5 ${
                               isSelected ? 'bg-[#D9880C] text-white' : 'bg-[#F5E4C3] text-[#6E4917]'
                             }`}
                           >
                             {opt.id}
                           </span>
-                          <span className="pt-0.5 leading-snug">{opt.text}</span>
+                          <span className="pt-0.5 leading-[1.6] tracking-[0.02em]">{opt.text}</span>
                         </button>
                       );
                     })}
@@ -883,9 +932,11 @@ export const QuizExperienceScreen: React.FC = () => {
                     {Object.keys(currentQ.explanation.wrongOptionsReason).length > 0 ? (
                       <ul className="space-y-0.5">
                         {Object.entries(currentQ.explanation.wrongOptionsReason).map(([k, reason]) => (
-                          <li key={k}>
-                            <span className="font-black">{k}：</span>
-                            {reason}
+                          <li key={k} className="rounded-lg bg-white/70 border border-rose-100 p-2">
+                            <div className="font-black text-rose-900 mb-0.5">
+                              {k}｜{currentQ.options?.find((opt) => opt.id === k)?.text ?? '此錯誤選項'}
+                            </div>
+                            <p className="font-semibold leading-relaxed">{reason}</p>
                           </li>
                         ))}
                       </ul>
