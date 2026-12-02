@@ -774,7 +774,7 @@
     "knowledgePointName": "ou 常用介副詞與數字",
     "difficulty": "intermediate",
     "type": "fillBlank",
-    "question": "「Please sit ____.（請坐下）」以及「Let’s ____ down from ten!（倒數）」，第一格請填代表「向下」的單字（4 字母）：",
+    "question": "「Please sit ____.（請坐下）」請填入代表「向下」的單字（4 個字母）：",
     "media": null,
     "options": [],
     "answer": {
@@ -998,7 +998,7 @@
       },
       {
         "id": "C",
-        "text": "字尾發 /aʊ/（如 cow, now）通常用 ow；而「字中或字首」發 /aʊ/ 時（特別是後方接 s, t, d 等多數子音）常寫成 ou"
+        "text": "字尾，或接在 n、l、r 前的 /aʊ/ 通常寫 ow（cow, now, town, down, flower）；接在 s、t、d、th 前的 /aʊ/ 通常寫 ou（house, mouse, out, cloud）"
       },
       {
         "id": "D",

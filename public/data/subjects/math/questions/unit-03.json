@@ -72,8 +72,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -149,8 +149,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -226,8 +226,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -303,8 +303,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -370,8 +370,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -382,7 +382,7 @@
     "knowledgePointName": "扇形弧長計算",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "半徑 12 公分、圓心角 60° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14）",
+    "question": "半徑 18 公分、圓心角 60° 的扇形，它的「弧長」大約是多少公分？（圓周率 3.14）",
     "media": null,
     "options": [
       {
@@ -395,7 +395,7 @@
       },
       {
         "id": "C",
-        "text": "12.56 公分"
+        "text": "18.84 公分"
       },
       {
         "id": "D",
@@ -447,8 +447,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -525,8 +525,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -603,8 +603,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -662,8 +662,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -740,8 +740,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -799,8 +799,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -876,8 +876,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -954,8 +954,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -1032,8 +1032,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -1110,8 +1110,8 @@
       "grade": 6,
       "unit": "6-3、6-4：扇形弧長與周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   }
 ]

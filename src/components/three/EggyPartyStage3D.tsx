@@ -1,5 +1,6 @@
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import { GraphicsQualityController } from './GraphicsQualityController';
 import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, SubjectId } from '../../types/learniverse';
@@ -461,17 +462,20 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
     // ====== 1. 圓形大轉盤競技場 ======
     if (isArena) {
       const arenaRadius = 13.4;
+      const coinStride = stageCount > 6 ? Math.ceil(stageCount / 6) : 1;
       for (let i = 0; i < stageCount; i++) {
         const norm = stageCount === 1 ? 0 : i / (stageCount - 1) - 0.5;
         const ang = norm * Math.PI * 1.28;
         const sx = Math.sin(ang) * 10.4;
         const sz = -Math.cos(ang) * 10.4 - 0.5;
         spots.push([sx, 0, sz]);
-        coinSpots.push([Math.sin(ang) * 8.9, 1.25, -Math.cos(ang) * 8.9 - 0.5]);
 
-        if (i % 2 === 0) {
+        if (i % coinStride === 0 && coinSpots.length < 6) {
+          coinSpots.push([Math.sin(ang) * 8.9, 1.25, -Math.cos(ang) * 8.9 - 0.5]);
+        }
+        if (i % 2 === 0 && switchSpots.length < 3) {
           switchSpots.push([Math.sin(ang) * 6.5, 0, -Math.cos(ang) * 6.5 - 0.5]);
-        } else {
+        } else if (i % 2 === 1 && crateSpots.length < 3) {
           crateSpots.push([Math.sin(ang) * 6.5, 0, -Math.cos(ang) * 6.5 - 0.5]);
         }
       }
@@ -502,6 +506,12 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       boostArches.push({ x: -7.6, z: 3.6 });
       boostArches.push({ x: 7.6, z: 3.6 });
 
+      // 確保轉盤競技場在各種題數下都有適中且分佈均勻的驚喜箱、開關與金幣
+      if (crateSpots.length === 0) crateSpots.push([-5.6, 0, 9.0]);
+      if (crateSpots.length === 1) crateSpots.push([5.6, 0, 9.0]);
+      if (switchSpots.length === 0) switchSpots.push([5.4, 0, 8.8]);
+      if (coinSpots.length === 0) coinSpots.push([0, 1.25, 8.6]);
+
       return {
         spots,
         bouncePads,
@@ -529,6 +539,11 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       const rowStep = 3.5;
       const baseZ = 0.6;
       const spotKeys = new Set<string>();
+      const coinStride = stageCount > 6 ? Math.ceil(stageCount / 6) : 1;
+
+      // 起點安全區預置熱身驚喜箱與開關，另於沿途關卡安全六角磚分佈箱子、開關與金幣
+      crateSpots.push([-2.6, 0, 2.6]);
+      switchSpots.push([-3.3, 0, 4.3]);
 
       for (let i = 0; i < stageCount; i++) {
         const rSpot = 1 + i * 3;
@@ -536,7 +551,25 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         const zSpot = baseZ - rSpot * rowStep + (cSpot === 1 ? -1.15 : 0);
         spots.push([colXs[cSpot], 0, zSpot]);
         spotKeys.add(`${rSpot}_${cSpot}`);
-        coinSpots.push([colXs[(cSpot + 1) % 3], 1.25, zSpot + 1.6]);
+
+        if (i % coinStride === 0 && coinSpots.length < 6) {
+          coinSpots.push([colXs[(cSpot + 1) % 3], 1.25, zSpot + 1.6]);
+        }
+
+        // 在前中段關卡安全行（嚴格位於終點題台光牆之前）配置額外驚喜箱或開關，標記為永久實心磚確保必能取得
+        if (i < stageCount - 1) {
+          if (i % 2 === 1 && crateSpots.length < 3) {
+            const cObj = (cSpot + 1) % 3;
+            const zObj = baseZ - rSpot * rowStep + (cObj === 1 ? -1.15 : 0);
+            spotKeys.add(`${rSpot}_${cObj}`);
+            crateSpots.push([colXs[cObj], 0, zObj]);
+          } else if (i % 2 === 0 && switchSpots.length < 3) {
+            const cObj = (cSpot + 2) % 3;
+            const zObj = baseZ - rSpot * rowStep + (cObj === 1 ? -1.15 : 0);
+            spotKeys.add(`${rSpot}_${cObj}`);
+            switchSpots.push([colXs[cObj], 0, zObj]);
+          }
+        }
       }
 
       const rowCount = stageCount * 3 + 1;
@@ -593,11 +626,26 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
     // ====== 3. 雲端梅花浮島／升降雲梯（真懸空跳躍＋跟隨升降台） ======
     if (isZigzag) {
       const stepZ = 10.6;
+      const coinStride = stageCount > 6 ? Math.ceil(stageCount / 5) : 1;
       cloudBridges.push({ x: -1.35, z: 0.1, radius: 2.1 });
+
+      // 起點雲島廣場左側＋沿途浮島皆均勻擺設任務物件（嚴格保持在最後題目台之前以確保數學關卡全數可達）
+      crateSpots.push([-2.6, 0, 2.6]);
+      switchSpots.push([-3.3, 0, 4.3]);
+      coinSpots.push([-1.35, 1.25, 0.1]);
+
       for (let i = 0; i < stageCount; i++) {
         const z = -3.8 - i * stepZ;
         const x = i % 2 === 0 ? -3.0 : 3.0;
         spots.push([x, 0, z]);
+
+        // 將箱子與開關放在浮島圓盤內側前緣（z + 1.2），兼顧好摸到且不撞上答題台與數學光牆
+        const islandSideX = x + (x < 0 ? 1.35 : -1.35);
+        if (i % 2 === 1 && crateSpots.length < 3) {
+          crateSpots.push([islandSideX, 0, z + 1.22]);
+        } else if (i % 2 === 0 && switchSpots.length < 3) {
+          switchSpots.push([islandSideX, 0, z + 1.22]);
+        }
 
         const midZ = z - stepZ * 0.5;
         if (i < stageCount - 1) {
@@ -608,13 +656,15 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
               speed: config.obstacleSpeed * 1.35,
               phase: i * 1.25,
             });
-            coinSpots.push([0, 2.05, midZ]);
+            if (i % coinStride === 0 && coinSpots.length < 6) {
+              coinSpots.push([0, 2.05, midZ]);
+            }
           } else {
             cloudBridges.push({ x: 0, z: midZ, radius: 2.15 });
             if (i % 2 === 0) {
               bouncePads.push({ x: 0, z: midZ, y: 0, radius: 1.05 });
-              coinSpots.push([0, 2.25, midZ]);
-            } else {
+              if (i % coinStride === 0 && coinSpots.length < 6) coinSpots.push([0, 2.25, midZ]);
+            } else if (i % coinStride === 0 && coinSpots.length < 6) {
               coinSpots.push([0, 1.3, midZ]);
             }
           }
@@ -646,36 +696,56 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       };
     }
 
-    // ====== 4 & 5. 直線糖果競速 / 齒輪輸送帶大挑戰（分段清爽不打架） ======
+    // ====== 4 & 5. 直線糖果競速 / 齒輪輸送帶大挑戰（分段清爽不打架，沿途均勻配置全數可達目標） ======
+    crateSpots.push([-2.3, 0, 2.5]);
+    switchSpots.push([-2.3, 0, -0.8]);
+
     const stepZ = 12.2;
+    const coinStride = stageCount > 7 ? 3 : stageCount > 4 ? 2 : 1;
+    let placedBounceArc = false;
+
     for (let i = 0; i < stageCount; i++) {
       const z = -(i + 1) * stepZ;
       spots.push([0, 0, z]);
 
-      // 前段（靠近前一站）：加速拱門／雙線對向輸送帶／或箱子＋開關
       const segZ1 = z + 7.9;
-      // 後段（中段）：彈床金幣拋物線／Ｑ彈碰碰柱／旋轉大擺錘
       const segZ2 = z + 3.9;
+      const wantCoinHere = i % coinStride === 0 && coinSpots.length < 6;
 
       if (isConveyorCourse) {
         const flip = i % 2 === 1;
         conveyors.push({ x: -1.85, z: segZ1, halfW: 1.5, halfL: 2.35, dirZ: flip ? 1 : -1 });
         conveyors.push({ x: 1.85, z: segZ1, halfW: 1.5, halfL: 2.35, dirZ: flip ? -1 : 1 });
-        coinSpots.push([flip ? 1.85 : -1.85, 1.25, segZ1]);
+        if (wantCoinHere) coinSpots.push([flip ? 1.85 : -1.85, 1.25, segZ1]);
+        if (i % 2 === 0 && crateSpots.length < 3) {
+          crateSpots.push([flip ? -2.2 : 2.2, 0, z + 1.9]);
+        } else if (i % 2 === 1 && switchSpots.length < 3) {
+          switchSpots.push([flip ? 2.2 : -2.2, 0, z + 1.9]);
+        }
       } else if (i % 2 === 0) {
         boostArches.push({ x: 0, z: segZ1 });
-        crateSpots.push([-2.2, 0, segZ1]);
-        crateSpots.push([2.2, 0, segZ1]);
+        if (crateSpots.length < 3) {
+          crateSpots.push([-2.2, 0, segZ1]);
+        }
       } else {
-        switchSpots.push([i % 4 === 1 ? -1.9 : 1.9, 0, segZ1]);
-        crateSpots.push([i % 4 === 1 ? 1.9 : -1.9, 0, segZ1]);
+        if (switchSpots.length < 3) {
+          switchSpots.push([i % 4 === 1 ? -1.9 : 1.9, 0, segZ1]);
+        }
+        if (crateSpots.length < 4) {
+          crateSpots.push([i % 4 === 1 ? 1.9 : -1.9, 0, segZ1]);
+        }
       }
 
       if (config.mechanic === 'bounce_rush' || (!config.hasBumpers && !config.hasSweepers) || i % 3 === 0) {
         bouncePads.push({ x: 0, z: segZ2, y: 0, radius: 1.1 });
-        coinSpots.push([0, 1.6, segZ2 + 0.9]);
-        coinSpots.push([0, 2.5, segZ2]);
-        coinSpots.push([0, 1.6, segZ2 - 0.9]);
+        if (!placedBounceArc) {
+          placedBounceArc = true;
+          coinSpots.push([0, 1.6, segZ2 + 0.9]);
+          coinSpots.push([0, 2.5, segZ2]);
+          coinSpots.push([0, 1.6, segZ2 - 0.9]);
+        } else if (wantCoinHere) {
+          coinSpots.push([0, 2.1, segZ2]);
+        }
       } else if (config.hasSweepers && i % 2 === 1) {
         sweepers.push({
           pivotX: 0,
@@ -685,12 +755,16 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
           speed: (i % 4 === 1 ? 1 : -1) * config.obstacleSpeed * 1.18,
           phase: i * 1.1,
         });
-        coinSpots.push([0, 1.65, segZ2]);
+        if (wantCoinHere) coinSpots.push([0, 1.65, segZ2]);
       } else {
         bumpers.push({ x: -1.75, z: segZ2, radius: 0.58 });
         bumpers.push({ x: 1.75, z: segZ2, radius: 0.58 });
-        coinSpots.push([0, 1.25, segZ2]);
+        if (wantCoinHere) coinSpots.push([0, 1.25, segZ2]);
       }
+    }
+
+    if (coinSpots.length === 0) {
+      coinSpots.push([0, 1.25, -4.5]);
     }
 
     const endZ = -(stageCount * stepZ) - 5.2;
@@ -782,11 +856,15 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   useEffect(() => {
     onActionStatsChange?.({
       crates: brokenCrates.length,
+      totalCrates: stageLayout.crateSpots.length,
       switches: pressedSwitches.length,
+      totalSwitches: stageLayout.switchSpots.length,
       goals: ballScored ? 1 : 0,
+      totalGoals: 1,
       coins: collectedCoins.length,
+      totalCoins: stageLayout.coinSpots.length,
     });
-  }, [brokenCrates.length, pressedSwitches.length, ballScored, collectedCoins.length, onActionStatsChange]);
+  }, [brokenCrates.length, pressedSwitches.length, ballScored, collectedCoins.length, stageLayout, onActionStatsChange]);
 
   useEffect(() => {
     const down = (e: KeyboardEvent) => {
@@ -803,7 +881,11 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         worldInputRef.current.shieldRequested = true;
       }
       if (k === 'e') {
-        onTriggerStage(currentStageIndex);
+        const targetPos = stageLayout.spots[currentStageIndex];
+        const player = playerPos.current;
+        if (targetPos && Math.hypot(player.x - targetPos[0], player.z - targetPos[2]) < 1.85) {
+          onTriggerStage(currentStageIndex);
+        }
       }
     };
     const up = (e: KeyboardEvent) => {
@@ -815,7 +897,7 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       window.removeEventListener('keydown', down);
       window.removeEventListener('keyup', up);
     };
-  }, [isModalOpen, worldInputRef, onTriggerStage, currentStageIndex]);
+  }, [isModalOpen, worldInputRef, onTriggerStage, currentStageIndex, stageLayout]);
 
   useEffect(() => {
     if (triggeredRef.current >= currentStageIndex) {
@@ -1444,12 +1526,12 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         />
       ))}
 
-      {/* 沿途旋轉金幣 */}
+      {/* 沿途旋轉金幣（僅已實際拾取的金幣才會消失，確保可真實完成金幣任務） */}
       {stageLayout.coinSpots.map((pos, idx) => (
         <CollectibleEggyCoin
           key={`coin_${idx}`}
           position={pos}
-          collected={collectedCoins.includes(idx) || idx < currentStageIndex}
+          collected={collectedCoins.includes(idx)}
         />
       ))}
 
@@ -1472,15 +1554,17 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
 
 /** 統一蛋仔派對 3D 冒險關卡舞台（依科目×章節×難易度自動切換玩法與美術） */
 export const EggyPartyStage3D: React.FC<EggyPartyStage3DProps> = (props) => {
+  const { save } = useGame();
   return (
     <div className="w-full h-full">
-      <Canvas shadows camera={{ position: [0, 4.4, 10], fov: 46 }}>
+      <Canvas onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save?.settings.graphicsQuality !== 'low'} dpr={save?.settings.graphicsQuality === 'high' ? [1, 2] : save?.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 4.4, 10], fov: 46 }}>
+        <GraphicsQualityController quality={save?.settings.graphicsQuality || 'high'} />
         <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={[props.config.palette.skyBg]} />
         <fog attach="fog" args={[props.config.palette.fogColor, 42, 138]} />
-        <ambientLight intensity={0.68} />
-        <hemisphereLight args={['#FFFFFF', props.config.palette.skyBg, 0.96]} />
-        <directionalLight position={[10, 18, 12]} intensity={1.32} castShadow />
+        <ambientLight intensity={0.55} color="#FFFDF5" />
+        <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
+        <directionalLight position={[12, 22, 14]} intensity={1.35} color="#FFF7DC" castShadow />
         <Suspense fallback={null}>
           <EggyStageController {...props} />
         </Suspense>

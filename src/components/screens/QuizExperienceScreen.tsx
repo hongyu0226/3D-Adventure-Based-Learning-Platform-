@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
 import {
   ArrowLeft,
@@ -25,7 +25,12 @@ import { useInputDevice } from '../../hooks/useInputDevice';
 import { useSweetAlert } from '../ui/SweetAlert';
 import { EggyPartyStage3D } from '../three/EggyPartyStage3D';
 import { EggyActionStats } from '../three/EggyInteractables3D';
-import { resolveEggyStageConfig } from '../../data/eggyStageMatrix';
+import {
+  getStageMissionProgressText,
+  isStageMissionDone,
+  resolveEggyStageConfig,
+  resolveStageMission,
+} from '../../data/eggyStageMatrix';
 import { DetectiveModePanel } from '../modes/DetectiveModeView';
 import { TreasureEscapePanel } from '../modes/TreasureEscapeModeView';
 import { StrategyArenaPanel } from '../modes/StrategyArenaModeView';
@@ -42,6 +47,7 @@ export const QuizExperienceScreen: React.FC = () => {
     modal,
     subjects,
     recordQuestionOutcome,
+    markQuestionMastered,
     completeQuizSession,
     exitQuizToChapterOrLobby,
     setVideoLessonQuestion,
@@ -73,10 +79,17 @@ export const QuizExperienceScreen: React.FC = () => {
   const [usedCardsThisQ, setUsedCardsThisQ] = useState<string[]>([]);
   const [actionStats, setActionStats] = useState<EggyActionStats>({
     crates: 0,
+    totalCrates: 0,
     switches: 0,
+    totalSwitches: 0,
     goals: 0,
+    totalGoals: 1,
     coins: 0,
+    totalCoins: 0,
   });
+  const [missionCompleted, setMissionCompleted] = useState(false);
+  const missionDoneRef = useRef(false);
+  const pausedFromPhaseRef = useRef<QuizPhase>('answering');
 
   // 五大科目皆擁有專屬 3D 探索遊戲（非模擬考時先進入 3D 遊戲關卡探索互動，抵達目標或點擊物件再展開題目）
   const has3DLevelGame = Boolean(activeQuiz && !activeQuiz.isMockExam);
@@ -99,12 +112,74 @@ export const QuizExperienceScreen: React.FC = () => {
     leveledUp: boolean;
     accuracyPercent: number;
     studySeconds: number;
+    missionCompleted: boolean;
   } | null>(null);
 
   const sessionStartRef = useRef<number>(Date.now());
 
+  // 每次開啟新關卡重置本輪答題與探索任務狀態，避免沿用上一輪進度。
+  useEffect(() => {
+    if (!activeQuiz) return;
+    setQIndex(0);
+    setPhase('answering');
+    pausedFromPhaseRef.current = 'answering';
+    setAttemptCount(0);
+    setFirstAttemptStr('');
+    setHintOpened(false);
+    setSelectedOption('');
+    setTextAnswer('');
+    setOrderedSelection([]);
+    setSimilarChoice('');
+    setSimilarChecked(false);
+    setCluesCollected([]);
+    setKeysCollected(0);
+    setApparatusUnlocked(0);
+    setArenaResources({ energy: 100, consensus: 65, order: 70 });
+    setShieldActive(false);
+    setEliminatedIds([]);
+    setUsedCardsThisQ([]);
+    setActionStats({
+      crates: 0,
+      totalCrates: 0,
+      switches: 0,
+      totalSwitches: 0,
+      goals: 0,
+      totalGoals: 1,
+      coins: 0,
+      totalCoins: 0,
+    });
+    setMissionCompleted(false);
+    missionDoneRef.current = false;
+    pausedFromPhaseRef.current = 'answering';
+    setStagePanelOpen(Boolean(activeQuiz.isMockExam));
+    setFirstTryCorrectCount(0);
+    setFinalMasteredCount(0);
+    setWrongKnowledgeNames([]);
+    setResultSummary(null);
+    sessionStartRef.current = Date.now();
+    settlementStartedRef.current = false;
+  }, [activeQuiz]);
+
   const currentQ: QuestionItem | undefined = activeQuiz?.questions[qIndex];
   const currentSubject = subjects.find((s) => s.id === (currentQ?.subjectId || activeQuiz?.subjectId));
+  const stageMission = useMemo(
+    () => resolveStageMission(activeQuiz?.subjectId || 'math', activeQuiz?.unit?.order),
+    [activeQuiz?.subjectId, activeQuiz?.unit?.order]
+  );
+  const missionProgressText = getStageMissionProgressText(stageMission, actionStats);
+
+  // 需完整完成場景內對應任務的全部生成數量（例如全金幣、全驚喜箱、全開關）才算達成目標
+  const handleActionStatsChange = useCallback((stats: EggyActionStats) => {
+    setActionStats(stats);
+    if (has3DLevelGame && isStageMissionDone(stageMission, stats)) {
+      if (!missionDoneRef.current) {
+        missionDoneRef.current = true;
+        SoundService.playFanfare();
+      }
+      setMissionCompleted(true);
+    }
+  }, [has3DLevelGame, stageMission]);
+
 
   // 依目前科目、章節順序、難易度與魔王關解析專屬蛋仔派對 3D 玩法與場景風格
   const eggyStageConfig = useMemo(() => {
@@ -133,6 +208,7 @@ export const QuizExperienceScreen: React.FC = () => {
     setUsedCardsThisQ([]);
     setShieldActive(false);
     setPhase('answering');
+    pausedFromPhaseRef.current = 'answering';
     lastAutoSpokenKeyRef.current = '';
     SoundService.stopEnglishSpeech();
   }, [qIndex, currentQ?.id]);
@@ -163,6 +239,54 @@ export const QuizExperienceScreen: React.FC = () => {
     return () => clearTimeout(t);
   }, [qIndex, currentQ?.id, currentQ?.type, currentQ?.audioText, has3DLevelGame, stagePanelOpen, modal, phase]);
 
+  const totalCount = activeQuiz?.questions.length || 0;
+  const allQuestionsAnswered = Boolean(
+    activeQuiz && totalCount > 0 && qIndex + 1 >= totalCount && (phase === 'correctNext' || phase === 'fullExplanation')
+  );
+  const isMissionLocked = Boolean(has3DLevelGame && !missionCompleted);
+
+  const finalizeSettlement = useCallback(() => {
+    if (!activeQuiz || totalCount === 0) return;
+    if (has3DLevelGame && !missionDoneRef.current) {
+      // 未完成 3D 指定任務時嚴禁進入結算與返回畫面，強制退回 3D 場景繼續解任務
+      SoundService.playWrong();
+      setStagePanelOpen(false);
+      return;
+    }
+    if (settlementStartedRef.current) return;
+    settlementStartedRef.current = true;
+    const studySeconds = Math.max(15, Math.round((Date.now() - sessionStartRef.current) / 1000));
+    const accuracyPercent = Math.round((firstTryCorrectCount / totalCount) * 100);
+    const rewardOut = completeQuizSession({
+      accuracyPercent,
+      firstTryCorrectCount,
+      totalQuestions: totalCount,
+      studySeconds,
+      missionCompleted: !has3DLevelGame || missionDoneRef.current,
+    });
+    setResultSummary({
+      ...rewardOut,
+      accuracyPercent,
+      studySeconds,
+      missionCompleted: !has3DLevelGame || missionDoneRef.current,
+    });
+    setPhase('result');
+    if (accuracyPercent >= 60 && (!has3DLevelGame || missionDoneRef.current)) {
+      SoundService.playFanfare();
+      confetti({ particleCount: 90, spread: 75, origin: { y: 0.65 } });
+    }
+  }, [activeQuiz, totalCount, has3DLevelGame, firstTryCorrectCount, completeQuizSession]);
+
+  // 當最後一題早已答完、玩家剛回 3D 場景補齊最後一個目標使任務完成時，短暫提示後自動進入勝利結算
+  useEffect(() => {
+    if (!allQuestionsAnswered || isMissionLocked || stagePanelOpen) return;
+    if (settlementStartedRef.current || phase === 'result') return;
+    const timer = window.setTimeout(() => {
+      finalizeSettlement();
+    }, 520);
+    return () => window.clearTimeout(timer);
+  }, [allQuestionsAnswered, isMissionLocked, stagePanelOpen, phase, finalizeSettlement]);
+
   // 排序題預先洗牌顯示選項
   const shuffledOrderingOptions = useMemo(() => {
     if (!currentQ || currentQ.type !== 'ordering') return [];
@@ -175,7 +299,6 @@ export const QuizExperienceScreen: React.FC = () => {
     return null;
   }
 
-  const totalCount = activeQuiz.questions.length;
   const isBoss = Boolean(activeQuiz.isBoss);
   const bossHpPct = Math.max(0, Math.round(((totalCount - qIndex - (phase === 'correctNext' || phase === 'result' ? 1 : 0)) / totalCount) * 100));
 
@@ -290,30 +413,15 @@ export const QuizExperienceScreen: React.FC = () => {
     }
   };
 
-  // 進入下一題或結算
+  // 進入下一題或結算（未完成 3D 指定任務前絕對禁止結算，會直接回到 3D 場景繼續解完）
   const handleAdvanceNext = () => {
     SoundService.playClick();
     if (qIndex + 1 >= totalCount) {
-      if (settlementStartedRef.current) return;
-      settlementStartedRef.current = true;
-      const studySeconds = Math.max(15, Math.round((Date.now() - sessionStartRef.current) / 1000));
-      const accuracyPercent = Math.round((firstTryCorrectCount / totalCount) * 100);
-      const rewardOut = completeQuizSession({
-        accuracyPercent,
-        firstTryCorrectCount,
-        totalQuestions: totalCount,
-        studySeconds,
-      });
-      setResultSummary({
-        ...rewardOut,
-        accuracyPercent,
-        studySeconds,
-      });
-      setPhase('result');
-      if (accuracyPercent >= 60) {
-        SoundService.playFanfare();
-        confetti({ particleCount: 90, spread: 75, origin: { y: 0.65 } });
+      if (isMissionLocked) {
+        setStagePanelOpen(false);
+        return;
       }
+      finalizeSettlement();
       return;
     }
 
@@ -344,9 +452,19 @@ export const QuizExperienceScreen: React.FC = () => {
     }
   };
 
+  // 最後一題完成時若尚未解完 3D 指定任務，嚴禁結算或跳出返回畫面，導回 3D 場景完成剩餘目標
+  const unfinishedMissionReminder =
+    qIndex + 1 >= totalCount && isMissionLocked ? (
+      <div className="rounded-2xl bg-amber-100 border-2 border-amber-400 p-3.5 text-xs md:text-sm font-black text-amber-950 flex flex-wrap items-center justify-between gap-2">
+        <span>
+          🔒 題目已作答完！還需在 3D 場景把剩餘任務「{stageMission.emoji} {stageMission.title}（目前進度 {missionProgressText}）」全部完成才算通關，無法直接結算或返回喔！
+        </span>
+      </div>
+    ) : null;
+
   // 結算畫面
   if (phase === 'result' && resultSummary) {
-    const passed = resultSummary.accuracyPercent >= 60;
+    const passed = resultSummary.accuracyPercent >= 60 && resultSummary.missionCompleted;
     return (
       <div className="fixed inset-0 z-30 flex items-center justify-center bg-gradient-to-b from-[#55B3FA] to-[#BFE7FF] p-4 overflow-y-auto">
         <div className="w-full max-w-2xl modal-card rounded-[32px] p-5 md:p-7 space-y-5">
@@ -358,6 +476,28 @@ export const QuizExperienceScreen: React.FC = () => {
               {passed ? '🎉 太棒了！冒險挑戰過關！' : '💪 繼續加油！已完成本次學習歷程'}
             </h2>
             <p className="text-xs md:text-sm font-bold text-[#8A5A20] mt-1">{activeQuiz.title}</p>
+            {has3DLevelGame && (
+              <div className="mt-2 flex flex-wrap justify-center gap-2 text-xs md:text-sm font-black">
+                <span
+                  className={`px-3 py-1 rounded-full border ${
+                    resultSummary.accuracyPercent >= 60
+                      ? 'bg-emerald-50 border-emerald-300 text-emerald-700'
+                      : 'bg-rose-50 border-rose-300 text-rose-600'
+                  }`}
+                >
+                  {resultSummary.accuracyPercent >= 60 ? '✓' : '✗'} 首次答對率：{resultSummary.accuracyPercent}%（門檻 60%）
+                </span>
+                <span
+                  className={`px-3 py-1 rounded-full border ${
+                    resultSummary.missionCompleted
+                      ? 'bg-emerald-50 border-emerald-300 text-emerald-700'
+                      : 'bg-rose-50 border-rose-300 text-rose-600'
+                  }`}
+                >
+                  {resultSummary.missionCompleted ? '✓' : '✗'} 指定任務：{stageMission.emoji} {stageMission.title}（{missionProgressText}）
+                </span>
+              </div>
+            )}
             {resultSummary.leveledUp && (
               <div className="mt-2 inline-block px-4 py-1 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 text-white text-xs font-black shadow animate-bounce">
                 ✨ 恭喜升級！目前等級 Lv.{save.profile.level}
@@ -411,7 +551,7 @@ export const QuizExperienceScreen: React.FC = () => {
               <div className="flex justify-between text-sm font-bold">
                 <span>街道機關動作戰績</span>
                 <span className="font-black text-[#8A4E08]">
-                  📦 破箱 {actionStats.crates}・🔘 開關 {actionStats.switches}・⚽ 進球 {actionStats.goals}・🪙 金幣 {actionStats.coins}
+                  🪙 {actionStats.coins}/{actionStats.totalCoins}・📦 {actionStats.crates}/{actionStats.totalCrates}・🔘 {actionStats.switches}/{actionStats.totalSwitches}・⚽ {actionStats.goals}/{actionStats.totalGoals}
                 </span>
               </div>
               <div className="flex items-center gap-4 pt-1 font-black text-sm text-[#6E4409]">
@@ -453,8 +593,10 @@ export const QuizExperienceScreen: React.FC = () => {
             isModalOpen={stagePanelOpen || phase === 'paused'}
             isBoss={activeQuiz.isBoss}
             extraMetric={arenaResources.consensus}
-            onActionStatsChange={setActionStats}
+            onActionStatsChange={handleActionStatsChange}
             onTriggerStage={(stageIdx) => {
+              // 全部題目皆已完成、正在等待玩家於 3D 場景收尾剩餘任務時，不重複彈出題目卡片打斷跑酷
+              if (allQuestionsAnswered && isMissionLocked) return;
               SoundService.playStageCheckpointCue(stageIdx, Boolean(activeQuiz.isBoss));
               setStagePanelOpen(true);
             }}
@@ -468,6 +610,7 @@ export const QuizExperienceScreen: React.FC = () => {
           <button
             onClick={() => {
               SoundService.playClick();
+              pausedFromPhaseRef.current = phase;
               setPhase('paused');
             }}
             className="px-3 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-xs font-black inline-flex items-center gap-1 shrink-0"
@@ -510,23 +653,29 @@ export const QuizExperienceScreen: React.FC = () => {
               />
             </div>
           )}
-          <button
-            onClick={() => {
-              void confirm({
-                title: '要暫時離開冒險嗎？',
-                text: '已經完成的作答紀錄會安全保留，之後仍可繼續挑戰。',
-                confirmText: '離開關卡',
-                cancelText: '繼續挑戰',
-                tone: 'warning',
-              }).then((accepted) => {
-                if (accepted) exitQuizToChapterOrLobby();
-              });
-            }}
-            className="px-3 py-1.5 rounded-full bg-rose-500/80 hover:bg-rose-500 text-xs font-black inline-flex items-center gap-1"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            退出
-          </button>
+          {isMissionLocked ? (
+            <span className="px-3 py-1.5 rounded-full bg-amber-400/20 border border-amber-300/60 text-amber-100 text-xs font-black">
+              🔒 先完成 3D 任務解鎖返回 ({missionProgressText})
+            </span>
+          ) : (
+            <button
+              onClick={() => {
+                void confirm({
+                  title: '要暫時離開冒險嗎？',
+                  text: '已經完成的作答紀錄會安全保留，之後仍可繼續挑戰。',
+                  confirmText: '離開關卡',
+                  cancelText: '繼續挑戰',
+                  tone: 'warning',
+                }).then((accepted) => {
+                  if (accepted) exitQuizToChapterOrLobby();
+                });
+              }}
+              className="px-3 py-1.5 rounded-full bg-rose-500/80 hover:bg-rose-500 text-xs font-black inline-flex items-center gap-1"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" />
+              退出
+            </button>
+          )}
         </div>
       </div>
 
@@ -539,23 +688,44 @@ export const QuizExperienceScreen: React.FC = () => {
                 {eggyStageConfig.mechanicEmoji} {eggyStageConfig.stageName}｜{eggyStageConfig.mechanicLabel}
               </span>
             )}
+            <span
+              className={`px-3 py-1 rounded-full border text-xs md:text-sm font-black ${
+                missionCompleted
+                  ? 'bg-emerald-100 border-emerald-400 text-emerald-800'
+                  : 'bg-amber-100 border-amber-400 text-amber-900 animate-pulse'
+              }`}
+            >
+              {missionCompleted ? '✅ 任務完成：' : '🎯 通關任務：'}
+              {stageMission.emoji} {stageMission.title}（{missionProgressText}）
+            </span>
             <span className="px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-xs font-black text-sky-900">
-              📦 {actionStats.crates}・🔘 {actionStats.switches}・⚽ {actionStats.goals}
+              🪙 {actionStats.coins}/{actionStats.totalCoins}・📦 {actionStats.crates}/{actionStats.totalCrates}・🔘 {actionStats.switches}/{actionStats.totalSwitches}・⚽ {actionStats.goals}/{actionStats.totalGoals}
             </span>
             <span className="text-xs md:text-sm tracking-wide hidden md:inline">
-              {isTouch ? eggyStageConfig?.gameplayTip : 'WASD／搖桿移動・Space 跳躍・Shift 衝刺・F 護盾'}
+              {allQuestionsAnswered && isMissionLocked
+                ? '🏃 題目已全數作答！快跑跳收集場上剩餘任務物件即自動過關！'
+                : isTouch
+                ? eggyStageConfig?.gameplayTip
+                : 'WASD／搖桿移動・Space 跳躍・Shift 衝刺・F 護盾'}
             </span>
-            <button
-              onClick={() => {
-                SoundService.playClick();
-                setStagePanelOpen(true);
-              }}
-              className="gold-cta px-4 py-1.5 rounded-full text-xs md:text-sm font-black text-[#4A2805]"
-            >
-              挑戰第 {qIndex + 1} 關
-            </button>
+            {!allQuestionsAnswered && (
+              <button
+                onClick={() => {
+                  SoundService.playClick();
+                  setStagePanelOpen(true);
+                }}
+                className="gold-cta px-4 py-1.5 rounded-full text-xs md:text-sm font-black text-[#4A2805]"
+              >
+                挑戰第 {qIndex + 1} 關
+              </button>
+            )}
           </div>
-          <VirtualJoystick onInteract={() => setStagePanelOpen(true)} showActionSkills />
+          <VirtualJoystick
+            onInteract={() => {
+              if (!allQuestionsAnswered) setStagePanelOpen(true);
+            }}
+            showActionSkills
+          />
         </>
       )}
 
@@ -567,18 +737,24 @@ export const QuizExperienceScreen: React.FC = () => {
             <p className="text-xs font-bold text-[#7A5928]">深呼吸喝口水，準備好隨時繼續挑戰！</p>
             <div className="space-y-2.5">
               <button
-                onClick={() => setPhase('answering')}
+                onClick={() => setPhase(pausedFromPhaseRef.current)}
                 className="gold-cta w-full py-2.5 rounded-full font-black text-[#4A2805] inline-flex items-center justify-center gap-2"
               >
                 <Play className="w-4 h-4 fill-current" />
                 繼續闖關
               </button>
-              <button
-                onClick={exitQuizToChapterOrLobby}
-                className="cream-pill w-full py-2.5 rounded-full font-black text-[#5C3408]"
-              >
-                儲存已完成紀錄並離開
-              </button>
+              {isMissionLocked ? (
+                <div className="rounded-2xl bg-amber-50 border border-amber-300 px-3 py-2 text-xs font-black text-amber-900">
+                  🔒 尚未完成 3D 任務「{stageMission.emoji} {stageMission.title}（{missionProgressText}）」，需先回到場景完成才能離開或結算！
+                </div>
+              ) : (
+                <button
+                  onClick={exitQuizToChapterOrLobby}
+                  className="cream-pill w-full py-2.5 rounded-full font-black text-[#5C3408]"
+                >
+                  儲存已完成紀錄並離開
+                </button>
+              )}
             </div>
           </div>
         </div>
@@ -588,6 +764,34 @@ export const QuizExperienceScreen: React.FC = () => {
       {(stagePanelOpen || !has3DLevelGame) && phase !== 'paused' && (
         <div className="relative z-10 h-[calc(100%-64px)] overflow-y-auto custom-scroll p-3 md:p-6 flex justify-center items-start">
           <div className="w-full max-w-3xl modal-card rounded-[30px] p-5 md:p-7 my-auto">
+            {/* 本關通關雙條件提示列（即時顯示 3D 指定任務完成狀態） */}
+            {has3DLevelGame && (
+              <div
+                className={`mb-4 rounded-2xl border-2 px-3.5 py-2 flex flex-wrap items-center justify-between gap-2 text-xs md:text-sm font-black ${
+                  missionCompleted
+                    ? 'bg-emerald-50 border-emerald-300 text-emerald-800'
+                    : 'bg-amber-50 border-amber-300 text-amber-900'
+                }`}
+              >
+                <span>
+                  {missionCompleted ? '✅ 已完成通關任務：' : '🎯 尚須於 3D 場景全數完成：'}
+                  {stageMission.emoji} {stageMission.title}（{missionProgressText}）
+                </span>
+                {!missionCompleted && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      SoundService.playClick();
+                      setStagePanelOpen(false);
+                    }}
+                    className="px-3 py-1 rounded-full bg-white border border-amber-400 text-[#7A4400] text-xs font-black shadow-sm cursor-pointer"
+                  >
+                    先回 3D 場景完成 →
+                  </button>
+                )}
+              </div>
+            )}
+
             {/* 依科目呈現專屬玩法互動物件區 */}
             {currentQ.subjectId === 'chinese' && (
               <DetectiveModePanel question={currentQ} collectedClues={cluesCollected} />
@@ -856,7 +1060,9 @@ export const QuizExperienceScreen: React.FC = () => {
                   </div>
                 )}
 
-                <div className="flex justify-end gap-2">
+                {unfinishedMissionReminder}
+
+                <div className="flex flex-wrap justify-end gap-2">
                   <button
                     type="button"
                     onClick={() => setVideoLessonQuestion(currentQ)}
@@ -871,7 +1077,9 @@ export const QuizExperienceScreen: React.FC = () => {
                     className="gold-cta px-6 py-2.5 rounded-full text-sm font-black text-[#4A2805]"
                   >
                     {qIndex + 1 >= totalCount
-                      ? '查看關卡結算 →'
+                      ? isMissionLocked
+                        ? '🗺️ 回到 3D 場景完成剩下任務'
+                        : '查看關卡結算 →'
                       : !has3DLevelGame
                       ? '下一題 →'
                       : currentQ.subjectId === 'math'
@@ -964,8 +1172,10 @@ export const QuizExperienceScreen: React.FC = () => {
                           onClick={() => {
                             setSimilarChoice(opt.id);
                             setSimilarChecked(true);
-                            if (isRight) SoundService.playCorrect();
-                            else SoundService.playWrong();
+                            if (isRight) {
+                              SoundService.playCorrect();
+                              markQuestionMastered(currentQ.id);
+                            } else SoundService.playWrong();
                           }}
                           className={`text-left px-3 py-2 rounded-xl border-2 text-xs font-black transition cursor-pointer ${
                             similarChecked && isRight
@@ -987,13 +1197,19 @@ export const QuizExperienceScreen: React.FC = () => {
                   )}
                 </div>
 
+                {unfinishedMissionReminder}
+
                 <div className="flex justify-end pt-1">
                   <button
                     type="button"
                     onClick={handleAdvanceNext}
                     className="gold-cta px-6 py-2.5 rounded-full text-sm font-black text-[#4A2805]"
                   >
-                    我明白了，繼續往前 →
+                    {qIndex + 1 >= totalCount && isMissionLocked
+                      ? '🗺️ 回到 3D 場景完成剩下任務'
+                      : qIndex + 1 >= totalCount
+                      ? '查看關卡結算 →'
+                      : '我明白了，繼續往前 →'}
                   </button>
                 </div>
               </div>

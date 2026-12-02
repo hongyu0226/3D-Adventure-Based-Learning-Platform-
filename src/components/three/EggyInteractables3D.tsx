@@ -3,12 +3,16 @@ import { useFrame } from '@react-three/fiber';
 import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 
-/** 關卡 3D 動作互動統計（純遊戲表現，不影響學習分數） */
+/** 關卡 3D 動作互動統計（同時記錄已完成與場景總數量，支援全場景通關目標檢查） */
 export interface EggyActionStats {
   crates: number;
+  totalCrates: number;
   switches: number;
+  totalSwitches: number;
   goals: number;
+  totalGoals: number;
   coins: number;
+  totalCoins: number;
 }
 
 /** 可用滾動衝刺或跳躍踩踏撞破的蛋仔條紋驚喜箱 */

@@ -3,7 +3,7 @@ import { BookOpen, Clock, Layers, ShieldCheck, Sparkles, Star } from 'lucide-rea
 import { DifficultyLevel } from '../../types/learniverse';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
-import { resolveEggyStageConfig } from '../../data/eggyStageMatrix';
+import { resolveEggyStageConfig, resolveStageMission } from '../../data/eggyStageMatrix';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { SubjectBadgeIcon } from '../ui/MascotIllustrations';
 import { useInputDevice } from '../../hooks/useInputDevice';
@@ -16,6 +16,7 @@ export const LevelIntroModal: React.FC = () => {
   if (!selectedUnit || !save) return null;
   const subject = subjects.find((s) => s.id === selectedUnit.subjectId);
   const progress = save.progress[selectedUnit.id];
+  const stageMission = resolveStageMission(selectedUnit.subjectId, selectedUnit.order);
 
   const difficulties: Array<{
     mode: DifficultyLevel | 'full';
@@ -97,10 +98,14 @@ export const LevelIntroModal: React.FC = () => {
               </span>
             ))}
           </div>
-          <div className="pt-1 flex items-center gap-1.5 text-sm font-bold text-emerald-700">
-            <ShieldCheck className="w-3.5 h-3.5" />
+          <div className="pt-1 rounded-xl bg-emerald-50 border border-emerald-200 px-3 py-2 flex items-start gap-2 text-xs md:text-sm font-bold text-emerald-800 leading-relaxed">
+            <ShieldCheck className="w-4 h-4 shrink-0 mt-0.5 text-emerald-600" />
             <span>
-              本單元計分規則：答對 60% 即過關；答錯第 1 次看提示、第 2 次看完整教學與相似確認題。
+              雙重通關條件：① 首次答對率達 60% 以上 ＋ ② 完成整張 3D 地圖的全部目標「
+              <span className="font-black text-[#8A4E08]">
+                {stageMission.emoji} {stageMission.title}
+              </span>
+              」（{stageMission.howTo}）
             </span>
           </div>
         </div>

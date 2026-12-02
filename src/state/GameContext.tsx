@@ -36,7 +36,7 @@ import {
   summarizeSubjects,
 } from '../services/AnalyticsService';
 import { SoundService } from '../services/SoundService';
-import { QuestionRepository } from '../services/QuestionRepository';
+import { QuestionRepository, shuffleQuestions } from '../services/QuestionRepository';
 import { resolveEggyStageConfig } from '../data/eggyStageMatrix';
 
 // 進行中關卡工作階段設定
@@ -108,8 +108,8 @@ interface GameContextValue {
   updateAppearance: (appearance: CharacterAppearance) => void;
   updateProfileName: (name: string) => void;
   updateSettings: (partial: Partial<GameSettings>) => void;
-  buyOrUnlockItem: (itemId: string, priceCoins: number) => boolean;
-  unlockAndEquipBundle: (items: { id: string; priceCoins: number }[], appearance: CharacterAppearance) => boolean;
+  buyOrUnlockItem: (itemId: string, priceCoins: number, priceStars?: number) => boolean;
+  unlockAndEquipBundle: (items: { id: string; priceCoins: number; priceStars?: number }[], appearance: CharacterAppearance) => boolean;
   updateIslandLayout: (layout: IslandLayout) => void;
 
   // 學習與答題紀錄寫入動作
@@ -119,6 +119,7 @@ interface GameContextValue {
   startBossQuiz: (subjectId: SubjectId) => Promise<void>;
   startMockExam: (subjectFilter: SubjectId | 'all') => Promise<void>;
   exitQuizToChapterOrLobby: () => void;
+  markQuestionMastered: (questionId: string) => void;
   recordQuestionOutcome: (payload: {
     question: QuestionItem;
     firstAttempt: string;
@@ -134,6 +135,7 @@ interface GameContextValue {
     firstTryCorrectCount: number;
     totalQuestions: number;
     studySeconds: number;
+    missionCompleted?: boolean;
   }) => { earnedXp: number; earnedCoins: number; earnedStars: number; leveledUp: boolean };
   markWrongAnswerReviewed: (questionId: string, understoodNow: boolean) => void;
   claimUnitChest: (unitId: string) => boolean;
@@ -188,8 +190,10 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const current = saveRef.current;
     if (!current) return;
     const updated = updater(current);
+    const today = getTodayKey();
     const next: PlayerSaveData = {
       ...updated,
+      activeDates: [...new Set([...(updated.activeDates || []), today])].sort().slice(-400),
       profile: { ...updated.profile, lastActiveAt: new Date().toISOString() },
     };
     // 先同步 ref，避免同一個事件迴圈內連續操作讀到舊存檔；React updater 保持純函式。
@@ -235,10 +239,13 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
           // 補齊新版本新增的初始免費造型與裝飾品，確保舊存檔也能立即使用
           const starterIds = rewards.filter((r) => r.starterUnlocked).map((r) => r.id);
           const mergedIds = Array.from(new Set([...loaded.inventoryIds, ...starterIds]));
-          const hydratedSave =
-            mergedIds.length !== loaded.inventoryIds.length
-              ? { ...loaded, inventoryIds: mergedIds }
-              : loaded;
+          const today = getTodayKey();
+          const hydratedSave = {
+            ...loaded,
+            inventoryIds: mergedIds,
+            activeDates: [...new Set([...(loaded.activeDates || []), today])].sort().slice(-400),
+          };
+          void LocalDatabase.savePlayerData(hydratedSave).catch((error) => console.error('玩家登入日期儲存失敗：', error));
           SoundService.setConfig(hydratedSave.settings.sfxEnabled, hydratedSave.settings.speechRate, hydratedSave.settings.bgmEnabled, hydratedSave.settings.bgmVolume ?? 0.22);
           saveRef.current = hydratedSave;
           setSave(hydratedSave);
@@ -271,6 +278,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         xp: 0,
         xpToNext: xpRequiredForLevel(1),
         stars: 0,
+        totalStarsEarned: 0,
         coins: 200, // 贈送冒險啟程零用金
         avatarColor: appearance.bodyColor,
         appearance,
@@ -309,6 +317,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         claimedAchievements: [],
         rewardTransactions: [],
         dailyTaskState: createDefaultDailyTasks(getTodayKey()),
+        activeDates: [getTodayKey()],
       };
 
       await LocalDatabase.savePlayerData(newSave);
@@ -334,8 +343,13 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     // 補齊新版本新增的初始免費造型與裝飾品
     const starterIds = rewardsCatalog.filter((r) => r.starterUnlocked).map((r) => r.id);
     const mergedIds = Array.from(new Set([...loaded.inventoryIds, ...starterIds]));
-    const hydrated =
-      mergedIds.length !== loaded.inventoryIds.length ? { ...loaded, inventoryIds: mergedIds } : loaded;
+    const today = getTodayKey();
+    const hydrated = {
+      ...loaded,
+      inventoryIds: mergedIds,
+      activeDates: [...new Set([...(loaded.activeDates || []), today])].sort().slice(-400),
+    };
+    void LocalDatabase.savePlayerData(hydrated).catch((error) => console.error('玩家登入日期儲存失敗：', error));
     LocalDatabase.setActiveProfileId(profileId);
     SoundService.setConfig(hydrated.settings.sfxEnabled, hydrated.settings.speechRate, hydrated.settings.bgmEnabled, hydrated.settings.bgmVolume ?? 0.22);
     saveRef.current = hydrated;
@@ -345,7 +359,9 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, [rewardsCatalog]);
 
   const importRestoredSave = useCallback(async (restored: PlayerSaveData) => {
-    const normalized = LocalDatabase.normalizeLoadedSave(restored);
+    const normalizedBase = LocalDatabase.normalizeLoadedSave(restored);
+    const today = getTodayKey();
+    const normalized = { ...normalizedBase, activeDates: [...new Set([...(normalizedBase.activeDates || []), today])].sort().slice(-400) };
     await LocalDatabase.savePlayerData(normalized);
     LocalDatabase.setActiveProfileId(normalized.profile.id);
     SoundService.setConfig(normalized.settings.sfxEnabled, normalized.settings.speechRate, normalized.settings.bgmEnabled, normalized.settings.bgmVolume ?? 0.22);
@@ -412,27 +428,20 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   );
 
   const buyOrUnlockItem = useCallback(
-    (itemId: string, priceCoins: number) => {
+    (itemId: string, priceCoins: number, priceStars = 0) => {
       if (!save) return false;
       if (save.inventoryIds.includes(itemId)) return true;
-      if (save.profile.coins < priceCoins) return false;
+      if (save.profile.coins < priceCoins || save.profile.stars < priceStars) return false;
       SoundService.playCoin();
       commitSave((prev) => {
-        if (prev.inventoryIds.includes(itemId) || prev.profile.coins < priceCoins) return prev;
+        if (prev.inventoryIds.includes(itemId) || prev.profile.coins < priceCoins || prev.profile.stars < priceStars) return prev;
         return {
           ...prev,
-          profile: { ...prev.profile, coins: prev.profile.coins - priceCoins },
+          profile: { ...prev.profile, coins: prev.profile.coins - priceCoins, stars: prev.profile.stars - priceStars },
           inventoryIds: [...prev.inventoryIds, itemId],
           rewardTransactions: [
-            {
-              id: `tx_buy_${Date.now()}`,
-              sourceKey: `shop_${itemId}`,
-              sourceLabel: `購買裝飾外觀`,
-              type: 'item' as const,
-              amount: -priceCoins,
-              itemId,
-              createdAt: new Date().toISOString(),
-            },
+            ...(priceCoins > 0 ? [{ id: `tx_buy_coin_${Date.now()}`, sourceKey: `shop_${itemId}`, sourceLabel: '購買裝飾外觀（金幣）', type: 'coins' as const, amount: -priceCoins, itemId, createdAt: new Date().toISOString() }] : []),
+            ...(priceStars > 0 ? [{ id: `tx_buy_star_${Date.now()}`, sourceKey: `shop_${itemId}`, sourceLabel: '購買裝飾外觀（星星）', type: 'stars' as const, amount: -priceStars, itemId, createdAt: new Date().toISOString() }] : []),
             ...prev.rewardTransactions,
           ].slice(0, 200),
         };
@@ -442,47 +451,30 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     [save, commitSave]
   );
 
-  // 一次解鎖並穿戴整組造型套裝（僅針對尚未擁有的部位計費，原子寫入避免扣款不全）
+  // 整套造型以尚未擁有部件的金幣與星星總價原子扣款
   const unlockAndEquipBundle = useCallback(
-    (items: { id: string; priceCoins: number }[], appearance: CharacterAppearance) => {
+    (items: { id: string; priceCoins: number; priceStars?: number }[], appearance: CharacterAppearance) => {
       if (!save) return false;
       const missing = items.filter((it) => !save.inventoryIds.includes(it.id));
-      const totalCost = missing.reduce((sum, it) => sum + it.priceCoins, 0);
-      if (save.profile.coins < totalCost) return false;
-
-      if (totalCost > 0) SoundService.playFanfare();
-      else SoundService.playClick();
-
+      const totalCoins = missing.reduce((sum, it) => sum + it.priceCoins, 0);
+      const totalStars = missing.reduce((sum, it) => sum + (it.priceStars || 0), 0);
+      if (save.profile.coins < totalCoins || save.profile.stars < totalStars) return false;
+      SoundService.playFanfare();
       commitSave((prev) => {
         const prevMissing = items.filter((it) => !prev.inventoryIds.includes(it.id));
-        const cost = prevMissing.reduce((sum, it) => sum + it.priceCoins, 0);
-        if (prev.profile.coins < cost) return prev;
+        const coins = prevMissing.reduce((sum, it) => sum + it.priceCoins, 0);
+        const stars = prevMissing.reduce((sum, it) => sum + (it.priceStars || 0), 0);
+        if (prev.profile.coins < coins || prev.profile.stars < stars) return prev;
         const newIds = Array.from(new Set([...prev.inventoryIds, ...prevMissing.map((m) => m.id)]));
         const now = new Date().toISOString();
-        const txs =
-          cost > 0
-            ? [
-                {
-                  id: `tx_bundle_${Date.now()}`,
-                  sourceKey: `shop_bundle_${appearance.outfitId || 'set'}`,
-                  sourceLabel: `購買整套主題造型`,
-                  type: 'item' as const,
-                  amount: -cost,
-                  itemId: prevMissing[0]?.id,
-                  createdAt: now,
-                },
-                ...prev.rewardTransactions,
-              ].slice(0, 200)
-            : prev.rewardTransactions;
-
+        const txs = [
+          ...(coins > 0 ? [{ id: `tx_bundle_coin_${Date.now()}`, sourceKey: `shop_bundle_${appearance.outfitId || 'set'}`, sourceLabel: '購買整套造型（金幣）', type: 'coins' as const, amount: -coins, itemId: prevMissing[0]?.id, createdAt: now }] : []),
+          ...(stars > 0 ? [{ id: `tx_bundle_star_${Date.now()}`, sourceKey: `shop_bundle_${appearance.outfitId || 'set'}`, sourceLabel: '購買整套造型（星星）', type: 'stars' as const, amount: -stars, itemId: prevMissing[0]?.id, createdAt: now }] : []),
+          ...prev.rewardTransactions,
+        ].slice(0, 200);
         return {
           ...prev,
-          profile: {
-            ...prev.profile,
-            coins: prev.profile.coins - cost,
-            appearance,
-            avatarColor: appearance.bodyColor,
-          },
+          profile: { ...prev.profile, coins: prev.profile.coins - coins, stars: prev.profile.stars - stars, appearance, avatarColor: appearance.bodyColor },
           inventoryIds: newIds,
           rewardTransactions: txs,
         };
@@ -525,8 +517,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const startUnitQuiz = useCallback(
     async (subjectId: SubjectId, unit: UnitInfo, mode: DifficultyLevel | 'full') => {
-      const all = await ContentLoader.loadQuestionsByPath(unit.questionFile);
-      const selected = mode === 'full' ? all : all.filter((q) => q.difficulty === mode);
+      const selected = await QuestionRepository.getUnitQuestions(subjectId, unit.id, mode);
       const stageCfg = resolveEggyStageConfig(subjectId, unit.order, mode, false);
       SoundService.playStageIntroCue(subjectId, unit.order, stageCfg.layoutStyle, false);
       setNearbyTarget(null);
@@ -547,7 +538,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   );
 
   const startBossQuiz = useCallback(async (subjectId: SubjectId) => {
-    const bossQs = await ContentLoader.loadBossQuestions(subjectId);
+    const bossQs = shuffleQuestions(await ContentLoader.loadBossQuestions(subjectId));
     const sub = subjects.find((s) => s.id === subjectId);
     SoundService.playStageIntroCue(subjectId, 6, 'circular_turntable', true);
     setNearbyTarget(null);
@@ -685,6 +676,27 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     [commitSave]
   );
 
+  // 相似確認題答對後，將原題的錯題紀錄更新為已掌握。
+  const markQuestionMastered = useCallback((questionId: string) => {
+    const now = new Date().toISOString();
+    commitSave((prev) => {
+      const existing = prev.wrongAnswers[questionId];
+      if (!existing) return prev;
+      return {
+        ...prev,
+        wrongAnswers: {
+          ...prev.wrongAnswers,
+          [questionId]: { ...existing, understood: true, reviewStatus: 'mastered', lastReviewedAt: now },
+        },
+        answerRecords: prev.answerRecords.map((record, index) =>
+          index === 0 && record.questionId === questionId
+            ? { ...record, passedSimilarCheck: true }
+            : record
+        ),
+      };
+    });
+  }, [commitSave]);
+
   // 關卡結算：計算星星、更新解鎖進度、發放獎勵並檢查成就/科目獎盃解鎖
   const completeQuizSession = useCallback(
     (payload: {
@@ -692,6 +704,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
       firstTryCorrectCount: number;
       totalQuestions: number;
       studySeconds: number;
+      missionCompleted?: boolean;
     }) => {
       // 結算入口集中防重：即使 UI 因連點或其他呼叫端重複呼叫，也只會發放一次獎勵。
       if (quizSettlementClaimedRef.current) {
@@ -703,7 +716,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
       quizSettlementClaimedRef.current = true;
       const modeKey = activeQuiz.difficulty;
       const cfg = levelConfig.difficultyRewards[modeKey] || levelConfig.difficultyRewards.basic;
-      const passed = payload.accuracyPercent >= levelConfig.passAccuracyThreshold;
+      const passed = payload.accuracyPercent >= levelConfig.passAccuracyThreshold && payload.missionCompleted !== false;
       const earnedStars =
         payload.accuracyPercent >= levelConfig.starThresholds.threeStars
           ? 3
@@ -770,22 +783,26 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
             lastPlayedAt: new Date().toISOString(),
           };
 
-          // 過關後自動解鎖同科目下一個單元
+          // 下一單元需先通過本關，且本科目前面關卡累積至少每關 2 顆星。
           if (passed) {
             const idx = subUnits.findIndex((u) => u.id === unitId);
             if (idx >= 0 && idx + 1 < subUnits.length) {
-              const nextU = subUnits[idx + 1];
-              const existingNext = nextProgress[nextU.id] || {
-                unitId: nextU.id,
-                subjectId: activeQuiz.subjectId,
-                unlocked: true,
-                completedDifficulties: [],
-                bestStars: 0,
-                bestAccuracy: 0,
-                attempts: 0,
-                chestClaimed: false,
-              };
-              nextProgress[nextU.id] = { ...existingNext, unlocked: true };
+              const earnedPriorStars = subUnits.slice(0, idx + 1).reduce((sum, u) => sum + (nextProgress[u.id]?.bestStars || 0), 0);
+              const requiredStars = (idx + 1) * 2;
+              if (earnedPriorStars >= requiredStars) {
+                const nextU = subUnits[idx + 1];
+                const existingNext = nextProgress[nextU.id] || {
+                  unitId: nextU.id,
+                  subjectId: activeQuiz.subjectId,
+                  unlocked: false,
+                  completedDifficulties: [],
+                  bestStars: 0,
+                  bestAccuracy: 0,
+                  attempts: 0,
+                  chestClaimed: false,
+                };
+                nextProgress[nextU.id] = { ...existingNext, unlocked: true };
+              }
             }
           }
 
@@ -1018,6 +1035,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     startMockExam,
     exitQuizToChapterOrLobby,
     recordQuestionOutcome,
+    markQuestionMastered,
     completeQuizSession,
     markWrongAnswerReviewed,
     claimUnitChest,

@@ -95,7 +95,7 @@ export const ChapterMapScreen: React.FC = () => {
           </div>
           <div className="text-right">
             <div className="text-xs font-black text-[#8A5E24]">總共有 {units.length} 個單元 × 15 題</div>
-            <div className="text-sm font-bold text-[#8A6D40]">完成任意難度即可領取通關寶箱與解鎖下一關！</div>
+            <div className="text-sm font-bold text-[#8A6D40]">完成答題與任務後，下一關需本科目前面關卡累積達標星星才解鎖。</div>
           </div>
         </div>
 
@@ -103,7 +103,12 @@ export const ChapterMapScreen: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {units.map((u, idx) => {
             const rec = save.progress[u.id];
-            const isUnlocked = idx === 0 || unlockPreview || Boolean(rec?.unlocked);
+            const previousUnits = units.slice(0, idx);
+            const previousStars = previousUnits.reduce((sum, previousUnit) => sum + (save.progress[previousUnit.id]?.bestStars || 0), 0);
+            const requiredStars = idx * 2;
+            const previousUnitsCompleted = previousUnits.every((previousUnit) => (save.progress[previousUnit.id]?.completedDifficulties.length || 0) > 0);
+            const starGatePassed = idx === 0 || (previousUnitsCompleted && previousStars >= requiredStars);
+            const isUnlocked = idx === 0 || unlockPreview || Boolean(rec?.unlocked) || starGatePassed;
             const completedCount = rec?.completedDifficulties.length || 0;
             const stars = rec?.bestStars || 0;
             const hasWeakKp = u.knowledgePoints.some((kp) =>
@@ -165,7 +170,9 @@ export const ChapterMapScreen: React.FC = () => {
                     ) : (
                       <span className="inline-flex items-center gap-1 text-slate-500">
                         <Lock className="w-3.5 h-3.5" />
-                        通過第 {idx} 關任意難度後解鎖
+                        {previousUnitsCompleted
+                          ? `還需本科目前面關卡累積 ${Math.max(0, requiredStars - previousStars)} 顆星星（門檻 ${requiredStars} 顆）`
+                          : `先通過第 ${idx} 關，再累積達到 ${requiredStars} 顆星星`}
                       </span>
                     )}
                   </div>

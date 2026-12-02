@@ -1,4 +1,5 @@
 import { DifficultyLevel, SubjectId } from '../types/learniverse';
+import type { EggyActionStats } from '../components/three/EggyInteractables3D';
 
 /** 蛋仔派對風格七大互動機關玩法 */
 export type EggyMechanicType =
@@ -345,6 +346,55 @@ const MECHANIC_META: Record<
     tip: '跳過雙層巨型黃金擺錘與彈力墊，在皇冠擂台決戰知識魔王！',
   },
 };
+
+/** 關卡 3D 動作指定任務種類（對應 EggyActionStats 欄位） */
+export type StageMissionStat = 'coins' | 'crates' | 'switches' | 'goals';
+
+export interface StageMission {
+  stat: StageMissionStat;
+  emoji: string;
+  title: string;
+  howTo: string;
+}
+
+/** 蛋仔派對四種全場景通關指定任務（必須完成場景內生成的全部指定數量） */
+export const STAGE_MISSIONS: StageMission[] = [
+  { stat: 'coins', emoji: '🪙', title: '收集場景全部金幣', howTo: '沿著整條 3D 賽道奔跑與跳躍，把場上的旋轉金幣全部收齊！' },
+  { stat: 'crates', emoji: '📦', title: '撞破場景全部驚喜箱', howTo: '用滾動衝刺（Shift）或二段跳踩踏，把場上木箱全部撞破！' },
+  { stat: 'switches', emoji: '🔘', title: '踩亮場景全部機關開關', howTo: '探索整個 3D 關卡，把散落各處的粉紅開關全部踩成綠燈！' },
+  { stat: 'goals', emoji: '⚽', title: '星星射門＋收齊全金幣', howTo: '踢推星星球進球門得分 1 次，並把沿途全部金幣收齊！' },
+];
+
+/** 依科目與單元順序取得本關指定必解的 3D 動作任務 */
+export function resolveStageMission(subjectId: SubjectId, unitOrder?: number | null): StageMission {
+  if (unitOrder && unitOrder > 0) {
+    return STAGE_MISSIONS[Math.abs(unitOrder - 1) % STAGE_MISSIONS.length];
+  }
+  const offset = Math.max(0, ['chinese', 'english', 'math', 'social', 'science'].indexOf(subjectId));
+  return STAGE_MISSIONS[offset % STAGE_MISSIONS.length];
+}
+
+/** 判斷目前 3D 場景互動數據是否已達成全場景通關目標 */
+export function isStageMissionDone(mission: StageMission, stats: EggyActionStats): boolean {
+  if (mission.stat === 'coins') {
+    return stats.totalCoins > 0 && stats.coins >= stats.totalCoins;
+  }
+  if (mission.stat === 'crates') {
+    return stats.totalCrates > 0 && stats.crates >= stats.totalCrates;
+  }
+  if (mission.stat === 'switches') {
+    return stats.totalSwitches > 0 && stats.switches >= stats.totalSwitches;
+  }
+  return stats.goals >= Math.max(1, stats.totalGoals) && stats.coins >= stats.totalCoins;
+}
+
+/** 格式化顯示當前 3D 關卡任務的完成進度比例文字 */
+export function getStageMissionProgressText(mission: StageMission, stats: EggyActionStats): string {
+  if (mission.stat === 'coins') return `${stats.coins} / ${stats.totalCoins} 枚`;
+  if (mission.stat === 'crates') return `${stats.crates} / ${stats.totalCrates} 個`;
+  if (mission.stat === 'switches') return `${stats.switches} / ${stats.totalSwitches} 個`;
+  return `⚽ ${stats.goals}/${Math.max(1, stats.totalGoals)}・🪙 ${stats.coins}/${stats.totalCoins}`;
+}
 
 /** 依「科目 × 章節順序 × 難度 × 是否魔王關」動態解析蛋仔派對玩法與精緻美術佈景 */
 export function resolveEggyStageConfig(

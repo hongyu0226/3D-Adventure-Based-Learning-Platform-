@@ -453,7 +453,7 @@
     "knowledgePointName": "人物情緒與行為轉折",
     "difficulty": "intermediate",
     "type": "singleChoice",
-    "question": "根據上段情節與動作描寫，布萊恩能夠在第二次嘗試取得成功的關鍵情緒與方法轉折為何？",
+    "question": "根據《飢渴好「火」伴》的情節與動作描寫，布萊恩能夠在最後一次嘗試取得成功的關鍵情緒與方法轉折為何？",
     "media": null,
     "options": [
       {
@@ -814,7 +814,7 @@
     "knowledgePointName": "心理感受摹寫修辭",
     "difficulty": "intermediate",
     "type": "singleChoice",
-    "question": "當文章描寫等待火花引燃時：「他的心像懸在半空中的石頭，七上八下地跳個不停，連指尖都緊繃發抖。」這段話結合了哪兩種寫作手法？",
+    "question": "下列句子：「他的心像懸在半空中的石頭，七上八下地跳個不停，連指尖都緊繃發抖。」這個句子結合了哪兩種寫作手法？",
     "media": null,
     "options": [
       {
@@ -890,7 +890,7 @@
     "knowledgePointName": "課文文句深度推論",
     "difficulty": "challenge",
     "type": "singleChoice",
-    "question": "閱讀偵探推論：明明主角還沒吃到任何食物或喝到水，為什麼火光一升起，「飢渴與孤單似乎都退了一步」？",
+    "question": "明明主角還沒吃到任何食物或喝到水，為什麼火光一升起，他的飢餓、口渴與孤單感好像都減輕了？",
     "media": null,
     "options": [
       {
@@ -967,7 +967,7 @@
     "knowledgePointName": "求生要素與學習遷移",
     "difficulty": "challenge",
     "type": "singleChoice",
-    "question": "如果把《飢渴好「火」伴》中布萊恩生火成功的三個要素對應到「解決學習難題」，乙組最符合哪兩項核心特質？",
+    "question": "如果把《飢渴好「火」伴》中布萊恩生火成功的三個要素對應到「解決學習難題」，最符合哪兩項核心特質？",
     "media": null,
     "options": [
       {
@@ -980,7 +980,7 @@
       },
       {
         "id": "C",
-        "text": "冷靜拆解失敗線索（畫圖檢視條件）與不輕言放棄的實驗修正精神"
+        "text": "冷靜拆解失敗線索（檢討原因）與不輕言放棄的實驗修正精神"
       },
       {
         "id": "D",

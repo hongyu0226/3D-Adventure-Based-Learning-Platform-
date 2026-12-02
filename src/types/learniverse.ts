@@ -180,6 +180,7 @@ export interface PlayerProfile {
   xp: number;
   xpToNext: number;
   stars: number;
+  totalStarsEarned?: number; // 歷來取得的星星總數，消費不會減少
   coins: number;
   avatarColor: string;
   appearance: CharacterAppearance;
@@ -247,6 +248,7 @@ export interface RewardCatalogItem {
   category: 'outfit' | 'hair' | 'hat' | 'accessory' | 'backpack' | 'shoes' | 'furniture' | 'trophy' | 'houseStyle';
   description: string;
   priceCoins: number;
+  priceStars?: number;
   unlockConditionText: string;
   color: string;
   icon: string;
@@ -344,38 +346,35 @@ export interface LearniverseBackupBundle {
   claimedAchievements: string[];
   rewardTransactions: RewardTransaction[];
   dailyTaskState: DailyTaskState;
+  activeDates?: string[];
 }
 
 // Zod 結構驗證器（供 JsonValidator 與 BackupService 使用）
+const SubjectIdSchema = z.enum(['chinese', 'english', 'math', 'social', 'science']);
+const QuestionOptionSchema = z.object({ id: z.string().min(1), text: z.string().min(1) });
+const VisualDiagramKindSchema = z.enum([
+  'math-sum-diff', 'math-circle', 'math-sector', 'math-scale', 'math-interval', 'math-combo',
+  'science-animal', 'science-compass', 'science-electromagnet', 'english-phonics',
+  'english-dialogue', 'chinese-story', 'social-civic',
+]);
+
 export const QuestionSchema = z.object({
   id: z.string().min(3),
-  subjectId: z.enum(['chinese', 'english', 'math', 'social', 'science']),
+  subjectId: SubjectIdSchema,
   unitId: z.string().min(2),
   knowledgePointId: z.string().min(2),
   knowledgePointName: z.string().min(1),
   difficulty: z.enum(['basic', 'intermediate', 'challenge']),
-  type: z.enum([
-    'singleChoice',
-    'trueFalse',
-    'fillBlank',
-    'ordering',
-    'listening',
-    'spelling',
-  ]),
+  type: z.enum(['singleChoice', 'trueFalse', 'fillBlank', 'ordering', 'listening', 'spelling']),
   question: z.string().min(1),
   readingPassage: z.string().optional(),
   audioText: z.string().optional(),
   media: z.string().nullable(),
-  options: z.array(
-    z.object({
-      id: z.string(),
-      text: z.string(),
-    })
-  ),
+  options: z.array(QuestionOptionSchema),
   answer: z.object({
     correctOptionId: z.string().optional(),
-    acceptableText: z.array(z.string()).optional(),
-    orderedIds: z.array(z.string()).optional(),
+    acceptableText: z.array(z.string().min(1)).optional(),
+    orderedIds: z.array(z.string().min(1)).optional(),
   }),
   hint: z.string().min(1),
   explanation: z.object({
@@ -383,18 +382,20 @@ export const QuestionSchema = z.object({
     steps: z.array(z.string()).min(1),
     whyCorrect: z.string().min(1),
     wrongOptionsReason: z.record(z.string(), z.string()),
-    visualDiagram: z
-      .object({
-        kind: z.any(),
-        params: z.record(z.string(), z.union([z.string(), z.number()])).optional(),
-        caption: z.string(),
-      })
-      .optional(),
+    visualDiagram: z.object({
+      kind: VisualDiagramKindSchema,
+      params: z.record(z.string(), z.union([z.string(), z.number()])).optional(),
+      caption: z.string().min(1),
+    }).optional(),
     similarQuestion: z.object({
       prompt: z.string().min(1),
-      options: z.array(z.object({ id: z.string(), text: z.string() })).min(2),
+      options: z.array(QuestionOptionSchema).min(2),
       correctOptionId: z.string().min(1),
       feedback: z.string().min(1),
+    }).superRefine((similar, ctx) => {
+      if (!similar.options.some((option) => option.id === similar.correctOptionId)) {
+        ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['correctOptionId'], message: '相似題正確答案必須存在於 options' });
+      }
     }),
   }),
   source: z.object({
@@ -405,7 +406,57 @@ export const QuestionSchema = z.object({
     reviewStatus: z.enum(['Draft', 'Pending', 'Verified', 'Published', 'Rejected']),
     verifiedBy: z.string().min(1),
   }),
+}).superRefine((question, ctx) => {
+  const optionIds = question.options.map((option) => option.id);
+  if (new Set(optionIds).size !== optionIds.length) {
+    ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['options'], message: '選項 ID 不可重複' });
+  }
+  if (['singleChoice', 'trueFalse', 'listening'].includes(question.type)) {
+    if (question.options.length < 2) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['options'], message: '選擇題至少需要兩個選項' });
+    if (!question.answer.correctOptionId || !optionIds.includes(question.answer.correctOptionId)) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['answer', 'correctOptionId'], message: '正確選項 ID 必須存在於 options' });
+    }
+  }
+  if (['fillBlank', 'spelling'].includes(question.type) && !(question.answer.acceptableText?.length)) {
+    ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['answer', 'acceptableText'], message: '填空／拼字題至少需要一個可接受答案' });
+  }
+  if (question.type === 'ordering') {
+    const ordered = question.answer.orderedIds || [];
+    if (question.options.length < 2 || ordered.length !== question.options.length ||
+        new Set(ordered).size !== ordered.length || ordered.some((id) => !optionIds.includes(id))) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['answer', 'orderedIds'], message: '排序答案必須與選項 ID 一一對應' });
+    }
+  }
 });
+
+const UnitProgressSchema = z.object({
+  unitId: z.string(), subjectId: SubjectIdSchema, unlocked: z.boolean(),
+  completedDifficulties: z.array(z.enum(['basic', 'intermediate', 'challenge'])),
+  bestStars: z.number().int().min(0).max(3), bestAccuracy: z.number().min(0).max(100),
+  attempts: z.number().int().min(0), chestClaimed: z.boolean(), bossCleared: z.boolean().optional(),
+  lastPlayedAt: z.string().optional(),
+});
+const AnswerRecordSchema = z.object({
+  id: z.string(), questionId: z.string(), subjectId: SubjectIdSchema, unitId: z.string(),
+  knowledgePointId: z.string(), difficulty: z.enum(['basic', 'intermediate', 'challenge']),
+  firstAttemptAnswer: z.string(), secondAttemptAnswer: z.string().optional(),
+  isCorrectFirstTry: z.boolean(), isCorrectFinal: z.boolean(), usedHint: z.boolean(),
+  viewedExplanation: z.boolean(), passedSimilarCheck: z.boolean(), answeredAt: z.string(),
+});
+const WrongAnswerSchema = z.object({
+  id: z.string(), questionId: z.string(), subjectId: SubjectIdSchema, unitId: z.string(),
+  knowledgePointId: z.string(), knowledgePointName: z.string(), firstAttemptAnswer: z.string(),
+  secondAttemptAnswer: z.string().optional(), usedHint: z.boolean(), viewedExplanation: z.boolean(),
+  understood: z.boolean(), reviewStatus: z.enum(['pending', 'reviewed', 'mastered']),
+  practiceCount: z.number().int().min(0), lastWrongAt: z.string(), lastReviewedAt: z.string().optional(),
+});
+const PlacedItemSchema = z.object({ instanceId: z.string(), itemId: z.string(), x: z.number(), z: z.number(), rotationY: z.number() });
+const RewardTransactionSchema = z.object({
+  id: z.string(), sourceKey: z.string(), sourceLabel: z.string(),
+  type: z.enum(['xp', 'coins', 'stars', 'item']), amount: z.number(),
+  itemId: z.string().optional(), createdAt: z.string(),
+});
+const DailyTaskProgressSchema = z.object({ templateId: z.string(), progress: z.number().min(0), claimed: z.boolean() });
 
 export const BackupBundleSchema = z.object({
   schemaVersion: z.string().min(1),
@@ -417,6 +468,7 @@ export const BackupBundleSchema = z.object({
     xp: z.number().min(0),
     xpToNext: z.number().min(1),
     stars: z.number().min(0),
+    totalStarsEarned: z.number().min(0).optional(),
     coins: z.number().min(0),
     avatarColor: z.string(),
     appearance: z.object({
@@ -444,21 +496,22 @@ export const BackupBundleSchema = z.object({
     englishHintLanguage: z.enum(['bilingual', 'english']),
     unlockAllPreview: z.boolean(),
   }),
-  progress: z.record(z.string(), z.any()),
-  answerRecords: z.array(z.any()),
-  wrongAnswers: z.record(z.string(), z.any()),
+  progress: z.record(z.string(), UnitProgressSchema),
+  answerRecords: z.array(AnswerRecordSchema),
+  wrongAnswers: z.record(z.string(), WrongAnswerSchema),
   inventoryIds: z.array(z.string()),
   islandLayout: z.object({
     houseRoofColor: z.string(),
     houseWallColor: z.string(),
     groundTheme: z.enum(['meadow', 'starlight', 'beach']),
-    placedItems: z.array(z.any()),
+    placedItems: z.array(PlacedItemSchema),
     updatedAt: z.string(),
   }),
   claimedAchievements: z.array(z.string()),
-  rewardTransactions: z.array(z.any()),
+  rewardTransactions: z.array(RewardTransactionSchema),
   dailyTaskState: z.object({
     dateKey: z.string(),
-    tasks: z.array(z.any()),
+    tasks: z.array(DailyTaskProgressSchema),
   }),
+  activeDates: z.array(z.string().regex(/^\d{4}-\d{2}-\d{2}$/)).optional(),
 });

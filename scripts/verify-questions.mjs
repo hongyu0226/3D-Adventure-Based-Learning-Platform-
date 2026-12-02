@@ -37,6 +37,9 @@ function validateQuestion(q, fileLabel, seenIds) {
   if (q.type === 'singleChoice' || q.type === 'trueFalse' || q.type === 'listening') {
     assert(Array.isArray(q.options) && q.options.length >= 2, `${q.id} 選擇題選項不足`);
     const ids = q.options.map((o) => o.id);
+    const texts = q.options.map((o) => o.text.trim());
+    assert(new Set(texts).size === texts.length, `${q.id} 出現重複選項文字`);
+    assert(texts.every((text) => !/備選\d+/.test(text)), `${q.id} 含有未完成的備選佔位文字`);
     assert(ids.includes(q.answer.correctOptionId), `${q.id} 正確選項 ${q.answer.correctOptionId} 不在 options 中`);
     for (const opt of q.options) {
       if (opt.id !== q.answer.correctOptionId) {

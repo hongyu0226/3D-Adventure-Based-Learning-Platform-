@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "verify-questions": "node scripts/verify-questions.mjs"
+    "verify-questions": "node scripts/verify-questions.mjs",
+    "test:answer-evaluation": "node scripts/test-answer-evaluation.mjs",
+    "test:schemas": "node scripts/test-json-schemas.mjs",
+    "test:rewards": "node scripts/test-reward-service.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

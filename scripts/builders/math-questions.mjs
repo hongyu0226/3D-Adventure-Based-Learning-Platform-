@@ -63,8 +63,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u1Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -88,6 +88,7 @@ export function buildMathAll() {
         `${fmt(comp)}${unitLabel}`,
         `${fmt(s.mode === 'sum' ? Math.abs(comp - s.base) : s.base + comp)}${unitLabel}`,
         `${fmt(roundTo(s.base * (s.ratio + 2), 2))}${unitLabel}`,
+        `${fmt(roundTo(s.base * (s.mode === 'sum' ? 2 : 0.5), 2))}${unitLabel}`,
       ],
       s.qNum
     );
@@ -149,8 +150,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u1Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -201,8 +202,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u1Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -256,8 +257,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u1Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -335,8 +336,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u1Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -393,8 +394,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u2Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -434,8 +435,8 @@ export function buildMathAll() {
       },
       textbook: '翰林',
       unitName: u2Name,
-      reviewStatus: 'Verified',
-      verifiedBy: '公式程式驗算通過',
+      reviewStatus: 'Pending',
+      verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
     })
   );
 
@@ -497,8 +498,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u2Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -513,11 +514,13 @@ export function buildMathAll() {
     { qNum: 12, type: 'singleChoice', q: '把正方形內接一個最大的圓（正方形邊長為 10 公分），這個圓的圓周長大約是多少公分？', ans: 31.4, wrong: [40, 15.7, 62.8], unit: '公分', steps: ['正方形內最大的圓，其直徑等於正方形邊長 10 公分。', '圓周長 ＝ 10 × 3.14 ＝ 31.4 公分。'] },
   ];
   for (const item of u2Inter) {
-    const { options, correctOptionId } = buildChoiceOptions(
-      `${fmt(item.ans)} ${item.unit}`,
-      (item.wrong || [10, 20, 30]).map((w) => `${fmt(w)} ${item.unit}`),
-      item.qNum
-    );
+    const { options, correctOptionId } = item.type === 'fillBlank'
+      ? { options: [], correctOptionId: '' }
+      : buildChoiceOptions(
+          `${fmt(item.ans)} ${item.unit}`,
+          (item.wrong || [10, 20, 30]).map((w) => `${fmt(w)} ${item.unit}`),
+          item.qNum
+        );
     u2.push(
       makeQuestion({
         id: `MATH-U02-Q0${String(item.qNum).padStart(2, '0')}`,
@@ -549,8 +552,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u2Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -624,8 +627,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u2Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -691,8 +694,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u3Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -733,8 +736,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u3Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -773,8 +776,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u3Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -818,8 +821,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u3Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -882,8 +885,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u3Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -968,8 +971,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u4Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -1009,8 +1012,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u4Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -1076,8 +1079,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u5Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -1115,8 +1118,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u5Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -1182,8 +1185,8 @@ export function buildMathAll() {
           },
           textbook: '翰林',
           unitName: u6Name,
-          reviewStatus: 'Verified',
-          verifiedBy: '公式程式驗算通過',
+          reviewStatus: 'Pending',
+          verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
         })
       );
       continue;
@@ -1221,8 +1224,8 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: u6Name,
-        reviewStatus: 'Verified',
-        verifiedBy: '公式程式驗算通過',
+        reviewStatus: 'Pending',
+        verifiedBy: '待逐題人工審核；現有程式檢查不等同內容驗證',
       })
     );
   }
@@ -1288,7 +1291,7 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: '翰林六上數學期末綜合魔王關',
-        reviewStatus: 'Verified',
+        reviewStatus: 'Pending',
         verifiedBy: '公式程式驗算通過（臺灣國小六上兩量和倍少考古題）',
       })
     );
@@ -1351,7 +1354,7 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: '翰林六上數學期末綜合魔王關',
-        reviewStatus: 'Verified',
+        reviewStatus: 'Pending',
         verifiedBy: '公式程式驗算通過（圓周長滾動距離經典考題）',
       })
     );
@@ -1419,7 +1422,7 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: '翰林六上數學期末綜合魔王關',
-        reviewStatus: 'Verified',
+        reviewStatus: 'Pending',
         verifiedBy: '公式程式驗算通過（臺灣國小六上扇形複合周長高頻錯題）',
       })
     );
@@ -1483,7 +1486,7 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: '翰林六上數學期末綜合魔王關',
-        reviewStatus: 'Verified',
+        reviewStatus: 'Pending',
         verifiedBy: '公式程式驗算通過（比例尺面積轉換必考陷阱題）',
       })
     );
@@ -1548,7 +1551,7 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: '翰林六上數學期末綜合魔王關',
-        reviewStatus: 'Verified',
+        reviewStatus: 'Pending',
         verifiedBy: '公式程式驗算通過（植樹間隔單雙側混合考題）',
       })
     );
@@ -1609,7 +1612,7 @@ export function buildMathAll() {
         },
         textbook: '翰林',
         unitName: '翰林六上數學期末綜合魔王關',
-        reviewStatus: 'Verified',
+        reviewStatus: 'Pending',
         verifiedBy: '公式程式驗算通過（移動相等和差問題段考經典題）',
       })
     );

@@ -21,6 +21,7 @@ export interface PlayerSaveData {
   claimedAchievements: string[];
   rewardTransactions: RewardTransaction[];
   dailyTaskState: DailyTaskState;
+  activeDates: string[];
 }
 
 const PROFILES_INDEX_KEY = 'learniverse_profiles_index_v1';
@@ -91,7 +92,10 @@ function openIdb(): Promise<IDBDatabase> {
         db.createObjectStore(IDB_STORE, { keyPath: 'profileId' });
       }
     };
-    req.onsuccess = () => resolve(req.result);
+    req.onsuccess = () => {
+      req.result.onversionchange = () => req.result.close();
+      resolve(req.result);
+    }
     req.onerror = () => reject(req.error || new Error('開啟本機資料庫失敗'));
   });
 }
@@ -158,12 +162,17 @@ class LocalDatabaseService {
         const tx = db.transaction(IDB_STORE, 'readwrite');
         const store = tx.objectStore(IDB_STORE);
         store.put({ profileId: save.profile.id, payload: save });
-        tx.oncomplete = () => resolve();
-        tx.onerror = () => reject(tx.error || new Error('儲存 IndexedDB 失敗'));
+        tx.oncomplete = () => { db.close(); resolve(); };
+        tx.onerror = () => { db.close(); reject(tx.error || new Error('儲存 IndexedDB 失敗')); };
+        tx.onabort = () => { db.close(); reject(tx.error || new Error('IndexedDB 儲存交易已中止')); };
       });
-    } catch {
-      // 若瀏覽器環境禁用 IndexedDB，則退回使用 localStorage 備援
-      localStorage.setItem(`learniverse_fallback_${save.profile.id}`, JSON.stringify(save));
+    } catch (idbError) {
+      // IndexedDB 不可用時改用 localStorage；若備援也失敗，保留明確錯誤供 UI 提示。
+      try {
+        localStorage.setItem(`learniverse_fallback_${save.profile.id}`, JSON.stringify(save));
+      } catch (fallbackError) {
+        throw new Error(`玩家資料儲存失敗（IndexedDB：${String(idbError)}；localStorage：${String(fallbackError)}）`);
+      }
     }
   }
 
@@ -177,6 +186,9 @@ class LocalDatabaseService {
         const req = store.get(profileId);
         req.onsuccess = () => resolve(req.result);
         req.onerror = () => reject(req.error || new Error('讀取 IndexedDB 失敗'));
+        tx.oncomplete = () => db.close();
+        tx.onerror = () => db.close();
+        tx.onabort = () => db.close();
       });
       if (record?.payload) {
         return this.normalizeLoadedSave(record.payload, profileId);
@@ -195,24 +207,26 @@ class LocalDatabaseService {
 
   // 刪除本機玩家檔案
   async deletePlayerData(profileId: string): Promise<void> {
-    const remaining = this.listLocalProfiles().filter((p) => p.id !== profileId);
-    localStorage.setItem(PROFILES_INDEX_KEY, JSON.stringify(remaining));
-    localStorage.removeItem(`${SETTINGS_PREFIX}${profileId}`);
-    localStorage.removeItem(`learniverse_fallback_${profileId}`);
-    if (this.getActiveProfileId() === profileId) {
-      this.setActiveProfileId(null);
+    const errors: string[] = [];
+    try {
+      const remaining = this.listLocalProfiles().filter((p) => p.id !== profileId);
+      localStorage.setItem(PROFILES_INDEX_KEY, JSON.stringify(remaining));
+    } catch (error) { errors.push(`檔案索引：${String(error)}`); }
+    for (const key of [`${SETTINGS_PREFIX}${profileId}`, `learniverse_fallback_${profileId}`]) {
+      try { localStorage.removeItem(key); } catch (error) { errors.push(`${key}：${String(error)}`); }
     }
+    if (this.getActiveProfileId() === profileId) this.setActiveProfileId(null);
     try {
       const db = await openIdb();
       await new Promise<void>((resolve, reject) => {
         const tx = db.transaction(IDB_STORE, 'readwrite');
         tx.objectStore(IDB_STORE).delete(profileId);
-        tx.oncomplete = () => resolve();
-        tx.onerror = () => reject(tx.error);
+        tx.oncomplete = () => { db.close(); resolve(); };
+        tx.onerror = () => { db.close(); reject(tx.error || new Error('刪除 IndexedDB 資料失敗')); };
+        tx.onabort = () => { db.close(); reject(tx.error || new Error('刪除 IndexedDB 交易中止')); };
       });
-    } catch {
-      // 忽略錯誤
-    }
+    } catch (error) { errors.push(`IndexedDB：${String(error)}`); }
+    if (errors.length) throw new Error(`部分玩家資料未能完整刪除：${errors.join('；')}`);
   }
 
   // 舊版存檔遷移：補齊新增欄位、修復缺失的巢狀物件，避免讀取舊資料時直接崩潰。
@@ -241,6 +255,7 @@ class LocalDatabaseService {
       xp: Math.max(0, Number(rawProfile.xp) || 0),
       xpToNext: Math.max(1, Number(rawProfile.xpToNext) || 100),
       stars: Math.max(0, Number(rawProfile.stars) || 0),
+      totalStarsEarned: Math.max(0, Number(rawProfile.totalStarsEarned) || Number(rawProfile.stars) || 0),
       coins: Math.max(0, Number(rawProfile.coins) || 0),
       avatarColor: rawProfile.avatarColor || rawAppearance.bodyColor || defaultAppearance.bodyColor,
       appearance: { ...defaultAppearance, ...rawAppearance },
@@ -250,7 +265,8 @@ class LocalDatabaseService {
       completedTutorial: Boolean(rawProfile.completedTutorial),
     };
 
-    const settings = { ...createDefaultSettings(), ...(raw.settings || {}) };
+    // 每次重新載入網頁時，畫質預設回到高畫質；使用者可在本次遊玩期間切換模式。
+    const settings = { ...createDefaultSettings(), ...(raw.settings || {}), graphicsQuality: 'high' as const };
     // 依玩家檔案獨立進行背景音樂與音量一次性升版遷移，確保老玩家一進遊戲就能清楚聽到背景音樂
     try {
       const v2Key = `${BGM_DEFAULT_MIGRATED_KEY}_v2_${profile.id}`;
@@ -286,6 +302,7 @@ class LocalDatabaseService {
       claimedAchievements: Array.isArray(raw.claimedAchievements) ? raw.claimedAchievements : [],
       rewardTransactions: Array.isArray(raw.rewardTransactions) ? raw.rewardTransactions : [],
       dailyTaskState,
+      activeDates: Array.isArray(raw.activeDates) ? [...new Set(raw.activeDates.filter((d): d is string => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)))].sort().slice(-400) : [],
     };
   }
 }

@@ -79,8 +79,8 @@
       "grade": 6,
       "unit": "翰林六上數學期末綜合魔王關",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過（臺灣國小六上兩量和倍少考古題）"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -161,8 +161,8 @@
       "grade": 6,
       "unit": "翰林六上數學期末綜合魔王關",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過（圓周長滾動距離經典考題）"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -240,8 +240,8 @@
       "grade": 6,
       "unit": "翰林六上數學期末綜合魔王關",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過（臺灣國小六上扇形複合周長高頻錯題）"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -318,8 +318,8 @@
       "grade": 6,
       "unit": "翰林六上數學期末綜合魔王關",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過（比例尺面積轉換必考陷阱題）"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -402,8 +402,8 @@
       "grade": 6,
       "unit": "翰林六上數學期末綜合魔王關",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過（植樹間隔單雙側混合考題）"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -480,8 +480,8 @@
       "grade": 6,
       "unit": "翰林六上數學期末綜合魔王關",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過（移動相等和差問題段考經典題）"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   }
 ]

@@ -20,15 +20,17 @@ export const useSweetAlert = () => {
 };
 
 export const SweetAlertProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [pending, setPending] = useState<PendingConfirm | null>(null);
+  const [queue, setQueue] = useState<PendingConfirm[]>([]);
+  const pending = queue[0] || null;
 
   const confirm = useCallback((options: ConfirmOptions) => new Promise<boolean>((resolve) => {
-    setPending({ ...options, resolve });
+    setQueue((current) => [...current, { ...options, resolve }]);
   }), []);
 
   const close = (accepted: boolean) => {
-    pending?.resolve(accepted);
-    setPending(null);
+    if (!pending) return;
+    pending.resolve(accepted);
+    setQueue((current) => current.slice(1));
   };
 
   useEffect(() => {

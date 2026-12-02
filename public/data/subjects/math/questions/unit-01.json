@@ -82,8 +82,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -103,7 +103,7 @@
       },
       {
         "id": "B",
-        "text": "360 元（備選3）"
+        "text": "480 元"
       },
       {
         "id": "C",
@@ -128,7 +128,7 @@
       "whyCorrect": "先求倍數和再乘以基準量，可得正確結果 360 元。",
       "wrongOptionsReason": {
         "A": "「600 元」不是依題目條件得到的結果。本題要處理的是「兩量和問題」：哥哥的零用錢是 240元，弟弟的零用錢是哥哥的零用錢的 0.5 倍，請問兩者合起來一共有多少？；正確結果／作法為「360 元」。請把已知條件、要求的量與運算順序重新列出，再檢查是否混用了不同的量或漏掉步驟。",
-        "B": "「360 元（備選3）」不是依題目條件得到的結果。本題要處理的是「兩量和問題」：哥哥的零用錢是 240元，弟弟的零用錢是哥哥的零用錢的 0.5 倍，請問兩者合起來一共有多少？；正確結果／作法為「360 元」。請把已知條件、要求的量與運算順序重新列出，再檢查是否混用了不同的量或漏掉步驟。",
+        "B": "「480 元」是把弟弟的零用錢誤當成與哥哥相同，未使用題目提供的 0.5 倍條件。",
         "D": "「120 元」不是依題目條件得到的結果。本題要處理的是「兩量和問題」：哥哥的零用錢是 240元，弟弟的零用錢是哥哥的零用錢的 0.5 倍，請問兩者合起來一共有多少？；正確結果／作法為「360 元」。請把已知條件、要求的量與運算順序重新列出，再檢查是否混用了不同的量或漏掉步驟。"
       },
       "visualDiagram": {
@@ -169,8 +169,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -256,8 +256,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -343,8 +343,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -430,8 +430,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -517,8 +517,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -586,8 +586,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -673,8 +673,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -760,8 +760,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -847,8 +847,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -916,8 +916,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -984,8 +984,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -1071,8 +1071,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -1158,8 +1158,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -1246,8 +1246,8 @@
       "grade": 6,
       "unit": "5-2、5-3：兩量和問題、兩量差問題",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   }
 ]

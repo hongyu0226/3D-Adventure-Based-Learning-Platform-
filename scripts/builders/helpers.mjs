@@ -30,8 +30,8 @@ export function buildChoiceOptions(correctText, distractors, seed = 0) {
       uniqueDistractors.push(d);
     }
   }
-  while (uniqueDistractors.length < 3) {
-    uniqueDistractors.push(`${correctText}（備選${uniqueDistractors.length + 1}）`);
+  if (uniqueDistractors.length < 3) {
+    throw new Error(`題目誘答不足：正確答案「${correctText}」只有 ${uniqueDistractors.length} 個不重複誘答，請補足三個有意義的錯誤選項。`);
   }
   const pool = [
     { text: correctText, isCorrect: true },

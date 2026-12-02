@@ -74,6 +74,7 @@ export function grantRewards(
 
   if (opts.stars && opts.stars > 0) {
     nextProfile.stars += opts.stars;
+    nextProfile.totalStarsEarned = (nextProfile.totalStarsEarned ?? save.profile.stars) + opts.stars;
     newTx.push({
       id: `tx_${Date.now()}_star_${Math.random().toString(36).slice(2, 6)}`,
       sourceKey: opts.sourceKey,
@@ -125,8 +126,22 @@ export function computeAchievementProgress(save: PlayerSaveData, metric: AchType
       return save.islandLayout.placedItems.length;
     case 'bossCleared':
       return Object.values(save.progress).filter((p) => p.bossCleared).length;
-    case 'streakDays':
-      return save.dailyTaskState.tasks.some((t) => t.progress > 0) ? 1 : 0;
+    case 'streakDays': {
+      const activeDates = new Set(save.activeDates || []);
+      const today = new Date();
+      let streak = 0;
+      // 今日尚未活動時，允許沿用昨天結束的連續紀錄；一旦超過一天即歸零。
+      const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
+      const cursor = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+      if (!activeDates.has(todayKey)) cursor.setDate(cursor.getDate() - 1);
+      while (streak < 400) {
+        const key = `${cursor.getFullYear()}-${String(cursor.getMonth() + 1).padStart(2, '0')}-${String(cursor.getDate()).padStart(2, '0')}`;
+        if (!activeDates.has(key)) break;
+        streak += 1;
+        cursor.setDate(cursor.getDate() - 1);
+      }
+      return streak;
+    }
     default:
       return 0;
   }

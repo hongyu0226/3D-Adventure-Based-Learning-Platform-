@@ -71,8 +71,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -137,8 +137,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -221,8 +221,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -233,12 +233,12 @@
     "knowledgePointName": "圓周長計算",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "一個半徑為 5 公分的圓形盤子，圓周長大約是多少公分？（圓周率以 3.14 計算）",
+    "question": "一個半徑為 7 公分的圓形盤子，圓周長大約是多少公分？（圓周率以 3.14 計算）",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "31.4 公分"
+        "text": "43.96 公分"
       },
       {
         "id": "B",
@@ -305,8 +305,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -389,8 +389,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -473,8 +473,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -531,8 +531,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -607,8 +607,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -683,8 +683,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -760,8 +760,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -818,8 +818,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -830,7 +830,7 @@
     "knowledgePointName": "圓周長進階應用",
     "difficulty": "intermediate",
     "type": "singleChoice",
-    "question": "把正方形內接一個最大的圓（正方形邊長為 10 公分），這個圓的圓周長大約是多少公分？",
+    "question": "在正方形內畫一個最大的圓（正方形邊長為 10 公分），這個圓的圓周長大約是多少公分？",
     "media": null,
     "options": [
       {
@@ -894,8 +894,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -979,8 +979,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -1064,8 +1064,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   },
   {
@@ -1149,8 +1149,8 @@
       "grade": 6,
       "unit": "6-1、6-2：圓周率、圓周長",
       "version": "1.2.0",
-      "reviewStatus": "Verified",
-      "verifiedBy": "公式程式驗算通過"
+      "reviewStatus": "Pending",
+      "verifiedBy": "待逐題人工審核；現有程式檢查不等同內容驗證"
     }
   }
 ]

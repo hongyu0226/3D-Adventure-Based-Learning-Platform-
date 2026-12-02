@@ -89,13 +89,8 @@ export const ChibiBeanMascot: React.FC<ChibiBeanMascotProps> = ({
         }
       }}
     >
+      {/* 保留場景原有的投射陰影；角色本體不再額外繪製圓形腳底陰影 */}
       <group ref={rootRef}>
-        {/* 腳底柔和圓形接觸陰影 */}
-        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.015, 0]} receiveShadow>
-          <circleGeometry args={[0.58, 24]} />
-          <meshBasicMaterial color="#1E2B4D" transparent opacity={0.18} />
-        </mesh>
-
         {/* 蛋仔本體球形軀幹＋經典粉嫩圓形凹框臉盤 */}
         <group position={[0, 0.9, 0]} scale={[1.06, 1.0, 0.96]}>
           <mesh castShadow receiveShadow>
@@ -180,6 +175,18 @@ export const ChibiBeanMascot: React.FC<ChibiBeanMascotProps> = ({
               <meshStandardMaterial color={shoeColors.accent} />
             </mesh>
           )}
+          {appearance.shoesId === 'shoes_dino_claw' && (
+            <>
+              <mesh position={[-0.06, -0.05, 0.25]} rotation={[0.5, 0, 0]}>
+                <coneGeometry args={[0.042, 0.1, 8]} />
+                <meshStandardMaterial color="#FFFDF5" />
+              </mesh>
+              <mesh position={[0.06, -0.05, 0.25]} rotation={[0.5, 0, 0]}>
+                <coneGeometry args={[0.042, 0.1, 8]} />
+                <meshStandardMaterial color="#FFFDF5" />
+              </mesh>
+            </>
+          )}
         </group>
 
         {/* 右腳：短壯小腿＋藏青條紋白短襪＋圓滾滾鞋身與平底鞋墊 */}
@@ -209,6 +216,18 @@ export const ChibiBeanMascot: React.FC<ChibiBeanMascotProps> = ({
               <boxGeometry args={[0.12, 0.05, 0.05]} />
               <meshStandardMaterial color={shoeColors.accent} />
             </mesh>
+          )}
+          {appearance.shoesId === 'shoes_dino_claw' && (
+            <>
+              <mesh position={[-0.06, -0.05, 0.25]} rotation={[0.5, 0, 0]}>
+                <coneGeometry args={[0.042, 0.1, 8]} />
+                <meshStandardMaterial color="#FFFDF5" />
+              </mesh>
+              <mesh position={[0.06, -0.05, 0.25]} rotation={[0.5, 0, 0]}>
+                <coneGeometry args={[0.042, 0.1, 8]} />
+                <meshStandardMaterial color="#FFFDF5" />
+              </mesh>
+            </>
           )}
         </group>
 

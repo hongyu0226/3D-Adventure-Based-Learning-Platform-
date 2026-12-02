@@ -7,6 +7,5 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(self.clients.claim());
 });
 
-self.addEventListener('fetch', (event) => {
-  event.respondWith(fetch(event.request));
-});
+// 不攔截 fetch：此服務工作者不提供離線快取，讓瀏覽器直接處理網路請求，
+// 避免 fetch 失敗時產生未處理的 Service Worker promise rejection。

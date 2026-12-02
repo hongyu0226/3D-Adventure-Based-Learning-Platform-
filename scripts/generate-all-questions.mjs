@@ -13,10 +13,18 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
 
+const forceOverwrite = process.argv.includes('--force');
+
 function writeSubjectData(subjectId, payload) {
   const baseDir = path.join(rootDir, 'public', 'data', 'subjects', subjectId);
   const qDir = path.join(baseDir, 'questions');
   fs.mkdirSync(qDir, { recursive: true });
+
+  const targets = [...Object.keys(payload.units).map((unitKey) => path.join(qDir, `${unitKey}.json`)), path.join(baseDir, 'boss.json')];
+  const existing = targets.filter((target) => fs.existsSync(target));
+  if (existing.length && !forceOverwrite) {
+    throw new Error(`為避免覆蓋人工編修題庫，已停止產生 ${subjectId}。若確認要覆寫，請加上 --force。`);
+  }
 
   for (const [unitKey, questions] of Object.entries(payload.units)) {
     const outPath = path.join(qDir, `${unitKey}.json`);
@@ -35,6 +43,22 @@ function main() {
     social: buildSocialAll(),
     science: buildScienceAll(),
   };
+
+  if (!forceOverwrite) {
+    const existingTargets = [];
+    for (const [subjectId, payload] of Object.entries(builders)) {
+      const baseDir = path.join(rootDir, 'public', 'data', 'subjects', subjectId);
+      for (const unitKey of Object.keys(payload.units)) {
+        const target = path.join(baseDir, 'questions', `${unitKey}.json`);
+        if (fs.existsSync(target)) existingTargets.push(target);
+      }
+      const bossTarget = path.join(baseDir, 'boss.json');
+      if (fs.existsSync(bossTarget)) existingTargets.push(bossTarget);
+    }
+    if (existingTargets.length) {
+      throw new Error(`偵測到 ${existingTargets.length} 個既有題庫檔案。為避免覆蓋人工編修內容，預設停止寫入；確認後請使用 --force。`);
+    }
+  }
 
   let totalUnits = 0;
   let totalQuestions = 0;

@@ -124,7 +124,7 @@ const AppContent: React.FC = () => {
       {screen === 'characterCreation' && <CharacterCreationScreen />}
 
       {screen === 'lobby' && (
-        <SceneErrorBoundary onFallbackToHub={() => setModal('subjectHub')}>
+        <SceneErrorBoundary onFallbackToHub={() => openChapterMap('math')}>
           <MainLobbyScene />
           <MainLobbyHUD />
         </SceneErrorBoundary>

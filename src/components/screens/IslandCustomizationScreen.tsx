@@ -36,6 +36,10 @@ export const IslandCustomizationScreen: React.FC = () => {
     // 限制在島嶼圓盤安全區域內且避開房屋中央
     const dist = Math.hypot(x, z);
     if (dist > 6.5) return;
+    // 房屋位於島嶼中央，保留安全緩衝區避免家具與建築重疊。
+    // 城堡主體與右側鐘樓的保留矩形（世界座標中心約在 z=-2.5）。
+    const insideHouseFootprint = x > -2.05 && x < 3.15 && z > -4.35 && z < -0.65;
+    if (insideHouseFootprint) return;
 
     if (placingItemId) {
       SoundService.playCoin();

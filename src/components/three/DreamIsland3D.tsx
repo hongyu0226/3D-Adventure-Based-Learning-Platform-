@@ -1,5 +1,6 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import { GraphicsQualityController } from './GraphicsQualityController';
 import { OrbitControls, Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, IslandLayout, IslandPlacedItem } from '../../types/learniverse';
@@ -547,14 +548,16 @@ export const DreamIsland3D: React.FC<{
   onPlaceOrMoveTo: (x: number, z: number) => void;
 }> = (props) => {
   const orbitRef = useRef<React.ComponentRef<typeof OrbitControls>>(null);
+  const { save } = useGame();
 
   return (
-    <Canvas shadows camera={{ position: [0, 6.2, 11.5], fov: 46 }}>
+    <Canvas onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save?.settings.graphicsQuality !== 'low'} dpr={save?.settings.graphicsQuality === 'high' ? [1, 2] : save?.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 6.2, 11.5], fov: 46 }}>
+        <GraphicsQualityController quality={save?.settings.graphicsQuality || 'high'} />
       <ResponsivePerspectiveCamera baseFov={46} />
       <color attach="background" args={['#7EC8FF']} />
-      <ambientLight intensity={0.62} color="#FFFDF5" />
-      <hemisphereLight args={['#FFFDF0', '#96D48A', 1.0]} />
-      <directionalLight position={[9, 15, 10]} intensity={1.25} castShadow shadow-bias={-0.0008} />
+      <ambientLight intensity={0.55} color="#FFFDF5" />
+      <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
+      <directionalLight position={[12, 22, 14]} intensity={1.35} color="#FFF7DC" castShadow />
       <Suspense fallback={null}>
         <IslandStage {...props} orbitRef={orbitRef} />
         <OrbitControls

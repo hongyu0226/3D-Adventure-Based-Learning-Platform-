@@ -6,9 +6,14 @@ import { CharacterAppearance, RewardCatalogItem } from '../../types/learniverse'
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
-import { GlossyCoinIcon } from '../ui/MascotIllustrations';
+import { GlossyCoinIcon, GlossyStarIcon } from '../ui/MascotIllustrations';
 import { ChibiBeanMascot } from '../three/ChibiBeanMascot';
-import { ALL_COSTUME_PRESETS, CostumePreset, EXPRESSION_OPTIONS } from '../../data/costumePresets';
+import {
+  ALL_COSTUME_PRESETS,
+  CostumePreset,
+  EXPRESSION_OPTIONS,
+  FANTASY_COSTUME_PRESETS,
+} from '../../data/costumePresets';
 
 const COLORS = ['#FFD043', '#FFE6D4', '#FF98B5', '#71B4FF', '#7FD88E', '#B69CFF'];
 
@@ -87,26 +92,27 @@ export const BackpackModal: React.FC = () => {
     ].filter((id): id is string => Boolean(id));
 
     const uniqueIds = Array.from(new Set(ids));
-    const missingItems: { id: string; priceCoins: number }[] = [];
+    const missingItems: { id: string; priceCoins: number; priceStars?: number }[] = [];
     for (const id of uniqueIds) {
       const catalogItem = rewardMap.get(id);
       if (catalogItem && !isItemOwned(catalogItem)) {
-        missingItems.push({ id: catalogItem.id, priceCoins: catalogItem.priceCoins });
+        missingItems.push({ id: catalogItem.id, priceCoins: catalogItem.priceCoins, priceStars: catalogItem.priceStars || 0 });
       }
     }
     const totalCost = missingItems.reduce((sum, x) => sum + x.priceCoins, 0);
-    return { missingItems, totalCost, allOwned: missingItems.length === 0 };
+    const totalStarCost = missingItems.reduce((sum, x) => sum + (x.priceStars || 0), 0);
+    return { missingItems, totalCost, totalStarCost, allOwned: missingItems.length === 0 };
   };
 
   const handleEquipOrBuy = (item: RewardCatalogItem) => {
     const owned = isItemOwned(item);
     if (!owned) {
       if (item.category === 'trophy') return;
-      if (save.profile.coins < item.priceCoins) {
+      if (save.profile.coins < item.priceCoins || save.profile.stars < (item.priceStars || 0)) {
         SoundService.playWrong();
         return;
       }
-      const ok = buyOrUnlockItem(item.id, item.priceCoins);
+      const ok = buyOrUnlockItem(item.id, item.priceCoins, item.priceStars || 0);
       if (!ok) return;
     } else {
       SoundService.playClick();
@@ -131,7 +137,7 @@ export const BackpackModal: React.FC = () => {
       updateAppearance(preset.appearance);
       return;
     }
-    if (save.profile.coins < info.totalCost) {
+    if (save.profile.coins < info.totalCost || save.profile.stars < info.totalStarCost) {
       SoundService.playWrong();
       return;
     }
@@ -146,14 +152,20 @@ export const BackpackModal: React.FC = () => {
   return (
     <CartoonModal
       title="造型背包與奇幻試衣間"
-      subtitle="收集日常可愛混搭與 12 款奇幻主題造型，點「試穿」可先 360° 預覽喔！（純外觀裝飾，不影響成績公平性）"
+      subtitle={`收集日常可愛混搭與 ${FANTASY_COSTUME_PRESETS.length} 款奇幻主題造型，點「試穿」可先 360° 預覽喔！部分稀有服裝需星星＋金幣解鎖；純外觀裝飾，不影響成績公平性`}
       icon={<Shirt className="w-8 h-8 text-[#FF6B8B]" />}
       onClose={() => setModal(null)}
       maxWidthClass="max-w-6xl"
       headerRight={
-        <div className="navy-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-white text-base font-black">
-          <GlossyCoinIcon className="w-5 h-5" />
-          <span>{save.profile.coins.toLocaleString()}</span>
+        <div className="flex items-center gap-2">
+          <div className="navy-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-white text-base font-black">
+            <GlossyStarIcon className="w-5 h-5" />
+            <span>{save.profile.stars.toLocaleString()}</span>
+          </div>
+          <div className="navy-pill flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-white text-base font-black">
+            <GlossyCoinIcon className="w-5 h-5" />
+            <span>{save.profile.coins.toLocaleString()}</span>
+          </div>
         </div>
       }
     >
@@ -237,12 +249,12 @@ export const BackpackModal: React.FC = () => {
             ))}
           </div>
 
-          {/* 主題全套套裝頁面（5套日常＋12套夢幻奇幻） */}
+          {/* 主題全套套裝頁面（日常混搭與奇幻主題） */}
           {tab === 'presets' && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[420px] overflow-y-auto custom-scroll pr-1">
               {ALL_COSTUME_PRESETS.map((preset) => {
                 const info = getPresetPurchaseInfo(preset);
-                const canAfford = save.profile.coins >= info.totalCost;
+                const canAfford = save.profile.coins >= info.totalCost && save.profile.stars >= info.totalStarCost;
                 const isActive =
                   save.profile.appearance.outfitId === preset.appearance.outfitId &&
                   save.profile.appearance.hatId === preset.appearance.hatId;
@@ -307,7 +319,9 @@ export const BackpackModal: React.FC = () => {
                           }`}
                         >
                           <GlossyCoinIcon className="w-4 h-4" />
-                          {info.totalCost} 解鎖整套
+                          {info.totalCost}
+                          {info.totalStarCost > 0 && <><GlossyStarIcon className="w-4 h-4 ml-1" />{info.totalStarCost}</>}
+                          解鎖整套
                         </button>
                       )}
                     </div>
@@ -360,7 +374,7 @@ export const BackpackModal: React.FC = () => {
               {items.map((item) => {
                 const owned = isItemOwned(item);
                 const equipped = isEquipped(item);
-                const canAfford = save.profile.coins >= item.priceCoins;
+                const canAfford = save.profile.coins >= item.priceCoins && save.profile.stars >= (item.priceStars || 0);
                 const isEquipable = ['outfit', 'hair', 'hat', 'accessory', 'backpack', 'shoes'].includes(
                   item.category
                 );
@@ -437,7 +451,9 @@ export const BackpackModal: React.FC = () => {
                             }`}
                           >
                             <GlossyCoinIcon className="w-4 h-4" />
-                            {item.priceCoins} 解鎖
+                            {item.priceCoins}
+                            {(item.priceStars || 0) > 0 && <><GlossyStarIcon className="w-4 h-4 ml-1" />{item.priceStars}</>}
+                            解鎖
                           </button>
                         )}
                       </div>

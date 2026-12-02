@@ -1,3 +1,4 @@
+import { z } from 'zod';
 import { BackupBundleSchema, QuestionItem, QuestionSchema, SubjectInfo, UnitInfo } from '../types/learniverse';
 
 // JSON 資料驗證結果介面
@@ -29,34 +30,58 @@ export function validateQuestionsPayload(raw: unknown, fileLabel: string): Valid
   return { ok: true, data: validated };
 }
 
-/**
- * 驗證科目清單 JSON 格式
- */
+const SubjectPayloadSchema = z.object({
+  id: z.enum(['chinese', 'english', 'math', 'social', 'science']),
+  name: z.string().min(1), textbook: z.string().min(1), worldName: z.string().min(1),
+  worldSubtitle: z.string().min(1),
+  gameModeId: z.enum(['DetectiveMode', 'TreasureEscapeMode', 'ParkourMode', 'StrategyArenaMode', 'ScienceEscapeMode']),
+  gameModeName: z.string().min(1), gameModeDescription: z.string().min(1),
+  mascotName: z.string().min(1), mascotQuote: z.string().min(1),
+  themeColor: z.string().min(1), accentColor: z.string().min(1), glowColor: z.string().min(1),
+  iconKey: z.string().min(1), pedestalOrder: z.number().int().min(0),
+});
+const UnitPayloadSchema = z.object({
+  id: z.string().min(2), subjectId: z.enum(['chinese', 'english', 'math', 'social', 'science']),
+  order: z.number().int().min(1), title: z.string().min(1), subtitle: z.string().min(1),
+  textbookLesson: z.string().min(1),
+  knowledgePoints: z.array(z.object({ id: z.string().min(1), name: z.string().min(1) })).min(1),
+  storyIntro: z.string().min(1), questionFile: z.string().min(1), estimatedMinutes: z.number().positive(),
+});
+
+/** 驗證科目清單 JSON，包含完整欄位及唯一識別碼。 */
 export function validateSubjectsPayload(raw: unknown): ValidationResult<SubjectInfo[]> {
   if (!Array.isArray(raw) || raw.length === 0) {
     return { ok: false, errorMessage: '科目設定檔（subjects.json）格式不正確或內容為空。' };
   }
-  for (const item of raw) {
-    if (!item || typeof item.id !== 'string' || typeof item.name !== 'string') {
-      return { ok: false, errorMessage: '科目設定檔缺少必要識別欄位（id 或 name）。' };
-    }
+  const validated: SubjectInfo[] = [];
+  const ids = new Set<string>();
+  for (const [index, item] of raw.entries()) {
+    const parsed = SubjectPayloadSchema.safeParse(item);
+    if (!parsed.success) return { ok: false, errorMessage: `科目設定檔第 ${index + 1} 筆驗證失敗（${parsed.error.issues[0]?.path.join('.') || '欄位不符'}）。` };
+    if (ids.has(parsed.data.id)) return { ok: false, errorMessage: `科目設定檔出現重複 ID：${parsed.data.id}。` };
+    ids.add(parsed.data.id);
+    validated.push(parsed.data);
   }
-  return { ok: true, data: raw as SubjectInfo[] };
+  if (ids.size !== 5) return { ok: false, errorMessage: '科目設定檔必須完整包含五大科目，且每科只能出現一次。' };
+  return { ok: true, data: validated };
 }
 
-/**
- * 驗證單元清單 JSON 格式
- */
+/** 驗證單元清單 JSON，包含完整欄位、科目歸屬及唯一識別碼。 */
 export function validateUnitsPayload(raw: unknown, subjectId: string): ValidationResult<UnitInfo[]> {
-  if (!Array.isArray(raw)) {
-    return { ok: false, errorMessage: `科目「${subjectId}」的單元設定檔格式不正確。` };
+  if (!Array.isArray(raw)) return { ok: false, errorMessage: `科目「${subjectId}」的單元設定檔格式不正確。` };
+  const validated: UnitInfo[] = [];
+  const ids = new Set<string>();
+  const orders = new Set<number>();
+  for (const [index, item] of raw.entries()) {
+    const parsed = UnitPayloadSchema.safeParse(item);
+    if (!parsed.success) return { ok: false, errorMessage: `科目「${subjectId}」第 ${index + 1} 個單元驗證失敗（${parsed.error.issues[0]?.path.join('.') || '欄位不符'}）。` };
+    if (parsed.data.subjectId !== subjectId) return { ok: false, errorMessage: `單元「${parsed.data.id}」的 subjectId 與所在科目不一致。` };
+    if (!parsed.data.questionFile.startsWith(`data/subjects/${subjectId}/questions/`) || !parsed.data.questionFile.endsWith('.json')) return { ok: false, errorMessage: `單元「${parsed.data.id}」的題庫路徑不在指定科目目錄內。` };
+    if (ids.has(parsed.data.id) || orders.has(parsed.data.order)) return { ok: false, errorMessage: `科目「${subjectId}」存在重複單元 ID 或排序序號。` };
+    ids.add(parsed.data.id); orders.add(parsed.data.order); validated.push(parsed.data);
   }
-  for (const u of raw) {
-    if (!u || typeof u.id !== 'string' || typeof u.questionFile !== 'string') {
-      return { ok: false, errorMessage: `科目「${subjectId}」的單元設定缺少必要欄位。` };
-    }
-  }
-  return { ok: true, data: raw as UnitInfo[] };
+  if (orders.size && Array.from({ length: orders.size }, (_, i) => i + 1).some((order) => !orders.has(order))) return { ok: false, errorMessage: `科目「${subjectId}」的單元排序必須從 1 連續編號。` };
+  return { ok: true, data: validated };
 }
 
 /**

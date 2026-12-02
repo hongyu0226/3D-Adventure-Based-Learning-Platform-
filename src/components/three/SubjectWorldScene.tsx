@@ -1,5 +1,6 @@
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import { GraphicsQualityController } from './GraphicsQualityController';
 import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, SubjectId, SubjectInfo } from '../../types/learniverse';
@@ -400,12 +401,16 @@ export const SubjectWorldScene: React.FC<{
 
   return (
     <div className="fixed inset-0 z-0">
-      <Canvas shadows={save.settings.graphicsQuality !== 'low'} camera={{ position: [0, 3.8, 10.6], fov: 46 }}>
+      <Canvas onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save.settings.graphicsQuality !== 'low'} dpr={save.settings.graphicsQuality === 'high' ? [1, 2] : save.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 3.8, 10.6], fov: 46 }}>
+        <GraphicsQualityController quality={save.settings.graphicsQuality} />
         <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={['#88CEFF']} />
         <fog attach="fog" args={['#D6EEFF', 28, 78]} />
-        <hemisphereLight args={['#FFFFFF', subject.themeColor, 1.0]} />
-        <directionalLight position={[10, 18, 10]} intensity={1.35} castShadow />
+        <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
+        {/* 補足角色在科目場景中的環境填光，避免切場景後標準材質顯得過暗 */}
+        <ambientLight intensity={0.55} color="#FFFDF5" />
+        <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
+        <directionalLight position={[12, 22, 14]} intensity={1.35} color="#FFF7DC" castShadow />
 
         <Suspense fallback={null}>
           {/* 科目浮空島地面（搭配參考圖櫻花樹、綠樹、瀑布浮島、飛空艇與蛋仔彈床） */}

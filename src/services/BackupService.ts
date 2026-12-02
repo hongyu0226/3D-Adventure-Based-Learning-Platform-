@@ -21,6 +21,7 @@ export function exportBackupJson(save: PlayerSaveData): string {
     claimedAchievements: save.claimedAchievements,
     rewardTransactions: save.rewardTransactions,
     dailyTaskState: save.dailyTaskState,
+    activeDates: save.activeDates || [],
   };
   return JSON.stringify(bundle, null, 2);
 }
@@ -92,6 +93,7 @@ export function parseAndValidateBackup(rawJsonText: string): {
       claimedAchievements: b.claimedAchievements,
       rewardTransactions: b.rewardTransactions as PlayerSaveData['rewardTransactions'],
       dailyTaskState: b.dailyTaskState as PlayerSaveData['dailyTaskState'],
+      activeDates: b.activeDates || [],
     },
   };
 }

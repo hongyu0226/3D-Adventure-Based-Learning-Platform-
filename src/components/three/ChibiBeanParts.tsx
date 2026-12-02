@@ -43,6 +43,18 @@ export function getOutfitSleeveColor(
       return '#2C2B38';
     case 'outfit_diver_aqua':
       return '#52C4E8';
+    case 'outfit_ninja_shadow':
+      return '#273054';
+    case 'outfit_panda_kungfu':
+      return '#2E8B57';
+    case 'outfit_pirate_captain':
+      return '#B91C1C';
+    case 'outfit_cyber_mech':
+      return '#DCE5F2';
+    case 'outfit_dino_onsie':
+      return '#4ADE80';
+    case 'outfit_chef_double':
+      return '#FFFFFF';
     default:
       return bodyColor;
   }
@@ -69,6 +81,14 @@ export function getShoePalette(shoesId: string): {
       return { main: '#FFE26A', sole: '#FFFDF5', accent: '#78C850', sock: '#FFFFFF', stripe: '#F5B82E' };
     case 'shoes_knight_greaves':
       return { main: '#454D5E', sole: '#2A2F3D', accent: '#FFD24A', sock: '#D9E0EC', stripe: '#D9A83B' };
+    case 'shoes_ninja_tabi':
+      return { main: '#1E2542', sole: '#12162A', accent: '#EF4444', sock: '#E2E8F0', stripe: '#EF4444' };
+    case 'shoes_kungfu_slip':
+      return { main: '#24292E', sole: '#FFFFFF', accent: '#2E8B57', sock: '#FFFFFF', stripe: '#DC2626' };
+    case 'shoes_cyber_boots':
+      return { main: '#334155', sole: '#22D3EE', accent: '#38BDF8', sock: '#E2E8F0', stripe: '#06B6D4' };
+    case 'shoes_dino_claw':
+      return { main: '#4ADE80', sole: '#16A34A', accent: '#FEF08A', sock: '#FFFFFF', stripe: '#F97316' };
     default:
       return { main: '#F9F5F7', sole: '#E8DFE4', accent: '#FFFFFF', sock: '#F8FAFC', stripe: '#223659' };
   }
@@ -374,6 +394,64 @@ export const MascotHairLayer: React.FC<{ hairId?: string }> = ({ hairId }) => {
     );
   }
 
+  if (hairId === 'hair_neon_spiky') {
+    return (
+      <group position={[0, 1.24, 0]}>
+        <mesh position={[0, 0.06, -0.05]} scale={[1.08, 0.85, 1.02]}>
+          <sphereGeometry args={[0.57, 20, 16, 0, Math.PI * 2, 0, Math.PI * 0.54]} />
+          <meshStandardMaterial color="#1E293B" roughness={0.45} />
+        </mesh>
+        {[
+          [0, 0.42, 0.2, -0.25, 0],
+          [-0.24, 0.38, 0.24, -0.2, 0.35],
+          [0.24, 0.38, 0.24, -0.2, -0.35],
+          [-0.45, 0.22, 0.14, 0, 0.7],
+          [0.45, 0.22, 0.14, 0, -0.7],
+          [0, 0.34, -0.28, 0.45, 0],
+        ].map(([x, y, z, rx, rz], idx) => (
+          <mesh key={idx} position={[x, y, z]} rotation={[rx, 0, rz]} castShadow>
+            <coneGeometry args={[0.13, 0.38, 8]} />
+            <meshStandardMaterial
+              color={idx % 2 === 0 ? '#22D3EE' : '#38BDF8'}
+              emissive="#0891B2"
+              emissiveIntensity={0.35}
+              roughness={0.35}
+            />
+          </mesh>
+        ))}
+      </group>
+    );
+  }
+
+  if (hairId === 'hair_panda_buns') {
+    return (
+      <group position={[0, 1.22, -0.02]}>
+        <mesh position={[0, 0.05, -0.05]} scale={[1.07, 0.82, 1.0]}>
+          <sphereGeometry args={[0.57, 20, 16, 0, Math.PI * 2, 0, Math.PI * 0.56]} />
+          <meshStandardMaterial color="#27272A" roughness={0.55} />
+        </mesh>
+        {[-0.18, 0, 0.18].map((x) => (
+          <mesh key={x} position={[x, 0.06, 0.48]} rotation={[0.3, 0, -x * 0.6]}>
+            <capsuleGeometry args={[0.058, 0.12, 6, 8]} />
+            <meshStandardMaterial color="#27272A" roughness={0.55} />
+          </mesh>
+        ))}
+        {([-1, 1] as const).map((dir) => (
+          <group key={dir} position={[dir * 0.46, 0.34, 0]}>
+            <mesh castShadow>
+              <sphereGeometry args={[0.19, 14, 14]} />
+              <meshStandardMaterial color="#27272A" roughness={0.55} />
+            </mesh>
+            <mesh position={[0, -0.08, 0]} rotation={[Math.PI / 2, 0, 0]}>
+              <torusGeometry args={[0.17, 0.032, 8, 18]} />
+              <meshStandardMaterial color="#EF4444" />
+            </mesh>
+          </group>
+        ))}
+      </group>
+    );
+  }
+
   return null;
 };
 
@@ -658,6 +736,115 @@ export const MascotOutfitLayer: React.FC<{
             <octahedronGeometry args={[0.052, 0]} />
             <meshStandardMaterial color="#FFE052" />
           </mesh>
+        </group>
+      );
+
+    case 'outfit_ninja_shadow':
+      return (
+        <group>
+          {renderTwoPiece('#273054', '#1B213B', '#DC2626')}
+          {/* 緋紅忍者斜肩胸帶與金星苦無胸徽 */}
+          <mesh position={[0, 0.62, 0.02]} rotation={[0.45, 0, 0.58]} scale={[1.02, 0.94, 0.96]}>
+            <torusGeometry args={[0.56, 0.038, 10, 28]} />
+            <meshStandardMaterial color="#DC2626" roughness={0.45} />
+          </mesh>
+          <mesh position={[0, 0.61, 0.6]}>
+            <octahedronGeometry args={[0.072, 0]} />
+            <meshStandardMaterial color="#FFD23F" metalness={0.4} roughness={0.25} />
+          </mesh>
+        </group>
+      );
+
+    case 'outfit_panda_kungfu':
+      return (
+        <group>
+          {renderTwoPiece('#2E8B57', '#1E293B', '#EF4444')}
+          {/* 傳統太極唐裝白色領邊與金色盤扣 */}
+          <mesh position={[0, 0.66, 0.45]} rotation={[0.35, 0, 0]}>
+            <boxGeometry args={[0.09, 0.22, 0.08]} />
+            <meshStandardMaterial color="#FFFFFF" roughness={0.45} />
+          </mesh>
+          {[0.65, 0.58, 0.51].map((y, idx) => (
+            <mesh key={idx} position={[0, y, 0.59 - idx * 0.015]}>
+              <boxGeometry args={[0.12, 0.025, 0.04]} />
+              <meshStandardMaterial color="#FFD23F" metalness={0.35} />
+            </mesh>
+          ))}
+        </group>
+      );
+
+    case 'outfit_pirate_captain':
+      return (
+        <group>
+          {renderTwoPiece('#B91C1C', '#1E293B', '#D97706')}
+          {/* 船長荷葉白襯領＋金扣斜掛披風帶 */}
+          {renderWhiteCollar('#FFFBEB')}
+          <mesh position={[0, 0.63, 0.02]} rotation={[0.45, 0, -0.52]} scale={[1.02, 0.94, 0.96]}>
+            <torusGeometry args={[0.56, 0.036, 10, 28]} />
+            <meshStandardMaterial color="#F59E0B" metalness={0.4} roughness={0.3} />
+          </mesh>
+          <mesh position={[0.18, 0.59, 0.58]}>
+            <cylinderGeometry args={[0.055, 0.055, 0.04, 14]} />
+            <meshStandardMaterial color="#FFE14D" metalness={0.5} />
+          </mesh>
+        </group>
+      );
+
+    case 'outfit_cyber_mech':
+      return (
+        <group>
+          {renderTwoPiece('#DCE5F2', '#2A3656', '#06B6D4')}
+          {/* 胸口霓虹青發光三角能量反應爐核心＋雙科技翼肩甲 */}
+          <mesh position={[0, 0.6, 0.585]} rotation={[0, 0, Math.PI]}>
+            <coneGeometry args={[0.11, 0.14, 3]} />
+            <meshStandardMaterial color="#67E8F9" emissive="#22D3EE" emissiveIntensity={0.85} />
+          </mesh>
+          <mesh position={[-0.6, 0.85, 0.04]} rotation={[0, 0, 0.25]} scale={[1.15, 0.55, 0.9]}>
+            <boxGeometry args={[0.28, 0.2, 0.26]} />
+            <meshStandardMaterial color="#38BDF8" metalness={0.4} roughness={0.25} />
+          </mesh>
+          <mesh position={[0.6, 0.85, 0.04]} rotation={[0, 0, -0.25]} scale={[1.15, 0.55, 0.9]}>
+            <boxGeometry args={[0.28, 0.2, 0.26]} />
+            <meshStandardMaterial color="#38BDF8" metalness={0.4} roughness={0.25} />
+          </mesh>
+        </group>
+      );
+
+    case 'outfit_dino_onsie':
+      return (
+        <group>
+          {renderTwoPiece('#4ADE80', '#22C55E')}
+          {/* 可愛恐龍奶油黃圓圓大肚皮貼片與條紋 */}
+          <mesh position={[0, 0.52, 0.52]} scale={[1.05, 1.35, 0.36]}>
+            <sphereGeometry args={[0.25, 18, 16]} />
+            <meshStandardMaterial color="#FEF08A" roughness={0.55} />
+          </mesh>
+          {[0.46, 0.54, 0.62].map((y, idx) => (
+            <mesh key={idx} position={[0, y, 0.61]}>
+              <boxGeometry args={[0.28 - idx * 0.03, 0.024, 0.03]} />
+              <meshStandardMaterial color="#F59E0B" roughness={0.5} />
+            </mesh>
+          ))}
+        </group>
+      );
+
+    case 'outfit_chef_double':
+      return (
+        <group>
+          {renderDress('#FFFFFF', '#EF4444', '#FFFFFF')}
+          {/* 五星主廚雙排黃金鈕扣與紅白點綴圍裙帶 */}
+          {[0.57, 0.65].map((y, idx) => (
+            <group key={idx}>
+              <mesh position={[-0.1, y, 0.59]}>
+                <sphereGeometry args={[0.032, 10, 10]} />
+                <meshStandardMaterial color="#FBBF24" metalness={0.45} />
+              </mesh>
+              <mesh position={[0.1, y, 0.59]}>
+                <sphereGeometry args={[0.032, 10, 10]} />
+                <meshStandardMaterial color="#FBBF24" metalness={0.45} />
+              </mesh>
+            </group>
+          ))}
         </group>
       );
 

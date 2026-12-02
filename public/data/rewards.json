@@ -327,9 +327,10 @@
     "category": "outfit",
     "description": "多口袋卡其探險背心搭配小皮帶，隨時準備去尋寶解題！",
     "priceCoins": 240,
-    "unlockConditionText": "夢幻主題金幣解鎖",
+    "unlockConditionText": "需要 2 顆星星與 240 金幣解鎖",
     "color": "#D9B25F",
-    "icon": "compass"
+    "icon": "compass",
+    "priceStars": 2
   },
   {
     "id": "outfit_pink_pastry",
@@ -347,9 +348,10 @@
     "category": "outfit",
     "description": "鑲嵌透亮冰晶寶石的深藍雪花禮服，清冷高雅又耀眼。",
     "priceCoins": 360,
-    "unlockConditionText": "夢幻主題金幣解鎖",
+    "unlockConditionText": "需要 3 顆星星與 360 金幣解鎖",
     "color": "#7AC7FF",
-    "icon": "snowflake"
+    "icon": "snowflake",
+    "priceStars": 3
   },
   {
     "id": "outfit_archmage_star",
@@ -357,9 +359,10 @@
     "category": "outfit",
     "description": "紫色緞面繡著金色菱星紋章，蘊含滿滿知識魔力的法師袍。",
     "priceCoins": 420,
-    "unlockConditionText": "夢幻主題金幣解鎖",
+    "unlockConditionText": "需要 3 顆星星與 420 金幣解鎖",
     "color": "#7552C8",
-    "icon": "sparkles"
+    "icon": "sparkles",
+    "priceStars": 3
   },
   {
     "id": "outfit_forest_ranger",
@@ -377,9 +380,10 @@
     "category": "outfit",
     "description": "赤紅披肩配閃亮黃金胸甲，勇敢守護正義與知識真理！",
     "priceCoins": 450,
-    "unlockConditionText": "夢幻主題金幣解鎖",
+    "unlockConditionText": "需要 4 顆星星與 450 金幣解鎖",
     "color": "#E04848",
-    "icon": "shield"
+    "icon": "shield",
+    "priceStars": 4
   },
   {
     "id": "outfit_angel_robe",
@@ -387,9 +391,10 @@
     "category": "outfit",
     "description": "綴有金色星芒領結與細膩金邊的純白羽衣長袍。",
     "priceCoins": 460,
-    "unlockConditionText": "夢幻主題金幣解鎖",
+    "unlockConditionText": "需要 4 顆星星與 460 金幣解鎖",
     "color": "#FFFDF7",
-    "icon": "feather"
+    "icon": "feather",
+    "priceStars": 4
   },
   {
     "id": "outfit_space_suit",
@@ -397,9 +402,10 @@
     "category": "outfit",
     "description": "配備冰藍發光胸控螢幕與星徽護肩的科技太空服。",
     "priceCoins": 440,
-    "unlockConditionText": "夢幻主題金幣解鎖",
+    "unlockConditionText": "需要 3 顆星星與 440 金幣解鎖",
     "color": "#EBF4FF",
-    "icon": "rocket"
+    "icon": "rocket",
+    "priceStars": 3
   },
   {
     "id": "outfit_idol_stage",
@@ -427,9 +433,10 @@
     "category": "outfit",
     "description": "黑緞鑲金肩章搭星辰釦飾，展現霸氣沉穩的王者風範。",
     "priceCoins": 480,
-    "unlockConditionText": "夢幻主題金幣解鎖",
+    "unlockConditionText": "需要 4 顆星星與 480 金幣解鎖",
     "color": "#2E2E3A",
-    "icon": "crown"
+    "icon": "crown",
+    "priceStars": 4
   },
   {
     "id": "outfit_diver_aqua",
@@ -922,5 +929,308 @@
     "color": "#FFFFFF",
     "icon": "dog",
     "starterUnlocked": true
+  },
+  {
+    "id": "outfit_ninja_shadow",
+    "name": "疾風忍者暗影裝",
+    "category": "outfit",
+    "description": "深靛勁裝搭配緋紅忍道束腰與護腕，靈活閃現每個關卡！",
+    "priceCoins": 320,
+    "priceStars": 2,
+    "unlockConditionText": "夢幻主題金幣＋星星解鎖",
+    "color": "#273052",
+    "icon": "shield"
+  },
+  {
+    "id": "outfit_panda_kungfu",
+    "name": "祥瑞翡翠功夫服",
+    "category": "outfit",
+    "description": "溫潤翡翠中式武道服配上金邊盤扣與黑帶，元氣滿滿打滿分！",
+    "priceCoins": 300,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#3DAE68",
+    "icon": "leaf"
+  },
+  {
+    "id": "outfit_pirate_captain",
+    "name": "七海黃金船長大衣",
+    "category": "outfit",
+    "description": "華麗緋紅船長大衣配金色肩章與寶石腰扣，航向知識寶藏！",
+    "priceCoins": 380,
+    "priceStars": 2,
+    "unlockConditionText": "夢幻主題金幣＋星星解鎖",
+    "color": "#C92A3E",
+    "icon": "compass"
+  },
+  {
+    "id": "outfit_cyber_mech",
+    "name": "未來方舟霓虹機甲",
+    "category": "outfit",
+    "description": "鈦銀科幻裝甲結合胸口電光藍能源核心，開啟極速解題模式！",
+    "priceCoins": 440,
+    "priceStars": 3,
+    "unlockConditionText": "夢幻主題金幣＋星星解鎖",
+    "color": "#00D9FF",
+    "icon": "rocket"
+  },
+  {
+    "id": "outfit_dino_onsie",
+    "name": "軟萌侏羅紀恐龍裝",
+    "category": "outfit",
+    "description": "森綠絨毛恐龍連身衣配奶黃條紋肚皮，史前最萌冒險王就是你！",
+    "priceCoins": 320,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#58C478",
+    "icon": "sparkles"
+  },
+  {
+    "id": "outfit_chef_double",
+    "name": "五星雙排扣大主廚服",
+    "category": "outfit",
+    "description": "潔白挺拔雙排金扣主廚外套搭紅格子甜心圍裙，烘焙滿滿成就感！",
+    "priceCoins": 300,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#FF7EB6",
+    "icon": "cake"
+  },
+  {
+    "id": "hair_neon_spiky",
+    "name": "電光青刺蝟龐克髮",
+    "category": "hair",
+    "description": "酷炫立體漸層電光青刺蝟短髮，搭配未來機甲帥氣滿點！",
+    "priceCoins": 240,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#00E5FF",
+    "icon": "hair"
+  },
+  {
+    "id": "hair_panda_buns",
+    "name": "雙丸子功夫髮髻",
+    "category": "hair",
+    "description": "俏皮烏黑雙丸子包子頭點綴紅絲帶與圓潤齊劉海，武林可愛擔當！",
+    "priceCoins": 240,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#23272F",
+    "icon": "hair"
+  },
+  {
+    "id": "hat_ninja_headband",
+    "name": "隱密忍者銀徽護額",
+    "category": "hat",
+    "description": "深藍忍道頭帶鑲嵌紅寶石銀護片，背後雙條緋紅緞帶隨風飄揚！",
+    "priceCoins": 240,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#1F2847",
+    "icon": "hat"
+  },
+  {
+    "id": "hat_panda_ears",
+    "name": "毛絨熊貓耳配竹葉夾",
+    "category": "hat",
+    "description": "軟呼呼黑白圓耳朵加上斜戴翠綠嫩竹葉髮飾，萌度瞬間破表！",
+    "priceCoins": 240,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#23272F",
+    "icon": "leaf"
+  },
+  {
+    "id": "hat_pirate_captain",
+    "name": "黑金羽飾海盜船長帽",
+    "category": "hat",
+    "description": "帥氣金邊黑絨船長帽飾有緋紅羽翎與船錨金徽，威風凛凛！",
+    "priceCoins": 320,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#252836",
+    "icon": "crown"
+  },
+  {
+    "id": "hat_cyber_visor",
+    "name": "全息貓耳霓虹護目鏡",
+    "category": "hat",
+    "description": "會發光的電競貓耳頭戴配上高透電光藍全息面罩，未來感爆棚！",
+    "priceCoins": 360,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#00F5FF",
+    "icon": "goggles"
+  },
+  {
+    "id": "hat_dino_crest",
+    "name": "三連發橙橘恐龍角棘",
+    "category": "hat",
+    "description": "Ｑ彈奶尖橙橘恐龍背鰭連成一排戴在頭頂，走路還會微微彈跳喔！",
+    "priceCoins": 260,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#FF8E3C",
+    "icon": "hat"
+  },
+  {
+    "id": "hat_chef_tall",
+    "name": "高筒雲朵主廚帽",
+    "category": "hat",
+    "description": "澎湃雪白多層皺褶大廚帽鑲嵌紅白滾邊，今天也要大顯身手！",
+    "priceCoins": 250,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#FFFFFF",
+    "icon": "cake"
+  },
+  {
+    "id": "acc_ninja_shuriken",
+    "name": "銀鋼四星飛鏢",
+    "category": "accessory",
+    "description": "閃耀銀光的手裡劍飛鏢，握在手中宛如疾風忍者親臨考場！",
+    "priceCoins": 220,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#CBD5E1",
+    "icon": "star"
+  },
+  {
+    "id": "acc_bamboo_staff",
+    "name": "萌芽青翠功夫竹杖",
+    "category": "accessory",
+    "description": "會長出嫩綠竹葉的翡翠竹節武杖，助你一棒敲破卡關難題！",
+    "priceCoins": 220,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#4BB865",
+    "icon": "leaf"
+  },
+  {
+    "id": "acc_pirate_gear",
+    "name": "海盜獨眼罩與望遠鏡",
+    "category": "accessory",
+    "description": "左眼金邊黑皮眼罩搭配右手伸縮黃銅望遠鏡，一眼鎖定滿分寶藏！",
+    "priceCoins": 260,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#F2C14E",
+    "icon": "compass"
+  },
+  {
+    "id": "acc_laser_blade",
+    "name": "電光青能源雷射光劍",
+    "category": "accessory",
+    "description": "釋放炫目電光青光暈的未來光劍，點亮每一座知識神殿！",
+    "priceCoins": 300,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#00F5FF",
+    "icon": "wand"
+  },
+  {
+    "id": "acc_dino_egg",
+    "name": "彩色斑點小小恐龍蛋",
+    "category": "accessory",
+    "description": "捧在手心細心呵護的斑點恐龍寶寶蛋，陪你一起收集星星！",
+    "priceCoins": 210,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#FFF7E2",
+    "icon": "sparkles"
+  },
+  {
+    "id": "acc_giant_lollipop",
+    "name": "彩虹漩渦巨大棒棒糖",
+    "category": "accessory",
+    "description": "草莓粉、檸檬黃與薄荷綠交織的超甜大棒棒糖，還有紅蝴蝶結喔！",
+    "priceCoins": 220,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#FF7EB6",
+    "icon": "cake"
+  },
+  {
+    "id": "bag_ninja_scroll",
+    "name": "交叉雙秘術忍者卷軸",
+    "category": "backpack",
+    "description": "金邊靛青交叉忍術大卷軸背在身後，裡面寫滿了通關秘笈！",
+    "priceCoins": 280,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#232D4B",
+    "icon": "pack"
+  },
+  {
+    "id": "bag_bamboo_basket",
+    "name": "滿載鮮竹功夫竹編簍",
+    "category": "backpack",
+    "description": "手編金黃竹背簍裡插著兩根翠綠嫩竹，熊貓武者出門必備行囊！",
+    "priceCoins": 260,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#C89B54",
+    "icon": "pack"
+  },
+  {
+    "id": "bag_treasure_chest",
+    "name": "滿溢金幣海盜寶箱包",
+    "category": "backpack",
+    "description": "裝滿閃耀大金幣的黃金箍木寶箱背包，走起路來彷彿叮噹作響！",
+    "priceCoins": 340,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#F2C14E",
+    "icon": "crown"
+  },
+  {
+    "id": "bag_mech_wings",
+    "name": "全息霓虹能量雙飛翼",
+    "category": "backpack",
+    "description": "半透明青藍與幻紫科技光翼結合能源噴射芯，展開最潮賽博身影！",
+    "priceCoins": 380,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#3B82F6",
+    "icon": "rocket"
+  },
+  {
+    "id": "bag_dino_tail",
+    "name": "Ｑ彈綠龍橙棘大尾巴",
+    "category": "backpack",
+    "description": "帶著三排橙橘角棘的圓滾滾恐龍尾巴，跳躍時甩起來超級萌！",
+    "priceCoins": 280,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#58C478",
+    "icon": "cape"
+  },
+  {
+    "id": "bag_macaron_pack",
+    "name": "巨無霸雙色馬卡龍包",
+    "category": "backpack",
+    "description": "草莓粉與薄荷綠夾著厚實香草奶油的法式馬卡龍背包，香甜誘人！",
+    "priceCoins": 280,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#FF9EBB",
+    "icon": "cake"
+  },
+  {
+    "id": "shoes_ninja_tabi",
+    "name": "輕盈疾風忍者分趾鞋",
+    "category": "shoes",
+    "description": "深靛布面搭白底銀條的輕便忍鞋，踏上跳台無聲又穩健！",
+    "priceCoins": 200,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#1E2642",
+    "icon": "boots"
+  },
+  {
+    "id": "shoes_kungfu_slip",
+    "name": "國風白底功夫布鞋",
+    "category": "shoes",
+    "description": "經典黑布面白膠底中式武館鞋，練功跑酷都輕巧舒適！",
+    "priceCoins": 180,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#23272F",
+    "icon": "boots"
+  },
+  {
+    "id": "shoes_cyber_boots",
+    "name": "霓虹電光機甲長靴",
+    "category": "shoes",
+    "description": "藏青裝甲搭亮青邊框未來靴，踏出酷炫科幻節奏！",
+    "priceCoins": 240,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#00D9FF",
+    "icon": "boots"
+  },
+  {
+    "id": "shoes_dino_claw",
+    "name": "三爪萌獸恐龍腳掌靴",
+    "category": "shoes",
+    "description": "森綠毛絨包覆三根可愛白色小爪子，踩起腳印超級趣味！",
+    "priceCoins": 210,
+    "unlockConditionText": "夢幻主題金幣解鎖",
+    "color": "#4DBB6C",
+    "icon": "boots"
   }
 ]

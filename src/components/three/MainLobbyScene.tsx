@@ -1,5 +1,6 @@
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import { GraphicsQualityController } from './GraphicsQualityController';
 import { Sparkles } from '@react-three/drei';
 import { CapsuleCollider, CuboidCollider, CylinderCollider, Physics, RapierRigidBody, RigidBody } from '@react-three/rapier';
 import * as THREE from 'three';
@@ -698,10 +699,12 @@ export const MainLobbyScene: React.FC = () => {
   return (
     <div className="fixed inset-0 z-0 bg-gradient-to-b from-[#55B2FA] via-[#9AD6FF] to-[#E6F7FF]">
       <Canvas
+        onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }}
         shadows={!lowQuality}
         dpr={quality === 'high' ? [1, 2] : quality === 'balanced' ? [1, 1.5] : 1}
         camera={{ position: [0, 3.2, 10.6], fov: 46, near: 0.1, far: 160 }}
       >
+        <GraphicsQualityController quality={quality} />
         <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={['#81CBFF']} />
         <fog attach="fog" args={['#CBEAFF', 30, 82]} />
@@ -709,18 +712,7 @@ export const MainLobbyScene: React.FC = () => {
         {/* 明亮清透的陽光卡通照明系統（含正面柔和補光，消除吉祥物底部陰暗） */}
         <ambientLight intensity={0.55} color="#FFFDF5" />
         <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
-        <directionalLight
-          position={[12, 22, 14]}
-          intensity={1.35}
-          color="#FFF7DC"
-          castShadow={!lowQuality}
-          shadow-mapSize={quality === 'high' ? [2048, 2048] : [1024, 1024]}
-          shadow-camera-left={-18}
-          shadow-camera-right={18}
-          shadow-camera-top={18}
-          shadow-camera-bottom={-18}
-        />
-        <pointLight position={[0, 4.5, 4]} intensity={0.6} color="#FFE5A3" />
+        <directionalLight position={[12, 22, 14]} intensity={1.35} color="#FFF7DC" castShadow />
 
         <Suspense fallback={null}>
           <SkyWorldBackdrop lowQuality={lowQuality} />
