@@ -529,7 +529,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         unit,
         difficulty: mode,
         questions: selected,
-        title: `${unit.title}（${mode === 'basic' ? '基礎 ★' : mode === 'intermediate' ? '進階 ★★' : mode === 'challenge' ? '挑戰 ★★★' : '全單元 15 題'}）`,
+        title: `${unit.title}（${mode === 'basic' ? '基礎 ★' : mode === 'intermediate' ? '進階 ★★' : mode === 'challenge' ? '挑戰 ★★★' : '全單元 20 題'}）`,
       });
       setModal(null);
       setScreen('quizMode');

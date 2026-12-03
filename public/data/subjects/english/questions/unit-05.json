@@ -3,1129 +3,1418 @@
     "id": "ENGL-U05-Q001",
     "subjectId": "english",
     "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "點餐常用問答",
+    "knowledgePointId": "engl-05-kp-01",
+    "knowledgePointName": "可數名詞",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "餐廳服務生問你 \"What would you like to eat?\"，下列哪一個回答最自然有禮貌？",
+    "question": "Which noun is countable?",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "I am twelve years old."
+        "text": "water"
       },
       {
         "id": "B",
-        "text": "Yes, it is a yellow dog."
+        "text": "rice"
       },
       {
         "id": "C",
-        "text": "Good night, see you tomorrow."
+        "text": "milk"
       },
       {
         "id": "D",
-        "text": "I’d like some noodles, please."
+        "text": "egg"
       }
     ],
     "answer": {
       "correctOptionId": "D"
     },
-    "hint": "問「你想吃點什麼？」，要用「I would like... / I’d like...（我想要…）」並加上食物名稱！",
+    "hint": "liquid（水、牛奶）與細小穀粒（米）通常難以一顆顆數，挑出可以「一顆、兩顆」數的實體食材。",
     "explanation": {
-      "summary": "What would you like to eat? → I’d like + 餐點 + please.",
+      "summary": "egg 是可數名詞，可以說 one egg、two eggs。",
       "steps": [
-        "I’d like ＝ I would like（我想要）。"
+        "先辨認題目考查的重點：可數名詞。",
+        "依據題幹條件判斷：egg 是可數名詞，可以說 one egg、two eggs。",
+        "因此應選擇「egg」。"
       ],
-      "whyCorrect": "Topic 2 最核心的禮貌點餐對話句型。",
+      "whyCorrect": "egg 是可數名詞，可以說 one egg、two eggs。",
       "wrongOptionsReason": {
-        "A": "「I am twelve years old.」沒有符合本題的「點餐常用問答」要求。題目要你判斷：餐廳服務生問你 \"What would you like to eat?\"，下列哪一個回答最自然有禮貌？；符合題意的是「I’d like some noodles, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「Yes, it is a yellow dog.」沒有符合本題的「點餐常用問答」要求。題目要你判斷：餐廳服務生問你 \"What would you like to eat?\"，下列哪一個回答最自然有禮貌？；符合題意的是「I’d like some noodles, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「Good night, see you tomorrow.」沒有符合本題的「點餐常用問答」要求。題目要你判斷：餐廳服務生問你 \"What would you like to eat?\"，下列哪一個回答最自然有禮貌？；符合題意的是「I’d like some noodles, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "點餐常用問答"
-        },
-        "caption": "點餐常用問答"
+        "A": "「water」與題目語境、單字意義或對話邏輯不合；依據句意與文法（egg 是可數名詞，可以說 one egg、two eggs。），應選「egg」。",
+        "B": "「rice」與題目語境、單字意義或對話邏輯不合；依據句意與文法（egg 是可數名詞，可以說 one egg、two eggs。），應選「egg」。",
+        "C": "文法或搭配有誤：「milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「egg」（egg 是可數名詞，可以說 one egg、two eggs。）。"
       },
       "similarQuestion": {
-        "prompt": "如果想問「你想喝點什麼？」，把最後的 eat 換成什麼字？",
+        "prompt": "Which of these food nouns is countable (可以用數字直接數幾顆、幾個)?",
         "options": [
           {
             "id": "A",
-            "text": "drink"
+            "text": "banana"
           },
           {
             "id": "B",
-            "text": "sleep"
+            "text": "milk"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Yes! What would you like to drink?"
+        "feedback": "banana 可以說 one banana、two bananas；milk 為不可數名詞。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "What would you like to eat? I would like some noodles, please."
+    "audioText": "water, rice, milk, egg"
   },
   {
     "id": "ENGL-U05-Q002",
     "subjectId": "english",
     "unitId": "english-unit-05",
-    "knowledgePointId": "en-food-vocab",
-    "knowledgePointName": "餐點與飲料單字",
+    "knowledgePointId": "engl-05-kp-01",
+    "knowledgePointName": "複數名詞",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "在餐廳點套餐時，想點「玉米濃湯」和「紅茶」，英文對應哪一組單字？",
+    "question": "What is the plural form of egg?",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "ice cream and water"
+        "text": "eggies"
       },
       {
         "id": "B",
-        "text": "beef noodles and orange juice"
+        "text": "egges"
       },
       {
         "id": "C",
-        "text": "corn soup and black tea"
+        "text": "eggs"
       },
       {
         "id": "D",
-        "text": "fried rice and milk"
+        "text": "egg"
       }
     ],
     "answer": {
       "correctOptionId": "C"
     },
-    "hint": "corn（玉米）、soup（湯）、black tea（紅茶，注意英文不說 red tea 喔！）",
+    "hint": "一般常見的規則名詞變成複數時，直接字尾加上一個字母 s 即可。",
     "explanation": {
-      "summary": "紅茶英文是 black tea（因茶葉呈深褐色），綠茶才是 green tea；玉米濃湯為 corn soup。",
+      "summary": "一般名詞 egg 加 s 形成複數 eggs。",
       "steps": [
-        "corn(玉米)+soup(湯)",
-        "紅茶＝black tea。"
+        "先辨認題目考查的重點：複數名詞。",
+        "依據題幹條件判斷：一般名詞 egg 加 s 形成複數 eggs。",
+        "因此應選擇「eggs」。"
       ],
-      "whyCorrect": "「black tea 紅茶」是台灣學生超容易直譯成 red tea 的必考重點！",
+      "whyCorrect": "一般名詞 egg 加 s 形成複數 eggs。",
       "wrongOptionsReason": {
-        "A": "「ice cream and water」沒有符合本題的「餐點與飲料單字」要求。題目要你判斷：在餐廳點套餐時，想點「玉米濃湯」和「紅茶」，英文對應哪一組單字？；符合題意的是「corn soup and black tea」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「beef noodles and orange juice」沒有符合本題的「餐點與飲料單字」要求。題目要你判斷：在餐廳點套餐時，想點「玉米濃湯」和「紅茶」，英文對應哪一組單字？；符合題意的是「corn soup and black tea」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「fried rice and milk」沒有符合本題的「餐點與飲料單字」要求。題目要你判斷：在餐廳點套餐時，想點「玉米濃湯」和「紅茶」，英文對應哪一組單字？；符合題意的是「corn soup and black tea」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "餐點與飲料單字"
-        },
-        "caption": "餐點與飲料單字"
+        "A": "文法或搭配有誤：「eggies」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（一般名詞 egg 加 s 形成複數 eggs。）。",
+        "B": "文法或搭配有誤：「egges」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（一般名詞 egg 加 s 形成複數 eggs。）。",
+        "D": "文法或搭配有誤：「egg」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（一般名詞 egg 加 s 形成複數 eggs。）。"
       },
       "similarQuestion": {
-        "prompt": "英文裡的「green tea」是指哪種茶？",
+        "prompt": "What is the plural form of “apple”?",
         "options": [
           {
             "id": "A",
-            "text": "綠茶"
+            "text": "applees"
           },
           {
             "id": "B",
-            "text": "青草茶"
+            "text": "apples"
           }
         ],
-        "correctOptionId": "A",
-        "feedback": "Correct! green tea is 綠茶!"
+        "correctOptionId": "B",
+        "feedback": "apple 字尾直接加 s 變成複數 apples。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "fried chicken, French fries, corn soup, black tea"
+    "audioText": "What is the plural form of egg?"
   },
   {
     "id": "ENGL-U05-Q003",
     "subjectId": "english",
     "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "內用或外帶問答",
+    "knowledgePointId": "engl-05-kp-01",
+    "knowledgePointName": "How many 句型",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "結帳時店員常問 \"For here or to go?\"，如果你要把餐點「帶回家吃（外帶）」，應該回答？",
+    "question": "Which phrase asks about the number of eggs?",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "I don’t have a pen."
+        "text": "How much"
       },
       {
         "id": "B",
-        "text": "To go, please."
+        "text": "How long"
       },
       {
         "id": "C",
-        "text": "For here, please."
+        "text": "How old"
       },
       {
         "id": "D",
-        "text": "You’re welcome."
+        "text": "How many"
       }
     ],
     "answer": {
-      "correctOptionId": "B"
+      "correctOptionId": "D"
     },
-    "hint": "在這裡吃是 For here；要帶走（go）就是……？",
+    "hint": "eggs 是可以一顆顆數的複數可數名詞，開頭要用 “How + 哪個詞？” 問數量。",
     "explanation": {
-      "summary": "For here（內用），To go（外帶）。",
+      "summary": "How many 用來詢問可數名詞的數量。",
       "steps": [
-        "here(這裡)→內用；go(帶走)→外帶。"
+        "先辨認題目考查的重點：How many 句型。",
+        "依據題幹條件判斷：How many 用來詢問可數名詞的數量。",
+        "因此應選擇「How many」。"
       ],
-      "whyCorrect": "出國與日常餐廳點餐必備高頻對話。",
+      "whyCorrect": "How many 用來詢問可數名詞的數量。",
       "wrongOptionsReason": {
-        "A": "「I don’t have a pen.」沒有符合本題的「內用或外帶問答」要求。題目要你判斷：結帳時店員常問 \"For here or to go?\"，如果你要把餐點「帶回家吃（外帶）」，應該回答？；符合題意的是「To go, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「For here, please.」沒有符合本題的「內用或外帶問答」要求。題目要你判斷：結帳時店員常問 \"For here or to go?\"，如果你要把餐點「帶回家吃（外帶）」，應該回答？；符合題意的是「To go, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「You’re welcome.」沒有符合本題的「內用或外帶問答」要求。題目要你判斷：結帳時店員常問 \"For here or to go?\"，如果你要把餐點「帶回家吃（外帶）」，應該回答？；符合題意的是「To go, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "內用或外帶問答"
-        },
-        "caption": "內用或外帶問答"
+        "A": "文法或搭配有誤：「How much」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many」（How many 用來詢問可數名詞的數量。）。",
+        "B": "「How long」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 用來詢問可數名詞的數量。），應選「How many」。",
+        "C": "「How old」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 用來詢問可數名詞的數量。），應選「How many」。"
       },
       "similarQuestion": {
-        "prompt": "如果想「在店裡面享用」，要怎麼回答？",
+        "prompt": "If you want to ask the number of oranges, which question starter is right?",
         "options": [
           {
             "id": "A",
-            "text": "For here, please."
+            "text": "How many"
           },
           {
             "id": "B",
-            "text": "To go, please."
+            "text": "How much"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Yes! For here, please!"
+        "feedback": "詢問可數名詞數量用 How many。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "For here or to go? To go, please."
+    "audioText": "Which phrase asks about the number of eggs?"
   },
   {
     "id": "ENGL-U05-Q004",
     "subjectId": "english",
     "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "點餐禮貌回答",
-    "difficulty": "basic",
-    "type": "trueFalse",
-    "question": "當店員問 \"Would you like some French fries?\"（你要來點薯條嗎？），如果不需要時，比較有禮貌的說法是 \"No, thank you.\"。",
-    "media": null,
-    "options": [
-      {
-        "id": "T",
-        "text": "True / 正確 (O)"
-      },
-      {
-        "id": "F",
-        "text": "False / 錯誤 (X)"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "T"
-    },
-    "hint": "拒絕別人好意時加上 thank you 會很有禮貌喔！",
-    "explanation": {
-      "summary": "True！接受用 \"Yes, please.\"，婉拒用 \"No, thank you.\"（或 No, thanks.）。",
-      "steps": [
-        "肯定禮貌：Yes, please.",
-        "否定禮貌：No, thank you."
-      ],
-      "whyCorrect": "培養跨文化禮貌對話習慣。",
-      "wrongOptionsReason": {
-        "F": "「False / 錯誤 (X)」沒有符合本題的「點餐禮貌回答」要求。題目要你判斷：當店員問 \"Would you like some French fries?\"（你要來點薯條嗎？），如果不需要時，比較有禮貌的說法是 \"No, thank you.\"。；符合題意的是「True / 正確 (O)」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "點餐禮貌回答"
-        },
-        "caption": "點餐禮貌回答"
-      },
-      "similarQuestion": {
-        "prompt": "如果要接受對方的提議，應該說？",
-        "options": [
-          {
-            "id": "A",
-            "text": "Yes, please."
-          },
-          {
-            "id": "B",
-            "text": "No, please."
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Right! Yes, please!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "Would you like some fries with that? Yes, please."
-  },
-  {
-    "id": "ENGL-U05-Q005",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-food-vocab",
-    "knowledgePointName": "餐點聽力選擇",
-    "difficulty": "basic",
-    "type": "listening",
-    "question": "【聽力點餐】聽聽看客人點了哪兩樣東西？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "熱狗堡 ＋ 柳橙汁"
-      },
-      {
-        "id": "B",
-        "text": "義大利麵 ＋ 牛奶"
-      },
-      {
-        "id": "C",
-        "text": "炸雞塊 ＋ 紅茶"
-      },
-      {
-        "id": "D",
-        "text": "起司漢堡 ＋ 蘋果汁"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "D"
-    },
-    "hint": "專心聽兩個名詞：cheese-burger 和 apple ____!",
-    "explanation": {
-      "summary": "cheeseburger（起司漢堡）與 apple juice（蘋果汁）。",
-      "steps": [
-        "聽辨單字 cheeseburger 與 apple juice。"
-      ],
-      "whyCorrect": "生活聽力點餐直接應用。",
-      "wrongOptionsReason": {
-        "A": "「熱狗堡 ＋ 柳橙汁」沒有符合本題的「餐點聽力選擇」要求。題目要你判斷：【聽力點餐】聽聽看客人點了哪兩樣東西？；符合題意的是「起司漢堡 ＋ 蘋果汁」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「義大利麵 ＋ 牛奶」沒有符合本題的「餐點聽力選擇」要求。題目要你判斷：【聽力點餐】聽聽看客人點了哪兩樣東西？；符合題意的是「起司漢堡 ＋ 蘋果汁」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「炸雞塊 ＋ 紅茶」沒有符合本題的「餐點聽力選擇」要求。題目要你判斷：【聽力點餐】聽聽看客人點了哪兩樣東西？；符合題意的是「起司漢堡 ＋ 蘋果汁」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "餐點聽力選擇"
-        },
-        "caption": "餐點聽力選擇"
-      },
-      "similarQuestion": {
-        "prompt": "如果想點「柳橙汁」，只要把 apple 換成？",
-        "options": [
-          {
-            "id": "A",
-            "text": "orange"
-          },
-          {
-            "id": "B",
-            "text": "corn"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes, orange juice!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "I would like a cheeseburger and apple juice."
-  },
-  {
-    "id": "ENGL-U05-Q006",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-food-vocab",
-    "knowledgePointName": "日常餐點單字",
+    "knowledgePointId": "engl-05-kp-01",
+    "knowledgePointName": "問句語序",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "下列哪一個英文單字的意思是「牛排」？",
+    "question": "Which question correctly asks someone the number of eggs they need?",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "noodles"
+        "text": "How many eggs do you need?"
       },
       {
         "id": "B",
-        "text": "sandwich"
+        "text": "How many egg you need?"
       },
       {
         "id": "C",
-        "text": "steak"
+        "text": "How much eggs do you need?"
       },
       {
         "id": "D",
-        "text": "salad"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "C"
-    },
-    "hint": "st- 開頭，煎得香噴噴的肉排……。",
-    "explanation": {
-      "summary": "steak /steɪk/ 是牛排；salad 是沙拉；noodles 是麵條；sandwich 是三明治。",
-      "steps": [
-        "辨別常見西式主餐單字。"
-      ],
-      "whyCorrect": "補充菜單常見主食字彙。",
-      "wrongOptionsReason": {
-        "A": "「noodles」沒有符合本題的「日常餐點單字」要求。題目要你判斷：下列哪一個英文單字的意思是「牛排」？；符合題意的是「steak」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「sandwich」沒有符合本題的「日常餐點單字」要求。題目要你判斷：下列哪一個英文單字的意思是「牛排」？；符合題意的是「steak」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「salad」沒有符合本題的「日常餐點單字」要求。題目要你判斷：下列哪一個英文單字的意思是「牛排」？；符合題意的是「steak」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "日常餐點單字"
-        },
-        "caption": "日常餐點單字"
-      },
-      "similarQuestion": {
-        "prompt": "「義大利麵」的英文單字是？",
-        "options": [
-          {
-            "id": "A",
-            "text": "spaghetti"
-          },
-          {
-            "id": "B",
-            "text": "soup"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yum! Spaghetti!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "spaghetti, salad, steak, pie"
-  },
-  {
-    "id": "ENGL-U05-Q007",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "點餐句型重組",
-    "difficulty": "intermediate",
-    "type": "ordering",
-    "question": "【對話重組開鎖】排成服務生主動來點餐時說的話（我現在可以幫您點餐了嗎？）：",
-    "media": null,
-    "options": [
-      {
-        "id": "1",
-        "text": "May I"
-      },
-      {
-        "id": "2",
-        "text": "take"
-      },
-      {
-        "id": "3",
-        "text": "your order"
-      },
-      {
-        "id": "4",
-        "text": "now?"
-      }
-    ],
-    "answer": {
-      "orderedIds": [
-        "1",
-        "2",
-        "3",
-        "4"
-      ]
-    },
-    "hint": "禮貌徵詢 May I ＋ 動詞 take ＋ 受詞 your order ＋ 時間 now?",
-    "explanation": {
-      "summary": "May I take your order now?",
-      "steps": [
-        "May I ＋ 原形動詞片語 take your order..."
-      ],
-      "whyCorrect": "服務生招呼點餐的核心固定句型。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-dialogue",
-        "params": {
-          "sentence": "May I take your order now?"
-        },
-        "caption": "英文句型語序重組"
-      },
-      "similarQuestion": {
-        "prompt": "如果客人還沒決定好想點什麼，可以回答？",
-        "options": [
-          {
-            "id": "A",
-            "text": "Just a minute, please."
-          },
-          {
-            "id": "B",
-            "text": "Good morning!"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Great! Just a minute, please (請等我一下)!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "May I take your order now?"
-  },
-  {
-    "id": "ENGL-U05-Q008",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "點餐句型填空",
-    "difficulty": "intermediate",
-    "type": "fillBlank",
-    "question": "對話填空：Waiter: \"What _____ you like to drink?\" Customer: \"A cup of hot cocoa, please.\"（填入一個助動詞）",
-    "media": null,
-    "options": [],
-    "answer": {
-      "acceptableText": [
-        "would"
-      ]
-    },
-    "hint": "表達「想要…」的禮貌客氣用法：What _____ you like...",
-    "explanation": {
-      "summary": "What would you like...? 是點餐與招待客人最標準的禮貌問句。",
-      "steps": [
-        "記憶固定搭配 would like（＝ want 的禮貌說法）。"
-      ],
-      "whyCorrect": "掌握 would like 的問答與縮寫 I’d like。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "would"
-        },
-        "caption": "拼字規則：would"
-      },
-      "similarQuestion": {
-        "prompt": "「I’d like」是哪兩個字的縮寫？",
-        "options": [
-          {
-            "id": "A",
-            "text": "I would"
-          },
-          {
-            "id": "B",
-            "text": "I did"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Correct! I’d = I would!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "What would you like to drink?"
-  },
-  {
-    "id": "ENGL-U05-Q009",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-food-vocab",
-    "knowledgePointName": "飲料食物拼寫",
-    "difficulty": "intermediate",
-    "type": "spelling",
-    "question": "【拼字解鎖】果汁（j _ _ c _，5 個字母）：",
-    "media": null,
-    "options": [
-      {
-        "id": "0",
-        "text": "j"
-      },
-      {
-        "id": "1",
-        "text": "u"
-      },
-      {
-        "id": "2",
-        "text": "i"
-      },
-      {
-        "id": "3",
-        "text": "c"
-      },
-      {
-        "id": "4",
-        "text": "e"
-      },
-      {
-        "id": "5",
-        "text": "a"
-      },
-      {
-        "id": "6",
-        "text": "s"
-      }
-    ],
-    "answer": {
-      "acceptableText": [
-        "juice"
-      ]
-    },
-    "hint": "注意 u 和 i 的順序：先 u 再 i，最後 ce 發 /s/！",
-    "explanation": {
-      "summary": "j-u-i-c-e ＝ juice /dʒuːs/。",
-      "steps": [
-        "j + ui + ce = juice。"
-      ],
-      "whyCorrect": "「ui」的拼法很容易誤寫成 iu，特別加強記憶！",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "juice"
-        },
-        "caption": "拼字規則：juice"
-      },
-      "similarQuestion": {
-        "prompt": "相同有「ui」拼法的單字「水果」怎麼拼？",
-        "options": [
-          {
-            "id": "A",
-            "text": "fruit"
-          },
-          {
-            "id": "B",
-            "text": "friut"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! f-r-u-i-t!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "juice"
-  },
-  {
-    "id": "ENGL-U05-Q010",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "客製化點餐對話",
-    "difficulty": "intermediate",
-    "type": "singleChoice",
-    "question": "天氣有點涼，你想點「去冰（無冰塊）的冰紅茶」，英文怎麼和店員說？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "Please give me twenty ice cubes."
-      },
-      {
-        "id": "B",
-        "text": "No black tea, only snow, please."
-      },
-      {
-        "id": "C",
-        "text": "I’d like black tea with no ice, please."
-      },
-      {
-        "id": "D",
-        "text": "I’d like hot soup with extra ice."
-      }
-    ],
-    "answer": {
-      "correctOptionId": "C"
-    },
-    "hint": "「沒有冰塊」就是 with no ice！",
-    "explanation": {
-      "summary": "with no ice（去冰）、less ice（少冰）、no sugar（無糖）是非常實用的客製化英文！",
-      "steps": [
-        "飲品名稱 ＋ with no ice / less sugar。"
-      ],
-      "whyCorrect": "讓英文不只是課本背誦，也能在手搖飲店實際開口點餐！",
-      "wrongOptionsReason": {
-        "A": "「Please give me twenty ice cubes.」沒有符合本題的「客製化點餐對話」要求。題目要你判斷：天氣有點涼，你想點「去冰（無冰塊）的冰紅茶」，英文怎麼和店員說？；符合題意的是「I’d like black tea with no ice, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「No black tea, only snow, please.」沒有符合本題的「客製化點餐對話」要求。題目要你判斷：天氣有點涼，你想點「去冰（無冰塊）的冰紅茶」，英文怎麼和店員說？；符合題意的是「I’d like black tea with no ice, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「I’d like hot soup with extra ice.」沒有符合本題的「客製化點餐對話」要求。題目要你判斷：天氣有點涼，你想點「去冰（無冰塊）的冰紅茶」，英文怎麼和店員說？；符合題意的是「I’d like black tea with no ice, please.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "客製化點餐對話"
-        },
-        "caption": "客製化點餐對話"
-      },
-      "similarQuestion": {
-        "prompt": "如果想要「少糖」，怎麼說？",
-        "options": [
-          {
-            "id": "A",
-            "text": "less sugar"
-          },
-          {
-            "id": "B",
-            "text": "more salt"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! less sugar (少糖)!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "Can I have iced tea with less ice? Sure, no problem."
-  },
-  {
-    "id": "ENGL-U05-Q011",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-food-vocab",
-    "knowledgePointName": "日常問候與用餐禮儀",
-    "difficulty": "intermediate",
-    "type": "singleChoice",
-    "question": "服務生將餐點端上桌時，對客人微笑說：\"Enjoy your meal!\" 這句話的意思是什麼？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "請你自己去廚房端湯！"
-      },
-      {
-        "id": "B",
-        "text": "請慢用！（祝您用餐愉快）"
-      },
-      {
-        "id": "C",
-        "text": "快點吃光光別浪費！"
-      },
-      {
-        "id": "D",
-        "text": "今天的餐點全部賣完了！"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "B"
-    },
-    "hint": "enjoy 是「享受」，meal 是「一餐」。合起來祝人家……？",
-    "explanation": {
-      "summary": "Enjoy your meal! ＝ 請慢用！",
-      "steps": [
-        "組合字義：享受您的這一餐。"
-      ],
-      "whyCorrect": "熟悉餐桌實用禮儀句。",
-      "wrongOptionsReason": {
-        "A": "「請你自己去廚房端湯！」沒有符合本題的「日常問候與用餐禮儀」要求。題目要你判斷：服務生將餐點端上桌時，對客人微笑說：\"Enjoy your meal!\" 這句話的意思是什麼？；符合題意的是「請慢用！（祝您用餐愉快）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「快點吃光光別浪費！」沒有符合本題的「日常問候與用餐禮儀」要求。題目要你判斷：服務生將餐點端上桌時，對客人微笑說：\"Enjoy your meal!\" 這句話的意思是什麼？；符合題意的是「請慢用！（祝您用餐愉快）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「今天的餐點全部賣完了！」沒有符合本題的「日常問候與用餐禮儀」要求。題目要你判斷：服務生將餐點端上桌時，對客人微笑說：\"Enjoy your meal!\" 這句話的意思是什麼？；符合題意的是「請慢用！（祝您用餐愉快）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "日常問候與用餐禮儀"
-        },
-        "caption": "日常問候與用餐禮儀"
-      },
-      "similarQuestion": {
-        "prompt": "吃完飯稱讚「真好吃！」，哪一句英文最適合？",
-        "options": [
-          {
-            "id": "A",
-            "text": "It’s delicious!"
-          },
-          {
-            "id": "B",
-            "text": "It’s terrible!"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! delicious 就是美味的！"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "Enjoy your meal! Thank you."
-  },
-  {
-    "id": "ENGL-U05-Q012",
-    "subjectId": "english",
-    "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "對話配對邏輯",
-    "difficulty": "intermediate",
-    "type": "singleChoice",
-    "question": "店員在最後確認時問 \"Anything else?（還要點別的嗎？）\"，如果你已經點完所有想吃的東西了，最適合回答什麼？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "No, that’s all. Thank you."
-      },
-      {
-        "id": "B",
-        "text": "Yes, for here, please."
-      },
-      {
-        "id": "C",
-        "text": "It is one hundred dollars."
-      },
-      {
-        "id": "D",
-        "text": "My favorite color is blue."
+        "text": "How many do you need eggs?"
       }
     ],
     "answer": {
       "correctOptionId": "A"
     },
-    "hint": "就這樣了（全部就這些），謝謝！英文是 that’s all！",
+    "hint": "檢查四個問句：「How many＋複數名詞（不可少 s）＋do you need?」，缺一不可。",
     "explanation": {
-      "summary": "No, that’s all.（不，就這些了。）是點餐結束的標準收尾。",
+      "summary": "正確語序為 How many＋複數名詞＋do you need?",
       "steps": [
-        "判斷問句意圖：確認是否還有加點。",
-        "回覆已完成全部點餐。"
+        "先辨認題目考查的重點：問句語序。",
+        "依據題幹條件判斷：正確語序為 How many＋複數名詞＋do you need?",
+        "因此應選擇「How many eggs do you need?」。"
       ],
-      "whyCorrect": "完整建立從開頭、點主餐、飲料到結束結帳的連貫對話能力。",
+      "whyCorrect": "正確語序為 How many＋複數名詞＋do you need?",
       "wrongOptionsReason": {
-        "B": "「Yes, for here, please.」沒有符合本題的「對話配對邏輯」要求。題目要你判斷：店員在最後確認時問 \"Anything else?（還要點別的嗎？）\"，如果你已經點完所有想吃的東西了，最適合回答什麼？；符合題意的是「No, that’s all. Thank you.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「It is one hundred dollars.」沒有符合本題的「對話配對邏輯」要求。題目要你判斷：店員在最後確認時問 \"Anything else?（還要點別的嗎？）\"，如果你已經點完所有想吃的東西了，最適合回答什麼？；符合題意的是「No, that’s all. Thank you.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「My favorite color is blue.」沒有符合本題的「對話配對邏輯」要求。題目要你判斷：店員在最後確認時問 \"Anything else?（還要點別的嗎？）\"，如果你已經點完所有想吃的東西了，最適合回答什麼？；符合題意的是「No, that’s all. Thank you.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "對話配對邏輯"
-        },
-        "caption": "對話配對邏輯"
+        "B": "文法或搭配有誤：「How many egg you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（正確語序為 How many＋複數名詞＋do you need?）。",
+        "C": "文法或搭配有誤：「How much eggs do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（正確語序為 How many＋複數名詞＋do you need?）。",
+        "D": "文法或搭配有誤：「How many do you need eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（正確語序為 How many＋複數名詞＋do you need?）。"
       },
       "similarQuestion": {
-        "prompt": "如果突然想起來還要「一塊蘋果派」，改用肯定回答怎麼接？",
+        "prompt": "Choose the grammatically correct question:",
         "options": [
           {
             "id": "A",
-            "text": "Yes, an apple pie, please."
+            "text": "How many apple you need?"
           },
           {
             "id": "B",
-            "text": "No, that’s all."
+            "text": "How many apples do you need?"
           }
         ],
-        "correctOptionId": "A",
-        "feedback": "Great!"
+        "correctOptionId": "B",
+        "feedback": "How many 後接複數可數名詞 apples，一般疑問句須有助動詞 do。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "Anything else? No, that’s all. Thank you."
+    "audioText": "Which question correctly asks someone the number of eggs they need?"
   },
   {
-    "id": "ENGL-U05-Q013",
+    "id": "ENGL-U05-Q005",
     "subjectId": "english",
     "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "長篇點餐對話閱讀理解",
-    "difficulty": "challenge",
+    "knowledgePointId": "engl-05-kp-01",
+    "knowledgePointName": "數量回答",
+    "difficulty": "basic",
     "type": "singleChoice",
-    "question": "閱讀完這段餐廳對話，選出「完全符合對話內容」的正確敘述：",
+    "question": "How should you answer “How many eggs do you need?” if you need six?",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "Lisa 點了炸雞塊和紅茶，準備外帶回家吃"
+        "text": "I am six eggs."
       },
       {
         "id": "B",
-        "text": "這頓飯總共花了 310 元，而且 Lisa 沒點任何湯品"
+        "text": "I need six eggs."
       },
       {
         "id": "C",
-        "text": "店員忘記問 Lisa 要內用還是外帶"
+        "text": "I need six egg."
       },
       {
         "id": "D",
-        "text": "Lisa 點了雞肉三明治、玉米濃湯和一杯水，選擇內用，共 130 元"
+        "text": "I has six eggs."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "主詞是 I，動詞要用原形 need；數字 6（six）大於 1，後面的名詞記得變複數！",
+    "explanation": {
+      "summary": "回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
+      "steps": [
+        "先辨認題目考查的重點：數量回答。",
+        "依據題幹條件判斷：回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
+        "因此應選擇「I need six eggs.」。"
+      ],
+      "whyCorrect": "回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「I am six eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need six eggs.」（回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。）。",
+        "C": "文法或搭配有誤：「I need six egg.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need six eggs.」（回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。）。",
+        "D": "文法或搭配有誤：「I has six eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need six eggs.」（回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。）。"
+      },
+      "similarQuestion": {
+        "prompt": "A: “How many cookies do you need?” B needs five. Which answer is correct?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I need five cookies."
+          },
+          {
+            "id": "B",
+            "text": "I need five cookie."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "數字 five 後面的可數名詞必須使用複數 cookies。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "How many eggs do you need?"
+  },
+  {
+    "id": "ENGL-U05-Q006",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-02",
+    "knowledgePointName": "單複數判斷",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "When you need one egg, which phrase is correct?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "one egges"
+      },
+      {
+        "id": "B",
+        "text": "one egg"
+      },
+      {
+        "id": "C",
+        "text": "one eggies"
+      },
+      {
+        "id": "D",
+        "text": "one eggs"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "數量只有一顆（one）時，後面接的名詞必須維持單數原形，不能加任何複數詞尾。",
+    "explanation": {
+      "summary": "數量 one 後面使用單數名詞 egg。",
+      "steps": [
+        "先辨認題目考查的重點：單複數判斷。",
+        "依據題幹條件判斷：數量 one 後面使用單數名詞 egg。",
+        "因此應選擇「one egg」。"
+      ],
+      "whyCorrect": "數量 one 後面使用單數名詞 egg。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「one egges」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「one egg」（數量 one 後面使用單數名詞 egg。）。",
+        "C": "文法或搭配有誤：「one eggies」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「one egg」（數量 one 後面使用單數名詞 egg。）。",
+        "D": "文法或搭配有誤：「one eggs」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「one egg」（數量 one 後面使用單數名詞 egg。）。"
+      },
+      "similarQuestion": {
+        "prompt": "When you only want ONE banana, what do you say?",
+        "options": [
+          {
+            "id": "A",
+            "text": "one bananas"
+          },
+          {
+            "id": "B",
+            "text": "one banana"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "數量 one 搭配單數名詞 banana。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "When you need one egg, which phrase is correct?"
+  },
+  {
+    "id": "ENGL-U05-Q007",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-02",
+    "knowledgePointName": "複數數量",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "When you need twelve eggs, which noun form is correct?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "egges"
+      },
+      {
+        "id": "B",
+        "text": "egg"
+      },
+      {
+        "id": "C",
+        "text": "egg’s"
+      },
+      {
+        "id": "D",
+        "text": "eggs"
       }
     ],
     "answer": {
       "correctOptionId": "D"
     },
-    "hint": "核對五個關鍵線索：主餐(chicken sandwich)、湯(corn soup)、飲料(water)、用餐方式(For here)、金額(130)！",
+    "hint": "數量 12（twelve）超過一顆，後面要選規則變化的複數形（不可隨意加 es 或撇號）。",
     "explanation": {
-      "summary": "對話完全整合本單元點餐問答、食物名稱、內用外帶與價格計算。",
+      "summary": "數量大於 one 時，通常使用複數 eggs。",
       "steps": [
-        "逐項核對對話細節是否一致。"
+        "先辨認題目考查的重點：複數數量。",
+        "依據題幹條件判斷：數量大於 one 時，通常使用複數 eggs。",
+        "因此應選擇「eggs」。"
       ],
-      "whyCorrect": "訓練在真實長對話中快速抓取多項關鍵資訊的能力。",
+      "whyCorrect": "數量大於 one 時，通常使用複數 eggs。",
       "wrongOptionsReason": {
-        "A": "「Lisa 點了炸雞塊和紅茶，準備外帶回家吃」沒有符合本題的「長篇點餐對話閱讀理解」要求。題目要你判斷：閱讀完這段餐廳對話，選出「完全符合對話內容」的正確敘述：；符合題意的是「Lisa 點了雞肉三明治、玉米濃湯和一杯水，選擇內用，共 130 元」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「這頓飯總共花了 310 元，而且 Lisa 沒點任何湯品」沒有符合本題的「長篇點餐對話閱讀理解」要求。題目要你判斷：閱讀完這段餐廳對話，選出「完全符合對話內容」的正確敘述：；符合題意的是「Lisa 點了雞肉三明治、玉米濃湯和一杯水，選擇內用，共 130 元」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「店員忘記問 Lisa 要內用還是外帶」沒有符合本題的「長篇點餐對話閱讀理解」要求。題目要你判斷：閱讀完這段餐廳對話，選出「完全符合對話內容」的正確敘述：；符合題意的是「Lisa 點了雞肉三明治、玉米濃湯和一杯水，選擇內用，共 130 元」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "長篇點餐對話閱讀理解"
-        },
-        "caption": "長篇點餐對話閱讀理解"
+        "A": "文法或搭配有誤：「egges」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（數量大於 one 時，通常使用複數 eggs。）。",
+        "B": "文法或搭配有誤：「egg」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（數量大於 one 時，通常使用複數 eggs。）。",
+        "C": "文法或搭配有誤：「egg’s」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（數量大於 one 時，通常使用複數 eggs。）。"
       },
       "similarQuestion": {
-        "prompt": "Lisa 最後喝的飲料需要額外加糖嗎？",
+        "prompt": "Complete the phrase for 8 bananas: eight ___",
         "options": [
           {
             "id": "A",
-            "text": "不用，她點的是開水（a glass of water）"
+            "text": "bananas"
           },
           {
             "id": "B",
-            "text": "要，她點了熱可可"
+            "text": "banana"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "讀得非常仔細！"
+        "feedback": "大於 1 的數量搭配複數名詞 bananas。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "readingPassage": "Waiter: Welcome to Sunny Cafe. May I take your order?\nLisa: Yes. I’d like a chicken sandwich and a bowl of corn soup.\nWaiter: What would you like to drink?\nLisa: Just a glass of water, please.\nWaiter: For here or to go?\nLisa: For here. How much is it?\nWaiter: It’s one hundred and thirty dollars.",
-    "audioText": "Waiter: Welcome to Sunny Cafe. May I take your order? Lisa: Yes. I would like a chicken sandwich and a bowl of corn soup. Waiter: What would you like to drink? Lisa: Just a glass of water, please. Waiter: For here or to go? Lisa: For here. How much is it? Waiter: One hundred and thirty dollars."
+    "audioText": "twelve eggs"
   },
   {
-    "id": "ENGL-U05-Q014",
+    "id": "ENGL-U05-Q008",
     "subjectId": "english",
     "unitId": "english-unit-05",
-    "knowledgePointId": "en-food-vocab",
-    "knowledgePointName": "菜單搭配與條件篩選",
-    "difficulty": "challenge",
+    "knowledgePointId": "engl-05-kp-02",
+    "knowledgePointName": "問句應用",
+    "difficulty": "intermediate",
     "type": "singleChoice",
-    "question": "根據條件：Ben 不吃牛肉 (doesn’t eat beef)，想要喝湯 (wants soup)，且身上只有 140 元 ($140)。他應該點哪一份套餐？",
+    "question": "Which question asks “你需要幾顆蛋？”",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "Combo C（180 元超支也沒有湯）"
+        "text": "How many eggs do you need?"
       },
       {
         "id": "B",
-        "text": "三個套餐全部都不符合"
+        "text": "Where are the eggs?"
       },
       {
         "id": "C",
-        "text": "Combo B（沙拉＋玉米濃湯＋果汁，130 元）"
+        "text": "What time do you eat eggs?"
       },
       {
         "id": "D",
-        "text": "Combo A（有牛肉漢堡且 150 元超支）"
+        "text": "How much milk do you need?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "確認問句要用到「多少個（How many）」、「蛋（eggs）」與「需要（do you need）」。",
+    "explanation": {
+      "summary": "How many eggs do you need? 正確詢問蛋的數量。",
+      "steps": [
+        "先辨認題目考查的重點：問句應用。",
+        "依據題幹條件判斷：How many eggs do you need? 正確詢問蛋的數量。",
+        "因此應選擇「How many eggs do you need?」。"
+      ],
+      "whyCorrect": "How many eggs do you need? 正確詢問蛋的數量。",
+      "wrongOptionsReason": {
+        "B": "文法或搭配有誤：「Where are the eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（How many eggs do you need? 正確詢問蛋的數量。）。",
+        "C": "文法或搭配有誤：「What time do you eat eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（How many eggs do you need? 正確詢問蛋的數量。）。",
+        "D": "文法或搭配有誤：「How much milk do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（How many eggs do you need? 正確詢問蛋的數量。）。"
+      },
+      "similarQuestion": {
+        "prompt": "How do you say「你需要幾根香蕉？」in English?",
+        "options": [
+          {
+            "id": "A",
+            "text": "How much bananas do you need?"
+          },
+          {
+            "id": "B",
+            "text": "How many bananas do you need?"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "詢問香蕉數量須用 How many + 複數名詞 bananas。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U05-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-02",
+    "knowledgePointName": "問句與名詞",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which noun should follow “How many”?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "water"
+      },
+      {
+        "id": "B",
+        "text": "rice"
+      },
+      {
+        "id": "C",
+        "text": "apples"
+      },
+      {
+        "id": "D",
+        "text": "milk"
       }
     ],
     "answer": {
       "correctOptionId": "C"
     },
-    "hint": "逐一比對三個條件：①無牛肉 ②有湯 (Soup) ③價格 ≦ 140！",
+    "hint": "How many 後面一定要接「可數的複數名詞」，排除液體與米飯後剩哪一項？",
     "explanation": {
-      "summary": "只有 Combo B 同時符合「無牛肉、含玉米濃湯、價格 $130 ≦ $140」三大條件。",
+      "summary": "apples 是可數複數名詞，適合接在 How many 後面。",
       "steps": [
-        "Combo A：含 Beef 且 $150 > $140（淘汰）。",
-        "Combo C：$180 > $140 且無湯（淘汰）。",
-        "Combo B：完全符合！"
+        "先辨認題目考查的重點：問句與名詞。",
+        "依據題幹條件判斷：apples 是可數複數名詞，適合接在 How many 後面。",
+        "因此應選擇「apples」。"
       ],
-      "whyCorrect": "英語菜單讀圖與多條件邏輯篩選能力。",
+      "whyCorrect": "apples 是可數複數名詞，適合接在 How many 後面。",
       "wrongOptionsReason": {
-        "A": "「Combo C（180 元超支也沒有湯）」沒有符合本題的「菜單搭配與條件篩選」要求。題目要你判斷：根據條件：Ben 不吃牛肉 (doesn’t eat beef)，想要喝湯 (wants soup)，且身上只有 140 元 ($140)。他應該點哪一份套餐？；符合題意的是「Combo B（沙拉＋玉米濃湯＋果汁，130 元）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「三個套餐全部都不符合」沒有符合本題的「菜單搭配與條件篩選」要求。題目要你判斷：根據條件：Ben 不吃牛肉 (doesn’t eat beef)，想要喝湯 (wants soup)，且身上只有 140 元 ($140)。他應該點哪一份套餐？；符合題意的是「Combo B（沙拉＋玉米濃湯＋果汁，130 元）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「Combo A（有牛肉漢堡且 150 元超支）」沒有符合本題的「菜單搭配與條件篩選」要求。題目要你判斷：根據條件：Ben 不吃牛肉 (doesn’t eat beef)，想要喝湯 (wants soup)，且身上只有 140 元 ($140)。他應該點哪一份套餐？；符合題意的是「Combo B（沙拉＋玉米濃湯＋果汁，130 元）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "菜單搭配與條件篩選"
-        },
-        "caption": "菜單搭配與條件篩選"
+        "A": "「water」與題目語境、單字意義或對話邏輯不合；依據句意與文法（apples 是可數複數名詞，適合接在 How many 後面。），應選「apples」。",
+        "B": "「rice」與題目語境、單字意義或對話邏輯不合；依據句意與文法（apples 是可數複數名詞，適合接在 How many 後面。），應選「apples」。",
+        "D": "文法或搭配有誤：「milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「apples」（apples 是可數複數名詞，適合接在 How many 後面。）。"
       },
       "similarQuestion": {
-        "prompt": "Ben 點完 Combo B 之後，他還會剩下幾元？",
+        "prompt": "Which word can fit cleanly after “How many ___ do you need?”",
         "options": [
           {
             "id": "A",
-            "text": "10 dollars"
+            "text": "cookies"
           },
           {
             "id": "B",
-            "text": "20 dollars"
+            "text": "water"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "$140 - $130 = $10!"
+        "feedback": "How many 後必須接複數可數名詞，cookies 正確；water 不可數。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "readingPassage": "【Happy Combo Menu】\n• Combo A ($150): Beef Burger + Fries + Soda\n• Combo B ($130): Salad + Corn Soup + Juice\n• Combo C ($180): Spaghetti + Steak + Black Tea\nNote: Ben doesn’t eat beef. He wants soup and has $140."
+    "audioText": "water, rice, apples, milk"
+  },
+  {
+    "id": "ENGL-U05-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-02",
+    "knowledgePointName": "How much 比較",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which question is correct for asking about milk?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How much milks do you need?"
+      },
+      {
+        "id": "B",
+        "text": "How much milk do you need?"
+      },
+      {
+        "id": "C",
+        "text": "How many milks do you need?"
+      },
+      {
+        "id": "D",
+        "text": "How many milk do you need?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "milk 屬於不可數液體名詞，前面必須用 How much 詢問，而且 milk 本身字尾不能加 s。",
+    "explanation": {
+      "summary": "milk 通常作不可數名詞，詢問其量用 How much。",
+      "steps": [
+        "先辨認題目考查的重點：How much 比較。",
+        "依據題幹條件判斷：milk 通常作不可數名詞，詢問其量用 How much。",
+        "因此應選擇「How much milk do you need?」。"
+      ],
+      "whyCorrect": "milk 通常作不可數名詞，詢問其量用 How much。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「How much milks do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much milk do you need?」（milk 通常作不可數名詞，詢問其量用 How much。）。",
+        "C": "文法或搭配有誤：「How many milks do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much milk do you need?」（milk 通常作不可數名詞，詢問其量用 How much。）。",
+        "D": "文法或搭配有誤：「How many milk do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much milk do you need?」（milk 通常作不可數名詞，詢問其量用 How much。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Choose the correct question when asking about rice (不可數名詞):",
+        "options": [
+          {
+            "id": "A",
+            "text": "How many rices do you need?"
+          },
+          {
+            "id": "B",
+            "text": "How much rice do you need?"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "rice 屬於不可數名詞，用 How much 詢問且字尾不加 s。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Which question is correct for asking about milk?"
+  },
+  {
+    "id": "ENGL-U05-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-03",
+    "knowledgePointName": "數量表達",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which answer matches “How many eggs do you need?”—“I need ___ eggs.”",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "eighteen"
+      },
+      {
+        "id": "B",
+        "text": "eight"
+      },
+      {
+        "id": "C",
+        "text": "eighty"
+      },
+      {
+        "id": "D",
+        "text": "eighth"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "把中文數字「八」寫成英文基數詞，注意不要和「十八、八十、第八」混淆。",
+    "explanation": {
+      "summary": "eight 表示八；句子中 eggs 保持複數。",
+      "steps": [
+        "先辨認題目考查的重點：數量表達。",
+        "依據題幹條件判斷：eight 表示八；句子中 eggs 保持複數。",
+        "因此應選擇「eight」。"
+      ],
+      "whyCorrect": "eight 表示八；句子中 eggs 保持複數。",
+      "wrongOptionsReason": {
+        "A": "「eighteen」與題目語境、單字意義或對話邏輯不合；依據句意與文法（eight 表示八；句子中 eggs 保持複數。），應選「eight」。",
+        "C": "「eighty」與題目語境、單字意義或對話邏輯不合；依據句意與文法（eight 表示八；句子中 eggs 保持複數。），應選「eight」。",
+        "D": "「eighth」與題目語境、單字意義或對話邏輯不合；依據句意與文法（eight 表示八；句子中 eggs 保持複數。），應選「eight」。"
+      },
+      "similarQuestion": {
+        "prompt": "How do you spell the English number for「十二」in “I need twelve eggs.”?",
+        "options": [
+          {
+            "id": "A",
+            "text": "twelve"
+          },
+          {
+            "id": "B",
+            "text": "twenty"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "12 是 twelve，20 則是 twenty。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "How many eggs do you need?"
+  },
+  {
+    "id": "ENGL-U05-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-03",
+    "knowledgePointName": "情境對話",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "A cook asks, “How many eggs do you need?” You need ten. What do you say?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I am ten egg."
+      },
+      {
+        "id": "B",
+        "text": "I need much eggs."
+      },
+      {
+        "id": "C",
+        "text": "Ten milk, please."
+      },
+      {
+        "id": "D",
+        "text": "I need ten eggs, please."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "挑選「主詞動詞正確（I need）、數量搭配複數名詞（ten eggs）、句末有禮貌 please」的完整句子。",
+    "explanation": {
+      "summary": "I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
+      "steps": [
+        "先辨認題目考查的重點：情境對話。",
+        "依據題幹條件判斷：I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
+        "因此應選擇「I need ten eggs, please.」。"
+      ],
+      "whyCorrect": "I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「I am ten egg.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need ten eggs, please.」（I need ten eggs, please. 使用數量、複數名詞與禮貌語。）。",
+        "B": "文法或搭配有誤：「I need much eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need ten eggs, please.」（I need ten eggs, please. 使用數量、複數名詞與禮貌語。）。",
+        "C": "文法或搭配有誤：「Ten milk, please.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need ten eggs, please.」（I need ten eggs, please. 使用數量、複數名詞與禮貌語。）。"
+      },
+      "similarQuestion": {
+        "prompt": "The baker asks, “How many buns do you need?” You need three. Reply politely:",
+        "options": [
+          {
+            "id": "A",
+            "text": "I need many bread, please."
+          },
+          {
+            "id": "B",
+            "text": "I need three buns, please."
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "清楚說出數量與複數名詞 buns，並加上禮貌字 please。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "How many eggs do you need?"
+  },
+  {
+    "id": "ENGL-U05-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-03",
+    "knowledgePointName": "句型辨識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which sentence uses how many with a plural countable noun?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How much eggs do you want?"
+      },
+      {
+        "id": "B",
+        "text": "How many rice do you want?"
+      },
+      {
+        "id": "C",
+        "text": "How many apples do you want?"
+      },
+      {
+        "id": "D",
+        "text": "How many water do you want?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "在 rice、water、apples、eggs 中，找出「開頭用 How many＋後面是真正可數複數名詞」的句子。",
+    "explanation": {
+      "summary": "apples 是可數複數名詞，所以 How many apples 正確。",
+      "steps": [
+        "先辨認題目考查的重點：句型辨識。",
+        "依據題幹條件判斷：apples 是可數複數名詞，所以 How many apples 正確。",
+        "因此應選擇「How many apples do you want?」。"
+      ],
+      "whyCorrect": "apples 是可數複數名詞，所以 How many apples 正確。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「How much eggs do you want?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you want?」（apples 是可數複數名詞，所以 How many apples 正確。）。",
+        "B": "文法或搭配有誤：「How many rice do you want?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you want?」（apples 是可數複數名詞，所以 How many apples 正確。）。",
+        "D": "文法或搭配有誤：「How many water do you want?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you want?」（apples 是可數複數名詞，所以 How many apples 正確。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Find the sentence without any grammar mistakes:",
+        "options": [
+          {
+            "id": "A",
+            "text": "How many tomatoes do you want?"
+          },
+          {
+            "id": "B",
+            "text": "How many tomato do you want?"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "How many 後必須搭配複數 tomatoes。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Which sentence uses how many with a plural countable noun?"
+  },
+  {
+    "id": "ENGL-U05-Q014",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-03",
+    "knowledgePointName": "問句錯誤修正",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "What is wrong with “How many egg do you need?”",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Change need to needs."
+      },
+      {
+        "id": "B",
+        "text": "Delete do."
+      },
+      {
+        "id": "C",
+        "text": "Change many to much."
+      },
+      {
+        "id": "D",
+        "text": "Change egg to eggs."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "How many 後面接的可數名詞一定是「複數」，找找句中哪個單字漏掉了尾端的 s。",
+    "explanation": {
+      "summary": "How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
+      "steps": [
+        "先辨認題目考查的重點：問句錯誤修正。",
+        "依據題幹條件判斷：How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
+        "因此應選擇「Change egg to eggs.」。"
+      ],
+      "whyCorrect": "How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
+      "wrongOptionsReason": {
+        "A": "「Change need to needs.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 後面應接可數複數名詞，因此 egg 要改為 eggs。），應選「Change egg to eggs.」。",
+        "B": "「Delete do.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 後面應接可數複數名詞，因此 egg 要改為 eggs。），應選「Change egg to eggs.」。",
+        "C": "「Change many to much.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 後面應接可數複數名詞，因此 egg 要改為 eggs。），應選「Change egg to eggs.」。"
+      },
+      "similarQuestion": {
+        "prompt": "Fix the mistake in: “How many banana do we need?”",
+        "options": [
+          {
+            "id": "A",
+            "text": "Change many to much."
+          },
+          {
+            "id": "B",
+            "text": "Change banana to bananas."
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "banana 為可數名詞，接在 How many 後應變複數 bananas。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "How many eggs do you need?"
   },
   {
     "id": "ENGL-U05-Q015",
     "subjectId": "english",
     "unitId": "english-unit-05",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "完整對話流程邏輯排列",
+    "knowledgePointId": "engl-05-kp-03",
+    "knowledgePointName": "數量與單位",
     "difficulty": "challenge",
-    "type": "ordering",
-    "question": "【逃脫終極排序】請將這四句餐廳對話依「合理發生先後順序」排列正確：",
+    "type": "singleChoice",
+    "question": "A recipe needs two eggs and one cup of milk. Which statement is correct?",
     "media": null,
     "options": [
       {
-        "id": "1",
-        "text": "Clerk: Welcome! May I take your order?"
+        "id": "A",
+        "text": "It needs two eggs and one cup of milk."
       },
       {
-        "id": "2",
-        "text": "Guest: Yes. I’d like two slices of pizza and a cola, please."
+        "id": "B",
+        "text": "It needs two egg and one milks."
       },
       {
-        "id": "3",
-        "text": "Clerk: Sure. For here or to go?"
+        "id": "C",
+        "text": "It needs much eggs and one milk."
       },
       {
-        "id": "4",
-        "text": "Guest: To go, please. Thank you!"
+        "id": "D",
+        "text": "It needs two water and one egg."
       }
     ],
     "answer": {
-      "orderedIds": [
-        "1",
-        "2",
-        "3",
-        "4"
-      ]
+      "correctOptionId": "A"
     },
-    "hint": "招呼點餐 → 客人點食物 → 店員問內用外帶 → 客人回答外帶並道謝！",
+    "hint": "檢查兩處文法：two 後面用複數（eggs）；不可數牛奶用單位詞「one cup of + 單數名詞」。",
     "explanation": {
-      "summary": "完整呈現標準餐廳交談順序。",
+      "summary": "two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
       "steps": [
-        "分辨 Clerk（店員）與 Guest（客人）的一來一往。"
+        "先辨認題目考查的重點：數量與單位。",
+        "依據題幹條件判斷：two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
+        "因此應選擇「It needs two eggs and one cup of milk.」。"
       ],
-      "whyCorrect": "能組裝完整對話流程，代表已真正掌握英語點餐溝通。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-dialogue",
-        "params": {
-          "sentence": "完整呈現標準餐廳交談順序。"
-        },
-        "caption": "英文句型語序重組"
+      "whyCorrect": "two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
+      "wrongOptionsReason": {
+        "B": "文法或搭配有誤：「It needs two egg and one milks.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「It needs two eggs and one cup of milk.」（two 後使用複數 eggs；one cup of milk 是常見量詞結構。）。",
+        "C": "文法或搭配有誤：「It needs much eggs and one milk.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「It needs two eggs and one cup of milk.」（two 後使用複數 eggs；one cup of milk 是常見量詞結構。）。",
+        "D": "文法或搭配有誤：「It needs two water and one egg.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「It needs two eggs and one cup of milk.」（two 後使用複數 eggs；one cup of milk 是常見量詞結構。）。"
       },
       "similarQuestion": {
-        "prompt": "這段對話結束後，店員接下來通常會告知什麼？",
+        "prompt": "Choose the accurate sentence for a pancake recipe:",
         "options": [
           {
             "id": "A",
-            "text": "餐點總金額並結帳"
+            "text": "We need four eggs and two cups of milk."
           },
           {
             "id": "B",
-            "text": "詢問客人小學幾年級"
+            "text": "We need four egg and two milks."
           }
         ],
         "correctOptionId": "A",
-        "feedback": "沒錯，接下來就是告知金額結帳囉！"
+        "feedback": "eggs 用複數，不可數名詞 milk 搭配量詞 two cups of milk。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Topic 2：餐點及日常對話",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "May I take your order? Yes, I would like some pizza, please. For here or to go? To go, please."
+    "audioText": "A recipe needs two eggs and one cup of milk."
+  },
+  {
+    "id": "ENGL-U05-Q016",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-04",
+    "knowledgePointName": "綜合對話",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "At an animal-friendly farm shop, A asks how many eggs B needs (4 eggs). Choose the best reply.",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "B: “I need four eggs.”"
+      },
+      {
+        "id": "B",
+        "text": "B: “I need four egg.”"
+      },
+      {
+        "id": "C",
+        "text": "B: “I am four eggs.”"
+      },
+      {
+        "id": "D",
+        "text": "B: “I need much eggs.”"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "數量超過一顆（four）時，可數名詞必須加上複數詞尾 s，且動詞為原形 need。",
+    "explanation": {
+      "summary": "回答需要的雞蛋數量可用「I need + 數字 + 複數 eggs」，four eggs 拼寫與文法皆正確。",
+      "steps": [
+        "確認主詞與動詞：需要某物說 I need…，不說 I am…。",
+        "數量 4 大於 1，egg 需加 s 變成 four eggs。"
+      ],
+      "whyCorrect": "主詞 I 搭配動詞 need，且數量為 4，故名詞使用複數 eggs。",
+      "wrongOptionsReason": {
+        "B": "文法或搭配有誤：「B: “I need four egg.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「B: “I need four eggs.”」（回答需要的雞蛋數量可用「I need + 數字 + 複數 eggs」，four eggs 拼寫與文法皆正確。）。",
+        "C": "文法或搭配有誤：「B: “I am four eggs.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「B: “I need four eggs.”」（回答需要的雞蛋數量可用「I need + 數字 + 複數 eggs」，four eggs 拼寫與文法皆正確。）。",
+        "D": "文法或搭配有誤：「B: “I need much eggs.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「B: “I need four eggs.”」（回答需要的雞蛋數量可用「I need + 數字 + 複數 eggs」，four eggs 拼寫與文法皆正確。）。"
+      },
+      "similarQuestion": {
+        "prompt": "At a friendly farm market, Ben needs 6 eggs. What does Ben say?",
+        "options": [
+          {
+            "id": "A",
+            "text": "“I need six egg, please.”"
+          },
+          {
+            "id": "B",
+            "text": "“I need six eggs, please.”"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "six eggs 為正確複數寫法，主詞 I 接原形 need。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "How many eggs do you need? I need four friendly-farm eggs."
+  },
+  {
+    "id": "ENGL-U05-Q017",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-04",
+    "knowledgePointName": "綜合應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "You need 3 eggs for one cake and 2 eggs for another. How many eggs do you need in all?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I need three eggs."
+      },
+      {
+        "id": "B",
+        "text": "I need six eggs."
+      },
+      {
+        "id": "C",
+        "text": "I need five eggs."
+      },
+      {
+        "id": "D",
+        "text": "I need four eggs."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "一個蛋糕用 3 顆、另一個用 2 顆，先加總共需幾顆蛋，再對應到正確的英文數字。",
+    "explanation": {
+      "summary": "3＋2＝5，因此總共需要 five eggs。",
+      "steps": [
+        "第一個蛋糕需要 3 顆蛋。",
+        "第二個蛋糕需要 2 顆蛋。",
+        "3＋2＝5，所以答案是 five eggs。"
+      ],
+      "whyCorrect": "3＋2＝5，因此總共需要 five eggs。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「I need three eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need five eggs.」（3＋2＝5，因此總共需要 five eggs。）。",
+        "B": "文法或搭配有誤：「I need six eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need five eggs.」（3＋2＝5，因此總共需要 five eggs。）。",
+        "D": "文法或搭配有誤：「I need four eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need five eggs.」（3＋2＝5，因此總共需要 five eggs。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Mom needs 4 eggs for breakfast and 4 eggs for dinner. How many eggs in total?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I need eight eggs."
+          },
+          {
+            "id": "B",
+            "text": "I need six eggs."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "4＋4＝8，總共需要 eight eggs。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Three eggs for one cake and two eggs for another."
+  },
+  {
+    "id": "ENGL-U05-Q018",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-04",
+    "knowledgePointName": "問句選擇",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "You want to ask how much water is needed and how many eggs are needed. Which pair is correct?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How many water...? / How much eggs...?"
+      },
+      {
+        "id": "B",
+        "text": "How much water...? / How many eggs...?"
+      },
+      {
+        "id": "C",
+        "text": "How much waters...? / How many egg...?"
+      },
+      {
+        "id": "D",
+        "text": "How many waters...? / How many eggs...?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "不可數液體（water）搭 How much 且不加 s；可數名詞（eggs）搭 How many 且必為複數。",
+    "explanation": {
+      "summary": "water 通常用 How much；eggs 是可數複數，用 How many。",
+      "steps": [
+        "先辨認題目考查的重點：問句選擇。",
+        "依據題幹條件判斷：water 通常用 How much；eggs 是可數複數，用 How many。",
+        "因此應選擇「How much water...? / How many eggs...?」。"
+      ],
+      "whyCorrect": "water 通常用 How much；eggs 是可數複數，用 How many。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「How many water...? / How much eggs...?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much water...? / How many eggs...?」（water 通常用 How much；eggs 是可數複數，用 How many。）。",
+        "C": "文法或搭配有誤：「How much waters...? / How many egg...?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much water...? / How many eggs...?」（water 通常用 How much；eggs 是可數複數，用 How many。）。",
+        "D": "文法或搭配有誤：「How many waters...? / How many eggs...?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much water...? / How many eggs...?」（water 通常用 How much；eggs 是可數複數，用 How many。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Pick the correct pair of questions for juice (液體) and cookies (餅乾):",
+        "options": [
+          {
+            "id": "A",
+            "text": "How many juice...? / How much cookies...?"
+          },
+          {
+            "id": "B",
+            "text": "How much juice...? / How many cookies...?"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "juice 用 How much；cookies 屬可數複數用 How many。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "How much water and how many eggs do you need?"
+  },
+  {
+    "id": "ENGL-U05-Q019",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-04",
+    "knowledgePointName": "綜合推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "A student answers “I need six egg.” What is the best feedback?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Say “I need much egg.”"
+      },
+      {
+        "id": "B",
+        "text": "Say “I need six eggs.”"
+      },
+      {
+        "id": "C",
+        "text": "Say “I needs six eggs.”"
+      },
+      {
+        "id": "D",
+        "text": "Say “I need six egges.”"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "學生漏寫了複數詞尾 s；幫她訂正為正確主詞動詞搭配＋複數規則形式。",
+    "explanation": {
+      "summary": "six 後需要複數 eggs，主詞 I 搭配 need。",
+      "steps": [
+        "先辨認題目考查的重點：綜合推論。",
+        "依據題幹條件判斷：six 後需要複數 eggs，主詞 I 搭配 need。",
+        "因此應選擇「Say “I need six eggs.”」。"
+      ],
+      "whyCorrect": "six 後需要複數 eggs，主詞 I 搭配 need。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「Say “I need much egg.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「Say “I need six eggs.”」（six 後需要複數 eggs，主詞 I 搭配 need。）。",
+        "C": "文法或搭配有誤：「Say “I needs six eggs.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「Say “I need six eggs.”」（six 後需要複數 eggs，主詞 I 搭配 need。）。",
+        "D": "文法或搭配有誤：「Say “I need six egges.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「Say “I need six eggs.”」（six 後需要複數 eggs，主詞 I 搭配 need。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Tom wrote “I needs five egg.” How should he fix both mistakes?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Change needs to need and egg to eggs."
+          },
+          {
+            "id": "B",
+            "text": "Change I to You and five to much."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "主詞 I 搭配動詞原形 need，數字 five 後要接複數 eggs。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "A student answers: I need six egg. What is the best feedback?"
+  },
+  {
+    "id": "ENGL-U05-Q020",
+    "subjectId": "english",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-04",
+    "knowledgePointName": "綜合應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "A recipe asks for 4 eggs. You have 7 eggs. How many eggs will be left?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "four"
+      },
+      {
+        "id": "B",
+        "text": "eleven"
+      },
+      {
+        "id": "C",
+        "text": "two"
+      },
+      {
+        "id": "D",
+        "text": "three"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "原先手上有 7 顆，食譜用掉 4 顆後問「will be left（還剩幾顆）」，算完轉成英文數字。",
+    "explanation": {
+      "summary": "7－4＝3，因此還會剩下 three eggs。",
+      "steps": [
+        "原有 7 顆蛋。",
+        "食譜使用 4 顆，計算 7－4。",
+        "剩下 3 顆，英文為 three eggs。"
+      ],
+      "whyCorrect": "7－4＝3，因此還會剩下 three eggs。",
+      "wrongOptionsReason": {
+        "A": "「four」與題目語境、單字意義或對話邏輯不合；依據句意與文法（7－4＝3，因此還會剩下 three eggs。），應選「three」。",
+        "B": "「eleven」與題目語境、單字意義或對話邏輯不合；依據句意與文法（7－4＝3，因此還會剩下 three eggs。），應選「three」。",
+        "C": "「two」與題目語境、單字意義或對話邏輯不合；依據句意與文法（7－4＝3，因此還會剩下 three eggs。），應選「three」。"
+      },
+      "similarQuestion": {
+        "prompt": "You have 10 eggs in the fridge and use 4 for a cake. How many eggs remain?",
+        "options": [
+          {
+            "id": "A",
+            "text": "four eggs"
+          },
+          {
+            "id": "B",
+            "text": "six eggs"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "10－4＝6，剩下 six eggs。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "A recipe asks for 4 eggs and you have 7 eggs."
   }
 ]

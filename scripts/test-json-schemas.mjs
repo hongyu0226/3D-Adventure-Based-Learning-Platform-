@@ -35,7 +35,7 @@ try {
     if (!bossResult.ok) throw new Error(bossResult.errorMessage);
     questionCount += bossResult.data.length;
   }
-  console.log(`正式 Zod Schema 驗證通過：${subjects.length} 科、29 單元、${questionCount} 題。`);
+  console.log(`正式 Zod Schema 驗證通過：${subjects.length} 科、42 單元、${questionCount} 題。`);
 } finally {
   fs.rmSync(typeTemp, { force: true });
   fs.rmSync(validatorTemp, { force: true });

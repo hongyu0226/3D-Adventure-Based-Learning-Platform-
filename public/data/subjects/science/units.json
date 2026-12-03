@@ -3,59 +3,115 @@
     "id": "science-unit-01",
     "subjectId": "science",
     "order": 1,
-    "title": "三-1：動物如何運動",
-    "subtitle": "骨骼關節肌肉配合與陸海空動物運動構造",
-    "textbookLesson": "康軒六上・第三單元 三-1",
+    "title": "動物與生活：動物的運動",
+    "subtitle": "骨骼、關節、肌肉與不同動物的移動方式",
+    "textbookLesson": "康軒自然（年版待確認）・動物與生活：動物的運動",
     "knowledgePoints": [
-      { "id": "sci-muscle-bone", "name": "骨骼、關節與肌肉收縮舒張" },
-      { "id": "sci-animal-move", "name": "各類動物運動構造與環境適應" }
+      {
+        "id": "scie-01-kp-01",
+        "name": "人體運動系統"
+      },
+      {
+        "id": "scie-01-kp-02",
+        "name": "肌肉與關節協作"
+      },
+      {
+        "id": "scie-01-kp-03",
+        "name": "動物運動構造"
+      },
+      {
+        "id": "scie-01-kp-04",
+        "name": "環境適應與移動"
+      }
     ],
-    "storyIntro": "生物觀察室的機械動物標本停擺了！觀察肌肉伸屈與鰭、翼、足構造，啟動正確連動機關！",
+    "storyIntro": "觀察動物如何使用身體構造移動，理解骨骼、關節和肌肉協調運作，以及不同環境中的運動適應。",
     "questionFile": "data/subjects/science/questions/unit-01.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "science-unit-02",
     "subjectId": "science",
     "order": 2,
-    "title": "三-2：動物如何呼吸",
-    "subtitle": "肺、鰓、氣管、皮膚等呼吸構造與氣體交換",
-    "textbookLesson": "康軒六上・第三單元 三-2",
+    "title": "動物與生活：動物的呼吸",
+    "subtitle": "肺、鰓、皮膚、氣管及氣體交換",
+    "textbookLesson": "康軒自然（年版待確認）・動物與生活：動物的呼吸",
     "knowledgePoints": [
-      { "id": "sci-respiratory-organs", "name": "動物呼吸器官分類 (肺/鰓/氣管/皮膚)" },
-      { "id": "sci-gas-exchange", "name": "氧氣與二氧化碳交換現象" }
+      {
+        "id": "scie-02-kp-01",
+        "name": "呼吸目的"
+      },
+      {
+        "id": "scie-02-kp-02",
+        "name": "肺呼吸與鰓呼吸"
+      },
+      {
+        "id": "scie-02-kp-03",
+        "name": "皮膚與氣管呼吸"
+      },
+      {
+        "id": "scie-02-kp-04",
+        "name": "氣體交換與環境"
+      }
     ],
-    "storyIntro": "水族箱與生態觀察箱的通氣閘門需要正確配對呼吸構造！小心區分鯨豚用肺、魚類用鰓的陷阱題！",
+    "storyIntro": "比較動物使用不同呼吸構造取得氧氣，並理解氣體交換與生活環境的關係。",
     "questionFile": "data/subjects/science/questions/unit-02.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "science-unit-03",
     "subjectId": "science",
     "order": 3,
-    "title": "三-3：動物與生活",
-    "subtitle": "恆溫與變溫動物、生殖方式與育幼行為",
-    "textbookLesson": "康軒六上・第三單元 三-3",
+    "title": "動物與生活：動物生活的關係",
+    "subtitle": "食物關係、棲地、互動、生態平衡與保育",
+    "textbookLesson": "康軒自然（年版待確認）・動物與生活：動物生活的關係",
     "knowledgePoints": [
-      { "id": "sci-temperature", "name": "恆溫動物與變溫動物適應行為" },
-      { "id": "sci-reproduction", "name": "卵生、胎生與親代育幼行為" }
+      {
+        "id": "scie-03-kp-01",
+        "name": "食物鏈與能量"
+      },
+      {
+        "id": "scie-03-kp-02",
+        "name": "捕食與競爭"
+      },
+      {
+        "id": "scie-03-kp-03",
+        "name": "棲地與生態平衡"
+      },
+      {
+        "id": "scie-03-kp-04",
+        "name": "人類活動與保育"
+      }
     ],
-    "storyIntro": "生態島的夜間溫度驟降！協助分類恆溫與變溫動物並辨識卵生胎生線索，開啟下個實驗區！",
+    "storyIntro": "從食物鏈、棲地和物種互動理解動物彼此及與環境的關係，思考人類活動對生態的影響。",
     "questionFile": "data/subjects/science/questions/unit-03.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "science-unit-04",
     "subjectId": "science",
     "order": 4,
-    "title": "四-1：指北針",
-    "subtitle": "地球磁場・指北針構造・通電電線使磁針偏轉",
-    "textbookLesson": "康軒六上・第四單元 四-1",
+    "title": "電磁作用：指北針",
+    "subtitle": "磁鐵磁極、地球磁場、指北針方向與干擾",
+    "textbookLesson": "康軒自然（年版待確認）・電磁作用：指北針",
     "knowledgePoints": [
-      { "id": "sci-compass", "name": "指北針受地磁與磁鐵影響" },
-      { "id": "sci-current-magnet", "name": "通電導線產生磁場與偏轉方向" }
+      {
+        "id": "scie-04-kp-01",
+        "name": "磁鐵磁極"
+      },
+      {
+        "id": "scie-04-kp-02",
+        "name": "指北針原理"
+      },
+      {
+        "id": "scie-04-kp-03",
+        "name": "地球磁場"
+      },
+      {
+        "id": "scie-04-kp-04",
+        "name": "干擾與觀察"
+      }
     ],
-    "storyIntro": "注意實驗安全！避免電線短路過熱，觀察電池正負極反接與導線位置如何影響指北針偏轉角度！",
+    "storyIntro": "利用指北針觀察磁場方向，理解磁鐵磁極、地球磁場及周遭磁性物體可能造成的影響。",
     "questionFile": "data/subjects/science/questions/unit-04.json",
     "estimatedMinutes": 9
   },
@@ -63,14 +119,28 @@
     "id": "science-unit-05",
     "subjectId": "science",
     "order": 5,
-    "title": "四-2：電磁鐵",
-    "subtitle": "漆包線圈、鐵棒磁化與影響電磁鐵磁力因素",
-    "textbookLesson": "康軒六上・第四單元 四-2",
+    "title": "電磁作用：電磁鐵",
+    "subtitle": "通電線圈、鐵芯、磁力強弱與電磁鐵控制",
+    "textbookLesson": "康軒自然（年版待確認）・電磁作用：電磁鐵",
     "knowledgePoints": [
-      { "id": "sci-electromagnet-make", "name": "電磁鐵製作 (漆包線磨漆與鐵棒)" },
-      { "id": "sci-electromagnet-strength", "name": "線圈數、電池串聯與磁極改變" }
+      {
+        "id": "scie-05-kp-01",
+        "name": "電磁鐵構造"
+      },
+      {
+        "id": "scie-05-kp-02",
+        "name": "通電產生磁性"
+      },
+      {
+        "id": "scie-05-kp-03",
+        "name": "影響磁力強弱"
+      },
+      {
+        "id": "scie-05-kp-04",
+        "name": "安全操作與應用"
+      }
     ],
-    "storyIntro": "實驗室吊臂需要吸起指定數量的迴紋針！調整串聯電池數與線圈匝數，掌握操縱變因！",
+    "storyIntro": "以導線纏繞鐵芯並通電形成電磁鐵，透過控制電流和線圈圈數觀察磁力變化。",
     "questionFile": "data/subjects/science/questions/unit-05.json",
     "estimatedMinutes": 9
   },
@@ -78,14 +148,28 @@
     "id": "science-unit-06",
     "subjectId": "science",
     "order": 6,
-    "title": "四-3：電磁作用與生活",
-    "subtitle": "電磁鐵與永久磁鐵比較・生活中的電與磁應用",
-    "textbookLesson": "康軒六上・第四單元 四-3",
+    "title": "電磁作用：電磁作用的影響",
+    "subtitle": "電流磁效應、電磁鐵應用、電鈴與電動裝置",
+    "textbookLesson": "康軒自然（年版待確認）・電磁作用：電磁作用的影響",
     "knowledgePoints": [
-      { "id": "sci-em-vs-magnet", "name": "電磁鐵與傳統磁鐵的異同" },
-      { "id": "sci-em-life", "name": "磁浮列車、電鈴、馬達與資源回收應用" }
+      {
+        "id": "scie-06-kp-01",
+        "name": "電流磁效應"
+      },
+      {
+        "id": "scie-06-kp-02",
+        "name": "電磁鐵生活應用"
+      },
+      {
+        "id": "scie-06-kp-03",
+        "name": "電鈴與機械動作"
+      },
+      {
+        "id": "scie-06-kp-04",
+        "name": "應用分析與安全"
+      }
     ],
-    "storyIntro": "科學實驗島的最終磁浮逃脫門等你啟動！整理電磁鐵在生活中的妙用並完成最終因果測試！",
+    "storyIntro": "了解電流和磁場能互相影響，並認識電磁鐵在起重設備、電鈴及各種電器中的應用。",
     "questionFile": "data/subjects/science/questions/unit-06.json",
     "estimatedMinutes": 9
   }

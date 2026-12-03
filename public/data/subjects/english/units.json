@@ -3,90 +3,203 @@
     "id": "english-unit-01",
     "subjectId": "english",
     "order": 1,
-    "title": "Phonics Fun 3：-y 的雙重魔法",
-    "subtitle": "-y 的兩種發音 (/aɪ/ 與 /i/)",
-    "textbookLesson": "何嘉仁 Super Fun 8・Phonics Fun 3",
+    "title": "Phonics Fun 3：-y / _-y",
+    "subtitle": "字尾 y 的兩種常見發音、音節與拼讀",
+    "textbookLesson": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
     "knowledgePoints": [
-      { "id": "en-y-ai", "name": "字尾 -y 發長音 /aɪ/ (fly, cry, sky)" },
-      { "id": "en-y-i", "name": "字尾 -y 發短音 /i/ (happy, sunny, baby)" }
+      {
+        "id": "engl-01-kp-01",
+        "name": "字尾 -y 發音"
+      },
+      {
+        "id": "engl-01-kp-02",
+        "name": "音節判斷"
+      },
+      {
+        "id": "engl-01-kp-03",
+        "name": "例字辨識"
+      },
+      {
+        "id": "engl-01-kp-04",
+        "name": "拼讀應用"
+      }
     ],
-    "storyIntro": "港口燈塔的英語音標寶箱需要辨別字尾 -y 的兩種發音！聽音辨字並完成拼字即可取得第一把金鑰！",
+    "storyIntro": "分辨單音節字尾 -y 常見的 /aɪ/ 與多音節字尾 -y 常見的 /i/，練習聽辨與拼讀。",
     "questionFile": "data/subjects/english/questions/unit-01.json",
-    "estimatedMinutes": 7
+    "estimatedMinutes": 9
   },
   {
     "id": "english-unit-02",
     "subjectId": "english",
     "order": 2,
-    "title": "Phonics Fun 4：oi / oy 雙響炮",
-    "subtitle": "雙母音 oi 與 oy 的發音與拼字規則",
-    "textbookLesson": "何嘉仁 Super Fun 8・Phonics Fun 4",
+    "title": "Phonics Fun 4：oi / oy",
+    "subtitle": "雙母音 oi / oy 的 /ɔɪ/ 發音與拼字位置",
+    "textbookLesson": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
     "knowledgePoints": [
-      { "id": "en-oi", "name": "字中 oi 拼讀 (coin, boil, point)" },
-      { "id": "en-oy", "name": "字尾 oy 拼讀 (toy, boy, enjoy)" }
+      {
+        "id": "engl-02-kp-01",
+        "name": "oi 發音與例字"
+      },
+      {
+        "id": "engl-02-kp-02",
+        "name": "oy 發音與例字"
+      },
+      {
+        "id": "engl-02-kp-03",
+        "name": "拼字位置"
+      },
+      {
+        "id": "engl-02-kp-04",
+        "name": "聽辨與句意"
+      }
     ],
-    "storyIntro": "冒險小鎮的硬幣寶藏盒被鎖住了！分辨 oi 與 oy 單字的發音與拼字位置來解開機關吧！",
+    "storyIntro": "聽辨並拼讀 oi、oy 的常見字，理解兩種拼法常見的位置與單字意思。",
     "questionFile": "data/subjects/english/questions/unit-02.json",
-    "estimatedMinutes": 7
+    "estimatedMinutes": 9
   },
   {
     "id": "english-unit-03",
     "subjectId": "english",
     "order": 3,
-    "title": "Phonics Fun 5：ou / ow 探險記",
-    "subtitle": "ou 與 ow 發音規則與常用單字",
-    "textbookLesson": "何嘉仁 Super Fun 8・Phonics Fun 5",
+    "title": "Phonics Fun 5：ou / ow",
+    "subtitle": "ou / ow 的 /aʊ/ 發音、例字與拼讀",
+    "textbookLesson": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
     "knowledgePoints": [
-      { "id": "en-ou", "name": "ou 發音拼讀 (house, mouse, cloud)" },
-      { "id": "en-ow", "name": "ow 發音拼讀 (cow, town, flower)" }
+      {
+        "id": "engl-03-kp-01",
+        "name": "ou 例字與發音"
+      },
+      {
+        "id": "engl-03-kp-02",
+        "name": "ow 例字與發音"
+      },
+      {
+        "id": "engl-03-kp-03",
+        "name": "拼字位置與字義"
+      },
+      {
+        "id": "engl-03-kp-04",
+        "name": "綜合聽辨"
+      }
     ],
-    "storyIntro": "尋寶地圖飄到了小鎮屋頂上！通過 ou 與 ow 的聽力與拼字試煉，集齊地圖碎片！",
+    "storyIntro": "辨識 ou、ow 在 cloud、house、mouse、brown、cow、down 等常見例字中的發音。",
     "questionFile": "data/subjects/english/questions/unit-03.json",
-    "estimatedMinutes": 7
+    "estimatedMinutes": 9
   },
   {
     "id": "english-unit-04",
     "subjectId": "english",
     "order": 4,
-    "title": "Topic 2：數量與價錢大採購",
-    "subtitle": "How much / How many 與價錢問答",
-    "textbookLesson": "何嘉仁 Super Fun 8・Topic 2 (數量與價錢)",
+    "title": "Topic 2：Eat Healthy Food（食物與價格）",
+    "subtitle": "食物字彙、健康選擇、價格問答與金額判讀",
+    "textbookLesson": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
     "knowledgePoints": [
-      { "id": "en-how-much", "name": "How much is it / are they? 價格問答" },
-      { "id": "en-quantity", "name": "可數與不可數數量表達" }
+      {
+        "id": "engl-04-kp-01",
+        "name": "食物字彙"
+      },
+      {
+        "id": "engl-04-kp-02",
+        "name": "健康飲食"
+      },
+      {
+        "id": "engl-04-kp-03",
+        "name": "價格問答"
+      },
+      {
+        "id": "engl-04-kp-04",
+        "name": "菜單與預算"
+      }
     ],
-    "storyIntro": "在市集店主身上藏著尋寶補給券！用英文正確詢問數量與價錢並重組結帳對話，換取金鑰匙！",
+    "storyIntro": "使用食物字彙、數量與價格句型，練習閱讀簡易菜單並作出健康且符合預算的選擇。",
     "questionFile": "data/subjects/english/questions/unit-04.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "english-unit-05",
     "subjectId": "english",
     "order": 5,
-    "title": "Topic 2：餐點及日常點餐對話",
-    "subtitle": "點餐用語、禮貌請求與餐點單字",
-    "textbookLesson": "何嘉仁 Super Fun 8・Topic 2 (餐點及日常對話)",
+    "title": "How Many Eggs Do You Need?",
+    "subtitle": "可數名詞、How many 問句與數量回答",
+    "textbookLesson": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
     "knowledgePoints": [
-      { "id": "en-food-vocab", "name": "餐點與飲料單字應用" },
-      { "id": "en-ordering-dialogue", "name": "What would you like? 點餐對話" }
+      {
+        "id": "engl-05-kp-01",
+        "name": "可數名詞與複數"
+      },
+      {
+        "id": "engl-05-kp-02",
+        "name": "How many 句型"
+      },
+      {
+        "id": "engl-05-kp-03",
+        "name": "數量回答"
+      },
+      {
+        "id": "engl-05-kp-04",
+        "name": "情境應用"
+      }
     ],
-    "storyIntro": "冒險餐廳的菜單秘密密碼只給懂英語點餐的旅人！補全對話與句子重組即可過關！",
+    "storyIntro": "練習用 How many 詢問可數物品的數量，並以正確複數名詞與數字回答。",
     "questionFile": "data/subjects/english/questions/unit-05.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "english-unit-06",
     "subjectId": "english",
     "order": 6,
-    "title": "Review 2：圖表與三餐冒險總複習",
-    "subtitle": "圖表閱讀、情境對話、三餐描述",
-    "textbookLesson": "何嘉仁 Super Fun 8・Review 2",
+    "title": "What Would You Like for Breakfast?",
+    "subtitle": "早餐食物字彙、Would like 禮貌點餐與回答",
+    "textbookLesson": "何嘉仁 Super Fun 第七冊・What Would You Like for Breakfast?",
     "knowledgePoints": [
-      { "id": "en-chart-reading", "name": "英語表格與價格圖表閱讀" },
-      { "id": "en-three-meals", "name": "三餐習慣描述 (breakfast/lunch/dinner)" }
+      {
+        "id": "engl-06-kp-01",
+        "name": "早餐字彙"
+      },
+      {
+        "id": "engl-06-kp-02",
+        "name": "Would like 問句"
+      },
+      {
+        "id": "engl-06-kp-03",
+        "name": "禮貌回答"
+      },
+      {
+        "id": "engl-06-kp-04",
+        "name": "對話理解"
+      }
     ],
-    "storyIntro": "港口最終出口大門啟動了！讀懂小鎮居民的三餐調查表與價目表，解開終極逃脫密碼！",
+    "storyIntro": "運用 What would you like for breakfast? 詢問早餐需求，練習 I would like、Yes, please 與 No, thank you。",
     "questionFile": "data/subjects/english/questions/unit-06.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "english-unit-07",
+    "subjectId": "english",
+    "order": 7,
+    "title": "Review 2",
+    "subtitle": "Phonics、食物與價格、數量及早餐點餐整合複習",
+    "textbookLesson": "何嘉仁 Super Fun 第七冊・Review 2",
+    "knowledgePoints": [
+      {
+        "id": "engl-07-kp-01",
+        "name": "發音規則整合"
+      },
+      {
+        "id": "engl-07-kp-02",
+        "name": "食物與價格閱讀"
+      },
+      {
+        "id": "engl-07-kp-03",
+        "name": "數量及複數"
+      },
+      {
+        "id": "engl-07-kp-04",
+        "name": "早餐對話整合"
+      }
+    ],
+    "storyIntro": "整合 Phonics Fun 3–5、Topic 2 食物與價格、數量問句及早餐點餐，進行字詞和短對話理解。",
+    "questionFile": "data/subjects/english/questions/unit-07.json",
     "estimatedMinutes": 9
   }
 ]

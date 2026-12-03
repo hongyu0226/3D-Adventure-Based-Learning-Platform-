@@ -137,7 +137,7 @@ export const SettingsModal: React.FC = () => {
           <div className="flex items-center justify-between pt-1 border-t border-slate-100">
             <div>
               <div className="text-xs font-black text-[#4B2C08]">全單元自由預覽模式</div>
-              <div className="text-sm font-bold text-[#8A6530]">開啟後可直接預覽測試全部 29 個單元不需逐一解鎖</div>
+              <div className="text-sm font-bold text-[#8A6530]">開啟後可直接預覽測試全部 42 個單元不需逐一解鎖</div>
             </div>
             <button
               onClick={() => updateSettings({ unlockAllPreview: !s.unlockAllPreview })}

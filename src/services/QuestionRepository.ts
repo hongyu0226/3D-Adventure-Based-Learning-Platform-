@@ -28,7 +28,7 @@ class QuestionRepositoryService {
     }
     return shuffled;
   }
-  // 依科目、單元與難度取得題目（支援 single difficulty 或 full 全部 15 題）
+  // 依科目、單元與難度取得題目（支援 single difficulty 或 full 全部 20 題）
   async getUnitQuestions(
     subjectId: SubjectId,
     unitId: string,

@@ -19,7 +19,7 @@ export type EggyLayoutStyle =
   | 'island_zigzag'
   | 'circular_turntable';
 
-/** 專屬精緻裝飾主題鍵值（對應 29 個章節與 5 科魔王關卡） */
+/** 專屬精緻裝飾主題鍵值（對應 42 個章節與 5 科魔王關卡） */
 export type EggyDecorTheme =
   | 'books'
   | 'ships'
@@ -89,7 +89,7 @@ interface ChapterBlueprint {
   layoutByDiff: Record<DifficultyLevel | 'full', EggyLayoutStyle>;
 }
 
-/** 五大科目共 29 章節專屬的蛋仔主題舞台與玩法配置矩陣 */
+/** 五大科目共 42 個單元（場景主題可輪替）的蛋仔主題舞台與玩法配置矩陣 */
 const CHAPTER_MATRIX: Record<SubjectId, Record<number, ChapterBlueprint>> = {
   chinese: {
     1: {
@@ -403,7 +403,9 @@ export function resolveEggyStageConfig(
   difficulty: DifficultyLevel | 'full' | 'boss' | 'mock' = 'full',
   isBoss = false
 ): EggyStageConfig {
-  const safeOrder = Math.max(1, Math.min(unitOrder || 1, subjectId === 'social' ? 5 : 6));
+  const stageCounts: Record<SubjectId, number> = { chinese: 6, english: 6, math: 6, social: 5, science: 6 };
+  const stageCount = stageCounts[subjectId];
+  const safeOrder = (((Math.max(1, unitOrder || 1) - 1) % stageCount) + 1);
   const chapter = CHAPTER_MATRIX[subjectId]?.[safeOrder] || CHAPTER_MATRIX.math[1];
 
   if (isBoss || difficulty === 'boss') {

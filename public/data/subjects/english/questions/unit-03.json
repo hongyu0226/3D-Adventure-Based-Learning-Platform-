@@ -3,75 +3,70 @@
     "id": "ENGL-U03-Q001",
     "subjectId": "english",
     "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "ou 發音拼讀",
+    "knowledgePointId": "engl-03-kp-01",
+    "knowledgePointName": "ou 發音",
     "difficulty": "basic",
-    "type": "listening",
-    "question": "【聽音選字】請聽英語發音，選出正確代表「房子」且含有 ou 的單字：",
+    "type": "singleChoice",
+    "question": "單字 house 中的 ou 通常發什麼音？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "cow"
+        "text": "/uː/"
       },
       {
         "id": "B",
-        "text": "town"
+        "text": "/aʊ/"
       },
       {
         "id": "C",
-        "text": "owl"
+        "text": "/iː/"
       },
       {
         "id": "D",
-        "text": "house"
+        "text": "/ɔɪ/"
       }
     ],
     "answer": {
-      "correctOptionId": "D"
+      "correctOptionId": "B"
     },
-    "hint": "h-o-u-s-e，中間母音 ou 發 /aʊ/ 音！",
+    "hint": "念出「房子」的英文時，注意字中間 h 和 se 之間發出的雙母音（嘴巴先張大再收圓）。",
     "explanation": {
-      "summary": "house /haʊs/ 意為「房子」。",
+      "summary": "本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
       "steps": [
-        "listen: /h/ + /aʊ/ + /s/ = house。"
+        "先辨認題目考查的重點：ou 發音。",
+        "依據題幹條件判斷：本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
+        "因此應選擇「/aʊ/」。"
       ],
-      "whyCorrect": "ou 在許多單字如 house, mouse, cloud, mouth 中發 /aʊ/。",
+      "whyCorrect": "本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
       "wrongOptionsReason": {
-        "A": "「cow」沒有符合本題的「ou 發音拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「房子」且含有 ou 的單字：；符合題意的是「house」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「town」沒有符合本題的「ou 發音拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「房子」且含有 ou 的單字：；符合題意的是「house」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「owl」沒有符合本題的「ou 發音拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「房子」且含有 ou 的單字：；符合題意的是「house」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ou 發音拼讀"
-        },
-        "caption": "ou 發音拼讀"
+        "A": "「/uː/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。），正確音標應選「/aʊ/」。",
+        "C": "「/iː/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。），正確音標應選「/aʊ/」。",
+        "D": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。），正確音標應選「/aʊ/」。"
       },
       "similarQuestion": {
-        "prompt": "與 house 拼法只差第一個字母、代表「老鼠」的單字是？",
+        "prompt": "Which vowel sound do you hear in the word “mouse”?",
         "options": [
           {
             "id": "A",
-            "text": "mouse"
+            "text": "/aʊ/"
           },
           {
             "id": "B",
-            "text": "mouth"
+            "text": "/ɔɪ/"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Yes! m-o-u-s-e = mouse!"
+        "feedback": "mouse 中的 ou 發 /aʊ/ 音。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
     "audioText": "house"
   },
@@ -79,20 +74,794 @@
     "id": "ENGL-U03-Q002",
     "subjectId": "english",
     "unitId": "english-unit-03",
-    "knowledgePointId": "en-ow",
-    "knowledgePointName": "ow 發音拼讀",
+    "knowledgePointId": "engl-03-kp-01",
+    "knowledgePointName": "ou 例字",
     "difficulty": "basic",
-    "type": "listening",
-    "question": "【聽音選字】請聽發音，選出代表「乳牛」的單字：",
+    "type": "singleChoice",
+    "question": "表示「老鼠」的英文單字是哪一個？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "out"
+        "text": "mouse"
       },
       {
         "id": "B",
-        "text": "mouth"
+        "text": "muse"
+      },
+      {
+        "id": "C",
+        "text": "moss"
+      },
+      {
+        "id": "D",
+        "text": "moose"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "注意這個單字的字中和「房子」僅差開頭一個字母，且都含字母組合 ou。",
+    "explanation": {
+      "summary": "mouse 表示老鼠，拼字含 ou。",
+      "steps": [
+        "先辨認題目考查的重點：ou 例字。",
+        "依據題幹條件判斷：mouse 表示老鼠，拼字含 ou。",
+        "因此應選擇「mouse」。"
+      ],
+      "whyCorrect": "mouse 表示老鼠，拼字含 ou。",
+      "wrongOptionsReason": {
+        "B": "「muse」與題目語境、單字意義或對話邏輯不合；依據句意與文法（mouse 表示老鼠，拼字含 ou。），應選「mouse」。",
+        "C": "「moss」與題目語境、單字意義或對話邏輯不合；依據句意與文法（mouse 表示老鼠，拼字含 ou。），應選「mouse」。",
+        "D": "「moose」與題目語境、單字意義或對話邏輯不合；依據句意與文法（mouse 表示老鼠，拼字含 ou。），應選「mouse」。"
+      },
+      "similarQuestion": {
+        "prompt": "Choose the correct English spelling for「大房子」: a big ___",
+        "options": [
+          {
+            "id": "A",
+            "text": "howse"
+          },
+          {
+            "id": "B",
+            "text": "house"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "「房子」拼寫為 h-o-u-s-e。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U03-Q003",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-01",
+    "knowledgePointName": "ou 例字",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "表示「雲」的英文單字是哪一個？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "clue"
+      },
+      {
+        "id": "B",
+        "text": "cloud"
+      },
+      {
+        "id": "C",
+        "text": "clown"
+      },
+      {
+        "id": "D",
+        "text": "close"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "「雲朵」開頭是 cl，中間加上發出 /aʊ/ 音的雙字母，字尾是 d。",
+    "explanation": {
+      "summary": "cloud 表示雲，字中含 ou，發 /aʊ/。",
+      "steps": [
+        "先辨認題目考查的重點：ou 例字。",
+        "依據題幹條件判斷：cloud 表示雲，字中含 ou，發 /aʊ/。",
+        "因此應選擇「cloud」。"
+      ],
+      "whyCorrect": "cloud 表示雲，字中含 ou，發 /aʊ/。",
+      "wrongOptionsReason": {
+        "A": "選項「clue」的發音、字母組合或拼寫方式與本題設定不同（cloud 表示雲，字中含 ou，發 /aʊ/。）；正確選項應為「cloud」。",
+        "C": "選項「clown」的發音、字母組合或拼寫方式與本題設定不同（cloud 表示雲，字中含 ou，發 /aʊ/。）；正確選項應為「cloud」。",
+        "D": "選項「close」的發音、字母組合或拼寫方式與本題設定不同（cloud 表示雲，字中含 ou，發 /aʊ/。）；正確選項應為「cloud」。"
+      },
+      "similarQuestion": {
+        "prompt": "Fill in the missing letters to spell「大聲喊叫」: sh _ _ t",
+        "options": [
+          {
+            "id": "A",
+            "text": "ou"
+          },
+          {
+            "id": "B",
+            "text": "oi"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "shout 拼字為 s-h-o-u-t，使用 ou。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U03-Q004",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-01",
+    "knowledgePointName": "ow 發音",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "單字 cow 中的 ow 在本課發什麼音？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "/iː/"
+      },
+      {
+        "id": "B",
+        "text": "/ɔɪ/"
+      },
+      {
+        "id": "C",
+        "text": "/aʊ/"
+      },
+      {
+        "id": "D",
+        "text": "/eɪ/"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "回想學過的「母牛」念法：和「房子」的字母組合雖然拼法不同，但唸起來的雙母音一樣嗎？",
+    "explanation": {
+      "summary": "本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
+      "steps": [
+        "先辨認題目考查的重點：ow 發音。",
+        "依據題幹條件判斷：本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
+        "因此應選擇「/aʊ/」。"
+      ],
+      "whyCorrect": "本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
+      "wrongOptionsReason": {
+        "A": "「/iː/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。），正確音標應選「/aʊ/」。",
+        "B": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。），正確音標應選「/aʊ/」。",
+        "D": "「/eɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。），正確音標應選「/aʊ/」。"
+      },
+      "similarQuestion": {
+        "prompt": "In the word “owl”, what sound does “ow” make?",
+        "options": [
+          {
+            "id": "A",
+            "text": "/iː/"
+          },
+          {
+            "id": "B",
+            "text": "/aʊ/"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "owl（貓頭鷹）開頭的 ow 發 /aʊ/ 音。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "cow"
+  },
+  {
+    "id": "ENGL-U03-Q005",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-01",
+    "knowledgePointName": "ow 例字",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "表示「棕色」的英文單字是哪一個？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "broom"
+      },
+      {
+        "id": "B",
+        "text": "brawn"
+      },
+      {
+        "id": "C",
+        "text": "brain"
+      },
+      {
+        "id": "D",
+        "text": "brown"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "開頭 br 加上發出 /aʊ/ 的字尾／字中組合，再接字母 n，就是常見顏色的「棕色」。",
+    "explanation": {
+      "summary": "brown 表示棕色，含 ow /aʊ/。",
+      "steps": [
+        "先辨認題目考查的重點：ow 例字。",
+        "依據題幹條件判斷：brown 表示棕色，含 ow /aʊ/。",
+        "因此應選擇「brown」。"
+      ],
+      "whyCorrect": "brown 表示棕色，含 ow /aʊ/。",
+      "wrongOptionsReason": {
+        "A": "選項「broom」的發音、字母組合或拼寫方式與本題設定不同（brown 表示棕色，含 ow /aʊ/。）；正確選項應為「brown」。",
+        "B": "選項「brawn」的發音、字母組合或拼寫方式與本題設定不同（brown 表示棕色，含 ow /aʊ/。）；正確選項應為「brown」。",
+        "C": "選項「brain」的發音、字母組合或拼寫方式與本題設定不同（brown 表示棕色，含 ow /aʊ/。）；正確選項應為「brown」。"
+      },
+      "similarQuestion": {
+        "prompt": "Choose the correct English word for「向下」:",
+        "options": [
+          {
+            "id": "A",
+            "text": "down"
+          },
+          {
+            "id": "B",
+            "text": "doun"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "「向下」拼作 d-o-w-n，使用 ow。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U03-Q006",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-02",
+    "knowledgePointName": "ow 例字",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "表示「貓頭鷹」的英文單字是哪一個？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "owl"
+      },
+      {
+        "id": "B",
+        "text": "all"
+      },
+      {
+        "id": "C",
+        "text": "old"
+      },
+      {
+        "id": "D",
+        "text": "oil"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "注意只有三個字母、前面用發出 /aʊ/ 的雙字母開頭，再加字母 l 的夜間鳥類。",
+    "explanation": {
+      "summary": "owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
+      "steps": [
+        "先辨認題目考查的重點：ow 例字。",
+        "依據題幹條件判斷：owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
+        "因此應選擇「owl」。"
+      ],
+      "whyCorrect": "owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
+      "wrongOptionsReason": {
+        "B": "選項「all」的發音、字母組合或拼寫方式與本題設定不同（owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。）；正確選項應為「owl」。",
+        "C": "選項「old」的發音、字母組合或拼寫方式與本題設定不同（owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。）；正確選項應為「owl」。",
+        "D": "選項「oil」的發音、字母組合或拼寫方式與本題設定不同（owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。）；正確選項應為「owl」。"
+      },
+      "similarQuestion": {
+        "prompt": "Choose the right spelling for「母牛」:",
+        "options": [
+          {
+            "id": "A",
+            "text": "cou"
+          },
+          {
+            "id": "B",
+            "text": "cow"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "「母牛」拼作 c-o-w，發 /kaʊ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U03-Q007",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-02",
+    "knowledgePointName": "ou 與 ow 比較",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "ou 與 ow 在本課所練習的例字中有何共同點？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "/aʊ/"
+      },
+      {
+        "id": "B",
+        "text": "/uː/"
+      },
+      {
+        "id": "C",
+        "text": "/aɪ/"
+      },
+      {
+        "id": "D",
+        "text": "/ɔɪ/"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "對照「房子」與「母牛」的中間主要發音，想想這兩組不同拼法卻發出哪個相同的音？",
+    "explanation": {
+      "summary": "本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。",
+      "steps": [
+        "先辨認題目考查的重點：ou 與 ow 比較。",
+        "依據題幹條件判斷：本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。",
+        "因此應選擇「/aʊ/」。"
+      ],
+      "whyCorrect": "本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。",
+      "wrongOptionsReason": {
+        "B": "「/uː/」的發音與本題目標字母或音節規則有別；依讀音規則（本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。），正確音標應選「/aʊ/」。",
+        "C": "「/aɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。），正確音標應選「/aʊ/」。",
+        "D": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。），正確音標應選「/aʊ/」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which pair shares the SAME /aʊ/ sound even with different spellings?",
+        "options": [
+          {
+            "id": "A",
+            "text": "mouse and owl"
+          },
+          {
+            "id": "B",
+            "text": "boy and cloud"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "mouse（ou）與 owl（ow）都含有 /aʊ/ 音。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "house, cow"
+  },
+  {
+    "id": "ENGL-U03-Q008",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-02",
+    "knowledgePointName": "拼字位置",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在 house、cloud 中，/aʊ/ 音使用哪一組字母？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "oi"
+      },
+      {
+        "id": "B",
+        "text": "ou"
+      },
+      {
+        "id": "C",
+        "text": "oy"
+      },
+      {
+        "id": "D",
+        "text": "ea"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "觀察這兩個單字的英文字母拼法，裡面發 /aʊ/ 音的是「o 配哪個母音字母」？",
+    "explanation": {
+      "summary": "house 和 cloud 使用 ou 表示 /aʊ/。",
+      "steps": [
+        "先辨認題目考查的重點：拼字位置。",
+        "依據題幹條件判斷：house 和 cloud 使用 ou 表示 /aʊ/。",
+        "因此應選擇「ou」。"
+      ],
+      "whyCorrect": "house 和 cloud 使用 ou 表示 /aʊ/。",
+      "wrongOptionsReason": {
+        "A": "選項「oi」的發音、字母組合或拼寫方式與本題設定不同（house 和 cloud 使用 ou 表示 /aʊ/。）；正確選項應為「ou」。",
+        "C": "選項「oy」的發音、字母組合或拼寫方式與本題設定不同（house 和 cloud 使用 ou 表示 /aʊ/。）；正確選項應為「ou」。",
+        "D": "選項「ea」的發音、字母組合或拼寫方式與本題設定不同（house 和 cloud 使用 ou 表示 /aʊ/。）；正確選項應為「ou」。"
+      },
+      "similarQuestion": {
+        "prompt": "Fill in the letters for「雲朵」: cl _ _ d",
+        "options": [
+          {
+            "id": "A",
+            "text": "oy"
+          },
+          {
+            "id": "B",
+            "text": "ou"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "cloud 拼法為 c-l-o-u-d。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "house, cloud"
+  },
+  {
+    "id": "ENGL-U03-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-02",
+    "knowledgePointName": "拼字位置",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "在 cow、down 中，/aʊ/ 音使用哪一組字母？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "oi"
+      },
+      {
+        "id": "B",
+        "text": "oy"
+      },
+      {
+        "id": "C",
+        "text": "ow"
+      },
+      {
+        "id": "D",
+        "text": "ou"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "觀察這兩個單字裡發 /aʊ/ 音的組合，字母 o 後面接的是 u 還是 w？",
+    "explanation": {
+      "summary": "cow 和 down 使用 ow 表示 /aʊ/。",
+      "steps": [
+        "先辨認題目考查的重點：拼字位置。",
+        "依據題幹條件判斷：cow 和 down 使用 ow 表示 /aʊ/。",
+        "因此應選擇「ow」。"
+      ],
+      "whyCorrect": "cow 和 down 使用 ow 表示 /aʊ/。",
+      "wrongOptionsReason": {
+        "A": "選項「oi」的發音、字母組合或拼寫方式與本題設定不同（cow 和 down 使用 ow 表示 /aʊ/。）；正確選項應為「ow」。",
+        "B": "選項「oy」的發音、字母組合或拼寫方式與本題設定不同（cow 和 down 使用 ow 表示 /aʊ/。）；正確選項應為「ow」。",
+        "D": "選項「ou」的發音、字母組合或拼寫方式與本題設定不同（cow 和 down 使用 ow 表示 /aʊ/。）；正確選項應為「ow」。"
+      },
+      "similarQuestion": {
+        "prompt": "Fill in the letters for「棕色」: br _ _ n",
+        "options": [
+          {
+            "id": "A",
+            "text": "ow"
+          },
+          {
+            "id": "B",
+            "text": "oi"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "brown 拼法為 b-r-o-w-n。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "cow, down"
+  },
+  {
+    "id": "ENGL-U03-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-02",
+    "knowledgePointName": "字義辨識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "What does the word shout mean?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "to sleep"
+      },
+      {
+        "id": "B",
+        "text": "to whisper softly"
+      },
+      {
+        "id": "C",
+        "text": "to call out loudly"
+      },
+      {
+        "id": "D",
+        "text": "to move downward"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "想一想課堂遊戲常說 “Don’t ___ in the library!” 指的是哪種放大音量的動作。",
+    "explanation": {
+      "summary": "shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。",
+      "steps": [
+        "shout 表示大聲喊叫。",
+        "字母組合 ou 在這個字中發 /aʊ/。"
+      ],
+      "whyCorrect": "shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。",
+      "wrongOptionsReason": {
+        "A": "選項「to sleep」的發音、字母組合或拼寫方式與本題設定不同（shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。）；正確選項應為「to call out loudly」。",
+        "B": "選項「to whisper softly」的發音、字母組合或拼寫方式與本題設定不同（shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。）；正確選項應為「to call out loudly」。",
+        "D": "選項「to move downward」的發音、字母組合或拼寫方式與本題設定不同（shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。）；正確選項應為「to call out loudly」。"
+      },
+      "similarQuestion": {
+        "prompt": "In “Look at the white cloud in the sky.”, what does “cloud” mean?",
+        "options": [
+          {
+            "id": "A",
+            "text": "房子"
+          },
+          {
+            "id": "B",
+            "text": "雲"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "cloud 指天上的雲。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "shout"
+  },
+  {
+    "id": "ENGL-U03-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-03",
+    "knowledgePointName": "字義辨識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "What does the word down mean?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "toward the sky"
+      },
+      {
+        "id": "B",
+        "text": "very quickly"
+      },
+      {
+        "id": "C",
+        "text": "inside a house"
+      },
+      {
+        "id": "D",
+        "text": "toward a lower position"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "這個字常與 up 配對成反義詞（sit ___ / go ___），想想方向是往哪裡。",
+    "explanation": {
+      "summary": "down 表示向下；字母組合 ow 在此發 /aʊ/。",
+      "steps": [
+        "down 的常見意思是向下。",
+        "字母組合 ow 在這個字中發 /aʊ/。"
+      ],
+      "whyCorrect": "down 表示向下；字母組合 ow 在此發 /aʊ/。",
+      "wrongOptionsReason": {
+        "A": "選項「toward the sky」的發音、字母組合或拼寫方式與本題設定不同（down 表示向下；字母組合 ow 在此發 /aʊ/。）；正確選項應為「toward a lower position」。",
+        "B": "選項「very quickly」的發音、字母組合或拼寫方式與本題設定不同（down 表示向下；字母組合 ow 在此發 /aʊ/。）；正確選項應為「toward a lower position」。",
+        "C": "選項「inside a house」的發音、字母組合或拼寫方式與本題設定不同（down 表示向下；字母組合 ow 在此發 /aʊ/。）；正確選項應為「toward a lower position」。"
+      },
+      "similarQuestion": {
+        "prompt": "What does “mouse” mean in “A small mouse ran past the door.”?",
+        "options": [
+          {
+            "id": "A",
+            "text": "老鼠"
+          },
+          {
+            "id": "B",
+            "text": "貓頭鷹"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "mouse 指老鼠。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "down"
+  },
+  {
+    "id": "ENGL-U03-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-03",
+    "knowledgePointName": "拼字應用",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "下列哪一個單字表示「喊叫」且含有 ou？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "shoutt"
+      },
+      {
+        "id": "B",
+        "text": "shout"
+      },
+      {
+        "id": "C",
+        "text": "shoat"
+      },
+      {
+        "id": "D",
+        "text": "showt"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "「喊叫」開頭是 sh、字尾是 t，中間採用的是與 house 相同的雙母音字母組合。",
+    "explanation": {
+      "summary": "shout 的正確拼字為 s-h-o-u-t。",
+      "steps": [
+        "先辨認題目考查的重點：拼字應用。",
+        "依據題幹條件判斷：shout 的正確拼字為 s-h-o-u-t。",
+        "因此應選擇「shout」。"
+      ],
+      "whyCorrect": "shout 的正確拼字為 s-h-o-u-t。",
+      "wrongOptionsReason": {
+        "A": "「shoutt」與題目語境、單字意義或對話邏輯不合；依據句意與文法（shout 的正確拼字為 s-h-o-u-t。），應選「shout」。",
+        "C": "「shoat」與題目語境、單字意義或對話邏輯不合；依據句意與文法（shout 的正確拼字為 s-h-o-u-t。），應選「shout」。",
+        "D": "「showt」與題目語境、單字意義或對話邏輯不合；依據句意與文法（shout 的正確拼字為 s-h-o-u-t。），應選「shout」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which word means「貓頭鷹」and has /aʊ/?",
+        "options": [
+          {
+            "id": "A",
+            "text": "oil"
+          },
+          {
+            "id": "B",
+            "text": "owl"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "owl 發 /aʊl/ 表示貓頭鷹；oil 發 /ɔɪl/ 表示油。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U03-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-03",
+    "knowledgePointName": "辨音應用",
+    "difficulty": "intermediate",
+    "type": "listening",
+    "question": "請點擊播放英語發音，並選出聽到的正確單字：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "key"
+      },
+      {
+        "id": "B",
+        "text": "cue"
       },
       {
         "id": "C",
@@ -100,1032 +869,546 @@
       },
       {
         "id": "D",
-        "text": "cloud"
+        "text": "coin"
       }
     ],
     "answer": {
       "correctOptionId": "C"
     },
-    "hint": "c-o-w，在字尾發出 /aʊ/！",
+    "hint": "先聽出字首音 /k/，再辨識結尾的 /aʊ/ 音。",
     "explanation": {
-      "summary": "cow /kaʊ/ 意為「乳牛」，ow 在字尾發 /aʊ/。",
+      "summary": "語音唸出的是 cow（/kaʊ/），意思為母牛；coin 則含有 /ɔɪ/ 音。",
       "steps": [
-        "c (/k/) ＋ ow (/aʊ/) ＝ cow。"
+        "辨認開頭的 /k/ 音，以及緊接在後的 /aʊ/ 音。",
+        "因此應選擇以 c 開頭且 ow 發 /aʊ/ 的 cow。"
       ],
-      "whyCorrect": "字尾發 /aʊ/ 音常拼為 ow（如 cow, now, how, brown）。",
+      "whyCorrect": "cow 發 /kaʊ/，ow 在這裡代表 /aʊ/。",
       "wrongOptionsReason": {
-        "A": "「out」沒有符合本題的「ow 發音拼讀」要求。題目要你判斷：【聽音選字】請聽發音，選出代表「乳牛」的單字：；符合題意的是「cow」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「mouth」沒有符合本題的「ow 發音拼讀」要求。題目要你判斷：【聽音選字】請聽發音，選出代表「乳牛」的單字：；符合題意的是「cow」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「cloud」沒有符合本題的「ow 發音拼讀」要求。題目要你判斷：【聽音選字】請聽發音，選出代表「乳牛」的單字：；符合題意的是「cow」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ow 發音拼讀"
-        },
-        "caption": "ow 發音拼讀"
+        "A": "選項「key」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 cow（/kaʊ/），意思為母牛；coin 則含有 /ɔɪ/ 音。）；正確選項應為「cow」。",
+        "B": "選項「cue」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 cow（/kaʊ/），意思為母牛；coin 則含有 /ɔɪ/ 音。）；正確選項應為「cow」。",
+        "D": "選項「coin」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 cow（/kaʊ/），意思為母牛；coin 則含有 /ɔɪ/ 音。）；正確選項應為「cow」。"
       },
       "similarQuestion": {
-        "prompt": "「現在」的英文怎麼寫？",
+        "prompt": "You hear a teacher pronounce /haʊs/. Which spelling matches?",
         "options": [
           {
             "id": "A",
-            "text": "now"
+            "text": "house"
           },
           {
             "id": "B",
-            "text": "nou"
+            "text": "horse"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Great! n-o-w!"
+        "feedback": "house（/haʊs/）含有 ou /aʊ/，horse（/hɔːrs/）則是馬。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
     "audioText": "cow"
-  },
-  {
-    "id": "ENGL-U03-Q003",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "ou 常用單字",
-    "difficulty": "basic",
-    "type": "singleChoice",
-    "question": "看圖想字義：「天空飄著白白的 ______ (雲朵)」請選出拼寫正確的單字：",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "brown"
-      },
-      {
-        "id": "B",
-        "text": "cloud"
-      },
-      {
-        "id": "C",
-        "text": "clowd"
-      },
-      {
-        "id": "D",
-        "text": "crown"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "B"
-    },
-    "hint": "cl- 開頭，d 結尾，中間用 ou 拼 /aʊ/！",
-    "explanation": {
-      "summary": "cloud /klaʊd/ 意為「雲」。",
-      "steps": [
-        "cl + ou + d = cloud。"
-      ],
-      "whyCorrect": "字中常使用 ou 來拼出 /aʊ/ 的聲音。",
-      "wrongOptionsReason": {
-        "A": "「brown」沒有符合本題的「ou 常用單字」要求。題目要你判斷：看圖想字義：「天空飄著白白的 ______ (雲朵)」請選出拼寫正確的單字：；符合題意的是「cloud」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「clowd」沒有符合本題的「ou 常用單字」要求。題目要你判斷：看圖想字義：「天空飄著白白的 ______ (雲朵)」請選出拼寫正確的單字：；符合題意的是「cloud」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「crown」沒有符合本題的「ou 常用單字」要求。題目要你判斷：看圖想字義：「天空飄著白白的 ______ (雲朵)」請選出拼寫正確的單字：；符合題意的是「cloud」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ou 常用單字"
-        },
-        "caption": "ou 常用單字"
-      },
-      "similarQuestion": {
-        "prompt": "「大聲的 /laʊd/」只要把 cloud 前面的 c 拿掉變成？",
-        "options": [
-          {
-            "id": "A",
-            "text": "loud"
-          },
-          {
-            "id": "B",
-            "text": "lowd"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! l-o-u-d = loud!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "cloud"
-  },
-  {
-    "id": "ENGL-U03-Q004",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ow",
-    "knowledgePointName": "ow 的兩種常見發音",
-    "difficulty": "basic",
-    "type": "trueFalse",
-    "question": "單字「cow」和「snow」裡的 ow 發音完全一樣，都發 /aʊ/ 音。",
-    "media": null,
-    "options": [
-      {
-        "id": "T",
-        "text": "True / 正確 (O)"
-      },
-      {
-        "id": "F",
-        "text": "False / 錯誤 (X)"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "F"
-    },
-    "hint": "唸唸看：「靠 (cow)」和「斯諾 (snow)」— 最後聲音一樣嗎？",
-    "explanation": {
-      "summary": "False！cow 裡的 ow 發 /aʊ/，但 snow 裡的 ow 發長音 /oʊ/！",
-      "steps": [
-        "比較 cow /kaʊ/（奧）與 snow /snoʊ/（歐）。"
-      ],
-      "whyCorrect": "Phonics 5 很重要的一個辨別點：ow 可以發 /aʊ/ (cow, town) 也可以發 /oʊ/ (snow, yellow)！",
-      "wrongOptionsReason": {
-        "T": "「True / 正確 (O)」沒有符合本題的「ow 的兩種常見發音」要求。題目要你判斷：單字「cow」和「snow」裡的 ow 發音完全一樣，都發 /aʊ/ 音。；符合題意的是「False / 錯誤 (X)」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ow 的兩種常見發音"
-        },
-        "caption": "ow 的兩種常見發音"
-      },
-      "similarQuestion": {
-        "prompt": "下列哪個字的 ow 發音和 snow 一樣都是 /oʊ/？",
-        "options": [
-          {
-            "id": "A",
-            "text": "yellow"
-          },
-          {
-            "id": "B",
-            "text": "town"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Super! yellow /ˈjeloʊ/ 與 snow 同音！"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "cow, snow"
-  },
-  {
-    "id": "ENGL-U03-Q005",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ow",
-    "knowledgePointName": "ow 發音拼讀",
-    "difficulty": "basic",
-    "type": "singleChoice",
-    "question": "「There is a beautiful red _____ in the garden.」（花朵）空格應填入：",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "flouer"
-      },
-      {
-        "id": "B",
-        "text": "mouse"
-      },
-      {
-        "id": "C",
-        "text": "down"
-      },
-      {
-        "id": "D",
-        "text": "flower"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "D"
-    },
-    "hint": "fl- ＋ /aʊ/ (ow) ＋ -er！",
-    "explanation": {
-      "summary": "flower /ˈflaʊər/ 意為「花朵」。",
-      "steps": [
-        "記住 flower 使用 ow，不拼成 ou。"
-      ],
-      "whyCorrect": "是 Super Fun 8 必考的高頻生活單字。",
-      "wrongOptionsReason": {
-        "A": "「flouer」沒有符合本題的「ow 發音拼讀」要求。題目要你判斷：「There is a beautiful red _____ in the garden.」（花朵）空格應填入：；符合題意的是「flower」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「mouse」沒有符合本題的「ow 發音拼讀」要求。題目要你判斷：「There is a beautiful red _____ in the garden.」（花朵）空格應填入：；符合題意的是「flower」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「down」沒有符合本題的「ow 發音拼讀」要求。題目要你判斷：「There is a beautiful red _____ in the garden.」（花朵）空格應填入：；符合題意的是「flower」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ow 發音拼讀"
-        },
-        "caption": "ow 發音拼讀"
-      },
-      "similarQuestion": {
-        "prompt": "「棕色的」英文單字（ow 發 /aʊ/）是？",
-        "options": [
-          {
-            "id": "A",
-            "text": "brown"
-          },
-          {
-            "id": "B",
-            "text": "broun"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! b-r-o-w-n!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "flower"
-  },
-  {
-    "id": "ENGL-U03-Q006",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "ou 發音拼讀",
-    "difficulty": "basic",
-    "type": "singleChoice",
-    "question": "辨別「mouse（老鼠）」和「mouth（嘴巴）」時，哪一組正確對應到「嘴巴」？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "town (/taʊn/)"
-      },
-      {
-        "id": "B",
-        "text": "owl (/aʊl/)"
-      },
-      {
-        "id": "C",
-        "text": "mouth (/maʊθ/)"
-      },
-      {
-        "id": "D",
-        "text": "mouse (/maʊs/)"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "C"
-    },
-    "hint": "嘴巴裡有牙齒，拼字結尾是咬舌音 th！",
-    "explanation": {
-      "summary": "mouth 結尾為 th 意為「嘴巴」；mouse 結尾為 se 意為「老鼠」。",
-      "steps": [
-        "m-o-u-t-h ＝ 嘴巴。"
-      ],
-      "whyCorrect": "這兩個字發音極接近，必須特別看清字尾拼法。",
-      "wrongOptionsReason": {
-        "A": "「town (/taʊn/)」沒有符合本題的「ou 發音拼讀」要求。題目要你判斷：辨別「mouse（老鼠）」和「mouth（嘴巴）」時，哪一組正確對應到「嘴巴」？；符合題意的是「mouth (/maʊθ/)」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「owl (/aʊl/)」沒有符合本題的「ou 發音拼讀」要求。題目要你判斷：辨別「mouse（老鼠）」和「mouth（嘴巴）」時，哪一組正確對應到「嘴巴」？；符合題意的是「mouth (/maʊθ/)」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「mouse (/maʊs/)」沒有符合本題的「ou 發音拼讀」要求。題目要你判斷：辨別「mouse（老鼠）」和「mouth（嘴巴）」時，哪一組正確對應到「嘴巴」？；符合題意的是「mouth (/maʊθ/)」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ou 發音拼讀"
-        },
-        "caption": "ou 發音拼讀"
-      },
-      "similarQuestion": {
-        "prompt": "「我們從屋子裡走出來」：「出來」用哪個 ou 單字？come ____!",
-        "options": [
-          {
-            "id": "A",
-            "text": "out"
-          },
-          {
-            "id": "B",
-            "text": "owt"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Correct! Come out!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "mouth"
-  },
-  {
-    "id": "ENGL-U03-Q007",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "ou 拼字挑戰",
-    "difficulty": "intermediate",
-    "type": "spelling",
-    "question": "【拼字解鎖】聽音並拼出「老鼠」的英文單字（5 個字母）：",
-    "media": null,
-    "options": [
-      {
-        "id": "0",
-        "text": "m"
-      },
-      {
-        "id": "1",
-        "text": "o"
-      },
-      {
-        "id": "2",
-        "text": "u"
-      },
-      {
-        "id": "3",
-        "text": "s"
-      },
-      {
-        "id": "4",
-        "text": "e"
-      },
-      {
-        "id": "5",
-        "text": "t"
-      },
-      {
-        "id": "6",
-        "text": "h"
-      }
-    ],
-    "answer": {
-      "acceptableText": [
-        "mouse"
-      ]
-    },
-    "hint": "m-o-u ＋ s-e，千萬別跟 mouth 搞混了！",
-    "explanation": {
-      "summary": "m-o-u-s-e ＝ mouse。",
-      "steps": [
-        "m + ou + se = mouse。"
-      ],
-      "whyCorrect": "確認學生能精準拼出 ou 家族易混淆字。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "mouse"
-        },
-        "caption": "拼字規則：mouse"
-      },
-      "similarQuestion": {
-        "prompt": "把 mouse 開頭的 m 換成 h，變成什麼意思？",
-        "options": [
-          {
-            "id": "A",
-            "text": "house（房子）"
-          },
-          {
-            "id": "B",
-            "text": "how（如何）"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! house!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "mouse"
-  },
-  {
-    "id": "ENGL-U03-Q008",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ow",
-    "knowledgePointName": "ow 拼字挑戰",
-    "difficulty": "intermediate",
-    "type": "spelling",
-    "question": "【拼字解鎖】我們英文世界的「冒險小鎮」：t _ _ n（4 個字母，發 /aʊ/）：",
-    "media": null,
-    "options": [
-      {
-        "id": "0",
-        "text": "t"
-      },
-      {
-        "id": "1",
-        "text": "o"
-      },
-      {
-        "id": "2",
-        "text": "w"
-      },
-      {
-        "id": "3",
-        "text": "n"
-      },
-      {
-        "id": "4",
-        "text": "u"
-      },
-      {
-        "id": "5",
-        "text": "d"
-      }
-    ],
-    "answer": {
-      "acceptableText": [
-        "town"
-      ]
-    },
-    "hint": "字尾是 n 前面是 /aʊ/，在 town / down / brown / crown 中都用 ow！",
-    "explanation": {
-      "summary": "t-o-w-n ＝ town /taʊn/。",
-      "steps": [
-        "t + ow + n = town。"
-      ],
-      "whyCorrect": "字尾為 n 或 l 時，/aʊ/ 多半拼成 ow（town, down, owl, clown）。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "town"
-        },
-        "caption": "拼字規則：town"
-      },
-      "similarQuestion": {
-        "prompt": "「皇冠」怎麼拼？cr _ _ n",
-        "options": [
-          {
-            "id": "A",
-            "text": "crown"
-          },
-          {
-            "id": "B",
-            "text": "croun"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Right! c-r-o-w-n!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "town"
-  },
-  {
-    "id": "ENGL-U03-Q009",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ow",
-    "knowledgePointName": "ow 雙發音辨識 (/aʊ/ vs /oʊ/)",
-    "difficulty": "intermediate",
-    "type": "singleChoice",
-    "question": "找出這四個含有 ow 的單字中，發音「與其他三個不同」的單字：",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "town"
-      },
-      {
-        "id": "B",
-        "text": "down"
-      },
-      {
-        "id": "C",
-        "text": "brown"
-      },
-      {
-        "id": "D",
-        "text": "window"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "D"
-    },
-    "hint": "town, down, brown 都有「奧 /aʊ/」音，那「窗戶 window」唸作？",
-    "explanation": {
-      "summary": "window 裡的 ow 發 /oʊ/（同 snow），town, down, brown 裡的 ow 發 /aʊ/。",
-      "steps": [
-        "唸讀檢查：town(/aʊ/), down(/aʊ/), brown(/aʊ/), window(/oʊ/)。"
-      ],
-      "whyCorrect": "檢驗學生對 ow 兩種發音的語感熟練度。",
-      "wrongOptionsReason": {
-        "A": "「town」沒有符合本題的「ow 雙發音辨識 (/aʊ/ vs /oʊ/)」要求。題目要你判斷：找出這四個含有 ow 的單字中，發音「與其他三個不同」的單字：；符合題意的是「window」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「down」沒有符合本題的「ow 雙發音辨識 (/aʊ/ vs /oʊ/)」要求。題目要你判斷：找出這四個含有 ow 的單字中，發音「與其他三個不同」的單字：；符合題意的是「window」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「brown」沒有符合本題的「ow 雙發音辨識 (/aʊ/ vs /oʊ/)」要求。題目要你判斷：找出這四個含有 ow 的單字中，發音「與其他三個不同」的單字：；符合題意的是「window」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ow 雙發音辨識 (/aʊ/ vs /oʊ/)"
-        },
-        "caption": "ow 雙發音辨識 (/aʊ/ vs /oʊ/)"
-      },
-      "similarQuestion": {
-        "prompt": "下列哪個字中的 ow 和 window 同樣發 /oʊ/ 音？",
-        "options": [
-          {
-            "id": "A",
-            "text": "rainbow"
-          },
-          {
-            "id": "B",
-            "text": "owl"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! rainbow /ˈreɪnboʊ/!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "town, down, brown, window"
-  },
-  {
-    "id": "ENGL-U03-Q010",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "句型重組應用",
-    "difficulty": "intermediate",
-    "type": "ordering",
-    "question": "【句子重組開鎖】排成正確句意（一隻棕色的貓頭鷹在小鎮裡）：",
-    "media": null,
-    "options": [
-      {
-        "id": "1",
-        "text": "A brown"
-      },
-      {
-        "id": "2",
-        "text": "owl"
-      },
-      {
-        "id": "3",
-        "text": "is in"
-      },
-      {
-        "id": "4",
-        "text": "the town."
-      }
-    ],
-    "answer": {
-      "orderedIds": [
-        "1",
-        "2",
-        "3",
-        "4"
-      ]
-    },
-    "hint": "名詞片語「A brown owl」當主詞 ＋ be動詞地點「is in the town.」",
-    "explanation": {
-      "summary": "A brown owl is in the town.",
-      "steps": [
-        "形容詞 brown 放名詞 owl 前。"
-      ],
-      "whyCorrect": "整合多個 /aʊ/ 發音字（brown, owl, town）到完整句子中。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-dialogue",
-        "params": {
-          "sentence": "A brown owl is in the town."
-        },
-        "caption": "英文句型語序重組"
-      },
-      "similarQuestion": {
-        "prompt": "這句話裡的 brown, owl, town 中的 ow 都發什麼音？",
-        "options": [
-          {
-            "id": "A",
-            "text": "/aʊ/"
-          },
-          {
-            "id": "B",
-            "text": "/oʊ/"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "All three make /aʊ/!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "A brown owl is in the town."
-  },
-  {
-    "id": "ENGL-U03-Q011",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "ou 常用介副詞與數字",
-    "difficulty": "intermediate",
-    "type": "fillBlank",
-    "question": "「Please sit ____.（請坐下）」請填入代表「向下」的單字（4 個字母）：",
-    "media": null,
-    "options": [],
-    "answer": {
-      "acceptableText": [
-        "down"
-      ]
-    },
-    "hint": "d 開頭 n 結尾，反義詞是 up！",
-    "explanation": {
-      "summary": "sit down（坐下），d-o-w-n 發 /daʊn/。",
-      "steps": [
-        "d + ow + n = down。"
-      ],
-      "whyCorrect": "教室常用指令結合 Phonics 拼讀。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "down"
-        },
-        "caption": "拼字規則：down"
-      },
-      "similarQuestion": {
-        "prompt": "「從一數到十」的動詞「數數 /kaʊnt/」怎麼拼？",
-        "options": [
-          {
-            "id": "A",
-            "text": "count"
-          },
-          {
-            "id": "B",
-            "text": "cownt"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! c-o-u-n-t!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "Count from one to ten, and sit down."
-  },
-  {
-    "id": "ENGL-U03-Q012",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "ou 發音例外辨識",
-    "difficulty": "intermediate",
-    "type": "singleChoice",
-    "question": "下列四個含有 ou 的單字中，哪兩個字裡的 ou 「不發 /aʊ/」？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "you 和 soup（這兩個都發 /uː/）"
-      },
-      {
-        "id": "B",
-        "text": "cloud 和 out"
-      },
-      {
-        "id": "C",
-        "text": "house 和 mouse"
-      },
-      {
-        "id": "D",
-        "text": "mouth 和 loud"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "A"
-    },
-    "hint": "唸唸看「你 (you)」跟「湯 (soup)」！它們發的是「屋 (/uː/)」還是「奧 (/aʊ/)」？",
-    "explanation": {
-      "summary": "you /juː/ 與 soup /suːp/ 中的 ou 發 /uː/ 音，屬於常見高頻例外字。",
-      "steps": [
-        "區分 cloud(/aʊ/), out(/aʊ/) vs you(/uː/), soup(/uː/)。"
-      ],
-      "whyCorrect": "幫助學生閱讀時不被字母形狀混淆發音。",
-      "wrongOptionsReason": {
-        "B": "「cloud 和 out」沒有符合本題的「ou 發音例外辨識」要求。題目要你判斷：下列四個含有 ou 的單字中，哪兩個字裡的 ou 「不發 /aʊ/」？；符合題意的是「you 和 soup（這兩個都發 /uː/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「house 和 mouse」沒有符合本題的「ou 發音例外辨識」要求。題目要你判斷：下列四個含有 ou 的單字中，哪兩個字裡的 ou 「不發 /aʊ/」？；符合題意的是「you 和 soup（這兩個都發 /uː/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「mouth 和 loud」沒有符合本題的「ou 發音例外辨識」要求。題目要你判斷：下列四個含有 ou 的單字中，哪兩個字裡的 ou 「不發 /aʊ/」？；符合題意的是「you 和 soup（這兩個都發 /uː/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ou 發音例外辨識"
-        },
-        "caption": "ou 發音例外辨識"
-      },
-      "similarQuestion": {
-        "prompt": "「young（年輕的）」和「touch（觸摸）」裡的 ou 也屬於例外，通常發短音什麼？",
-        "options": [
-          {
-            "id": "A",
-            "text": "/ʌ/"
-          },
-          {
-            "id": "B",
-            "text": "/aʊ/"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Very smart! /jʌŋ/ & /tʌtʃ/!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "cloud, out, you, soup"
-  },
-  {
-    "id": "ENGL-U03-Q013",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "ou/ow 綜合短文閱讀",
-    "difficulty": "challenge",
-    "type": "singleChoice",
-    "question": "【尋寶短文推理】在這段故事裡，有哪一個單字「拼了 ow 卻不發 /aʊ/ 音」？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "brown（發 /aʊ/）"
-      },
-      {
-        "id": "B",
-        "text": "cloud（發 /aʊ/）"
-      },
-      {
-        "id": "C",
-        "text": "house（發 /aʊ/）"
-      },
-      {
-        "id": "D",
-        "text": "window（這裡 ow 發 /oʊ/）"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "D"
-    },
-    "hint": "找出文中含有 ow 的兩個字：window 和 brown，再分別唸出來！",
-    "explanation": {
-      "summary": "文中含有 /aʊ/ 的有 out, cloud, brown, house, mouse, flour；唯一含有 ow 卻發 /oʊ/ 的是 window。",
-      "steps": [
-        "先找所有 ow 字：window, brown。",
-        "讀音驗證：window /ˈwɪndoʊ/ ≠ /aʊ/。"
-      ],
-      "whyCorrect": "考驗閱讀理解同時具備精密的發音規則過濾力。",
-      "wrongOptionsReason": {
-        "A": "「brown（發 /aʊ/）」沒有符合本題的「ou/ow 綜合短文閱讀」要求。題目要你判斷：【尋寶短文推理】在這段故事裡，有哪一個單字「拼了 ow 卻不發 /aʊ/ 音」？；符合題意的是「window（這裡 ow 發 /oʊ/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「cloud（發 /aʊ/）」沒有符合本題的「ou/ow 綜合短文閱讀」要求。題目要你判斷：【尋寶短文推理】在這段故事裡，有哪一個單字「拼了 ow 卻不發 /aʊ/ 音」？；符合題意的是「window（這裡 ow 發 /oʊ/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「house（發 /aʊ/）」沒有符合本題的「ou/ow 綜合短文閱讀」要求。題目要你判斷：【尋寶短文推理】在這段故事裡，有哪一個單字「拼了 ow 卻不發 /aʊ/ 音」？；符合題意的是「window（這裡 ow 發 /oʊ/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ou/ow 綜合短文閱讀"
-        },
-        "caption": "ou/ow 綜合短文閱讀"
-      },
-      "similarQuestion": {
-        "prompt": "短文中與「花 (flower)」讀音完全一樣、意為「麵粉」的同音字是哪個？",
-        "options": [
-          {
-            "id": "A",
-            "text": "flour"
-          },
-          {
-            "id": "B",
-            "text": "mouse"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Awesome! flower 與 flour 同音 /ˈflaʊər/!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "readingPassage": "Look out the window! There is a dark cloud above the brown house. A small mouse runs out of the kitchen to find some flour.",
-    "audioText": "Look out the window! There is a dark cloud above the brown house. A small mouse runs out of the kitchen to find some flour."
   },
   {
     "id": "ENGL-U03-Q014",
     "subjectId": "english",
     "unitId": "english-unit-03",
-    "knowledgePointId": "en-ow",
-    "knowledgePointName": "ou 與 ow 拼字分布規律",
-    "difficulty": "challenge",
+    "knowledgePointId": "engl-03-kp-03",
+    "knowledgePointName": "辨音比較",
+    "difficulty": "intermediate",
     "type": "singleChoice",
-    "question": "觀察這兩組單字：「(A) house, mouse, out, cloud」vs「(B) cow, now, town, down, flower」。我們可以歸納出哪一項有用的英語拼字小規律？",
+    "question": "下列哪一個字含 /aʊ/ 音，而不是 /ɔɪ/ 音？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "只要超過四個字母的字就一定不能寫 ow"
+        "text": "toy"
       },
       {
         "id": "B",
-        "text": "ou 和 ow 可以在任何單字裡任意交換寫法（例如 c-o-u 也可以）"
+        "text": "cow"
       },
       {
         "id": "C",
-        "text": "字尾，或接在 n、l、r 前的 /aʊ/ 通常寫 ow（cow, now, town, down, flower）；接在 s、t、d、th 前的 /aʊ/ 通常寫 ou（house, mouse, out, cloud）"
+        "text": "coin"
       },
       {
         "id": "D",
-        "text": "只有動物單字才能用 ou，其他物品全部只能用 ow"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "C"
-    },
-    "hint": "比較字尾沒有子音收尾（cow, now）和後面有子音（out, house, cloud）的寫法差異！",
-    "explanation": {
-      "summary": "字尾發 /aʊ/ 幾乎都寫 ow；字中後方接 n/l 常寫 ow (town, owl)，其他多寫 ou (house, out, cloud)。",
-      "steps": [
-        "比對兩組詞的位置與結尾字母。"
-      ],
-      "whyCorrect": "培養自己從字例中歸納 Phonics 拼字法則的能力。",
-      "wrongOptionsReason": {
-        "A": "「只要超過四個字母的字就一定不能寫 ow」沒有符合本題的「ou 與 ow 拼字分布規律」要求。題目要你判斷：觀察這兩組單字：「(A) house, mouse, out, cloud」vs「(B) cow, now, town, down, flower」。我們可以歸納出哪一項有用的英語拼字小規律？；符合題意的是「字尾發 /aʊ/（如 cow, now）通常用 ow；而「字中或字首」發 /aʊ/ 時（特別是後方接 s, t, d 等多數子音）常寫成 ou」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「ou 和 ow 可以在任何單字裡任意交換寫法（例如 c-o-u 也可以）」沒有符合本題的「ou 與 ow 拼字分布規律」要求。題目要你判斷：觀察這兩組單字：「(A) house, mouse, out, cloud」vs「(B) cow, now, town, down, flower」。我們可以歸納出哪一項有用的英語拼字小規律？；符合題意的是「字尾發 /aʊ/（如 cow, now）通常用 ow；而「字中或字首」發 /aʊ/ 時（特別是後方接 s, t, d 等多數子音）常寫成 ou」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「只有動物單字才能用 ou，其他物品全部只能用 ow」沒有符合本題的「ou 與 ow 拼字分布規律」要求。題目要你判斷：觀察這兩組單字：「(A) house, mouse, out, cloud」vs「(B) cow, now, town, down, flower」。我們可以歸納出哪一項有用的英語拼字小規律？；符合題意的是「字尾發 /aʊ/（如 cow, now）通常用 ow；而「字中或字首」發 /aʊ/ 時（特別是後方接 s, t, d 等多數子音）常寫成 ou」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "ou 與 ow 拼字分布規律"
-        },
-        "caption": "ou 與 ow 拼字分布規律"
-      },
-      "similarQuestion": {
-        "prompt": "依這個規律，「我們 /aʊər/」或「在外面 /aʊt/」不會把字尾寫成什麼？",
-        "options": [
-          {
-            "id": "A",
-            "text": "字尾不會拼成 ou 結束（不會有 n-o-u）"
-          },
-          {
-            "id": "B",
-            "text": "不會用字母 o"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "完全掌握核心規則！"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    }
-  },
-  {
-    "id": "ENGL-U03-Q015",
-    "subjectId": "english",
-    "unitId": "english-unit-03",
-    "knowledgePointId": "en-ow",
-    "knowledgePointName": "綜合聽力與字義辨識",
-    "difficulty": "challenge",
-    "type": "listening",
-    "question": "【聽力破關】聽這句英語問句，請問它在詢問什麼問題？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "為什麼貓頭鷹要從窗戶往外看？"
-      },
-      {
-        "id": "B",
-        "text": "現在房子外面有幾頭棕色的乳牛？"
-      },
-      {
-        "id": "C",
-        "text": "現在有幾隻灰色老鼠在鎮上雲朵裡？"
-      },
-      {
-        "id": "D",
-        "text": "這間棕色的房子現在要賣多少錢？"
+        "text": "boy"
       }
     ],
     "answer": {
       "correctOptionId": "B"
     },
-    "hint": "拆解關鍵聽力詞：How many（多少隻）、brown cows（棕色牛）、outside the house（房子外面）、now（現在）！",
+    "hint": "找出唯一念起來「嘴巴張大後收圓像『凹』音（/aʊ/）」，而不是念成「歐伊（/ɔɪ/）」的單字。",
     "explanation": {
-      "summary": "句意為「現在屋子外面有幾頭棕色的牛？」，巧妙串接 Phonics 5 單字與 Topic 2 數量句型！",
+      "summary": "cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
       "steps": [
-        "聽取關鍵字群：How many / brown cows / outside the house / now。"
+        "先辨認題目考查的重點：辨音比較。",
+        "依據題幹條件判斷：cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
+        "因此應選擇「cow」。"
       ],
-      "whyCorrect": "從單純聽單字進階到聽懂整句包含大量目標音標的問句。",
+      "whyCorrect": "cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
       "wrongOptionsReason": {
-        "A": "「為什麼貓頭鷹要從窗戶往外看？」沒有符合本題的「綜合聽力與字義辨識」要求。題目要你判斷：【聽力破關】聽這句英語問句，請問它在詢問什麼問題？；符合題意的是「現在房子外面有幾頭棕色的乳牛？」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「現在有幾隻灰色老鼠在鎮上雲朵裡？」沒有符合本題的「綜合聽力與字義辨識」要求。題目要你判斷：【聽力破關】聽這句英語問句，請問它在詢問什麼問題？；符合題意的是「現在房子外面有幾頭棕色的乳牛？」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「這間棕色的房子現在要賣多少錢？」沒有符合本題的「綜合聽力與字義辨識」要求。題目要你判斷：【聽力破關】聽這句英語問句，請問它在詢問什麼問題？；符合題意的是「現在房子外面有幾頭棕色的乳牛？」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "綜合聽力與字義辨識"
-        },
-        "caption": "綜合聽力與字義辨識"
+        "A": "選項「toy」的發音、字母組合或拼寫方式與本題設定不同（cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。）；正確選項應為「cow」。",
+        "C": "選項「coin」的發音、字母組合或拼寫方式與本題設定不同（cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。）；正確選項應為「cow」。",
+        "D": "選項「boy」的發音、字母組合或拼寫方式與本題設定不同（cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。）；正確選項應為「cow」。"
       },
       "similarQuestion": {
-        "prompt": "回答這句問句最自然的方式是？",
+        "prompt": "Odd one out (vowel sound): cloud, coin, shout, owl",
         "options": [
           {
             "id": "A",
-            "text": "There are three brown cows."
+            "text": "shout"
           },
           {
             "id": "B",
-            "text": "It’s fifty dollars."
+            "text": "coin"
           }
         ],
-        "correctOptionId": "A",
-        "feedback": "Perfect! 用數量回答 How many!"
+        "correctOptionId": "B",
+        "feedback": "coin 發 /ɔɪ/ 音；其餘三個字皆發 /aʊ/ 音。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 5：ou / ow",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "How many brown cows are outside the house now?"
+    "audioText": "toy, cow, coin, boy"
+  },
+  {
+    "id": "ENGL-U03-Q015",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-03",
+    "knowledgePointName": "拼字分類",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "哪一組全部都是本課 ou 的例字？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "boy、coin"
+      },
+      {
+        "id": "B",
+        "text": "house、cloud"
+      },
+      {
+        "id": "C",
+        "text": "cow、brown"
+      },
+      {
+        "id": "D",
+        "text": "happy、baby"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "檢查四個選項，找出兩個字裡面都真正寫出字母組合 o-u（而非 o-w 或 o-i）的那組。",
+    "explanation": {
+      "summary": "house 和 cloud 都是 ou /aʊ/ 的例字。",
+      "steps": [
+        "先辨認題目考查的重點：拼字分類。",
+        "依據題幹條件判斷：house 和 cloud 都是 ou /aʊ/ 的例字。",
+        "因此應選擇「house、cloud」。"
+      ],
+      "whyCorrect": "house 和 cloud 都是 ou /aʊ/ 的例字。",
+      "wrongOptionsReason": {
+        "A": "選項「boy、coin」的發音、字母組合或拼寫方式與本題設定不同（house 和 cloud 都是 ou /aʊ/ 的例字。）；正確選項應為「house、cloud」。",
+        "C": "選項「cow、brown」的發音、字母組合或拼寫方式與本題設定不同（house 和 cloud 都是 ou /aʊ/ 的例字。）；正確選項應為「house、cloud」。",
+        "D": "選項「happy、baby」的發音、字母組合或拼寫方式與本題設定不同（house 和 cloud 都是 ou /aʊ/ 的例字。）；正確選項應為「house、cloud」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which pair uses “ou” for the /aʊ/ sound?",
+        "options": [
+          {
+            "id": "A",
+            "text": "mouse, shout"
+          },
+          {
+            "id": "B",
+            "text": "brown, owl"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "mouse 與 shout 皆用 ou；brown 與 owl 用 ow。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "boy, coin, house, cloud, cow, brown"
+  },
+  {
+    "id": "ENGL-U03-Q016",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-04",
+    "knowledgePointName": "拼字分類",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "哪一組全部都是本課 ow 的例字？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "baby、jelly"
+      },
+      {
+        "id": "B",
+        "text": "house、mouse"
+      },
+      {
+        "id": "C",
+        "text": "coin、noise"
+      },
+      {
+        "id": "D",
+        "text": "brown、down"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "檢查四個選項，找出兩個字裡面都真正拼有字母組合 o-w 的那一組。",
+    "explanation": {
+      "summary": "brown 和 down 都使用 ow 表示 /aʊ/。",
+      "steps": [
+        "先辨認題目考查的重點：拼字分類。",
+        "依據題幹條件判斷：brown 和 down 都使用 ow 表示 /aʊ/。",
+        "因此應選擇「brown、down」。"
+      ],
+      "whyCorrect": "brown 和 down 都使用 ow 表示 /aʊ/。",
+      "wrongOptionsReason": {
+        "A": "選項「baby、jelly」的發音、字母組合或拼寫方式與本題設定不同（brown 和 down 都使用 ow 表示 /aʊ/。）；正確選項應為「brown、down」。",
+        "B": "選項「house、mouse」的發音、字母組合或拼寫方式與本題設定不同（brown 和 down 都使用 ow 表示 /aʊ/。）；正確選項應為「brown、down」。",
+        "C": "選項「coin、noise」的發音、字母組合或拼寫方式與本題設定不同（brown 和 down 都使用 ow 表示 /aʊ/。）；正確選項應為「brown、down」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which pair uses “ow” for the /aʊ/ sound?",
+        "options": [
+          {
+            "id": "A",
+            "text": "cloud, house"
+          },
+          {
+            "id": "B",
+            "text": "cow, owl"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "cow 與 owl 皆用 ow；cloud 與 house 用 ou。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "brown, down"
+  },
+  {
+    "id": "ENGL-U03-Q017",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-04",
+    "knowledgePointName": "綜合應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "在 “A brown cow is down by the house.” 中，有哪些字包含 /aʊ/ 音？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "house、a、the、is"
+      },
+      {
+        "id": "B",
+        "text": "brown、cow、down、house"
+      },
+      {
+        "id": "C",
+        "text": "cow、brown、coin、boy"
+      },
+      {
+        "id": "D",
+        "text": "brown、by、the、is"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "把句子裡的實詞一個個念出來，找出含有與「雲、老鼠」同母音的字，別把冠詞或介系詞算進去。",
+    "explanation": {
+      "summary": "brown、cow、down、house 都是本課 /aʊ/ 的例字。",
+      "steps": [
+        "先辨認題目考查的重點：綜合應用。",
+        "依據題幹條件判斷：brown、cow、down、house 都是本課 /aʊ/ 的例字。",
+        "因此應選擇「brown、cow、down、house」。"
+      ],
+      "whyCorrect": "brown、cow、down、house 都是本課 /aʊ/ 的例字。",
+      "wrongOptionsReason": {
+        "A": "選項「house、a、the、is」的發音、字母組合或拼寫方式與本題設定不同（brown、cow、down、house 都是本課 /aʊ/ 的例字。）；正確選項應為「brown、cow、down、house」。",
+        "C": "選項「cow、brown、coin、boy」的發音、字母組合或拼寫方式與本題設定不同（brown、cow、down、house 都是本課 /aʊ/ 的例字。）；正確選項應為「brown、cow、down、house」。",
+        "D": "選項「brown、by、the、is」的發音、字母組合或拼寫方式與本題設定不同（brown、cow、down、house 都是本課 /aʊ/ 的例字。）；正確選項應為「brown、cow、down、house」。"
+      },
+      "similarQuestion": {
+        "prompt": "Count the /aʊ/ words in “The mouse shouted outside the brown house.” (Hint: mouse, shouted, outside, brown, house -> focus on Unit 3 list): which group from this sentence uses “ou”?",
+        "options": [
+          {
+            "id": "A",
+            "text": "mouse, shout, house"
+          },
+          {
+            "id": "B",
+            "text": "brown, cow"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "mouse、shout 與 house 皆含本課 ou /aʊ/ 拼寫。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "A brown cow is down by the house."
+  },
+  {
+    "id": "ENGL-U03-Q018",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-04",
+    "knowledgePointName": "綜合聽辨",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "若單字含有 /aʊ/，不能只因為它有字母 o 就判斷；還要看什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "只看單字字數"
+      },
+      {
+        "id": "B",
+        "text": "檢查完整字母組合與例字發音"
+      },
+      {
+        "id": "C",
+        "text": "只看首字母"
+      },
+      {
+        "id": "D",
+        "text": "把任何 o 都讀成 /aʊ/"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "只靠看到字母 o 無法分辨是 /aʊ/、/ɔɪ/ 還是長短音 o，還要檢查後面接了哪個字母構成組合。",
+    "explanation": {
+      "summary": "/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。",
+      "steps": [
+        "先辨認題目考查的重點：綜合聽辨。",
+        "依據題幹條件判斷：/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。",
+        "因此應選擇「檢查完整字母組合與例字發音」。"
+      ],
+      "whyCorrect": "/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。",
+      "wrongOptionsReason": {
+        "A": "選項「只看單字字數」的發音、字母組合或拼寫方式與本題設定不同（/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。）；正確選項應為「檢查完整字母組合與例字發音」。",
+        "C": "選項「只看首字母」的發音、字母組合或拼寫方式與本題設定不同（/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。）；正確選項應為「檢查完整字母組合與例字發音」。",
+        "D": "選項「把任何 o 都讀成 /aʊ/」的發音、字母組合或拼寫方式與本題設定不同（/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。）；正確選項應為「檢查完整字母組合與例字發音」。"
+      },
+      "similarQuestion": {
+        "prompt": "Why shouldn’t you guess /aʊ/ just because a word contains the single letter “o” (like “dog”)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "因為所有英文字裡的 o 全部都不發音"
+          },
+          {
+            "id": "B",
+            "text": "必須搭配 ou 或 ow 組合與例字規則判斷，不能只看單一字母 o"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "dog 中的 o 發短母音，須由完整雙母音組合判斷 /aʊ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "house, cloud, brown, cow"
+  },
+  {
+    "id": "ENGL-U03-Q019",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-04",
+    "knowledgePointName": "綜合拼讀",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "若把 house、cow、coin 依發音分類，哪個分組正確？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "/aʊ/：house、cow；/ɔɪ/：coin"
+      },
+      {
+        "id": "B",
+        "text": "三個字都是 /aɪ/"
+      },
+      {
+        "id": "C",
+        "text": "三個字都是 /ɔɪ/"
+      },
+      {
+        "id": "D",
+        "text": "/aʊ/：coin；/ɔɪ/：house、cow"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "把這三個字分為兩組：一組念 /aʊ/（2 個字），另一組念 /ɔɪ/（1 個字）。",
+    "explanation": {
+      "summary": "house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。",
+      "steps": [
+        "先辨認題目考查的重點：綜合拼讀。",
+        "依據題幹條件判斷：house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。",
+        "因此應選擇「/aʊ/：house、cow；/ɔɪ/：coin」。"
+      ],
+      "whyCorrect": "house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。",
+      "wrongOptionsReason": {
+        "B": "選項「三個字都是 /aɪ/」的發音、字母組合或拼寫方式與本題設定不同（house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。）；正確選項應為「/aʊ/：house、cow；/ɔɪ/：coin」。",
+        "C": "選項「三個字都是 /ɔɪ/」的發音、字母組合或拼寫方式與本題設定不同（house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。）；正確選項應為「/aʊ/：house、cow；/ɔɪ/：coin」。",
+        "D": "「/aʊ/：coin；/ɔɪ/：house、cow」的發音與本題目標字母或音節規則有別；依讀音規則（house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。），正確音標應選「/aʊ/：house、cow；/ɔɪ/：coin」。"
+      },
+      "similarQuestion": {
+        "prompt": "Sort these words cleanly: “cow, mouse, toy”. Which two belong in the /aʊ/ basket?",
+        "options": [
+          {
+            "id": "A",
+            "text": "cow, mouse"
+          },
+          {
+            "id": "B",
+            "text": "cow, toy"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "cow（ow）和 mouse（ou）發 /aʊ/；toy 發 /ɔɪ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "house, cow, coin"
+  },
+  {
+    "id": "ENGL-U03-Q020",
+    "subjectId": "english",
+    "unitId": "english-unit-03",
+    "knowledgePointId": "engl-03-kp-04",
+    "knowledgePointName": "綜合應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "學生把 cloud、brown、mouse、owl 全部念成同一個 /aʊ/ 音，這樣判斷的依據是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "/aʊ/"
+      },
+      {
+        "id": "B",
+        "text": "/ɔɪ/"
+      },
+      {
+        "id": "C",
+        "text": "/i/"
+      },
+      {
+        "id": "D",
+        "text": "/eɪ/"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "這四個字分別用了兩種不同拼法（ou 和 ow），卻念出完全相同的雙母音，想想該音標是什麼？",
+    "explanation": {
+      "summary": "本課重點是不同拼字組合 ou、ow 在例字中可對應相同的 /aʊ/ 音。",
+      "steps": [
+        "先辨認題目考查的重點：綜合應用。",
+        "依據題幹條件判斷：本課重點是不同拼字組合 ou、ow 在例字中可對應相同的 /aʊ/ 音。",
+        "因此應選擇「/aʊ/」。"
+      ],
+      "whyCorrect": "本課重點是不同拼字組合 ou、ow 在例字中可對應相同的 /aʊ/ 音。",
+      "wrongOptionsReason": {
+        "B": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課重點是不同拼字組合 ou、ow 在例字中可對應相同的 /aʊ/ 音。），正確音標應選「/aʊ/」。",
+        "C": "「/i/」的發音與本題目標字母或音節規則有別；依讀音規則（本課重點是不同拼字組合 ou、ow 在例字中可對應相同的 /aʊ/ 音。），正確音標應選「/aʊ/」。",
+        "D": "「/eɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課重點是不同拼字組合 ou、ow 在例字中可對應相同的 /aʊ/ 音。），正確音標應選「/aʊ/」。"
+      },
+      "similarQuestion": {
+        "prompt": "What is the main phonics goal when studying “house, mouse, cow, brown” together?",
+        "options": [
+          {
+            "id": "A",
+            "text": "學會把所有母音都念成單字最後一個字母"
+          },
+          {
+            "id": "B",
+            "text": "認識不同拼字（ou 與 ow）在這些單字裡可發出相同的 /aʊ/ 音"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "了解 ou 和 ow 在本課例字中皆代表 /aʊ/ 雙母音。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "cloud, brown, mouse, owl"
   }
 ]

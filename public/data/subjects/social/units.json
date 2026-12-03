@@ -3,75 +3,174 @@
     "id": "social-unit-01",
     "subjectId": "social",
     "order": 1,
-    "title": "單元三第 1 課：資訊科技與生活",
-    "subtitle": "數位便利、資訊安全、網路禮儀與假訊息判別",
-    "textbookLesson": "翰林六上・單元三第一課",
+    "title": "第 3 單元：資訊科技",
+    "subtitle": "資訊科技的應用、資訊判讀、隱私與數位公民",
+    "textbookLesson": "翰林社會（課次與年版待確認）・第 3 單元：資訊科技",
     "knowledgePoints": [
-      { "id": "soc-info-life", "name": "資訊科技對生活的改變" },
-      { "id": "soc-digital-safety", "name": "網路倫理、著作權與資安防護" }
+      {
+        "id": "soci-01-kp-01",
+        "name": "資訊科技應用"
+      },
+      {
+        "id": "soci-01-kp-02",
+        "name": "資訊判讀與查證"
+      },
+      {
+        "id": "soci-01-kp-03",
+        "name": "個人資料與隱私"
+      },
+      {
+        "id": "soci-01-kp-04",
+        "name": "數位公民責任"
+      }
     ],
-    "storyIntro": "智慧城市突然出現可疑假消息與個資外洩警報！活用分析卡與行動卡做出正確的數位公民判斷！",
+    "storyIntro": "從日常生活中的數位工具出發，理解資訊科技的便利、限制、風險與負責任使用原則。",
     "questionFile": "data/subjects/social/questions/unit-01.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "social-unit-02",
     "subjectId": "social",
     "order": 2,
-    "title": "單元三第 2 課：能源科技與環保",
-    "subtitle": "再生能源、節能減碳與環境永續發展",
-    "textbookLesson": "翰林六上・單元三第二課",
+    "title": "第 3 單元：能源與環境",
+    "subtitle": "能源來源、使用影響、節能與永續選擇",
+    "textbookLesson": "翰林社會（課次與年版待確認）・第 3 單元：能源與環境",
     "knowledgePoints": [
-      { "id": "soc-energy-types", "name": "傳統能源與再生能源比較" },
-      { "id": "soc-sustainability", "name": "節能減碳與綠能永續行動" }
+      {
+        "id": "soci-02-kp-01",
+        "name": "能源種類"
+      },
+      {
+        "id": "soci-02-kp-02",
+        "name": "再生與非再生能源"
+      },
+      {
+        "id": "soci-02-kp-03",
+        "name": "能源使用的環境影響"
+      },
+      {
+        "id": "soci-02-kp-04",
+        "name": "節能與永續行動"
+      }
     ],
-    "storyIntro": "時光探索城的電力與碳排拉起橘色警報！合理分配綠能與節能策略卡，守護城市的藍天綠地！",
+    "storyIntro": "比較不同能源的取得方式與環境影響，思考能源使用、生活需求和環境保護之間的平衡。",
     "questionFile": "data/subjects/social/questions/unit-02.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "social-unit-03",
     "subjectId": "social",
     "order": 3,
-    "title": "單元三第 3 課：生物科技與規範",
-    "subtitle": "農業醫藥生技應用與倫理安全規範",
-    "textbookLesson": "翰林六上・單元三第三課",
+    "title": "第 3 單元：生物科技的規範",
+    "subtitle": "生物科技應用、生物安全、倫理與知情選擇",
+    "textbookLesson": "翰林社會（課次與年版待確認）・第 3 單元：生物科技的規範",
     "knowledgePoints": [
-      { "id": "soc-biotech-app", "name": "生物科技在醫療與農業的應用" },
-      { "id": "soc-biotech-ethics", "name": "基因改造標示與科技倫理規範" }
+      {
+        "id": "soci-03-kp-01",
+        "name": "生物科技應用"
+      },
+      {
+        "id": "soci-03-kp-02",
+        "name": "生物安全與風險"
+      },
+      {
+        "id": "soci-03-kp-03",
+        "name": "倫理與權益"
+      },
+      {
+        "id": "soci-03-kp-04",
+        "name": "規範和資訊透明"
+      }
     ],
-    "storyIntro": "新型生技作物與醫藥研發面臨支持與疑慮兩難！用科學知識卡與規範原則平衡發展與安全！",
+    "storyIntro": "認識生物科技可能改善生活，也需要安全檢驗、資訊公開、倫理討論和適當規範。",
     "questionFile": "data/subjects/social/questions/unit-03.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "social-unit-04",
     "subjectId": "social",
     "order": 4,
-    "title": "單元四第 1 課：規範、秩序與權益",
-    "subtitle": "風俗習慣、道德與法律及基本人權保障",
-    "textbookLesson": "翰林六上・單元四第一課",
+    "title": "第 4 單元：規範與權利",
+    "subtitle": "生活規範、法律功能、權利保障與責任",
+    "textbookLesson": "翰林社會（課次與年版待確認）・第 4 單元：規範與權利",
     "knowledgePoints": [
-      { "id": "soc-norms", "name": "風俗習慣、倫理道德與法律的差異" },
-      { "id": "soc-rights", "name": "兒童與公民基本權益保障" }
+      {
+        "id": "soci-04-kp-01",
+        "name": "規範的類型與功能"
+      },
+      {
+        "id": "soci-04-kp-02",
+        "name": "權利與責任"
+      },
+      {
+        "id": "soci-04-kp-03",
+        "name": "平等與尊重"
+      },
+      {
+        "id": "soci-04-kp-04",
+        "name": "權利受侵害的處理"
+      }
     ],
-    "storyIntro": "社區廣場發生噪音與停車權益爭議！分辨道德勸說與法律強制力，協調出雙贏秩序！",
+    "storyIntro": "從班級、社區到社會理解規範如何維持秩序，並認識個人權利與他人權利需要彼此尊重。",
     "questionFile": "data/subjects/social/questions/unit-04.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "social-unit-05",
     "subjectId": "social",
     "order": 5,
-    "title": "單元四第 2 課：民主社會的運作",
-    "subtitle": "多數決原則、尊重少數與公共事務參與",
-    "textbookLesson": "翰林六上・單元四第二課",
+    "title": "第 4 單元：民主生活",
+    "subtitle": "民主原則、參與、表達意見、少數尊重與公共決策",
+    "textbookLesson": "翰林社會（課次與年版待確認）・第 4 單元：民主生活",
     "knowledgePoints": [
-      { "id": "soc-democracy", "name": "民主法治、投票與多數決原則" },
-      { "id": "soc-civic-action", "name": "理性溝通與社區公共參與" }
+      {
+        "id": "soci-05-kp-01",
+        "name": "民主基本原則"
+      },
+      {
+        "id": "soci-05-kp-02",
+        "name": "多數決與少數保障"
+      },
+      {
+        "id": "soci-05-kp-03",
+        "name": "公共參與"
+      },
+      {
+        "id": "soci-05-kp-04",
+        "name": "理性討論與監督"
+      }
     ],
-    "storyIntro": "學校與社區即將投票決定公園改建計畫！運用民主對話與公民參與策略卡，凝聚共識！",
+    "storyIntro": "透過班級和社區情境，理解民主不是只有投票，也包括資訊公開、討論、參與和尊重不同意見。",
     "questionFile": "data/subjects/social/questions/unit-05.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "social-unit-06",
+    "subjectId": "social",
+    "order": 6,
+    "title": "第 5 單元：四角辯論",
+    "subtitle": "四種立場選擇、主張理由證據、聆聽與修正觀點",
+    "textbookLesson": "翰林社會（課次與年版待確認）・第 5 單元：四角辯論",
+    "knowledgePoints": [
+      {
+        "id": "soci-06-kp-01",
+        "name": "四角立場與選擇"
+      },
+      {
+        "id": "soci-06-kp-02",
+        "name": "主張理由證據"
+      },
+      {
+        "id": "soci-06-kp-03",
+        "name": "聆聽與回應"
+      },
+      {
+        "id": "soci-06-kp-04",
+        "name": "觀點修正和反思"
+      }
+    ],
+    "storyIntro": "利用四個立場角落練習選擇、提出主張、補充理由與證據、聆聽反方並依新資訊修正想法。",
+    "questionFile": "data/subjects/social/questions/unit-06.json",
     "estimatedMinutes": 9
   }
 ]

@@ -1,0 +1,1419 @@
+[
+  {
+    "id": "ENGL-U07-Q001",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-01",
+    "knowledgePointName": "發音複習",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "Which word has the final y sound /aɪ/?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "happy"
+      },
+      {
+        "id": "B",
+        "text": "sky"
+      },
+      {
+        "id": "C",
+        "text": "jelly"
+      },
+      {
+        "id": "D",
+        "text": "baby"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "在四個 -y 結尾的單字中，找出唯一「只有一個音節」且字尾念成雙母音的那個字。",
+    "explanation": {
+      "summary": "sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
+      "steps": [
+        "先辨認題目考查的重點：發音複習。",
+        "依據題幹條件判斷：sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
+        "因此應選擇「sky」。"
+      ],
+      "whyCorrect": "sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
+      "wrongOptionsReason": {
+        "A": "選項「happy」的發音、字母組合或拼寫方式與本題設定不同（sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。）；正確選項應為「sky」。",
+        "C": "選項「jelly」的發音、字母組合或拼寫方式與本題設定不同（sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。）；正確選項應為「sky」。",
+        "D": "選項「baby」的發音、字母組合或拼寫方式與本題設定不同（sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。）；正確選項應為「sky」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which word has a final -y that makes the /i/ sound like “happy”?",
+        "options": [
+          {
+            "id": "A",
+            "text": "baby"
+          },
+          {
+            "id": "B",
+            "text": "fly"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "baby 為兩音節字，字尾 y 發 /i/；fly 單音節發 /aɪ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "happy, sky, jelly, baby"
+  },
+  {
+    "id": "ENGL-U07-Q002",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-01",
+    "knowledgePointName": "發音複習",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "Which word contains oi /ɔɪ/?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "happy"
+      },
+      {
+        "id": "B",
+        "text": "cloud"
+      },
+      {
+        "id": "C",
+        "text": "cow"
+      },
+      {
+        "id": "D",
+        "text": "coin"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "直接檢查單字字形與字義中含字母組合 o-i 的那一個選項。",
+    "explanation": {
+      "summary": "coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
+      "steps": [
+        "先辨認題目考查的重點：發音複習。",
+        "依據題幹條件判斷：coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
+        "因此應選擇「coin」。"
+      ],
+      "whyCorrect": "coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
+      "wrongOptionsReason": {
+        "A": "選項「happy」的發音、字母組合或拼寫方式與本題設定不同（coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。）；正確選項應為「coin」。",
+        "B": "選項「cloud」的發音、字母組合或拼寫方式與本題設定不同（coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。）；正確選項應為「coin」。",
+        "C": "選項「cow」的發音、字母組合或拼寫方式與本題設定不同（coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。）；正確選項應為「coin」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which word contains the /ɔɪ/ sound spelled with “oy”?",
+        "options": [
+          {
+            "id": "A",
+            "text": "cloud"
+          },
+          {
+            "id": "B",
+            "text": "boy"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "boy 中的 oy 發 /ɔɪ/；cloud 中的 ou 發 /aʊ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "happy, cloud, cow, coin"
+  },
+  {
+    "id": "ENGL-U07-Q003",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-01",
+    "knowledgePointName": "發音複習",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "Which word contains ou /aʊ/?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "boy"
+      },
+      {
+        "id": "B",
+        "text": "toy"
+      },
+      {
+        "id": "C",
+        "text": "baby"
+      },
+      {
+        "id": "D",
+        "text": "mouse"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "四個字中只有一個拼有字母組合 o-u，先靠拼字特徵搭配母音 /aʊ/ 確認。",
+    "explanation": {
+      "summary": "mouse 含 ou 並發 /aʊ/，與 house 押韻。",
+      "steps": [
+        "先辨認題目考查的重點：發音複習。",
+        "依據題幹條件判斷：mouse 含 ou 並發 /aʊ/，與 house 押韻。",
+        "因此應選擇「mouse」。"
+      ],
+      "whyCorrect": "mouse 含 ou 並發 /aʊ/，與 house 押韻。",
+      "wrongOptionsReason": {
+        "A": "選項「boy」的發音、字母組合或拼寫方式與本題設定不同（mouse 含 ou 並發 /aʊ/，與 house 押韻。）；正確選項應為「mouse」。",
+        "B": "選項「toy」的發音、字母組合或拼寫方式與本題設定不同（mouse 含 ou 並發 /aʊ/，與 house 押韻。）；正確選項應為「mouse」。",
+        "C": "選項「baby」的發音、字母組合或拼寫方式與本題設定不同（mouse 含 ou 並發 /aʊ/，與 house 押韻。）；正確選項應為「mouse」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which word has the /aʊ/ sound spelled with “ow”?",
+        "options": [
+          {
+            "id": "A",
+            "text": "down"
+          },
+          {
+            "id": "B",
+            "text": "point"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "down 裡的 ow 發 /aʊ/；point 裡的 oi 發 /ɔɪ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "boy, toy, baby, mouse"
+  },
+  {
+    "id": "ENGL-U07-Q004",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-01",
+    "knowledgePointName": "發音複習",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "Which pair has the same /aʊ/ sound?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "happy and baby"
+      },
+      {
+        "id": "B",
+        "text": "coin and boy"
+      },
+      {
+        "id": "C",
+        "text": "toy and noise"
+      },
+      {
+        "id": "D",
+        "text": "cloud and brown"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "念念看每對單字的母音核心：找出「兩個字都發 /aʊ/（就像『凹』音）」的組合。",
+    "explanation": {
+      "summary": "cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
+      "steps": [
+        "先辨認題目考查的重點：發音複習。",
+        "依據題幹條件判斷：cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
+        "因此應選擇「cloud and brown」。"
+      ],
+      "whyCorrect": "cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
+      "wrongOptionsReason": {
+        "A": "選項「happy and baby」的發音、字母組合或拼寫方式與本題設定不同（cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。）；正確選項應為「cloud and brown」。",
+        "B": "選項「coin and boy」的發音、字母組合或拼寫方式與本題設定不同（cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。）；正確選項應為「cloud and brown」。",
+        "C": "選項「toy and noise」的發音、字母組合或拼寫方式與本題設定不同（cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。）；正確選項應為「cloud and brown」。"
+      },
+      "similarQuestion": {
+        "prompt": "Choose the pair that shares the EXACT SAME /ɔɪ/ vowel sound:",
+        "options": [
+          {
+            "id": "A",
+            "text": "cry and cloud"
+          },
+          {
+            "id": "B",
+            "text": "coin and toy"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "coin（oi）與 toy（oy）皆發 /ɔɪ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "happy and baby, coin and boy, toy and noise, cloud and brown"
+  },
+  {
+    "id": "ENGL-U07-Q005",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-01",
+    "knowledgePointName": "食物字彙",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "Which pair contains one fruit and one drink?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "cake and cheese"
+      },
+      {
+        "id": "B",
+        "text": "rice and fish"
+      },
+      {
+        "id": "C",
+        "text": "bread and egg"
+      },
+      {
+        "id": "D",
+        "text": "apple and milk"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "看清楚條件：必須剛好包含「一種水果（fruit）」和「一種飲料（drink）」。",
+    "explanation": {
+      "summary": "apple 是水果，milk 是飲品。",
+      "steps": [
+        "先辨認題目考查的重點：食物字彙。",
+        "依據題幹條件判斷：apple 是水果，milk 是飲品。",
+        "因此應選擇「apple and milk」。"
+      ],
+      "whyCorrect": "apple 是水果，milk 是飲品。",
+      "wrongOptionsReason": {
+        "A": "「cake and cheese」與題目語境、單字意義或對話邏輯不合；依據句意與文法（apple 是水果，milk 是飲品。），應選「apple and milk」。",
+        "B": "「rice and fish」與題目語境、單字意義或對話邏輯不合；依據句意與文法（apple 是水果，milk 是飲品。），應選「apple and milk」。",
+        "C": "文法或搭配有誤：「bread and egg」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「apple and milk」（apple 是水果，milk 是飲品。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Which pair gives one grain food and one healthy drink?",
+        "options": [
+          {
+            "id": "A",
+            "text": "bread and water"
+          },
+          {
+            "id": "B",
+            "text": "candy and soda"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "bread 屬穀物主食，water 是健康飲品。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "cake and cheese, rice and fish, bread and egg, apple and milk"
+  },
+  {
+    "id": "ENGL-U07-Q006",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-02",
+    "knowledgePointName": "價格判讀",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "A sandwich costs NT$45 and milk costs NT$25. What is the total?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "NT$70"
+      },
+      {
+        "id": "B",
+        "text": "NT$90"
+      },
+      {
+        "id": "C",
+        "text": "NT$80"
+      },
+      {
+        "id": "D",
+        "text": "NT$60"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "將三明治的 NT$45 與牛奶的 NT$25 相加算出總金額。",
+    "explanation": {
+      "summary": "45＋25＝70，因此總價為 NT$70。",
+      "steps": [
+        "把兩項價格相加：45＋25。",
+        "計算得到 70。",
+        "答案是 NT$70。"
+      ],
+      "whyCorrect": "45＋25＝70，因此總價為 NT$70。",
+      "wrongOptionsReason": {
+        "B": "金額換算錯誤：「NT$90」與題目數字加減乘算出的結果不合；正確金額為「NT$70」（45＋25＝70，因此總價為 NT$70。）。",
+        "C": "金額換算錯誤：「NT$80」與題目數字加減乘算出的結果不合；正確金額為「NT$70」（45＋25＝70，因此總價為 NT$70。）。",
+        "D": "金額換算錯誤：「NT$60」與題目數字加減乘算出的結果不合；正確金額為「NT$70」（45＋25＝70，因此總價為 NT$70。）。"
+      },
+      "similarQuestion": {
+        "prompt": "A hot dog is NT$35 and orange juice is NT$30. How much are they together?",
+        "options": [
+          {
+            "id": "A",
+            "text": "NT$55"
+          },
+          {
+            "id": "B",
+            "text": "NT$65"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "35＋30＝65 元。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "A sandwich costs 45 dollars and milk costs 25 dollars."
+  },
+  {
+    "id": "ENGL-U07-Q007",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-02",
+    "knowledgePointName": "價格判讀",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "You have NT$100. Breakfast costs NT$68. How much change do you get?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "NT$38"
+      },
+      {
+        "id": "B",
+        "text": "NT$42"
+      },
+      {
+        "id": "C",
+        "text": "NT$32"
+      },
+      {
+        "id": "D",
+        "text": "NT$28"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "“change” 是找回的零錢，用手上帶的 100 元減去早餐花費 68 元。",
+    "explanation": {
+      "summary": "100－68＝32，因此找零為 NT$32。",
+      "steps": [
+        "先寫下付款 100 元與價格 68 元。",
+        "用 100－68 計算。",
+        "找回 NT$32。"
+      ],
+      "whyCorrect": "100－68＝32，因此找零為 NT$32。",
+      "wrongOptionsReason": {
+        "A": "金額換算錯誤：「NT$38」與題目數字加減乘算出的結果不合；正確金額為「NT$32」（100－68＝32，因此找零為 NT$32。）。",
+        "B": "金額換算錯誤：「NT$42」與題目數字加減乘算出的結果不合；正確金額為「NT$32」（100－68＝32，因此找零為 NT$32。）。",
+        "D": "金額換算錯誤：「NT$28」與題目數字加減乘算出的結果不合；正確金額為「NT$32」（100－68＝32，因此找零為 NT$32。）。"
+      },
+      "similarQuestion": {
+        "prompt": "You pay with a NT$100 bill for lunch costing NT$76. How much change should you get?",
+        "options": [
+          {
+            "id": "A",
+            "text": "NT$24"
+          },
+          {
+            "id": "B",
+            "text": "NT$34"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "100－76＝24 元。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "You have 100 dollars. Breakfast costs 68 dollars."
+  },
+  {
+    "id": "ENGL-U07-Q008",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-02",
+    "knowledgePointName": "價格問句",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which question asks the price of two eggs?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How much is the eggs?"
+      },
+      {
+        "id": "B",
+        "text": "How many are the eggs?"
+      },
+      {
+        "id": "C",
+        "text": "How old are the eggs?"
+      },
+      {
+        "id": "D",
+        "text": "How much are the eggs?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "問兩顆蛋（複數名詞 eggs）多少錢時，be 動詞記得改為複數形態 are 並用 How much 開頭。",
+    "explanation": {
+      "summary": "eggs 是複數名詞，詢問價格用 How much are…?",
+      "steps": [
+        "先辨認題目考查的重點：價格問句。",
+        "依據題幹條件判斷：eggs 是複數名詞，詢問價格用 How much are…?",
+        "因此應選擇「How much are the eggs?」。"
+      ],
+      "whyCorrect": "eggs 是複數名詞，詢問價格用 How much are…?",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「How much is the eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much are the eggs?」（eggs 是複數名詞，詢問價格用 How much are…?）。",
+        "B": "文法或搭配有誤：「How many are the eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much are the eggs?」（eggs 是複數名詞，詢問價格用 How much are…?）。",
+        "C": "文法或搭配有誤：「How old are the eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much are the eggs?」（eggs 是複數名詞，詢問價格用 How much are…?）。"
+      },
+      "similarQuestion": {
+        "prompt": "Ask the price of two cookies cleanly in English:",
+        "options": [
+          {
+            "id": "A",
+            "text": "How much is the cookies?"
+          },
+          {
+            "id": "B",
+            "text": "How much are the cookies?"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "cookies 是複數名詞，問價錢須搭配 be 動詞 are。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Which question asks the price of two eggs?"
+  },
+  {
+    "id": "ENGL-U07-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-02",
+    "knowledgePointName": "數量問句",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which sentence correctly asks for the number of apples?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How many apple do you need?"
+      },
+      {
+        "id": "B",
+        "text": "How much apples do you need?"
+      },
+      {
+        "id": "C",
+        "text": "How many do you need apples?"
+      },
+      {
+        "id": "D",
+        "text": "How many apples do you need?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "“How many + 複數可數名詞 + do you need?”，檢查這句裡哪個選項名詞有加 s 且語序對。",
+    "explanation": {
+      "summary": "How many 後面接可數複數名詞 apples，句型語序如題。",
+      "steps": [
+        "先辨認題目考查的重點：數量問句。",
+        "依據題幹條件判斷：How many 後面接可數複數名詞 apples，句型語序如題。",
+        "因此應選擇「How many apples do you need?」。"
+      ],
+      "whyCorrect": "How many 後面接可數複數名詞 apples，句型語序如題。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「How many apple do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you need?」（How many 後面接可數複數名詞 apples，句型語序如題。）。",
+        "B": "文法或搭配有誤：「How much apples do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you need?」（How many 後面接可數複數名詞 apples，句型語序如題。）。",
+        "C": "文法或搭配有誤：「How many do you need apples?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you need?」（How many 後面接可數複數名詞 apples，句型語序如題。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Ask how many oranges are needed to make fresh juice:",
+        "options": [
+          {
+            "id": "A",
+            "text": "How many oranges do you need?"
+          },
+          {
+            "id": "B",
+            "text": "How much oranges do you need?"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "oranges 是可數複數名詞，須使用 How many。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Which sentence correctly asks for the number of apples?"
+  },
+  {
+    "id": "ENGL-U07-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-02",
+    "knowledgePointName": "複數名詞",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Choose the correct plural form of sandwich.",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "sandwich"
+      },
+      {
+        "id": "B",
+        "text": "sandwichs"
+      },
+      {
+        "id": "C",
+        "text": "sandwiches"
+      },
+      {
+        "id": "D",
+        "text": "sandwichies"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "以字尾 ch 結尾的單字變複數時，為了發音順暢通常要加上 e-s 而非單純一個 s。",
+    "explanation": {
+      "summary": "sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
+      "steps": [
+        "先辨認題目考查的重點：複數名詞。",
+        "依據題幹條件判斷：sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
+        "因此應選擇「sandwiches」。"
+      ],
+      "whyCorrect": "sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
+      "wrongOptionsReason": {
+        "A": "「sandwich」與題目語境、單字意義或對話邏輯不合；依據句意與文法（sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。），應選「sandwiches」。",
+        "B": "「sandwichs」與題目語境、單字意義或對話邏輯不合；依據句意與文法（sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。），應選「sandwiches」。",
+        "D": "「sandwichies」與題目語境、單字意義或對話邏輯不合；依據句意與文法（sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。），應選「sandwiches」。"
+      },
+      "similarQuestion": {
+        "prompt": "What is the plural form of “peach” (水蜜桃)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "peachs"
+          },
+          {
+            "id": "B",
+            "text": "peaches"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "以 ch 結尾的名詞變複數要加 es，即 peaches。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Choose the correct plural form of sandwich."
+  },
+  {
+    "id": "ENGL-U07-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-03",
+    "knowledgePointName": "早餐句型",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which sentence politely says「我想要吐司和牛奶」？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I’d like toasts and milks, please."
+      },
+      {
+        "id": "B",
+        "text": "I likes toast milk."
+      },
+      {
+        "id": "C",
+        "text": "I am toast and milk."
+      },
+      {
+        "id": "D",
+        "text": "I’d like toast and milk, please."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "remember that toast and milk 作為常見餐點總稱時常維持單數不可數形式，不加 s，句型配 I’d like...please。",
+    "explanation": {
+      "summary": "I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
+      "steps": [
+        "先辨認題目考查的重點：早餐句型。",
+        "依據題幹條件判斷：I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
+        "因此應選擇「I’d like toast and milk, please.」。"
+      ],
+      "whyCorrect": "I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「I’d like toasts and milks, please.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I’d like toast and milk, please.」（I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。）。",
+        "B": "文法或搭配有誤：「I likes toast milk.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I’d like toast and milk, please.」（I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。）。",
+        "C": "文法或搭配有誤：「I am toast and milk.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I’d like toast and milk, please.」（I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Order breakfast politely without grammar errors:",
+        "options": [
+          {
+            "id": "A",
+            "text": "I’d like rice and milk, please."
+          },
+          {
+            "id": "B",
+            "text": "I’d like rices and milks, please."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "rice 與 milk 為不可數名詞，不加複數詞尾 s。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U07-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-03",
+    "knowledgePointName": "早餐對話",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "A: “What would you like for breakfast?” B: “___”",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I’d like an egg sandwich."
+      },
+      {
+        "id": "B",
+        "text": "I am ten years old."
+      },
+      {
+        "id": "C",
+        "text": "It is Monday."
+      },
+      {
+        "id": "D",
+        "text": "The menu is blue."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "回答有關早餐點餐需求的問題時，應挑選包含具體餐點名稱的完整禮貌回應。",
+    "explanation": {
+      "summary": "問題詢問早餐想吃什麼，回答應提供食物選擇。",
+      "steps": [
+        "先辨認題目考查的重點：早餐對話。",
+        "依據題幹條件判斷：問題詢問早餐想吃什麼，回答應提供食物選擇。",
+        "因此應選擇「I’d like an egg sandwich.」。"
+      ],
+      "whyCorrect": "問題詢問早餐想吃什麼，回答應提供食物選擇。",
+      "wrongOptionsReason": {
+        "B": "「I am ten years old.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（問題詢問早餐想吃什麼，回答應提供食物選擇。），應選「I’d like an egg sandwich.」。",
+        "C": "「It is Monday.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（問題詢問早餐想吃什麼，回答應提供食物選擇。），應選「I’d like an egg sandwich.」。",
+        "D": "「The menu is blue.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（問題詢問早餐想吃什麼，回答應提供食物選擇。），應選「I’d like an egg sandwich.」。"
+      },
+      "similarQuestion": {
+        "prompt": "Clerk: “What would you like for breakfast?” You: “___”",
+        "options": [
+          {
+            "id": "A",
+            "text": "My schoolbag is very heavy."
+          },
+          {
+            "id": "B",
+            "text": "I’d like two eggs and milk, please."
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "配合問題用禮貌的點餐句型回應具體餐點。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "What would you like for breakfast?"
+  },
+  {
+    "id": "ENGL-U07-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-03",
+    "knowledgePointName": "數量與單位",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "A recipe needs 3 eggs. Another needs 4 eggs. How many eggs are needed in all?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "seven eggs"
+      },
+      {
+        "id": "B",
+        "text": "twelve eggs"
+      },
+      {
+        "id": "C",
+        "text": "six eggs"
+      },
+      {
+        "id": "D",
+        "text": "eight eggs"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "先將兩份食譜需要的數量 3 顆加上 4 顆算出來，再挑出對應的英文數字。",
+    "explanation": {
+      "summary": "3＋4＝7，總共需要 seven eggs。",
+      "steps": [
+        "第一份食譜需要 3 顆蛋。",
+        "第二份需要 4 顆蛋。",
+        "3＋4＝7，故為 seven eggs。"
+      ],
+      "whyCorrect": "3＋4＝7，總共需要 seven eggs。",
+      "wrongOptionsReason": {
+        "B": "文法或搭配有誤：「twelve eggs」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「seven eggs」（3＋4＝7，總共需要 seven eggs。）。",
+        "C": "文法或搭配有誤：「six eggs」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「seven eggs」（3＋4＝7，總共需要 seven eggs。）。",
+        "D": "文法或搭配有誤：「eight eggs」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「seven eggs」（3＋4＝7，總共需要 seven eggs。）。"
+      },
+      "similarQuestion": {
+        "prompt": "You need 2 eggs for toast and 3 eggs for pancakes. How many eggs altogether?",
+        "options": [
+          {
+            "id": "A",
+            "text": "five eggs"
+          },
+          {
+            "id": "B",
+            "text": "six eggs"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "2＋3＝5，共需 five eggs。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "A recipe needs 3 eggs and another needs 4 eggs."
+  },
+  {
+    "id": "ENGL-U07-Q014",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-03",
+    "knowledgePointName": "綜合閱讀",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "A menu lists toast NT$25, eggs NT$20, and milk NT$15. Which two items cost NT$40?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "toast and milk"
+      },
+      {
+        "id": "B",
+        "text": "toast and eggs"
+      },
+      {
+        "id": "C",
+        "text": "all three items"
+      },
+      {
+        "id": "D",
+        "text": "eggs and milk"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "從菜單三種價格（25, 20, 15）中挑出兩樣相加剛好等於 40 元的組合。",
+    "explanation": {
+      "summary": "吐司 25 元加牛奶 15 元等於 40 元。",
+      "steps": [
+        "先辨認題目考查的重點：綜合閱讀。",
+        "依據題幹條件判斷：吐司 25 元加牛奶 15 元等於 40 元。",
+        "因此應選擇「toast and milk」。"
+      ],
+      "whyCorrect": "吐司 25 元加牛奶 15 元等於 40 元。",
+      "wrongOptionsReason": {
+        "B": "文法或搭配有誤：「toast and eggs」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「toast and milk」（吐司 25 元加牛奶 15 元等於 40 元。）。",
+        "C": "「all three items」與題目語境、單字意義或對話邏輯不合；依據句意與文法（吐司 25 元加牛奶 15 元等於 40 元。），應選「toast and milk」。",
+        "D": "文法或搭配有誤：「eggs and milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「toast and milk」（吐司 25 元加牛奶 15 元等於 40 元。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Menu: apple NT$20, salad NT$45, milk NT$25. Which two items cost NT$45 in total?",
+        "options": [
+          {
+            "id": "A",
+            "text": "salad and milk"
+          },
+          {
+            "id": "B",
+            "text": "apple and milk"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "蘋果 20 加牛奶 25 剛好等於 45 元。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Toast is 25, eggs are 20, and milk is 15."
+  },
+  {
+    "id": "ENGL-U07-Q015",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-03",
+    "knowledgePointName": "綜合文法",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "Which sentence is grammatically correct?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "How many egg and how much milks do you need?"
+      },
+      {
+        "id": "B",
+        "text": "How many milk and how much eggs do you need?"
+      },
+      {
+        "id": "C",
+        "text": "How many eggs and how much milk do you need?"
+      },
+      {
+        "id": "D",
+        "text": "How much eggs and how many milk do you need?"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "可數複數蛋類前搭 How many；不可數牛奶前搭 How much 且 milk 不加 s。",
+    "explanation": {
+      "summary": "eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
+      "steps": [
+        "先辨認題目考查的重點：綜合文法。",
+        "依據題幹條件判斷：eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
+        "因此應選擇「How many eggs and how much milk do you need?」。"
+      ],
+      "whyCorrect": "eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「How many egg and how much milks do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs and how much milk do you need?」（eggs 是可數複數，用 How many；milk 通常不可數，用 How much。）。",
+        "B": "文法或搭配有誤：「How many milk and how much eggs do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs and how much milk do you need?」（eggs 是可數複數，用 How many；milk 通常不可數，用 How much。）。",
+        "D": "文法或搭配有誤：「How much eggs and how many milk do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs and how much milk do you need?」（eggs 是可數複數，用 How many；milk 通常不可數，用 How much。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Find the sentence that uses BOTH “How many” and “How much” accurately:",
+        "options": [
+          {
+            "id": "A",
+            "text": "How many bananas and how much juice do we need?"
+          },
+          {
+            "id": "B",
+            "text": "How many juice and how much bananas do we need?"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "bananas 可數複數搭 How many；juice 不可數搭 How much。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Which sentence is grammatically correct?"
+  },
+  {
+    "id": "ENGL-U07-Q016",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-04",
+    "knowledgePointName": "綜合發音",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "Which group contains only /ɔɪ/ words?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "cow, cloud, house"
+      },
+      {
+        "id": "B",
+        "text": "coin, boy, toy"
+      },
+      {
+        "id": "C",
+        "text": "sky, fly, happy"
+      },
+      {
+        "id": "D",
+        "text": "brown, mouse, down"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "檢查四組單字哪一組「全部都是 oi 或 oy 拼寫」而發出一致的 /ɔɪ/ 雙母音。",
+    "explanation": {
+      "summary": "coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
+      "steps": [
+        "先辨認題目考查的重點：綜合發音。",
+        "依據題幹條件判斷：coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
+        "因此應選擇「coin, boy, toy」。"
+      ],
+      "whyCorrect": "coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
+      "wrongOptionsReason": {
+        "A": "選項「cow, cloud, house」的發音、字母組合或拼寫方式與本題設定不同（coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。）；正確選項應為「coin, boy, toy」。",
+        "C": "選項「sky, fly, happy」的發音、字母組合或拼寫方式與本題設定不同（coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。）；正確選項應為「coin, boy, toy」。",
+        "D": "選項「brown, mouse, down」的發音、字母組合或拼寫方式與本題設定不同（coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。）；正確選項應為「coin, boy, toy」。"
+      },
+      "similarQuestion": {
+        "prompt": "Pick the word group containing ONLY /aʊ/ words:",
+        "options": [
+          {
+            "id": "A",
+            "text": "baby, sky, jelly"
+          },
+          {
+            "id": "B",
+            "text": "cloud, mouse, owl"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "cloud（ou）、mouse（ou）與 owl（ow）全數皆發 /aʊ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "cow, cloud, house; coin, boy, toy; sky, fly, happy; brown, mouse, down"
+  },
+  {
+    "id": "ENGL-U07-Q017",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-04",
+    "knowledgePointName": "綜合預算",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "You have NT$90. You buy eggs for NT$28 and bread for NT$32. Can you also buy milk for NT$35?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "No. The total is NT$95."
+      },
+      {
+        "id": "B",
+        "text": "No. The total is NT$100."
+      },
+      {
+        "id": "C",
+        "text": "Yes. The total is NT$90."
+      },
+      {
+        "id": "D",
+        "text": "Yes. The total is NT$85."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "先把三樣東西（28、32、35）全部加起來算總金額，再看看有沒有超過預算 90 元。",
+    "explanation": {
+      "summary": "28＋32＋35＝95，超過 90 元預算 5 元。",
+      "steps": [
+        "先將三項價格相加：28＋32＋35。",
+        "總計 95 元。",
+        "95 大於 90，因此超過預算。"
+      ],
+      "whyCorrect": "28＋32＋35＝95，超過 90 元預算 5 元。",
+      "wrongOptionsReason": {
+        "B": "金額換算錯誤：「No. The total is NT$100.」與題目數字加減乘算出的結果不合；正確金額為「No. The total is NT$95.」（28＋32＋35＝95，超過 90 元預算 5 元。）。",
+        "C": "金額換算錯誤：「Yes. The total is NT$90.」與題目數字加減乘算出的結果不合；正確金額為「No. The total is NT$95.」（28＋32＋35＝95，超過 90 元預算 5 元。）。",
+        "D": "金額換算錯誤：「Yes. The total is NT$85.」與題目數字加減乘算出的結果不合；正確金額為「No. The total is NT$95.」（28＋32＋35＝95，超過 90 元預算 5 元。）。"
+      },
+      "similarQuestion": {
+        "prompt": "You have NT$80. Hot dog is NT$38, cookies are NT$25, and juice is NT$30. Can you buy all three?",
+        "options": [
+          {
+            "id": "A",
+            "text": "No. The total is NT$93."
+          },
+          {
+            "id": "B",
+            "text": "Yes. The total is NT$73."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "38＋25＋30＝93 元，超出 80 元預算 13 元。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "You have 90 dollars. Eggs are 28, bread is 32, and milk is 35."
+  },
+  {
+    "id": "ENGL-U07-Q018",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-04",
+    "knowledgePointName": "綜合對話",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "Choose the correct conversation.",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "A: How many breakfast are you? B: I am eggs."
+      },
+      {
+        "id": "B",
+        "text": "A: What you like? B: I likes milk."
+      },
+      {
+        "id": "C",
+        "text": "A: How much eggs? B: Yes, I do."
+      },
+      {
+        "id": "D",
+        "text": "A: What would you like for breakfast? B: I’d like eggs, please."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "找出發問與回答在「早餐情境、文法單複數與禮貌結構」都無誤的那一組對話。",
+    "explanation": {
+      "summary": "問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。",
+      "steps": [
+        "先辨認題目考查的重點：綜合對話。",
+        "依據題幹條件判斷：問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。",
+        "因此應選擇「A: What would you like for breakfast? B: I’d like eggs, please.」。"
+      ],
+      "whyCorrect": "問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。",
+      "wrongOptionsReason": {
+        "A": "文法或搭配有誤：「A: How many breakfast are you? B: I am eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「A: What would you like for breakfast? B: I’d like eggs, please.」（問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。）。",
+        "B": "文法或搭配有誤：「A: What you like? B: I likes milk.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「A: What would you like for breakfast? B: I’d like eggs, please.」（問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。）。",
+        "C": "文法或搭配有誤：「A: How much eggs? B: Yes, I do.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「A: What would you like for breakfast? B: I’d like eggs, please.」（問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Which mini dialogue is BOTH polite and grammatically right?",
+        "options": [
+          {
+            "id": "A",
+            "text": "A: How much are the hot dog? B: They is NT$35."
+          },
+          {
+            "id": "B",
+            "text": "A: How much is the hot dog? B: It’s NT$35."
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "單數 hot dog 搭 is，回答用 It’s NT$35. 完全正確。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "What would you like for breakfast? I’d like eggs, please."
+  },
+  {
+    "id": "ENGL-U07-Q019",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-04",
+    "knowledgePointName": "綜合推論",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "Meal Table — Breakfast: 2 eggs & milk; Lunch: rice & vegetables; Dinner: fish & apple. Which self-check fits this table?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "This plan has only candy and soda."
+      },
+      {
+        "id": "B",
+        "text": "This plan includes grains, protein, vegetables, and fruit across three meals."
+      },
+      {
+        "id": "C",
+        "text": "There are no drinks or fruit anywhere on the table."
+      },
+      {
+        "id": "D",
+        "text": "It shows only breakfast foods for dinner."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "對照表格中的三餐清單，檢查飲食種類是否真的兼顧穀類、蛋魚蛋白質與蔬菜水果。",
+    "explanation": {
+      "summary": "從三餐紀錄表可見：有飯（穀類）、蛋與魚（蛋白質）、蔬菜與蘋果（蔬果）以及牛奶，營養均衡。",
+      "steps": [
+        "檢查表格三餐項目：eggs、milk、rice、vegetables、fish、apple。",
+        "對應營養類別：穀類（rice）、蛋魚奶蛋白質（eggs/fish/milk）、蔬果（vegetables/apple），均已具備。"
+      ],
+      "whyCorrect": "整合三餐資訊可知，此飲食計畫包含穀物、蛋白質、蔬菜與水果。",
+      "wrongOptionsReason": {
+        "A": "「This plan has only candy and soda.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（從三餐紀錄表可見：有飯（穀類）、蛋與魚（蛋白質）、蔬菜與蘋果（蔬果）以及牛奶，營養均衡。），應選「This plan includes grains, protein, vegetables, and fruit across three meals.」。",
+        "C": "「There are no drinks or fruit anywhere on the table.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（從三餐紀錄表可見：有飯（穀類）、蛋與魚（蛋白質）、蔬菜與蘋果（蔬果）以及牛奶，營養均衡。），應選「This plan includes grains, protein, vegetables, and fruit across three meals.」。",
+        "D": "「It shows only breakfast foods for dinner.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（從三餐紀錄表可見：有飯（穀類）、蛋與魚（蛋白質）、蔬菜與蘋果（蔬果）以及牛奶，營養均衡。），應選「This plan includes grains, protein, vegetables, and fruit across three meals.」。"
+      },
+      "similarQuestion": {
+        "prompt": "Look at your food log: Breakfast—bread & egg; Lunch—noodles & carrots; Dinner—rice, fish & orange. What does this log show?",
+        "options": [
+          {
+            "id": "A",
+            "text": "A balanced three-meal plan covering grains, protein, vegetables, and fruit."
+          },
+          {
+            "id": "B",
+            "text": "A meal plan with only candy and zero vegetables."
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "穀類、蛋白質、蔬菜、水果均有安排，飲食十分均衡。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Breakfast: two eggs and milk; Lunch: rice and vegetables; Dinner: fish and apple."
+  },
+  {
+    "id": "ENGL-U07-Q020",
+    "subjectId": "english",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-04",
+    "knowledgePointName": "綜合整合",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "A breakfast order is two eggs, one slice of toast, and milk. Which sentence best reports the order?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I’d like two eggs, one slice of toast, and milk, please."
+      },
+      {
+        "id": "B",
+        "text": "I am breakfast two eggs."
+      },
+      {
+        "id": "C",
+        "text": "I’d like two egg, toasts, and milks."
+      },
+      {
+        "id": "D",
+        "text": "I want much eggs and many milk."
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "egg 可數因此兩顆要複數 eggs；toast 不可數，表達「一片吐司」英語固定會用專屬量詞搭配。",
+    "explanation": {
+      "summary": "two eggs 使用複數；toast 為不可數名詞，表達一片可用 one slice of toast，搭配 milk 與 please 既正確又有禮貌。",
+      "steps": [
+        "檢查可數複數：兩顆蛋是 two eggs。",
+        "檢查不可數食物搭配：吐司用 one slice of toast（不加 s），牛奶用 milk（不加 s）。"
+      ],
+      "whyCorrect": "two eggs 複數正確，one slice of toast 與不可數 milk 搭配 I’d like…please 最地道。",
+      "wrongOptionsReason": {
+        "B": "文法或搭配有誤：「I am breakfast two eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I’d like two eggs, one slice of toast, and milk, please.」（two eggs 使用複數；toast 為不可數名詞，表達一片可用 one slice of toast，搭配 milk 與 please 既正確又有禮貌。）。",
+        "C": "文法或搭配有誤：「I’d like two egg, toasts, and milks.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I’d like two eggs, one slice of toast, and milk, please.」（two eggs 使用複數；toast 為不可數名詞，表達一片可用 one slice of toast，搭配 milk 與 please 既正確又有禮貌。）。",
+        "D": "文法或搭配有誤：「I want much eggs and many milk.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I’d like two eggs, one slice of toast, and milk, please.」（two eggs 使用複數；toast 為不可數名詞，表達一片可用 one slice of toast，搭配 milk 與 please 既正確又有禮貌。）。"
+      },
+      "similarQuestion": {
+        "prompt": "Order politely for “一片吐司、一顆水煮蛋與水”:",
+        "options": [
+          {
+            "id": "A",
+            "text": "I’d like one toast, two egg, and waters."
+          },
+          {
+            "id": "B",
+            "text": "I’d like one slice of toast, one egg, and water, please."
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "不可數 toast 搭配量詞 one slice of toast，one egg 用單數，water 維持原形。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Review 2",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "I'd like two eggs, one slice of toast, and milk, please."
+  }
+]

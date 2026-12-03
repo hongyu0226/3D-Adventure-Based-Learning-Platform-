@@ -1,4 +1,4 @@
-// 何嘉仁 Super Fun 8 國小六年級英文題庫建置模組（共 6 單元 × 15 題 ＋ 魔王關 6 題）
+// 舊版草稿產生器（Super Fun 8／舊 6 單元規格；不作為本次 42 單元題庫來源）
 import { buildChoiceOptions, buildWrongReasons, makeQuestion } from './helpers.mjs';
 
 function buildEnglishUnit(unitId, unitName, specs, prefix) {

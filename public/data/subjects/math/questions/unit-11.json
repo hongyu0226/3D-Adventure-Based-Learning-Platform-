@@ -1,0 +1,1399 @@
+[
+  {
+    "id": "MATH-U11-Q001",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-01",
+    "knowledgePointName": "相鄰項差",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "數列 3、6、9、12，下一個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "14"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "18"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "先檢查每相鄰兩個數之間增加了多少，再照相同規律往下推算。",
+    "explanation": {
+      "summary": "相鄰兩項都增加 3，12＋3＝15。",
+      "steps": [
+        "先辨認題目考查的重點：相鄰項差。",
+        "依據題幹條件判斷：相鄰兩項都增加 3，12＋3＝15。",
+        "因此應選擇「15」。"
+      ],
+      "whyCorrect": "相鄰兩項都增加 3，12＋3＝15。",
+      "wrongOptionsReason": {
+        "B": "「14」未依照本數列／圖形的相鄰變化規律遞推（相鄰兩項都增加 3，12＋3＝15。），下一項或指定項次應為「15」。",
+        "C": "「16」未依照本數列／圖形的相鄰變化規律遞推（相鄰兩項都增加 3，12＋3＝15。），下一項或指定項次應為「15」。",
+        "D": "「18」未依照本數列／圖形的相鄰變化規律遞推（相鄰兩項都增加 3，12＋3＝15。），下一項或指定項次應為「15」。"
+      },
+      "similarQuestion": {
+        "prompt": "觀察數列 7、11、15、19，下一個數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "23"
+          },
+          {
+            "id": "B",
+            "text": "22"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "每次加 4：19＋4＝23。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q002",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-01",
+    "knowledgePointName": "相鄰項差",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "數列 1、4、9、16，下一個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "36"
+      },
+      {
+        "id": "D",
+        "text": "25"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "觀察每一項是否為連續整數的平方。",
+    "explanation": {
+      "summary": "這是平方數數列：1²、2²、3²、4²，下一項5²＝25。",
+      "steps": [
+        "辨認平方數：1²、2²、3²、4²。",
+        "下一項：5²＝25。"
+      ],
+      "whyCorrect": "這是平方數數列：1²、2²、3²、4²，下一項5²＝25。",
+      "wrongOptionsReason": {
+        "A": "「20」未依照本數列／圖形的相鄰變化規律遞推（這是平方數數列：1²、2²、3²、4²，下一項5²＝25。），下一項或指定項次應為「25」。",
+        "B": "「24」未依照本數列／圖形的相鄰變化規律遞推（這是平方數數列：1²、2²、3²、4²，下一項5²＝25。），下一項或指定項次應為「25」。",
+        "C": "「36」未依照本數列／圖形的相鄰變化規律遞推（這是平方數數列：1²、2²、3²、4²，下一項5²＝25。），下一項或指定項次應為「25」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 4、9、16、25、36，下一個數是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "47"
+          },
+          {
+            "id": "B",
+            "text": "49"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "各為 2²、3²、4²、5²、6²，下一項為 7²＝49。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q003",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-01",
+    "knowledgePointName": "相鄰項差",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "數列 2、6、18、54，每一項都是前一項的 3 倍，下一個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "162"
+      },
+      {
+        "id": "B",
+        "text": "108"
+      },
+      {
+        "id": "C",
+        "text": "81"
+      },
+      {
+        "id": "D",
+        "text": "216"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "檢查相鄰兩項的倍數關係。",
+    "explanation": {
+      "summary": "規律是每一項乘以 3，因此 54×3＝162。",
+      "steps": [
+        "2×3＝6。",
+        "6×3＝18；18×3＝54。",
+        "下一項：54×3＝162。"
+      ],
+      "whyCorrect": "規律是每一項乘以 3，因此 54×3＝162。",
+      "wrongOptionsReason": {
+        "B": "「108」未依照本數列／圖形的相鄰變化規律遞推（規律是每一項乘以 3，因此 54×3＝162。），下一項或指定項次應為「162」。",
+        "C": "「81」未依照本數列／圖形的相鄰變化規律遞推（規律是每一項乘以 3，因此 54×3＝162。），下一項或指定項次應為「162」。",
+        "D": "「216」未依照本數列／圖形的相鄰變化規律遞推（規律是每一項乘以 3，因此 54×3＝162。），下一項或指定項次應為「162」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 3、6、12、24、48，下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "96"
+          },
+          {
+            "id": "B",
+            "text": "72"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "每一項是前一項的 2 倍：48×2＝96。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q004",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-01",
+    "knowledgePointName": "相鄰項差",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "數列 5、8、6、9、7、10，依序採用「加3、減2」交替，下一個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "11"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "觀察相鄰變化是否交替出現，而非每次固定相同。",
+    "explanation": {
+      "summary": "規律是加3、減2交替；10之後應減2，得到8。",
+      "steps": [
+        "5→8：加3。",
+        "8→6：減2；6→9：加3；9→7：減2。",
+        "7→10：加3，下一步減2：10－2＝8。"
+      ],
+      "whyCorrect": "規律是加3、減2交替；10之後應減2，得到8。",
+      "wrongOptionsReason": {
+        "A": "「11」未依照本數列／圖形的相鄰變化規律遞推（規律是加3、減2交替；10之後應減2，得到8。），下一項或指定項次應為「8」。",
+        "C": "「12」未依照本數列／圖形的相鄰變化規律遞推（規律是加3、減2交替；10之後應減2，得到8。），下一項或指定項次應為「8」。",
+        "D": "「5」未依照本數列／圖形的相鄰變化規律遞推（規律是加3、減2交替；10之後應減2，得到8。），下一項或指定項次應為「8」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 10、14、11、15、12、16（依序「加4、減3」交替），下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "20"
+          },
+          {
+            "id": "B",
+            "text": "13"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "前一步從 12 加 4 得 16，下一步應減 3：16－3＝13。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q005",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-01",
+    "knowledgePointName": "等差數列",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "數列 4、9、14、19，第 5 項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "29"
+      },
+      {
+        "id": "B",
+        "text": "25"
+      },
+      {
+        "id": "C",
+        "text": "24"
+      },
+      {
+        "id": "D",
+        "text": "23"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "算出相鄰兩項固定的公差，從第 4 項再往後加一次公差。",
+    "explanation": {
+      "summary": "公差為 5，第五項＝19＋5＝24。",
+      "steps": [
+        "先辨認題目考查的重點：等差數列。",
+        "依據題幹條件判斷：公差為 5，第五項＝19＋5＝24。",
+        "因此應選擇「24」。"
+      ],
+      "whyCorrect": "公差為 5，第五項＝19＋5＝24。",
+      "wrongOptionsReason": {
+        "A": "「29」未依照本數列／圖形的相鄰變化規律遞推（公差為 5，第五項＝19＋5＝24。），下一項或指定項次應為「24」。",
+        "B": "「25」未依照本數列／圖形的相鄰變化規律遞推（公差為 5，第五項＝19＋5＝24。），下一項或指定項次應為「24」。",
+        "D": "「23」未依照本數列／圖形的相鄰變化規律遞推（公差為 5，第五項＝19＋5＝24。），下一項或指定項次應為「24」。"
+      },
+      "similarQuestion": {
+        "prompt": "等差數列 6、13、20、27 的第 5 項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "34"
+          },
+          {
+            "id": "B",
+            "text": "33"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "公差為 7，27＋7＝34。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q006",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-02",
+    "knowledgePointName": "等差數列",
+    "difficulty": "basic",
+    "type": "singleChoice",
+    "question": "數列 2、4、8、16，每一項乘以 2，下一項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "24"
+      },
+      {
+        "id": "B",
+        "text": "30"
+      },
+      {
+        "id": "C",
+        "text": "48"
+      },
+      {
+        "id": "D",
+        "text": "32"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "這是固定倍數的規律，不是固定加數。",
+    "explanation": {
+      "summary": "16×2＝32。",
+      "steps": [
+        "規則為乘以2。",
+        "16×2＝32。"
+      ],
+      "whyCorrect": "16×2＝32。",
+      "wrongOptionsReason": {
+        "A": "「24」未依照本數列／圖形的相鄰變化規律遞推（16×2＝32。），下一項或指定項次應為「32」。",
+        "B": "「30」未依照本數列／圖形的相鄰變化規律遞推（16×2＝32。），下一項或指定項次應為「32」。",
+        "C": "「48」未依照本數列／圖形的相鄰變化規律遞推（16×2＝32。），下一項或指定項次應為「32」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 1、3、9、27，每一項都乘以 3，下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "54"
+          },
+          {
+            "id": "B",
+            "text": "81"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "27×3＝81。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q007",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-02",
+    "knowledgePointName": "倍數規律",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "數列 2、6、12、20、30，相鄰兩項的差依序增加 2，下一個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "42"
+      },
+      {
+        "id": "B",
+        "text": "36"
+      },
+      {
+        "id": "C",
+        "text": "40"
+      },
+      {
+        "id": "D",
+        "text": "44"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "先看相鄰兩項的差，差本身也有規律。",
+    "explanation": {
+      "summary": "相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。",
+      "steps": [
+        "計算相鄰差：4、6、8、10。",
+        "差每次增加2，下一個差為12。",
+        "30＋12＝42。"
+      ],
+      "whyCorrect": "相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。",
+      "wrongOptionsReason": {
+        "B": "「36」未依照本數列／圖形的相鄰變化規律遞推（相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。），下一項或指定項次應為「42」。",
+        "C": "「40」未依照本數列／圖形的相鄰變化規律遞推（相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。），下一項或指定項次應為「42」。",
+        "D": "「44」未依照本數列／圖形的相鄰變化規律遞推（相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。），下一項或指定項次應為「42」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 1、3、7、13、21（相鄰差依序為 2、4、6、8），下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "31"
+          },
+          {
+            "id": "B",
+            "text": "29"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "下一個差是 10，21＋10＝31。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q008",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-02",
+    "knowledgePointName": "倍數規律",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "數列 4、7、12、19，相鄰差依序為 3、5、7，下一項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "25"
+      },
+      {
+        "id": "B",
+        "text": "28"
+      },
+      {
+        "id": "C",
+        "text": "26"
+      },
+      {
+        "id": "D",
+        "text": "30"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "先觀察相鄰差的規律，再求下一項。",
+    "explanation": {
+      "summary": "下一個差為9；19＋9＝28。",
+      "steps": [
+        "相鄰差：3、5、7。",
+        "差每次增加2，下一差為9。",
+        "19＋9＝28。"
+      ],
+      "whyCorrect": "下一個差為9；19＋9＝28。",
+      "wrongOptionsReason": {
+        "A": "「25」未依照本數列／圖形的相鄰變化規律遞推（下一個差為9；19＋9＝28。），下一項或指定項次應為「28」。",
+        "C": "「26」未依照本數列／圖形的相鄰變化規律遞推（下一個差為9；19＋9＝28。），下一項或指定項次應為「28」。",
+        "D": "「30」未依照本數列／圖形的相鄰變化規律遞推（下一個差為9；19＋9＝28。），下一項或指定項次應為「28」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 2、5、10、17（相鄰差依序為 3、5、7），下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "24"
+          },
+          {
+            "id": "B",
+            "text": "26"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "下一個差是 9，17＋9＝26。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q009",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-02",
+    "knowledgePointName": "循環規律",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "圖案依序是紅、藍、綠、紅、藍、綠，下一個顏色是？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "黃色"
+      },
+      {
+        "id": "B",
+        "text": "藍色"
+      },
+      {
+        "id": "C",
+        "text": "紅色"
+      },
+      {
+        "id": "D",
+        "text": "綠色"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "找出顏色循環的一組週期長度，再接著寫出第 7 個。",
+    "explanation": {
+      "summary": "每 3 個為一循環，第 7 個與第 1 個同為紅色。",
+      "steps": [
+        "先辨認題目考查的重點：循環規律。",
+        "依據題幹條件判斷：每 3 個為一循環，第 7 個與第 1 個同為紅色。",
+        "因此應選擇「紅色」。"
+      ],
+      "whyCorrect": "每 3 個為一循環，第 7 個與第 1 個同為紅色。",
+      "wrongOptionsReason": {
+        "A": "依本題數學條件推算（每 3 個為一循環，第 7 個與第 1 個同為紅色。），正確結果是「紅色」，而「黃色」與推算結論不符。",
+        "B": "依本題數學條件推算（每 3 個為一循環，第 7 個與第 1 個同為紅色。），正確結果是「紅色」，而「藍色」與推算結論不符。",
+        "D": "依本題數學條件推算（每 3 個為一循環，第 7 個與第 1 個同為紅色。），正確結果是「紅色」，而「綠色」與推算結論不符。"
+      },
+      "similarQuestion": {
+        "prompt": "彩旗依「黃、藍、綠、紅」4 色循環排列，第 9 面是什麼顏色？",
+        "options": [
+          {
+            "id": "A",
+            "text": "黃色"
+          },
+          {
+            "id": "B",
+            "text": "綠色"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "9÷4＝2 餘 1，對應第 1 個顏色黃色。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q010",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-02",
+    "knowledgePointName": "循環規律",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "圖案每 4 個位置依序為紅、藍、綠、黃，請問第 11 個位置是什麼顏色？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "紅色"
+      },
+      {
+        "id": "B",
+        "text": "藍色"
+      },
+      {
+        "id": "C",
+        "text": "黃色"
+      },
+      {
+        "id": "D",
+        "text": "綠色"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "用位置除以循環長度，依餘數判斷。",
+    "explanation": {
+      "summary": "11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。",
+      "steps": [
+        "每4個一循環。",
+        "11÷4＝2餘3。",
+        "第3個顏色是綠色。"
+      ],
+      "whyCorrect": "11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。",
+      "wrongOptionsReason": {
+        "A": "依本題數學條件推算（11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。），正確結果是「綠色」，而「紅色」與推算結論不符。",
+        "B": "依本題數學條件推算（11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。），正確結果是「綠色」，而「藍色」與推算結論不符。",
+        "C": "依本題數學條件推算（11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。），正確結果是「綠色」，而「黃色」與推算結論不符。"
+      },
+      "similarQuestion": {
+        "prompt": "吊燈按「星、月、雲、日、山」每 5 個一循環，第 18 個圖案是什麼？",
+        "options": [
+          {
+            "id": "A",
+            "text": "月"
+          },
+          {
+            "id": "B",
+            "text": "雲"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "18÷5＝3 餘 3，對應第 3 個「雲」。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q011",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-03",
+    "knowledgePointName": "圖形數量",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "正方形排成一列，每個新正方形與前一個共用一條邊。排 4 個需幾根小棒？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "12 根"
+      },
+      {
+        "id": "B",
+        "text": "10 根"
+      },
+      {
+        "id": "C",
+        "text": "13 根"
+      },
+      {
+        "id": "D",
+        "text": "16 根"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "第 1 個正方形需要 4 根小棒，之後每多連接 1 個只需增加 3 根小棒。",
+    "explanation": {
+      "summary": "第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
+      "steps": [
+        "先辨認題目考查的重點：圖形數量。",
+        "依據題幹條件判斷：第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
+        "因此應選擇「13 根」。"
+      ],
+      "whyCorrect": "第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
+      "wrongOptionsReason": {
+        "A": "「12 根」未依照本數列／圖形的相鄰變化規律遞推（第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。），下一項或指定項次應為「13 根」。",
+        "B": "「10 根」未依照本數列／圖形的相鄰變化規律遞推（第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。），下一項或指定項次應為「13 根」。",
+        "D": "「16 根」未依照本數列／圖形的相鄰變化規律遞推（第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。），下一項或指定項次應為「13 根」。"
+      },
+      "similarQuestion": {
+        "prompt": "用火柴棒排成一排「正三角形」（相鄰三角形共用 1 條邊），排 4 個三角形要幾根火柴棒？",
+        "options": [
+          {
+            "id": "A",
+            "text": "9 根"
+          },
+          {
+            "id": "B",
+            "text": "12 根"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "第 1 個 3 根，後面 3 個各加 2 根：3＋2×3＝9 根。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q012",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-03",
+    "knowledgePointName": "圖形數量",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "用小棒排成一列的 5 個相連正方形，每個新正方形共用一條邊，需要幾根小棒？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "17 根"
+      },
+      {
+        "id": "B",
+        "text": "16 根"
+      },
+      {
+        "id": "C",
+        "text": "20 根"
+      },
+      {
+        "id": "D",
+        "text": "25 根"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "相連正方形每增加一個，只需新增3根小棒。",
+    "explanation": {
+      "summary": "第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。",
+      "steps": [
+        "第一個正方形：4 根。",
+        "再增加4個，每個多3根：4×3＝12根。",
+        "總數：4＋12＝16根。"
+      ],
+      "whyCorrect": "第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。",
+      "wrongOptionsReason": {
+        "A": "「17 根」未依照本數列／圖形的相鄰變化規律遞推（第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。），下一項或指定項次應為「16 根」。",
+        "C": "「20 根」未依照本數列／圖形的相鄰變化規律遞推（第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。），下一項或指定項次應為「16 根」。",
+        "D": "「25 根」未依照本數列／圖形的相鄰變化規律遞推（第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。），下一項或指定項次應為「16 根」。"
+      },
+      "similarQuestion": {
+        "prompt": "用小棒橫向拼排 6 個相連的正方形（相鄰共用一邊），共需幾根小棒？",
+        "options": [
+          {
+            "id": "A",
+            "text": "24 根"
+          },
+          {
+            "id": "B",
+            "text": "19 根"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "第一個 4 根＋後面 5 個×3＝4＋15＝19 根。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q013",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-03",
+    "knowledgePointName": "指定項次",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "數列 5、8、11、14，依序每次加 3，第 10 項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "29"
+      },
+      {
+        "id": "B",
+        "text": "35"
+      },
+      {
+        "id": "C",
+        "text": "30"
+      },
+      {
+        "id": "D",
+        "text": "32"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "從第 1 項走到第 10 項，中間總共會經過 9 次「加 3」。",
+    "explanation": {
+      "summary": "第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
+      "steps": [
+        "先辨認題目考查的重點：指定項次。",
+        "依據題幹條件判斷：第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
+        "因此應選擇「32」。"
+      ],
+      "whyCorrect": "第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
+      "wrongOptionsReason": {
+        "A": "「29」未依照本數列／圖形的相鄰變化規律遞推（第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。），下一項或指定項次應為「32」。",
+        "B": "「35」未依照本數列／圖形的相鄰變化規律遞推（第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。），下一項或指定項次應為「32」。",
+        "C": "「30」未依照本數列／圖形的相鄰變化規律遞推（第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。），下一項或指定項次應為「32」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 3、7、11、15 每次加 4，第 8 項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "31"
+          },
+          {
+            "id": "B",
+            "text": "35"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "首項 3＋7×4＝31。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q014",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-03",
+    "knowledgePointName": "指定項次",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "一個等差數列第 10 項是 29，公差是 3，首項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "11"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "先倒推扣除9個公差。",
+    "explanation": {
+      "summary": "第10項＝首項＋9×公差，所以首項＝29－9×3＝2。",
+      "steps": [
+        "第10項與首項相隔9個公差。",
+        "9×3＝27。",
+        "首項：29－27＝2。"
+      ],
+      "whyCorrect": "第10項＝首項＋9×公差，所以首項＝29－9×3＝2。",
+      "wrongOptionsReason": {
+        "A": "「5」未依照本數列／圖形的相鄰變化規律遞推（第10項＝首項＋9×公差，所以首項＝29－9×3＝2。），下一項或指定項次應為「2」。",
+        "B": "「8」未依照本數列／圖形的相鄰變化規律遞推（第10項＝首項＋9×公差，所以首項＝29－9×3＝2。），下一項或指定項次應為「2」。",
+        "C": "「11」未依照本數列／圖形的相鄰變化規律遞推（第10項＝首項＋9×公差，所以首項＝29－9×3＝2。），下一項或指定項次應為「2」。"
+      },
+      "similarQuestion": {
+        "prompt": "一個等差數列公差為 5，第 7 項是 38，首項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "3"
+          },
+          {
+            "id": "B",
+            "text": "8"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "第 7 項＝首項＋6×5，38－30＝8。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q015",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-03",
+    "knowledgePointName": "規律辨識",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "數列 2、5、10、17，每一項分別是正整數平方再加 1，下一個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "26"
+      },
+      {
+        "id": "B",
+        "text": "25"
+      },
+      {
+        "id": "C",
+        "text": "24"
+      },
+      {
+        "id": "D",
+        "text": "28"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "把每項數字先減 1（變成 1, 4, 9, 16），看看這串新數是什麼規律。",
+    "explanation": {
+      "summary": "數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。",
+      "steps": [
+        "2＝1²＋1。",
+        "5＝2²＋1，10＝3²＋1，17＝4²＋1。",
+        "下一項＝5²＋1＝26。"
+      ],
+      "whyCorrect": "數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。",
+      "wrongOptionsReason": {
+        "B": "「25」未依照本數列／圖形的相鄰變化規律遞推（數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。），下一項或指定項次應為「26」。",
+        "C": "「24」未依照本數列／圖形的相鄰變化規律遞推（數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。），下一項或指定項次應為「26」。",
+        "D": "「28」未依照本數列／圖形的相鄰變化規律遞推（數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。），下一項或指定項次應為「26」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 0、3、8、15、24（分別是 1²－1、2²－1、3²－1…），下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "35"
+          },
+          {
+            "id": "B",
+            "text": "33"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "下一項為 6²－1＝36－1＝35。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q016",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-04",
+    "knowledgePointName": "規律辨識",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "數列 1、8、27、64，依序是正整數的立方數，下一個數是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "100"
+      },
+      {
+        "id": "B",
+        "text": "125"
+      },
+      {
+        "id": "C",
+        "text": "121"
+      },
+      {
+        "id": "D",
+        "text": "216"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "這次每一項是連續整數的三次方。",
+    "explanation": {
+      "summary": "各項為1³、2³、3³、4³，下一項為5³＝125。",
+      "steps": [
+        "辨認立方數：1³、2³、3³、4³。",
+        "下一項：5³＝125。"
+      ],
+      "whyCorrect": "各項為1³、2³、3³、4³，下一項為5³＝125。",
+      "wrongOptionsReason": {
+        "A": "「100」未依照本數列／圖形的相鄰變化規律遞推（各項為1³、2³、3³、4³，下一項為5³＝125。），下一項或指定項次應為「125」。",
+        "C": "「121」未依照本數列／圖形的相鄰變化規律遞推（各項為1³、2³、3³、4³，下一項為5³＝125。），下一項或指定項次應為「125」。",
+        "D": "「216」未依照本數列／圖形的相鄰變化規律遞推（各項為1³、2³、3³、4³，下一項為5³＝125。），下一項或指定項次應為「125」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 2、9、28、65（依序為正整數立方再加 1），下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "125"
+          },
+          {
+            "id": "B",
+            "text": "126"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "下一項為 5³＋1＝125＋1＝126。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q017",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-04",
+    "knowledgePointName": "多步驟規律",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "數列 2、5、11、23，每次乘 2 再加 1，下一項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "46"
+      },
+      {
+        "id": "B",
+        "text": "49"
+      },
+      {
+        "id": "C",
+        "text": "45"
+      },
+      {
+        "id": "D",
+        "text": "47"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "題目已經直接提示規律規則，用最後一項乘以 2 再加 1 即可。",
+    "explanation": {
+      "summary": "23×2＋1＝47。",
+      "steps": [
+        "先辨認題目考查的重點：多步驟規律。",
+        "依據題幹條件判斷：23×2＋1＝47。",
+        "因此應選擇「47」。"
+      ],
+      "whyCorrect": "23×2＋1＝47。",
+      "wrongOptionsReason": {
+        "A": "「46」未依照本數列／圖形的相鄰變化規律遞推（23×2＋1＝47。），下一項或指定項次應為「47」。",
+        "B": "「49」未依照本數列／圖形的相鄰變化規律遞推（23×2＋1＝47。），下一項或指定項次應為「47」。",
+        "C": "「45」未依照本數列／圖形的相鄰變化規律遞推（23×2＋1＝47。），下一項或指定項次應為「47」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 1、4、10、22（規則為前一項乘 2 再加 2），下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "46"
+          },
+          {
+            "id": "B",
+            "text": "44"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "22×2＋2＝46。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q018",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-04",
+    "knowledgePointName": "多步驟規律",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "數列 1、2、3、5、8、13，每一項由前兩項相加得到，下一項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "18"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "26"
+      },
+      {
+        "id": "D",
+        "text": "21"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "把最後兩個數相加，檢查是否符合前面的規律。",
+    "explanation": {
+      "summary": "這是前兩項相加的規律：8＋13＝21。",
+      "steps": [
+        "確認規則：每一項等於前兩項的和。",
+        "最後兩項是8和13。",
+        "8＋13＝21。"
+      ],
+      "whyCorrect": "這是前兩項相加的規律：8＋13＝21。",
+      "wrongOptionsReason": {
+        "A": "「18」未依照本數列／圖形的相鄰變化規律遞推（這是前兩項相加的規律：8＋13＝21。），下一項或指定項次應為「21」。",
+        "B": "「20」未依照本數列／圖形的相鄰變化規律遞推（這是前兩項相加的規律：8＋13＝21。），下一項或指定項次應為「21」。",
+        "C": "「26」未依照本數列／圖形的相鄰變化規律遞推（這是前兩項相加的規律：8＋13＝21。），下一項或指定項次應為「21」。"
+      },
+      "similarQuestion": {
+        "prompt": "數列 2、3、5、8、13（從第三項起都是前兩項相加），下一項是多少？",
+        "options": [
+          {
+            "id": "A",
+            "text": "18"
+          },
+          {
+            "id": "B",
+            "text": "21"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "8＋13＝21。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q019",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-04",
+    "knowledgePointName": "規律推理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "數列 1、2、4、7、11，依序增加 1、2、3、4，下一項是多少？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "17"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "18"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "把前面給的增量規則接續下去：增加量剛好看過 1、2、3、4，下一個該加多少？",
+    "explanation": {
+      "summary": "增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
+      "steps": [
+        "先辨認題目考查的重點：規律推理。",
+        "依據題幹條件判斷：增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
+        "因此應選擇「16」。"
+      ],
+      "whyCorrect": "增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
+      "wrongOptionsReason": {
+        "A": "「15」未依照本數列／圖形的相鄰變化規律遞推（增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。），下一項或指定項次應為「16」。",
+        "B": "「17」未依照本數列／圖形的相鄰變化規律遞推（增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。），下一項或指定項次應為「16」。",
+        "D": "「18」未依照本數列／圖形的相鄰變化規律遞推（增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。），下一項或指定項次應為「16」。"
+      },
+      "similarQuestion": {
+        "prompt": "樓梯積木第 1 層 1 塊，第 2 層多 2 塊變 3 塊，第 3 層多 3 塊變 6 塊，照此規律第 5 層時總共有幾塊？",
+        "options": [
+          {
+            "id": "A",
+            "text": "15 塊"
+          },
+          {
+            "id": "B",
+            "text": "10 塊"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "1＋2＋3＋4＋5＝15 塊。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "MATH-U11-Q020",
+    "subjectId": "math",
+    "unitId": "math-unit-11",
+    "knowledgePointId": "math-11-kp-04",
+    "knowledgePointName": "規律推理",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "三角形點陣每層依序增加 1、2、3、4、5 個點；前五層共有 15 個點，前六層共有幾個點？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "18 個"
+      },
+      {
+        "id": "B",
+        "text": "21 個"
+      },
+      {
+        "id": "C",
+        "text": "20 個"
+      },
+      {
+        "id": "D",
+        "text": "24 個"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "前六層的總數就是前五層再加上第六層的6個點。",
+    "explanation": {
+      "summary": "第六層新增6個點，15＋6＝21個。",
+      "steps": [
+        "前五層共有15個點。",
+        "第六層新增6個點。",
+        "15＋6＝21個。"
+      ],
+      "whyCorrect": "第六層新增6個點，15＋6＝21個。",
+      "wrongOptionsReason": {
+        "A": "「18 個」未依照本數列／圖形的相鄰變化規律遞推（第六層新增6個點，15＋6＝21個。），下一項或指定項次應為「21 個」。",
+        "C": "「20 個」未依照本數列／圖形的相鄰變化規律遞推（第六層新增6個點，15＋6＝21個。），下一項或指定項次應為「21 個」。",
+        "D": "「24 個」未依照本數列／圖形的相鄰變化規律遞推（第六層新增6個點，15＋6＝21個。），下一項或指定項次應為「21 個」。"
+      },
+      "similarQuestion": {
+        "prompt": "圓點方陣第 1 圖 1 點、第 2 圖 4 點、第 3 圖 9 點，照規律第 6 個圖有幾個點？",
+        "options": [
+          {
+            "id": "A",
+            "text": "25 個"
+          },
+          {
+            "id": "B",
+            "text": "36 個"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "6×6＝36 個點。"
+      }
+    },
+    "source": {
+      "textbook": "翰林",
+      "grade": 6,
+      "unit": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+      "version": "翰林六上第六至八單元（均一平台類翰林版資源；實際翰林課本年版待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  }
+]

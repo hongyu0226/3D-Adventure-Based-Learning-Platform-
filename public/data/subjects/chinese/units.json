@@ -3,31 +3,57 @@
     "id": "chinese-unit-01",
     "subjectId": "chinese",
     "order": 1,
-    "title": "第八課：飢渴好「火」伴",
-    "subtitle": "荒野求生情緒轉折、內心獨白、形音義",
-    "textbookLesson": "南一六上・第八課《飢渴好「火」伴》",
+    "title": "第八課〈飢渴好「火」伴〉",
+    "subtitle": "荒野求生、問題解決、人物情緒與生火條件",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・第八課〈飢渴好「火」伴〉",
     "knowledgePoints": [
-      { "id": "zh-emotion", "name": "人物情緒變化" },
-      { "id": "zh-monologue", "name": "內心獨白手法" },
-      { "id": "zh-success", "name": "成功要素歸納" }
+      {
+        "id": "chin-01-kp-01",
+        "name": "人物與情境"
+      },
+      {
+        "id": "chin-01-kp-02",
+        "name": "線索觀察與推論"
+      },
+      {
+        "id": "chin-01-kp-03",
+        "name": "生火步驟與因果"
+      },
+      {
+        "id": "chin-01-kp-04",
+        "name": "情緒轉折與敘事"
+      }
     ],
-    "storyIntro": "墜機後的荒野中，布萊恩手裡緊握著手斧與樺樹皮！請追蹤他在絕望哭泣後的冷靜轉折與取火關鍵，找出求生成功的秘密。",
+    "storyIntro": "追蹤布萊恩在荒野中的求生歷程，從挫折、觀察到成功生火，理解問題解決與情緒轉折。",
     "questionFile": "data/subjects/chinese/questions/unit-01.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "chinese-unit-02",
     "subjectId": "chinese",
     "order": 2,
-    "title": "第九課：火燒連環船與藍影子",
-    "subtitle": "火燒連環船計策、人物性格、插敘與諺語",
-    "textbookLesson": "南一六上・第九課《火燒連環船》與經典人物課文",
+    "title": "第九課〈火燒連環船〉",
+    "subtitle": "赤壁背景、人物謀略、連環船弱點與因果推論",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・第九課〈火燒連環船〉",
     "knowledgePoints": [
-      { "id": "zh-strategy", "name": "計策與因果推論" },
-      { "id": "zh-character", "name": "三國人物性格" },
-      { "id": "zh-proverb", "name": "諺語與語意應用" }
+      {
+        "id": "chin-02-kp-01",
+        "name": "赤壁背景與人物"
+      },
+      {
+        "id": "chin-02-kp-02",
+        "name": "連環船與水戰問題"
+      },
+      {
+        "id": "chin-02-kp-03",
+        "name": "詐降與火攻計策"
+      },
+      {
+        "id": "chin-02-kp-04",
+        "name": "風向與因果推論"
+      }
     ],
-    "storyIntro": "長江夜色裡藏著連環戰船與巧計的秘密！透過龐統與周瑜的謀略與經典歇後語，識破計策並活用成語。",
+    "storyIntro": "從赤壁戰事的背景與人物計策，理解連環船如何形成弱點，以及火攻如何利用天候與情報。",
     "questionFile": "data/subjects/chinese/questions/unit-02.json",
     "estimatedMinutes": 9
   },
@@ -35,47 +61,86 @@
     "id": "chinese-unit-03",
     "subjectId": "chinese",
     "order": 3,
-    "title": "語文天地三＋讀寫練功房 2",
-    "subtitle": "小說類型、筆記策略、文章結構、修改潤飾",
-    "textbookLesson": "南一六上・語文天地三＋讀寫練功房 2",
+    "title": "語文天地三",
+    "subtitle": "閱讀筆記、小說類型與篇章理解",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・語文天地三",
     "knowledgePoints": [
-      { "id": "zh-novel-type", "name": "小說類型辨識" },
-      { "id": "zh-note-structure", "name": "筆記策略與文章結構" },
-      { "id": "zh-editing", "name": "文章修改與潤飾" }
+      {
+        "id": "chin-03-kp-01",
+        "name": "重點擷取與筆記"
+      },
+      {
+        "id": "chin-03-kp-02",
+        "name": "圖像化整理"
+      },
+      {
+        "id": "chin-03-kp-03",
+        "name": "小說要素與類型"
+      },
+      {
+        "id": "chin-03-kp-04",
+        "name": "篇章理解"
+      }
     ],
-    "storyIntro": "魔法寫作工坊的原稿出現多處語病與結構錯置，運用九宮格筆記與潤飾技巧幫作者修復手稿！",
+    "storyIntro": "練習從閱讀中擷取重點、整理脈絡，理解小說如何透過人物、情節與背景呈現主題。",
     "questionFile": "data/subjects/chinese/questions/unit-03.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "chinese-unit-04",
     "subjectId": "chinese",
     "order": 4,
-    "title": "第十課：少年筆耕",
-    "subtitle": "感官摹寫、首尾呼應、倒敘與親情",
-    "textbookLesson": "南一六上・第十課《少年筆耕》",
+    "title": "讀寫練功房 2〈名偵探福爾摩斯〉",
+    "subtitle": "線索擷取、推論證據、文章結構與文字修訂",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・讀寫練功房 2〈名偵探福爾摩斯〉",
     "knowledgePoints": [
-      { "id": "zh-imagery", "name": "感官畫面摹寫" },
-      { "id": "zh-echo", "name": "首尾呼應與倒敘法" },
-      { "id": "zh-feeling", "name": "感受抒發與主旨" }
+      {
+        "id": "chin-04-kp-01",
+        "name": "線索擷取與推論"
+      },
+      {
+        "id": "chin-04-kp-02",
+        "name": "圖表筆記"
+      },
+      {
+        "id": "chin-04-kp-03",
+        "name": "證據與結論"
+      },
+      {
+        "id": "chin-04-kp-04",
+        "name": "文章修改潤飾"
+      }
     ],
-    "storyIntro": "深夜書桌的煤油燈下，敘里奧偷偷替父親抄寫郵件訂單！辨識課文中的感官摹寫、多音字與倒敘呼應來還原溫馨親情。",
+    "storyIntro": "化身小偵探，練習從線索建立推論，並用圖表整理資訊、檢查文字是否清楚合理。",
     "questionFile": "data/subjects/chinese/questions/unit-04.json",
-    "estimatedMinutes": 8
+    "estimatedMinutes": 9
   },
   {
     "id": "chinese-unit-05",
     "subjectId": "chinese",
     "order": 5,
-    "title": "第十一、十二課＋語文天地四",
-    "subtitle": "明智的抉擇、夢幻全壘打、古典詩文",
-    "textbookLesson": "南一六上・第十一課《明智的抉擇》、第十二課《夢幻全壘打》＋語文天地四",
+    "title": "第十課〈戲術〉",
+    "subtitle": "文言文閱讀、故事順序、代詞語助詞與映襯",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・第十課〈戲術〉",
     "knowledgePoints": [
-      { "id": "zh-perspective", "name": "不同觀點與立場" },
-      { "id": "zh-classical", "name": "古典詩文意涵" },
-      { "id": "zh-trait", "name": "行為推論人物性格" }
+      {
+        "id": "chin-05-kp-01",
+        "name": "文言文特色"
+      },
+      {
+        "id": "chin-05-kp-02",
+        "name": "表演人物與道具"
+      },
+      {
+        "id": "chin-05-kp-03",
+        "name": "事件順序與詞義"
+      },
+      {
+        "id": "chin-05-kp-04",
+        "name": "修辭與篇章結構"
+      }
     ],
-    "storyIntro": "花農摘除花苞的捨與得、棒球場上的夢幻全壘打，結合古典詩文與語文常識，釐清議論文證與不同視角！",
+    "storyIntro": "讀懂蒲松齡記錄桶戲表演的短篇文言文，掌握人物、道具、過程、觀後心得及映襯效果。",
     "questionFile": "data/subjects/chinese/questions/unit-05.json",
     "estimatedMinutes": 9
   },
@@ -83,16 +148,145 @@
     "id": "chinese-unit-06",
     "subjectId": "chinese",
     "order": 6,
-    "title": "閱讀充電站 1、2：黃蓉智退霍都",
-    "subtitle": "職業內容、文章架構、武俠小說特色",
-    "textbookLesson": "南一六上・閱讀充電站 1、2（《黃蓉智退霍都》與職人架構）",
+    "title": "第十一課〈紀念照〉",
+    "subtitle": "人物描寫、家庭互動、時代文化與回憶",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・第十一課〈紀念照〉",
     "knowledgePoints": [
-      { "id": "zh-career", "name": "職業訪談與資料擷取" },
-      { "id": "zh-outline", "name": "文章架構分析" },
-      { "id": "zh-wuxia", "name": "武俠小說特色" }
+      {
+        "id": "chin-06-kp-01",
+        "name": "人物言行與性格"
+      },
+      {
+        "id": "chin-06-kp-02",
+        "name": "家庭照片情境"
+      },
+      {
+        "id": "chin-06-kp-03",
+        "name": "文化與時代線索"
+      },
+      {
+        "id": "chin-06-kp-04",
+        "name": "回憶與感官描寫"
+      }
     ],
-    "storyIntro": "圖書館密室收錄了各行各業職人檔案與武林秘笈！分析文章架構並指出武俠小說的經典特色。",
+    "storyIntro": "從一張舊家庭照片回望童年，觀察人物言行、拍照習俗與時代器物，理解記憶中的親情。",
     "questionFile": "data/subjects/chinese/questions/unit-06.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "chinese-unit-07",
+    "subjectId": "chinese",
+    "order": 7,
+    "title": "第十二課〈少年筆耕〉",
+    "subtitle": "敘里奧助父、親子互動、情節轉折與感受推論",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・第十二課〈少年筆耕〉",
+    "knowledgePoints": [
+      {
+        "id": "chin-07-kp-01",
+        "name": "人物與家庭背景"
+      },
+      {
+        "id": "chin-07-kp-02",
+        "name": "事件起因與行動"
+      },
+      {
+        "id": "chin-07-kp-03",
+        "name": "情節轉折與人物心理"
+      },
+      {
+        "id": "chin-07-kp-04",
+        "name": "親情主旨與敘事結構"
+      }
+    ],
+    "storyIntro": "閱讀敘里奧深夜代父抄寫訂單的經歷，理解他助人的心意、疲累代價及父子情感轉折。",
+    "questionFile": "data/subjects/chinese/questions/unit-07.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "chinese-unit-08",
+    "subjectId": "chinese",
+    "order": 8,
+    "title": "語文天地四",
+    "subtitle": "古典詩文特色、跨時空閱讀與文化比較",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・語文天地四",
+    "knowledgePoints": [
+      {
+        "id": "chin-08-kp-01",
+        "name": "古典詩文特色"
+      },
+      {
+        "id": "chin-08-kp-02",
+        "name": "古今文本比較"
+      },
+      {
+        "id": "chin-08-kp-03",
+        "name": "文化元素辨識"
+      },
+      {
+        "id": "chin-08-kp-04",
+        "name": "共通情感與閱讀交流"
+      }
+    ],
+    "storyIntro": "透過古典詩文與不同時代的作品，辨識語言特色，從文學看見文化、時代變化與共通情感。",
+    "questionFile": "data/subjects/chinese/questions/unit-08.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "chinese-unit-09",
+    "subjectId": "chinese",
+    "order": 9,
+    "title": "閱讀充電站 1〈你可能不知道的職業〉",
+    "subtitle": "職業功能、工作挑戰、說明文架構與資料擷取",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・閱讀充電站 1〈你可能不知道的職業〉",
+    "knowledgePoints": [
+      {
+        "id": "chin-09-kp-01",
+        "name": "特殊職業辨識"
+      },
+      {
+        "id": "chin-09-kp-02",
+        "name": "工作內容與挑戰"
+      },
+      {
+        "id": "chin-09-kp-03",
+        "name": "說明文架構"
+      },
+      {
+        "id": "chin-09-kp-04",
+        "name": "職業價值與能力推論"
+      }
+    ],
+    "storyIntro": "透過品水師、攀樹師、引水人與文物修復師等例子，整理工作內容、挑戰與社會價值。",
+    "questionFile": "data/subjects/chinese/questions/unit-09.json",
+    "estimatedMinutes": 9
+  },
+  {
+    "id": "chinese-unit-10",
+    "subjectId": "chinese",
+    "order": 10,
+    "title": "閱讀充電站 2〈黃蓉智退霍都〉",
+    "subtitle": "武俠小說、人物性格、鬥智情節與故事結構",
+    "textbookLesson": "南一（實際冊別／學年度待確認）・閱讀充電站 2〈黃蓉智退霍都〉",
+    "knowledgePoints": [
+      {
+        "id": "chin-10-kp-01",
+        "name": "武俠小說特色"
+      },
+      {
+        "id": "chin-10-kp-02",
+        "name": "人物身分與性格"
+      },
+      {
+        "id": "chin-10-kp-03",
+        "name": "鬥智情節與線索"
+      },
+      {
+        "id": "chin-10-kp-04",
+        "name": "文白夾雜與故事結構"
+      }
+    ],
+    "storyIntro": "梳理黃蓉與霍都交鋒的情節，從言行、對話與線索推論人物機智及危機處理方式。",
+    "questionFile": "data/subjects/chinese/questions/unit-10.json",
     "estimatedMinutes": 9
   }
 ]

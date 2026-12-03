@@ -8,7 +8,7 @@ import { CartoonModal } from '../ui/CartoonPrimitives';
 import { SubjectBadgeIcon } from '../ui/MascotIllustrations';
 import { useInputDevice } from '../../hooks/useInputDevice';
 
-// 關卡簡介與難度選擇彈窗（支援基礎 6題 / 進階 6題 / 挑戰 3題 / 全單元 15題）
+// 關卡簡介與難度選擇彈窗（支援基礎 6題 / 進階 8題 / 挑戰 6題 / 全單元 20題）
 export const LevelIntroModal: React.FC = () => {
   const { selectedUnit, subjects, save, setModal, startUnitQuiz } = useGame();
   const { isTouch } = useInputDevice();
@@ -30,7 +30,7 @@ export const LevelIntroModal: React.FC = () => {
       mode: 'basic',
       title: '基礎關卡',
       stars: '★',
-      count: '6 題 (40%)',
+      count: '6 題 (30%)',
       desc: '認得、記得與理解核心觀念，適合剛起步熱身。',
       badgeColor: 'from-[#6CE08A] to-[#3FB862]',
     },
@@ -38,7 +38,7 @@ export const LevelIntroModal: React.FC = () => {
       mode: 'intermediate',
       title: '進階關卡',
       stars: '★★',
-      count: '6 題 (40%)',
+      count: '8 題 (40%)',
       desc: '觀念應用、公式代入、拼字重組與圖表判讀。',
       badgeColor: 'from-[#64B5FF] to-[#347CE0]',
     },
@@ -46,16 +46,16 @@ export const LevelIntroModal: React.FC = () => {
       mode: 'challenge',
       title: '挑戰關卡',
       stars: '★★★',
-      count: '3 題 (20%)',
+      count: '6 題 (30%)',
       desc: '模擬學校段考與綜合推論題型，激發高階思考！',
       badgeColor: 'from-[#FFB24D] to-[#E67317]',
     },
     {
       mode: 'full',
-      title: '全單元 15 題連戰',
+      title: '全單元 20 題連戰',
       stars: '🏆',
-      count: '完整 15 題',
-      desc: '依 6 基礎 + 6 進階 + 3 挑戰一次完整通關本單元！',
+      count: '完整 20 題',
+      desc: '依 6 基礎 + 8 進階 + 6 挑戰一次完整通關本單元！',
       badgeColor: 'from-[#B582FF] to-[#7B4CE0]',
     },
   ];

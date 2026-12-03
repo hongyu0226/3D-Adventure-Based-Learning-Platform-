@@ -94,7 +94,7 @@ export const ChapterMapScreen: React.FC = () => {
             </div>
           </div>
           <div className="text-right">
-            <div className="text-xs font-black text-[#8A5E24]">總共有 {units.length} 個單元 × 15 題</div>
+            <div className="text-xs font-black text-[#8A5E24]">總共有 {units.length} 個單元 × 20 題</div>
             <div className="text-sm font-bold text-[#8A6D40]">完成答題與任務後，下一關需本科目前面關卡累積達標星星才解鎖。</div>
           </div>
         </div>

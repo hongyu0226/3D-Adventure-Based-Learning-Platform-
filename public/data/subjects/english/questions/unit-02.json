@@ -3,75 +3,70 @@
     "id": "ENGL-U02-Q001",
     "subjectId": "english",
     "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "字中 oi 拼讀",
+    "knowledgePointId": "engl-02-kp-01",
+    "knowledgePointName": "oi 發音",
     "difficulty": "basic",
-    "type": "listening",
-    "question": "【聽音選字】請聽英語發音，選出正確代表「硬幣」且含有 oi 的單字：",
+    "type": "singleChoice",
+    "question": "單字 coin 中的 oi 常發什麼音？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "toy"
+        "text": "/aɪ/"
       },
       {
         "id": "B",
-        "text": "boy"
+        "text": "/iː/"
       },
       {
         "id": "C",
-        "text": "joy"
+        "text": "/ɔɪ/"
       },
       {
         "id": "D",
-        "text": "coin"
+        "text": "/aʊ/"
       }
     ],
     "answer": {
-      "correctOptionId": "D"
+      "correctOptionId": "C"
     },
-    "hint": "c-o-i-n，在字中發出 /ɔɪ/ 的雙母音！",
+    "hint": "試著慢動作念出「硬幣」的英文，注意中間那組母音雙組合的圓唇滑動音。",
     "explanation": {
-      "summary": "coin /kɔɪn/ 意為「硬幣」，oi 位於字中發 /ɔɪ/。",
+      "summary": "本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
       "steps": [
-        "注意起始音 /k/ 與結尾音 /n/，中間為 /ɔɪ/。"
+        "先辨認題目考查的重點：oi 發音。",
+        "依據題幹條件判斷：本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
+        "因此應選擇「/ɔɪ/」。"
       ],
-      "whyCorrect": "oi 通常出現在單字開頭或字中（前後有子音）。",
+      "whyCorrect": "本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
       "wrongOptionsReason": {
-        "A": "「toy」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「硬幣」且含有 oi 的單字：；符合題意的是「coin」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「boy」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「硬幣」且含有 oi 的單字：；符合題意的是「coin」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「joy」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「硬幣」且含有 oi 的單字：；符合題意的是「coin」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "字中 oi 拼讀"
-        },
-        "caption": "字中 oi 拼讀"
+        "A": "「/aɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。），正確音標應選「/ɔɪ/」。",
+        "B": "「/iː/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。），正確音標應選「/ɔɪ/」。",
+        "D": "「/aʊ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。），正確音標應選「/ɔɪ/」。"
       },
       "similarQuestion": {
-        "prompt": "「煮沸」的英文（字中有 oi）是哪個字？",
+        "prompt": "Which letter pair makes the /ɔɪ/ sound in “point”?",
         "options": [
           {
             "id": "A",
-            "text": "boil"
+            "text": "oi"
           },
           {
             "id": "B",
-            "text": "enjoy"
+            "text": "ou"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Yes, b-o-i-l = boil!"
+        "feedback": "point 中間由 oi 發 /ɔɪ/ 音。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
     "audioText": "coin"
   },
@@ -79,130 +74,119 @@
     "id": "ENGL-U02-Q002",
     "subjectId": "english",
     "unitId": "english-unit-02",
-    "knowledgePointId": "en-oy",
-    "knowledgePointName": "字尾 oy 拼讀",
+    "knowledgePointId": "engl-02-kp-01",
+    "knowledgePointName": "oi 例字",
     "difficulty": "basic",
-    "type": "listening",
-    "question": "【聽音選字】請聽英語發音，選出正確代表「玩具」的單字：",
+    "type": "singleChoice",
+    "question": "哪個英文單字表示「硬幣」？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "soil"
+        "text": "cone"
       },
       {
         "id": "B",
-        "text": "oil"
+        "text": "corn"
       },
       {
         "id": "C",
-        "text": "toy"
+        "text": "coin"
       },
       {
         "id": "D",
-        "text": "point"
+        "text": "keen"
       }
     ],
     "answer": {
       "correctOptionId": "C"
     },
-    "hint": "t-o-y，oy 放在單字結尾發 /ɔɪ/！",
+    "hint": "c 開頭加上發 /ɔɪ/ 音的字中雙字母，最後以 n 收尾。",
     "explanation": {
-      "summary": "toy /tɔɪ/ 意為「玩具」，oy 在字尾發 /ɔɪ/。",
+      "summary": "coin 的意思是硬幣，字中含 oi。",
       "steps": [
-        "listen: /t/ + /ɔɪ/ = toy。"
+        "先辨認題目考查的重點：oi 例字。",
+        "依據題幹條件判斷：coin 的意思是硬幣，字中含 oi。",
+        "因此應選擇「coin」。"
       ],
-      "whyCorrect": "字尾的 /ɔɪ/ 幾乎都拼成 oy。",
+      "whyCorrect": "coin 的意思是硬幣，字中含 oi。",
       "wrongOptionsReason": {
-        "A": "「soil」沒有符合本題的「字尾 oy 拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「玩具」的單字：；符合題意的是「toy」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「oil」沒有符合本題的「字尾 oy 拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「玩具」的單字：；符合題意的是「toy」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「point」沒有符合本題的「字尾 oy 拼讀」要求。題目要你判斷：【聽音選字】請聽英語發音，選出正確代表「玩具」的單字：；符合題意的是「toy」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "字尾 oy 拼讀"
-        },
-        "caption": "字尾 oy 拼讀"
+        "A": "「cone」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 的意思是硬幣，字中含 oi。），應選「coin」。",
+        "B": "「corn」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 的意思是硬幣，字中含 oi。），應選「coin」。",
+        "D": "「keen」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 的意思是硬幣，字中含 oi。），應選「coin」。"
       },
       "similarQuestion": {
-        "prompt": "「男孩」怎麼拼？",
+        "prompt": "Choose the correct English spelling for「油（食用油）」:",
         "options": [
           {
             "id": "A",
-            "text": "boy"
+            "text": "oyl"
           },
           {
             "id": "B",
-            "text": "boi"
+            "text": "oil"
           }
         ],
-        "correctOptionId": "A",
-        "feedback": "Correct! b-o-y!"
+        "correctOptionId": "B",
+        "feedback": "「油」的英文是 oil，開頭是 oi。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "toy"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
   },
   {
     "id": "ENGL-U02-Q003",
     "subjectId": "english",
     "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "oi 與 oy 發音比較",
+    "knowledgePointId": "engl-02-kp-01",
+    "knowledgePointName": "oy 發音",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "單字「coin」裡的 oi 和「boy」裡的 oy，它們發出來的母音聲音相同嗎？",
+    "question": "單字 boy 中的 oy 常發什麼音？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "相同，都發短母音 /æ/"
+        "text": "/ɔɪ/"
       },
       {
         "id": "B",
-        "text": "相同，都發雙母音 /ɔɪ/"
+        "text": "/aʊ/"
       },
       {
         "id": "C",
-        "text": "不同，oi 發 /i/ 而 oy 發 /aɪ/"
+        "text": "/aɪ/"
       },
       {
         "id": "D",
-        "text": "不同，oy 完全不發音"
+        "text": "/uː/"
       }
     ],
     "answer": {
-      "correctOptionId": "B"
+      "correctOptionId": "A"
     },
-    "hint": "把 coin 和 boy 的母音部分拉長唸唸看！",
+    "hint": "「男孩」的字尾組合和硬幣裡面的字中組合發出完全相同的雙母音。",
     "explanation": {
-      "summary": "oi 與 oy 是一組同音異形拼字，在多數單字裡都發 /ɔɪ/。",
+      "summary": "boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
       "steps": [
-        "c-oi-n (/ɔɪ/) vs b-oy (/ɔɪ/)。"
+        "先辨認題目考查的重點：oy 發音。",
+        "依據題幹條件判斷：boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
+        "因此應選擇「/ɔɪ/」。"
       ],
-      "whyCorrect": "Phonics 4 重點就是熟悉相同聲音在不同位置的拼字習慣。",
+      "whyCorrect": "boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
       "wrongOptionsReason": {
-        "A": "「相同，都發短母音 /æ/」沒有符合本題的「oi 與 oy 發音比較」要求。題目要你判斷：單字「coin」裡的 oi 和「boy」裡的 oy，它們發出來的母音聲音相同嗎？；符合題意的是「相同，都發雙母音 /ɔɪ/」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「不同，oi 發 /i/ 而 oy 發 /aɪ/」沒有符合本題的「oi 與 oy 發音比較」要求。題目要你判斷：單字「coin」裡的 oi 和「boy」裡的 oy，它們發出來的母音聲音相同嗎？；符合題意的是「相同，都發雙母音 /ɔɪ/」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「不同，oy 完全不發音」沒有符合本題的「oi 與 oy 發音比較」要求。題目要你判斷：單字「coin」裡的 oi 和「boy」裡的 oy，它們發出來的母音聲音相同嗎？；符合題意的是「相同，都發雙母音 /ɔɪ/」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "oi 與 oy 發音比較"
-        },
-        "caption": "oi 與 oy 發音比較"
+        "B": "「/aʊ/」的發音與本題目標字母或音節規則有別；依讀音規則（boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。），正確音標應選「/ɔɪ/」。",
+        "C": "「/aɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。），正確音標應選「/ɔɪ/」。",
+        "D": "「/uː/」的發音與本題目標字母或音節規則有別；依讀音規則（boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。），正確音標應選「/ɔɪ/」。"
       },
       "similarQuestion": {
-        "prompt": "「joy」和「oil」中共同的母音發音是？",
+        "prompt": "In the name “Joy”, what sound does oy make?",
         "options": [
           {
             "id": "A",
@@ -214,902 +198,562 @@
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Yes! /ɔɪ/!"
+        "feedback": "Joy 字尾的 oy 代表雙母音 /ɔɪ/。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "coin, boy"
+    "audioText": "boy"
   },
   {
     "id": "ENGL-U02-Q004",
     "subjectId": "english",
     "unitId": "english-unit-02",
-    "knowledgePointId": "en-oy",
-    "knowledgePointName": "字尾 oy 拼讀位置",
+    "knowledgePointId": "engl-02-kp-01",
+    "knowledgePointName": "oy 例字",
     "difficulty": "basic",
-    "type": "trueFalse",
-    "question": "通常在字尾聽到 /ɔɪ/ 的聲音時，英文拼字會使用「oy」（例如 toy, boy, enjoy），較少在字尾用 oi。",
+    "type": "singleChoice",
+    "question": "表示「玩具」的正確英文單字是哪一個？",
     "media": null,
     "options": [
       {
-        "id": "T",
-        "text": "True / 正確 (O)"
+        "id": "A",
+        "text": "tie"
       },
       {
-        "id": "F",
-        "text": "False / 錯誤 (X)"
+        "id": "B",
+        "text": "toi"
+      },
+      {
+        "id": "C",
+        "text": "toy"
+      },
+      {
+        "id": "D",
+        "text": "tow"
       }
     ],
     "answer": {
-      "correctOptionId": "T"
+      "correctOptionId": "C"
     },
-    "hint": "想想你看過「toi」還是「toy」？「boi」還是「boy」？",
+    "hint": "想一想本課常擺在字尾發出 /ɔɪ/ 的字母組合是哪兩個字母。",
     "explanation": {
-      "summary": "正確！英文字彙極少以 i 結尾，因此字尾 /ɔɪ/ 絕大多數拼為 oy。",
+      "summary": "toy 是「玩具」，以 oy 結尾。",
       "steps": [
-        "記憶規則：字中常寫 oi（coin, point, boil）；字尾常寫 oy（toy, joy, enjoy）。"
+        "先辨認題目考查的重點：oy 例字。",
+        "依據題幹條件判斷：toy 是「玩具」，以 oy 結尾。",
+        "因此應選擇「toy」。"
       ],
-      "whyCorrect": "掌握位置規律能大大減少拼字錯誤！",
+      "whyCorrect": "toy 是「玩具」，以 oy 結尾。",
       "wrongOptionsReason": {
-        "F": "「False / 錯誤 (X)」沒有符合本題的「字尾 oy 拼讀位置」要求。題目要你判斷：通常在字尾聽到 /ɔɪ/ 的聲音時，英文拼字會使用「oy」（例如 toy, boy, enjoy），較少在字尾用 oi。；符合題意的是「True / 正確 (O)」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "字尾 oy 拼讀位置"
-        },
-        "caption": "字尾 oy 拼讀位置"
+        "A": "「tie」與題目語境、單字意義或對話邏輯不合；依據句意與文法（toy 是「玩具」，以 oy 結尾。），應選「toy」。",
+        "B": "「toi」與題目語境、單字意義或對話邏輯不合；依據句意與文法（toy 是「玩具」，以 oy 結尾。），應選「toy」。",
+        "D": "「tow」與題目語境、單字意義或對話邏輯不合；依據句意與文法（toy 是「玩具」，以 oy 結尾。），應選「toy」。"
       },
       "similarQuestion": {
-        "prompt": "聽到「享受 /ɪnˈdʒɔɪ/」在字尾發 /ɔɪ/，應該選哪種拼法？",
+        "prompt": "Choose the correct English word for「男孩」:",
         "options": [
           {
             "id": "A",
-            "text": "enjoy"
+            "text": "boi"
           },
           {
             "id": "B",
-            "text": "enjoi"
+            "text": "boy"
           }
         ],
-        "correctOptionId": "A",
-        "feedback": "Super! e-n-j-o-y!"
+        "correctOptionId": "B",
+        "feedback": "「男孩」正確拼字是 b-o-y，以 oy 結尾。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "joy, enjoy"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
   },
   {
     "id": "ENGL-U02-Q005",
     "subjectId": "english",
     "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "字中 oi 拼讀",
+    "knowledgePointId": "engl-02-kp-01",
+    "knowledgePointName": "oi 與 oy 比較",
     "difficulty": "basic",
     "type": "singleChoice",
-    "question": "看中文選單字：「土壤」（給植物生長的泥土）",
+    "question": "oi 與 oy 在本課例字中通常有什麼共同點？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "boil"
+        "text": "相同的 /ɔɪ/ 音"
       },
       {
         "id": "B",
-        "text": "voice"
+        "text": "完全不同的兩種長母音"
       },
       {
         "id": "C",
-        "text": "noise"
+        "text": "/aʊ/ 音"
       },
       {
         "id": "D",
-        "text": "soil"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "D"
-    },
-    "hint": "s-o-i-l，讀作 /sɔɪl/。",
-    "explanation": {
-      "summary": "soil 是土壤；boil 是煮沸；voice 是聲音；noise 是噪音。",
-      "steps": [
-        "辨識開頭音 /s/ 與字尾 /l/：s-oil。"
-      ],
-      "whyCorrect": "熟悉 Super Fun 8 常見核心 Phonics 例字字義。",
-      "wrongOptionsReason": {
-        "A": "「boil」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：看中文選單字：「土壤」（給植物生長的泥土）；符合題意的是「soil」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「voice」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：看中文選單字：「土壤」（給植物生長的泥土）；符合題意的是「soil」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「noise」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：看中文選單字：「土壤」（給植物生長的泥土）；符合題意的是「soil」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "字中 oi 拼讀"
-        },
-        "caption": "字中 oi 拼讀"
-      },
-      "similarQuestion": {
-        "prompt": "「不要發出吵鬧噪音！」Don’t make ______!",
-        "options": [
-          {
-            "id": "A",
-            "text": "noise"
-          },
-          {
-            "id": "B",
-            "text": "soil"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! noise 是噪音！"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "soil"
-  },
-  {
-    "id": "ENGL-U02-Q006",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "字中 oi 拼讀",
-    "difficulty": "basic",
-    "type": "singleChoice",
-    "question": "課堂上老師說「Please _____ to the door.」（請指向門），空格應填入哪個單字？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "oil"
-      },
-      {
-        "id": "B",
-        "text": "toy"
-      },
-      {
-        "id": "C",
-        "text": "point"
-      },
-      {
-        "id": "D",
-        "text": "join"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "C"
-    },
-    "hint": "用手指「指」的動詞，p 開頭 t 結尾。",
-    "explanation": {
-      "summary": "point to... 意為「指向……」。",
-      "steps": [
-        "p-o-i-n-t ＝ point /pɔɪnt/。"
-      ],
-      "whyCorrect": "point 是 Phonics Fun 4 的核心動詞。",
-      "wrongOptionsReason": {
-        "A": "「oil」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：課堂上老師說「Please _____ to the door.」（請指向門），空格應填入哪個單字？；符合題意的是「point」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「toy」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：課堂上老師說「Please _____ to the door.」（請指向門），空格應填入哪個單字？；符合題意的是「point」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「join」沒有符合本題的「字中 oi 拼讀」要求。題目要你判斷：課堂上老師說「Please _____ to the door.」（請指向門），空格應填入哪個單字？；符合題意的是「point」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "字中 oi 拼讀"
-        },
-        "caption": "字中 oi 拼讀"
-      },
-      "similarQuestion": {
-        "prompt": "「加入我們的尋寶隊」動詞用哪一個？____ us!",
-        "options": [
-          {
-            "id": "A",
-            "text": "Join"
-          },
-          {
-            "id": "B",
-            "text": "Boil"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Great! Join us!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "point"
-  },
-  {
-    "id": "ENGL-U02-Q007",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "oi 字中拼字",
-    "difficulty": "intermediate",
-    "type": "spelling",
-    "question": "【拼字解鎖】聽音並拼出「硬幣」的英文單字（4 個字母）：",
-    "media": null,
-    "options": [
-      {
-        "id": "0",
-        "text": "c"
-      },
-      {
-        "id": "1",
-        "text": "o"
-      },
-      {
-        "id": "2",
-        "text": "i"
-      },
-      {
-        "id": "3",
-        "text": "n"
-      },
-      {
-        "id": "4",
-        "text": "y"
-      },
-      {
-        "id": "5",
-        "text": "t"
-      }
-    ],
-    "answer": {
-      "acceptableText": [
-        "coin"
-      ]
-    },
-    "hint": "/ɔɪ/ 出現在字中間，後面還有字母 n，所以選 oi！",
-    "explanation": {
-      "summary": "c-o-i-n ＝ coin。",
-      "steps": [
-        "c (/k/) + oi (/ɔɪ/) + n (/n/) = coin。"
-      ],
-      "whyCorrect": "活用「字中用 oi」的拼讀規則。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "coin"
-        },
-        "caption": "拼字規則：coin"
-      },
-      "similarQuestion": {
-        "prompt": "把 coin 的開頭換成 j，代表「加入」的字怎麼拼？",
-        "options": [
-          {
-            "id": "A",
-            "text": "join"
-          },
-          {
-            "id": "B",
-            "text": "joyn"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! j-o-i-n!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "coin"
-  },
-  {
-    "id": "ENGL-U02-Q008",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oy",
-    "knowledgePointName": "oy 字尾拼字",
-    "difficulty": "intermediate",
-    "type": "spelling",
-    "question": "【拼字解鎖】「享受；喜歡」：I _____ reading books!（5 個字母）：",
-    "media": null,
-    "options": [
-      {
-        "id": "0",
-        "text": "e"
-      },
-      {
-        "id": "1",
-        "text": "n"
-      },
-      {
-        "id": "2",
-        "text": "j"
-      },
-      {
-        "id": "3",
-        "text": "o"
-      },
-      {
-        "id": "4",
-        "text": "y"
-      },
-      {
-        "id": "5",
-        "text": "i"
-      },
-      {
-        "id": "6",
-        "text": "b"
-      }
-    ],
-    "answer": {
-      "acceptableText": [
-        "enjoy"
-      ]
-    },
-    "hint": "en- ＋ j ＋ 位於字尾的 /ɔɪ/ 拼法！",
-    "explanation": {
-      "summary": "e-n-j-o-y ＝ enjoy。",
-      "steps": [
-        "en- + j-o-y ＝ enjoy。"
-      ],
-      "whyCorrect": "/ɔɪ/ 位於單字最結尾時使用 oy。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "enjoy"
-        },
-        "caption": "拼字規則：enjoy"
-      },
-      "similarQuestion": {
-        "prompt": "「開心、喜悅」的三個字母單字是？",
-        "options": [
-          {
-            "id": "A",
-            "text": "joy"
-          },
-          {
-            "id": "B",
-            "text": "joi"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Awesome! j-o-y!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "enjoy"
-  },
-  {
-    "id": "ENGL-U02-Q009",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "oi/oy 音組填空",
-    "difficulty": "intermediate",
-    "type": "fillBlank",
-    "question": "填入正確的雙母音組合（oi 或 oy）完成單字：「b __ __ l」（意為：煮沸水）",
-    "media": null,
-    "options": [],
-    "answer": {
-      "acceptableText": [
-        "oi",
-        "boil"
-      ]
-    },
-    "hint": "後面還有字母 l，這個位置在字「中間」喔！",
-    "explanation": {
-      "summary": "b-oi-l ＝ boil。",
-      "steps": [
-        "因為結尾是 l，/ɔɪ/ 位於字中，應填 oi。"
-      ],
-      "whyCorrect": "加強對字中 oi 位置判斷的直覺。",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "oi"
-        },
-        "caption": "拼字規則：oi"
-      },
-      "similarQuestion": {
-        "prompt": "「oyster（牡蠣）」在字首或緊接母音規則外，如果是在「r__al（皇家的）」中間或單詞開頭後方接子音？其實 royal 用 oy 是因後面是母音 a 喔！那「s__l（土壤）」呢？",
-        "options": [
-          {
-            "id": "A",
-            "text": "oi → soil"
-          },
-          {
-            "id": "B",
-            "text": "oy → soyl"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "沒錯，soil 用 oi！"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "boil"
-  },
-  {
-    "id": "ENGL-U02-Q010",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "oi/oy 辨音挑選",
-    "difficulty": "intermediate",
-    "type": "singleChoice",
-    "question": "選出含有「與其他三個不同母音發音」的單字（注意：只有一個不是 /ɔɪ/！）：",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "noise"
-      },
-      {
-        "id": "B",
-        "text": "point"
-      },
-      {
-        "id": "C",
-        "text": "cow"
-      },
-      {
-        "id": "D",
-        "text": "boy"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "C"
-    },
-    "hint": "boy, noise, point 都發 /ɔɪ/；哪一個發「奧 /aʊ/」呢？",
-    "explanation": {
-      "summary": "cow 發 /kaʊ/（ow 發 /aʊ/），其餘三個均發 /ɔɪ/。",
-      "steps": [
-        "boy(/ɔɪ/), noise(/ɔɪ/), point(/ɔɪ/) vs cow(/aʊ/)。"
-      ],
-      "whyCorrect": "連結 Phonics 4 (oi/oy) 與 Phonics 5 (ou/ow) 區分！",
-      "wrongOptionsReason": {
-        "A": "「noise」沒有符合本題的「oi/oy 辨音挑選」要求。題目要你判斷：選出含有「與其他三個不同母音發音」的單字（注意：只有一個不是 /ɔɪ/！）：；符合題意的是「cow」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「point」沒有符合本題的「oi/oy 辨音挑選」要求。題目要你判斷：選出含有「與其他三個不同母音發音」的單字（注意：只有一個不是 /ɔɪ/！）：；符合題意的是「cow」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「boy」沒有符合本題的「oi/oy 辨音挑選」要求。題目要你判斷：選出含有「與其他三個不同母音發音」的單字（注意：只有一個不是 /ɔɪ/！）：；符合題意的是「cow」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "oi/oy 辨音挑選"
-        },
-        "caption": "oi/oy 辨音挑選"
-      },
-      "similarQuestion": {
-        "prompt": "下列哪個字含有 /ɔɪ/ 的音？",
-        "options": [
-          {
-            "id": "A",
-            "text": "voice"
-          },
-          {
-            "id": "B",
-            "text": "house"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Yes! voice /vɔɪs/!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "boy, noise, point, cow"
-  },
-  {
-    "id": "ENGL-U02-Q011",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oy",
-    "knowledgePointName": "句型重組應用",
-    "difficulty": "intermediate",
-    "type": "ordering",
-    "question": "【句子重組開鎖】請排成正確的英文句子（那位男孩很喜歡他的新玩具）：",
-    "media": null,
-    "options": [
-      {
-        "id": "1",
-        "text": "The boy"
-      },
-      {
-        "id": "2",
-        "text": "enjoys"
-      },
-      {
-        "id": "3",
-        "text": "his new"
-      },
-      {
-        "id": "4",
-        "text": "toy."
-      }
-    ],
-    "answer": {
-      "orderedIds": [
-        "1",
-        "2",
-        "3",
-        "4"
-      ]
-    },
-    "hint": "主詞 The boy ＋ 第三人稱單數動詞 enjoys ＋ 受詞 his new toy.",
-    "explanation": {
-      "summary": "The boy enjoys his new toy.",
-      "steps": [
-        "注意動詞 enjoys 後面是名詞 his new toy。"
-      ],
-      "whyCorrect": "同時複習了三個 oy 家族單字！",
-      "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-dialogue",
-        "params": {
-          "sentence": "The boy enjoys his new toy."
-        },
-        "caption": "英文句型語序重組"
-      },
-      "similarQuestion": {
-        "prompt": "「這枚硬幣在地板上」：The ____ is on the floor.",
-        "options": [
-          {
-            "id": "A",
-            "text": "coin"
-          },
-          {
-            "id": "B",
-            "text": "boil"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Correct! The coin is on the floor!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "The boy enjoys his new toy."
-  },
-  {
-    "id": "ENGL-U02-Q012",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "字中 oi 詞彙理解",
-    "difficulty": "intermediate",
-    "type": "singleChoice",
-    "question": "「My mom uses olive _____ when she cooks dinner.」（媽媽煮晚餐時使用橄欖油）空格應填？",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "oil"
-      },
-      {
-        "id": "B",
-        "text": "joy"
-      },
-      {
-        "id": "C",
-        "text": "boy"
-      },
-      {
-        "id": "D",
-        "text": "soil"
+        "text": "靜音"
       }
     ],
     "answer": {
       "correctOptionId": "A"
     },
-    "hint": "「油」的英文只有三個字母，用 oi 開頭！",
+    "hint": "分別念出硬幣與男孩，聽聽中間那段雙母音是不是聽起來完全一樣。",
     "explanation": {
-      "summary": "oil 意為「油」（如 cooking oil / olive oil）。",
+      "summary": "oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。",
       "steps": [
-        "o-i-l → /ɔɪl/。"
+        "先辨認題目考查的重點：oi 與 oy 比較。",
+        "依據題幹條件判斷：oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。",
+        "因此應選擇「相同的 /ɔɪ/ 音」。"
       ],
-      "whyCorrect": "少數以 oi 開頭的常用重要單字。",
+      "whyCorrect": "oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。",
       "wrongOptionsReason": {
-        "B": "「joy」沒有符合本題的「字中 oi 詞彙理解」要求。題目要你判斷：「My mom uses olive _____ when she cooks dinner.」（媽媽煮晚餐時使用橄欖油）空格應填？；符合題意的是「oil」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「boy」沒有符合本題的「字中 oi 詞彙理解」要求。題目要你判斷：「My mom uses olive _____ when she cooks dinner.」（媽媽煮晚餐時使用橄欖油）空格應填？；符合題意的是「oil」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「soil」沒有符合本題的「字中 oi 詞彙理解」要求。題目要你判斷：「My mom uses olive _____ when she cooks dinner.」（媽媽煮晚餐時使用橄欖油）空格應填？；符合題意的是「oil」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "字中 oi 詞彙理解"
-        },
-        "caption": "字中 oi 詞彙理解"
+        "B": "選項「完全不同的兩種長母音」的發音、字母組合或拼寫方式與本題設定不同（oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。）；正確選項應為「相同的 /ɔɪ/ 音」。",
+        "C": "「/aʊ/ 音」的發音與本題目標字母或音節規則有別；依讀音規則（oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。），正確音標應選「相同的 /ɔɪ/ 音」。",
+        "D": "選項「靜音」的發音、字母組合或拼寫方式與本題設定不同（oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。）；正確選項應為「相同的 /ɔɪ/ 音」。"
       },
       "similarQuestion": {
-        "prompt": "下面哪樣東西千萬不能喝下去？",
+        "prompt": "Say “noise” and “toy” aloud. Which vowel sound do they share?",
         "options": [
           {
             "id": "A",
-            "text": "soil（土壤）"
+            "text": "/ɔɪ/"
           },
           {
             "id": "B",
-            "text": "soy milk（豆漿）"
+            "text": "/aɪ/"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Haha yes, don’t eat soil!"
+        "feedback": "noise（oi）與 toy（oy）兩者的母音都是 /ɔɪ/。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "We need some cooking oil and a loud voice."
+    "audioText": "coin, boy"
   },
   {
-    "id": "ENGL-U02-Q013",
+    "id": "ENGL-U02-Q006",
     "subjectId": "english",
     "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "oi/oy 情境閱讀尋寶",
-    "difficulty": "challenge",
+    "knowledgePointId": "engl-02-kp-02",
+    "knowledgePointName": "拼字位置",
+    "difficulty": "basic",
     "type": "singleChoice",
-    "question": "根據尋寶線索短文，以下哪個說法「完全正確」？",
+    "question": "在 coin、noise、point 等常見單字中，發出 /ɔɪ/ 音的 oi 出現在哪個位置？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "Roy 把硬幣煮在熱水裡面"
+        "text": "只會在字尾"
       },
       {
         "id": "B",
-        "text": "街上非常安靜，Roy 想要買土壤"
+        "text": "只會在字首"
       },
       {
         "id": "C",
-        "text": "Roy 只有一枚銀幣而且不想買玩具"
+        "text": "一定在第二個音節"
       },
       {
         "id": "D",
-        "text": "Roy 口袋裡有十枚金幣，街上很吵雜，他想去買玩具"
+        "text": "字中"
       }
     ],
     "answer": {
       "correctOptionId": "D"
     },
-    "hint": "留意關鍵字：ten gold coins、buy a cool toy、a lot of noise！",
+    "hint": "觀察 c-o-i-n、n-o-i-s-e、p-o-i-n-t，字母組合出現在字的開頭、正中間還是結尾？",
     "explanation": {
-      "summary": "coins（硬幣）、toy（玩具）、noise（噪音）皆是本單元核心字彙，整合於閱讀理解中。",
+      "summary": "coin、noise、point 將 oi 放在字中（而 oil 的 oi 則在字首），oy 則常出現在字尾。",
       "steps": [
-        "翻譯關鍵詞：gold coins(金幣)、toy(玩具)、a lot of noise(很多噪音)。"
+        "觀察字母位置：c-oi-n、n-oi-se、p-oi-nt 的 oi 都夾在子音之間，即字中位置。",
+        "另提醒：oil 的 oi 位於字首，因此 oi 不會出現在字尾（字尾常用 oy，如 boy、toy）。"
       ],
-      "whyCorrect": "能同時聽讀 Phonics 單字並理解整段英文故事含意。",
+      "whyCorrect": "coin、noise、point 的 oi 都在字中，且都發 /ɔɪ/。",
       "wrongOptionsReason": {
-        "A": "「Roy 把硬幣煮在熱水裡面」沒有符合本題的「oi/oy 情境閱讀尋寶」要求。題目要你判斷：根據尋寶線索短文，以下哪個說法「完全正確」？；符合題意的是「Roy 口袋裡有十枚金幣，街上很吵雜，他想去買玩具」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「街上非常安靜，Roy 想要買土壤」沒有符合本題的「oi/oy 情境閱讀尋寶」要求。題目要你判斷：根據尋寶線索短文，以下哪個說法「完全正確」？；符合題意的是「Roy 口袋裡有十枚金幣，街上很吵雜，他想去買玩具」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「Roy 只有一枚銀幣而且不想買玩具」沒有符合本題的「oi/oy 情境閱讀尋寶」要求。題目要你判斷：根據尋寶線索短文，以下哪個說法「完全正確」？；符合題意的是「Roy 口袋裡有十枚金幣，街上很吵雜，他想去買玩具」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "oi/oy 情境閱讀尋寶"
-        },
-        "caption": "oi/oy 情境閱讀尋寶"
+        "A": "選項「只會在字尾」的發音、字母組合或拼寫方式與本題設定不同（coin、noise、point 將 oi 放在字中（而 oil 的 oi 則在字首），oy 則常出現在字尾。）；正確選項應為「字中」。",
+        "B": "選項「只會在字首」的發音、字母組合或拼寫方式與本題設定不同（coin、noise、point 將 oi 放在字中（而 oil 的 oi 則在字首），oy 則常出現在字尾。）；正確選項應為「字中」。",
+        "C": "選項「一定在第二個音節」的發音、字母組合或拼寫方式與本題設定不同（coin、noise、point 將 oi 放在字中（而 oil 的 oi 則在字首），oy 則常出現在字尾。）；正確選項應為「字中」。"
       },
       "similarQuestion": {
-        "prompt": "上面短文中一共有幾個含有 /ɔɪ/ 音（oi 或 oy）的單字？",
+        "prompt": "In words like coin and noise, where do you usually find the spelling “oi”?",
         "options": [
           {
             "id": "A",
-            "text": "4 個（Roy, coins, toy, noise）"
+            "text": "只會固定出現在單字最後一個字母"
           },
           {
             "id": "B",
-            "text": "2 個（ten, store）"
+            "text": "在單字的中間（或如 oil 的字首）"
           }
         ],
-        "correctOptionId": "A",
-        "feedback": "Super! 4 個字全部找出來了！"
+        "correctOptionId": "B",
+        "feedback": "oi 通常不出現在英文單字字尾，而是字中（或字首如 oil）。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "readingPassage": "Roy has ten gold coins in his pocket. He wants to buy a cool toy at the store, but there is a lot of noise on the street.",
-    "audioText": "Roy has ten gold coins in his pocket. He wants to buy a cool toy at the store, but there is a lot of noise on the street."
+    "audioText": "coin, noise, point"
   },
   {
-    "id": "ENGL-U02-Q014",
+    "id": "ENGL-U02-Q007",
     "subjectId": "english",
     "unitId": "english-unit-02",
-    "knowledgePointId": "en-oy",
-    "knowledgePointName": "例外與進階拼讀推論",
-    "difficulty": "challenge",
+    "knowledgePointId": "engl-02-kp-02",
+    "knowledgePointName": "拼字位置",
+    "difficulty": "intermediate",
     "type": "singleChoice",
-    "question": "在單字「royal（皇室的）」中，/ɔɪ/ 位於字中間卻拼成「oy」而不是 oi，你認為最合理的拼字原因是什麼？",
+    "question": "在常見例字中，oy 通常出現在單字的哪個位置？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "因為 royal 其實完全不發 /ɔɪ/ 的音"
+        "text": "一定在單字開頭"
       },
       {
         "id": "B",
-        "text": "這是打字錯誤其實應該寫成 roial"
+        "text": "字尾"
       },
       {
         "id": "C",
-        "text": "因為它後面緊接另一個母音字母 a，通常會由 y 擔任滑音連結前後音節"
+        "text": "只會在字中"
       },
       {
         "id": "D",
-        "text": "因為皇室規定不能使用字母 i"
-      }
-    ],
-    "answer": {
-      "correctOptionId": "C"
-    },
-    "hint": "看看 roy-al 兩個音節之間，y 是不是剛好當作連接母音 o 和 a 的小橋樑？",
-    "explanation": {
-      "summary": "在母音與母音之間（如 roy-al、voy-age、loy-al），英文常用 y 連接音節而非 i。",
-      "steps": [
-        "觀察結構：roy + al。",
-        "母音之間由 y 銜接更清楚易讀。"
-      ],
-      "whyCorrect": "這幫助高年級學生理解常見 Phonics 延伸例外背後的邏輯。",
-      "wrongOptionsReason": {
-        "A": "「因為 royal 其實完全不發 /ɔɪ/ 的音」沒有符合本題的「例外與進階拼讀推論」要求。題目要你判斷：在單字「royal（皇室的）」中，/ɔɪ/ 位於字中間卻拼成「oy」而不是 oi，你認為最合理的拼字原因是什麼？；符合題意的是「因為它後面緊接另一個母音字母 a，通常會由 y 擔任滑音連結前後音節」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「這是打字錯誤其實應該寫成 roial」沒有符合本題的「例外與進階拼讀推論」要求。題目要你判斷：在單字「royal（皇室的）」中，/ɔɪ/ 位於字中間卻拼成「oy」而不是 oi，你認為最合理的拼字原因是什麼？；符合題意的是「因為它後面緊接另一個母音字母 a，通常會由 y 擔任滑音連結前後音節」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「因為皇室規定不能使用字母 i」沒有符合本題的「例外與進階拼讀推論」要求。題目要你判斷：在單字「royal（皇室的）」中，/ɔɪ/ 位於字中間卻拼成「oy」而不是 oi，你認為最合理的拼字原因是什麼？；符合題意的是「因為它後面緊接另一個母音字母 a，通常會由 y 擔任滑音連結前後音節」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "例外與進階拼讀推論"
-        },
-        "caption": "例外與進階拼讀推論"
-      },
-      "similarQuestion": {
-        "prompt": "照這個母音間用 y 連接的道理，「航海旅行 /ˈvɔɪɪdʒ/」拼作哪個？",
-        "options": [
-          {
-            "id": "A",
-            "text": "voyage"
-          },
-          {
-            "id": "B",
-            "text": "voiage"
-          }
-        ],
-        "correctOptionId": "A",
-        "feedback": "Brilliant! v-o-y-a-g-e!"
-      }
-    },
-    "source": {
-      "textbook": "何嘉仁 Super Fun 8",
-      "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
-      "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
-    },
-    "audioText": "toy, enjoy, royal, point"
-  },
-  {
-    "id": "ENGL-U02-Q015",
-    "subjectId": "english",
-    "unitId": "english-unit-02",
-    "knowledgePointId": "en-oi",
-    "knowledgePointName": "雙音聽辨拼字陷阱",
-    "difficulty": "challenge",
-    "type": "listening",
-    "question": "【終極聽力密碼】聽完這句話，找出正確的詞序出現組合（依句子從頭到尾出現的 /ɔɪ/ 單字順序）：",
-    "media": null,
-    "options": [
-      {
-        "id": "A",
-        "text": "noise → toy → joy → oil"
-      },
-      {
-        "id": "B",
-        "text": "point → noisy → boy → coin"
-      },
-      {
-        "id": "C",
-        "text": "coin → boy → point → noisy"
-      },
-      {
-        "id": "D",
-        "text": "boy → point → coin → noisy"
+        "text": "只會在字首"
       }
     ],
     "answer": {
       "correctOptionId": "B"
     },
-    "hint": "再聽一次：Please ____ to the ____ ____ with a ____.",
+    "hint": "觀察 b-o-y、t-o-y、J-o-y，這組雙字母通常緊接著放在單字的哪一個位置？",
     "explanation": {
-      "summary": "句中依序出現 point, noisy, boy, coin 四個本單元字彙。",
+      "summary": "toy、boy、Joy 是 oy 在字尾的常見例字。",
       "steps": [
-        "逐字聽寫辨識順序。"
+        "先辨認題目考查的重點：拼字位置。",
+        "依據題幹條件判斷：toy、boy、Joy 是 oy 在字尾的常見例字。",
+        "因此應選擇「字尾」。"
       ],
-      "whyCorrect": "結合聽音速度與字母拼寫形音對應的綜合測試。",
+      "whyCorrect": "toy、boy、Joy 是 oy 在字尾的常見例字。",
       "wrongOptionsReason": {
-        "A": "「noise → toy → joy → oil」沒有符合本題的「雙音聽辨拼字陷阱」要求。題目要你判斷：【終極聽力密碼】聽完這句話，找出正確的詞序出現組合（依句子從頭到尾出現的 /ɔɪ/ 單字順序）：；符合題意的是「point → noisy → boy → coin」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「coin → boy → point → noisy」沒有符合本題的「雙音聽辨拼字陷阱」要求。題目要你判斷：【終極聽力密碼】聽完這句話，找出正確的詞序出現組合（依句子從頭到尾出現的 /ɔɪ/ 單字順序）：；符合題意的是「point → noisy → boy → coin」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「boy → point → coin → noisy」沒有符合本題的「雙音聽辨拼字陷阱」要求。題目要你判斷：【終極聽力密碼】聽完這句話，找出正確的詞序出現組合（依句子從頭到尾出現的 /ɔɪ/ 單字順序）：；符合題意的是「point → noisy → boy → coin」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "雙音聽辨拼字陷阱"
-        },
-        "caption": "雙音聽辨拼字陷阱"
+        "A": "「一定在單字開頭」與題目語境、單字意義或對話邏輯不合；依據句意與文法（toy、boy、Joy 是 oy 在字尾的常見例字。），應選「字尾」。",
+        "C": "「只會在字中」與題目語境、單字意義或對話邏輯不合；依據句意與文法（toy、boy、Joy 是 oy 在字尾的常見例字。），應選「字尾」。",
+        "D": "「只會在字首」與題目語境、單字意義或對話邏輯不合；依據句意與文法（toy、boy、Joy 是 oy 在字尾的常見例字。），應選「字尾」。"
       },
       "similarQuestion": {
-        "prompt": "這句話裡的 noisy 是從哪個名詞加上字尾 y 變成的形容詞？",
+        "prompt": "In simple one-syllable words like boy and toy, where does “oy” appear?",
         "options": [
           {
             "id": "A",
-            "text": "noise（去掉 e 加 y → noisy）"
+            "text": "在字尾"
+          },
+          {
+            "id": "B",
+            "text": "在字首的第一個字母前"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "oy 常出現在字尾代表 /ɔɪ/ 音。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "boy, toy, joy"
+  },
+  {
+    "id": "ENGL-U02-Q008",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-02",
+    "knowledgePointName": "拼字辨識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "表示「噪音」的英文單字是哪一個？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "noise"
+      },
+      {
+        "id": "B",
+        "text": "nouse"
+      },
+      {
+        "id": "C",
+        "text": "noice"
+      },
+      {
+        "id": "D",
+        "text": "nose"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "由 n 開頭、中間含 oi、再接 se 收尾，意思是讓人覺得很吵的聲音。",
+    "explanation": {
+      "summary": "noise 是噪音，oi 位於字中，發 /ɔɪ/。",
+      "steps": [
+        "先辨認題目考查的重點：拼字辨識。",
+        "依據題幹條件判斷：noise 是噪音，oi 位於字中，發 /ɔɪ/。",
+        "因此應選擇「noise」。"
+      ],
+      "whyCorrect": "noise 是噪音，oi 位於字中，發 /ɔɪ/。",
+      "wrongOptionsReason": {
+        "B": "選項「nouse」的發音、字母組合或拼寫方式與本題設定不同（noise 是噪音，oi 位於字中，發 /ɔɪ/。）；正確選項應為「noise」。",
+        "C": "選項「noice」的發音、字母組合或拼寫方式與本題設定不同（noise 是噪音，oi 位於字中，發 /ɔɪ/。）；正確選項應為「noise」。",
+        "D": "選項「nose」的發音、字母組合或拼寫方式與本題設定不同（noise 是噪音，oi 位於字中，發 /ɔɪ/。）；正確選項應為「noise」。"
+      },
+      "similarQuestion": {
+        "prompt": "Choose the right spelling for the sound /pɔɪnt/ (指著、點):",
+        "options": [
+          {
+            "id": "A",
+            "text": "poynt"
+          },
+          {
+            "id": "B",
+            "text": "point"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "字中位置發 /ɔɪ/ 音通常拼作 oi，即 point。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U02-Q009",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-02",
+    "knowledgePointName": "拼字辨識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "表示「油」的英文單字是哪一個？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "oil"
+      },
+      {
+        "id": "B",
+        "text": "all"
+      },
+      {
+        "id": "C",
+        "text": "ail"
+      },
+      {
+        "id": "D",
+        "text": "owl"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "先由表示 /ɔɪ/ 的字首雙母音組合開頭，後面加上字母 l，表示炒菜用的油。",
+    "explanation": {
+      "summary": "oil 的拼字含 oi，表示油。",
+      "steps": [
+        "先辨認題目考查的重點：拼字辨識。",
+        "依據題幹條件判斷：oil 的拼字含 oi，表示油。",
+        "因此應選擇「oil」。"
+      ],
+      "whyCorrect": "oil 的拼字含 oi，表示油。",
+      "wrongOptionsReason": {
+        "B": "「all」與題目語境、單字意義或對話邏輯不合；依據句意與文法（oil 的拼字含 oi，表示油。），應選「oil」。",
+        "C": "「ail」與題目語境、單字意義或對話邏輯不合；依據句意與文法（oil 的拼字含 oi，表示油。），應選「oil」。",
+        "D": "「owl」與題目語境、單字意義或對話邏輯不合；依據句意與文法（oil 的拼字含 oi，表示油。），應選「oil」。"
+      },
+      "similarQuestion": {
+        "prompt": "Fill in the missing letters to spell「硬幣」: c _ _ n",
+        "options": [
+          {
+            "id": "A",
+            "text": "oi"
+          },
+          {
+            "id": "B",
+            "text": "oy"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "coin 中間拼寫為 oi。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U02-Q010",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-02",
+    "knowledgePointName": "字義辨識",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "單字 point 常見的意思之一是什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "硬幣"
+      },
+      {
+        "id": "B",
+        "text": "玩具"
+      },
+      {
+        "id": "C",
+        "text": "男孩"
+      },
+      {
+        "id": "D",
+        "text": "點、位置"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "想一想 “point at the picture” 或分數、圓點在英語中的意思。",
+    "explanation": {
+      "summary": "point 可表示點或位置，字中含 oi。",
+      "steps": [
+        "先辨認題目考查的重點：字義辨識。",
+        "依據題幹條件判斷：point 可表示點或位置，字中含 oi。",
+        "因此應選擇「點、位置」。"
+      ],
+      "whyCorrect": "point 可表示點或位置，字中含 oi。",
+      "wrongOptionsReason": {
+        "A": "「硬幣」與題目語境、單字意義或對話邏輯不合；依據句意與文法（point 可表示點或位置，字中含 oi。），應選「點、位置」。",
+        "B": "「玩具」與題目語境、單字意義或對話邏輯不合；依據句意與文法（point 可表示點或位置，字中含 oi。），應選「點、位置」。",
+        "C": "「男孩」與題目語境、單字意義或對話邏輯不合；依據句意與文法（point 可表示點或位置，字中含 oi。），應選「點、位置」。"
+      },
+      "similarQuestion": {
+        "prompt": "In “Please don’t make noise in class.”, what does “noise” mean?",
+        "options": [
+          {
+            "id": "A",
+            "text": "硬幣、零錢"
+          },
+          {
+            "id": "B",
+            "text": "噪音、吵鬧聲"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "noise 表示噪音。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "point"
+  },
+  {
+    "id": "ENGL-U02-Q011",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-03",
+    "knowledgePointName": "拼字應用",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "Which word ends with the letters oy?",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "coin"
+      },
+      {
+        "id": "B",
+        "text": "noise"
+      },
+      {
+        "id": "C",
+        "text": "boy"
+      },
+      {
+        "id": "D",
+        "text": "oil"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "C"
+    },
+    "hint": "逐一拼讀四個字的結尾字母：找出尾巴是「兩個字母組成」而非單一子音的字。",
+    "explanation": {
+      "summary": "boy 的拼字以 oy 結尾；coin 與 noise 的 oi 在字中，oil 的 oi 則位於字首。",
+      "steps": [
+        "逐一檢查四個單字的結尾字母。",
+        "只有 boy 以 oy 結尾（coin、noise 含字中 oi，oil 含字首 oi）。"
+      ],
+      "whyCorrect": "boy 的最後兩個字母為 oy；coin、noise、oil 則皆使用 oi 拼寫。",
+      "wrongOptionsReason": {
+        "A": "「coin」與題目語境、單字意義或對話邏輯不合；依據句意與文法（boy 的拼字以 oy 結尾；coin 與 noise 的 oi 在字中，oil 的 oi 則位於字首。），應選「boy」。",
+        "B": "「noise」與題目語境、單字意義或對話邏輯不合；依據句意與文法（boy 的拼字以 oy 結尾；coin 與 noise 的 oi 在字中，oil 的 oi 則位於字首。），應選「boy」。",
+        "D": "「oil」與題目語境、單字意義或對話邏輯不合；依據句意與文法（boy 的拼字以 oy 結尾；coin 與 noise 的 oi 在字中，oil 的 oi 則位於字首。），應選「boy」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which word contains “oi” inside the word rather than “oy” at the end?",
+        "options": [
+          {
+            "id": "A",
+            "text": "point"
           },
           {
             "id": "B",
@@ -1117,17 +761,654 @@
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Amazing! noise → noisy!"
+        "feedback": "point 在字中使用 oi，toy 字尾用 oy。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Phonics Fun 4：oi / oy",
-      "version": "1.2.0",
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 課綱暨國小六年級英語段考高頻考點彙整（待核對實體課本音檔）"
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
     },
-    "audioText": "Please point to the noisy boy with a coin."
+    "audioText": "coin, noise, boy, oil"
+  },
+  {
+    "id": "ENGL-U02-Q012",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-03",
+    "knowledgePointName": "聽辨應用",
+    "difficulty": "intermediate",
+    "type": "listening",
+    "question": "請點擊播放英語發音，並選出聽到的正確單字：",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "tow"
+      },
+      {
+        "id": "B",
+        "text": "toy"
+      },
+      {
+        "id": "C",
+        "text": "too"
+      },
+      {
+        "id": "D",
+        "text": "tie"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "注意聽開頭的 /t/ 與結尾的雙母音 /ɔɪ/，字尾常以 oy 拼寫。",
+    "explanation": {
+      "summary": "語音唸出的是 toy（/tɔɪ/），意思是玩具。",
+      "steps": [
+        "聽出字首子音 /t/ 與雙母音 /ɔɪ/。",
+        "比對選項後，拼字正確且發 /tɔɪ/ 的單字是 toy。"
+      ],
+      "whyCorrect": "t 發 /t/、字尾 oy 發 /ɔɪ/，合起來即為 toy。",
+      "wrongOptionsReason": {
+        "A": "選項「tow」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 toy（/tɔɪ/），意思是玩具。）；正確選項應為「toy」。",
+        "C": "選項「too」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 toy（/tɔɪ/），意思是玩具。）；正確選項應為「toy」。",
+        "D": "選項「tie」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 toy（/tɔɪ/），意思是玩具。）；正確選項應為「toy」。"
+      },
+      "similarQuestion": {
+        "prompt": "If a teacher says /kɔɪn/, which word did you hear?",
+        "options": [
+          {
+            "id": "A",
+            "text": "cow"
+          },
+          {
+            "id": "B",
+            "text": "coin"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "coin 發音為 /kɔɪn/，cow 為 /kaʊ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "toy"
+  },
+  {
+    "id": "ENGL-U02-Q013",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-03",
+    "knowledgePointName": "句意理解",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "句子 “The boy has a coin.” 中，coin 表示什麼？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "噪音"
+      },
+      {
+        "id": "B",
+        "text": "硬幣"
+      },
+      {
+        "id": "C",
+        "text": "油"
+      },
+      {
+        "id": "D",
+        "text": "玩具"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "男孩手裡拿著一個圓圓的小東西，回想該單字在中譯裡表示什麼物品。",
+    "explanation": {
+      "summary": "coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。",
+      "steps": [
+        "先辨認題目考查的重點：句意理解。",
+        "依據題幹條件判斷：coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。",
+        "因此應選擇「硬幣」。"
+      ],
+      "whyCorrect": "coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。",
+      "wrongOptionsReason": {
+        "A": "選項「噪音」的發音、字母組合或拼寫方式與本題設定不同（coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。）；正確選項應為「硬幣」。",
+        "C": "選項「油」的發音、字母組合或拼寫方式與本題設定不同（coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。）；正確選項應為「硬幣」。",
+        "D": "選項「玩具」的發音、字母組合或拼寫方式與本題設定不同（coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。）；正確選項應為「硬幣」。"
+      },
+      "similarQuestion": {
+        "prompt": "In “The toy is yellow.”, what is “toy”?",
+        "options": [
+          {
+            "id": "A",
+            "text": "玩具"
+          },
+          {
+            "id": "B",
+            "text": "男孩"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "toy 意思是玩具。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "The boy has a coin."
+  },
+  {
+    "id": "ENGL-U02-Q014",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-03",
+    "knowledgePointName": "拼字比較",
+    "difficulty": "intermediate",
+    "type": "singleChoice",
+    "question": "下列哪一組的字母組合與字義配對完全正確？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "noise－油；point－玩具"
+      },
+      {
+        "id": "B",
+        "text": "Joy－硬幣；coin－快樂"
+      },
+      {
+        "id": "C",
+        "text": "boy－噪音；oil－男孩"
+      },
+      {
+        "id": "D",
+        "text": "coin－硬幣；toy－玩具"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "逐一檢查每個選項裡兩個英文單字與後方中文解釋是否都吻合、沒有錯置。",
+    "explanation": {
+      "summary": "coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。",
+      "steps": [
+        "先辨認題目考查的重點：拼字比較。",
+        "依據題幹條件判斷：coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。",
+        "因此應選擇「coin－硬幣；toy－玩具」。"
+      ],
+      "whyCorrect": "coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。",
+      "wrongOptionsReason": {
+        "A": "「noise－油；point－玩具」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。），應選「coin－硬幣；toy－玩具」。",
+        "B": "「Joy－硬幣；coin－快樂」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。），應選「coin－硬幣；toy－玩具」。",
+        "C": "「boy－噪音；oil－男孩」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。），應選「coin－硬幣；toy－玩具」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which word-meaning match is 100% accurate?",
+        "options": [
+          {
+            "id": "A",
+            "text": "point－硬幣；boy－玩具"
+          },
+          {
+            "id": "B",
+            "text": "oil－油；noise－噪音"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "oil 指油、noise 指噪音，配對正確。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    }
+  },
+  {
+    "id": "ENGL-U02-Q015",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-03",
+    "knowledgePointName": "辨音比較",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "下列哪一個單字含有 /ɔɪ/ 音，但不是用 oi 拼寫？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "boy"
+      },
+      {
+        "id": "B",
+        "text": "point"
+      },
+      {
+        "id": "C",
+        "text": "noise"
+      },
+      {
+        "id": "D",
+        "text": "coin"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "這四個字都有 /ɔɪ/ 音，觀察其中唯一放在字尾且不是用字母 i 拼成的選項。",
+    "explanation": {
+      "summary": "boy 用 oy，其他選項都用 oi 拼寫。",
+      "steps": [
+        "先辨認題目考查的重點：辨音比較。",
+        "依據題幹條件判斷：boy 用 oy，其他選項都用 oi 拼寫。",
+        "因此應選擇「boy」。"
+      ],
+      "whyCorrect": "boy 用 oy，其他選項都用 oi 拼寫。",
+      "wrongOptionsReason": {
+        "B": "選項「point」的發音、字母組合或拼寫方式與本題設定不同（boy 用 oy，其他選項都用 oi 拼寫。）；正確選項應為「boy」。",
+        "C": "選項「noise」的發音、字母組合或拼寫方式與本題設定不同（boy 用 oy，其他選項都用 oi 拼寫。）；正確選項應為「boy」。",
+        "D": "選項「coin」的發音、字母組合或拼寫方式與本題設定不同（boy 用 oy，其他選項都用 oi 拼寫。）；正確選項應為「boy」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which word does NOT belong to the “oi” spelling group (though it has the same /ɔɪ/ sound)?",
+        "options": [
+          {
+            "id": "A",
+            "text": "toy"
+          },
+          {
+            "id": "B",
+            "text": "oil"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "toy 使用 oy 拼寫，oil、coin、noise 則使用 oi。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "boy, point, noise, coin"
+  },
+  {
+    "id": "ENGL-U02-Q016",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-04",
+    "knowledgePointName": "例字分類",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "將 coin、oil、boy、toy 分成 oi 組與 oy 組，哪種分類正確？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "oi：coin、oil；oy：boy、toy"
+      },
+      {
+        "id": "B",
+        "text": "oi：boy、toy；oy：coin、oil"
+      },
+      {
+        "id": "C",
+        "text": "四個字都屬於 oi"
+      },
+      {
+        "id": "D",
+        "text": "oi：coin、toy；oy：oil、boy"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "檢查每一組裡的單字拼法，是否「字母組合」都分別對應正確寫法。",
+    "explanation": {
+      "summary": "coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
+      "steps": [
+        "先辨認題目考查的重點：例字分類。",
+        "依據題幹條件判斷：coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
+        "因此應選擇「oi：coin、oil；oy：boy、toy」。"
+      ],
+      "whyCorrect": "coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
+      "wrongOptionsReason": {
+        "B": "「oi：boy、toy；oy：coin、oil」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 和 oil 使用 oi；boy 和 toy 使用 oy。），應選「oi：coin、oil；oy：boy、toy」。",
+        "C": "「四個字都屬於 oi」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 和 oil 使用 oi；boy 和 toy 使用 oy。），應選「oi：coin、oil；oy：boy、toy」。",
+        "D": "「oi：coin、toy；oy：oil、boy」與題目語境、單字意義或對話邏輯不合；依據句意與文法（coin 和 oil 使用 oi；boy 和 toy 使用 oy。），應選「oi：coin、oil；oy：boy、toy」。"
+      },
+      "similarQuestion": {
+        "prompt": "Look at “Joy, toy, boy”. What spelling pattern do all three words use?",
+        "options": [
+          {
+            "id": "A",
+            "text": "oi"
+          },
+          {
+            "id": "B",
+            "text": "oy"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "這三個字全部以 oy 結尾代表 /ɔɪ/。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "coin, oil, boy, toy"
+  },
+  {
+    "id": "ENGL-U02-Q017",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-04",
+    "knowledgePointName": "綜合應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "在 “The ___ is playing with a ___.” 中，若要表達「男孩玩玩具」，應填哪組？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "oil；point"
+      },
+      {
+        "id": "B",
+        "text": "boy；toy"
+      },
+      {
+        "id": "C",
+        "text": "coin；noise"
+      },
+      {
+        "id": "D",
+        "text": "toy；boy"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "第一個空格需要主詞人物，第二個空格需要手裡拿著玩耍的物品，注意語意搭配。",
+    "explanation": {
+      "summary": "boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。",
+      "steps": [
+        "先辨認題目考查的重點：綜合應用。",
+        "依據題幹條件判斷：boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。",
+        "因此應選擇「boy；toy」。"
+      ],
+      "whyCorrect": "boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。",
+      "wrongOptionsReason": {
+        "A": "「oil；point」與題目語境、單字意義或對話邏輯不合；依據句意與文法（boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。），應選「boy；toy」。",
+        "C": "「coin；noise」與題目語境、單字意義或對話邏輯不合；依據句意與文法（boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。），應選「boy；toy」。",
+        "D": "「toy；boy」與題目語境、單字意義或對話邏輯不合；依據句意與文法（boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。），應選「boy；toy」。"
+      },
+      "similarQuestion": {
+        "prompt": "Complete the sentence: “Put one ___ in the piggy bank.” (把一枚硬幣放進撲滿)",
+        "options": [
+          {
+            "id": "A",
+            "text": "coin"
+          },
+          {
+            "id": "B",
+            "text": "noise"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "撲滿裡放入的是 coin（硬幣）。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "The boy is playing with a toy."
+  },
+  {
+    "id": "ENGL-U02-Q018",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-04",
+    "knowledgePointName": "綜合應用",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "如果聽到 /ɔɪ/，但還沒看到單字，哪個判斷最合理？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy"
+      },
+      {
+        "id": "B",
+        "text": "把所有字都拼成 ou"
+      },
+      {
+        "id": "C",
+        "text": "將 /ɔɪ/ 當成 /aɪ/"
+      },
+      {
+        "id": "D",
+        "text": "只看單字長短"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "A"
+    },
+    "hint": "當聽到 /ɔɪ/ 音要回推拼字時，可以看看這個音落在單字中間還是字尾，再對照常見例字確認。",
+    "explanation": {
+      "summary": "oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。",
+      "steps": [
+        "先辨認題目考查的重點：綜合應用。",
+        "依據題幹條件判斷：oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。",
+        "因此應選擇「先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy」。"
+      ],
+      "whyCorrect": "oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。",
+      "wrongOptionsReason": {
+        "B": "選項「把所有字都拼成 ou」的發音、字母組合或拼寫方式與本題設定不同（oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。）；正確選項應為「先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy」。",
+        "C": "選項「將 /ɔɪ/ 當成 /aɪ/」的發音、字母組合或拼寫方式與本題設定不同（oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。）；正確選項應為「先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy」。",
+        "D": "選項「只看單字長短」的發音、字母組合或拼寫方式與本題設定不同（oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。）；正確選項應為「先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy」。"
+      },
+      "similarQuestion": {
+        "prompt": "When spelling an unfamiliar word ending with /ɔɪ/, which letter pair should you try first?",
+        "options": [
+          {
+            "id": "A",
+            "text": "ow"
+          },
+          {
+            "id": "B",
+            "text": "oy"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "字尾發 /ɔɪ/ 通常拼成 oy（如 boy、toy）。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "coin, boy"
+  },
+  {
+    "id": "ENGL-U02-Q019",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-04",
+    "knowledgePointName": "綜合閱讀",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "短文出現 “Joy has a toy.”，讀者應辨識哪一個發音規則？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "字尾 y 發 /aɪ/"
+      },
+      {
+        "id": "B",
+        "text": "字中 ou 發 /aʊ/"
+      },
+      {
+        "id": "C",
+        "text": "字尾 ow 發 /oʊ/"
+      },
+      {
+        "id": "D",
+        "text": "字尾 oy 發 /ɔɪ/"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "D"
+    },
+    "hint": "圈出例句裡出現的 Joy 與字尾同樣是 y 前面配 o 的單字，對應本課學過哪條規則？",
+    "explanation": {
+      "summary": "Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。",
+      "steps": [
+        "先辨認題目考查的重點：綜合閱讀。",
+        "依據題幹條件判斷：Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。",
+        "因此應選擇「字尾 oy 發 /ɔɪ/」。"
+      ],
+      "whyCorrect": "Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。",
+      "wrongOptionsReason": {
+        "A": "選項「字尾 y 發 /aɪ/」的發音、字母組合或拼寫方式與本題設定不同（Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。）；正確選項應為「字尾 oy 發 /ɔɪ/」。",
+        "B": "選項「字中 ou 發 /aʊ/」的發音、字母組合或拼寫方式與本題設定不同（Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。）；正確選項應為「字尾 oy 發 /ɔɪ/」。",
+        "C": "選項「字尾 ow 發 /oʊ/」的發音、字母組合或拼寫方式與本題設定不同（Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。）；正確選項應為「字尾 oy 發 /ɔɪ/」。"
+      },
+      "similarQuestion": {
+        "prompt": "Look at “The boy hears a noise.” Which two phonics patterns from Unit 2 appear?",
+        "options": [
+          {
+            "id": "A",
+            "text": "字尾 oy 與字中 oi"
+          },
+          {
+            "id": "B",
+            "text": "字尾 y 發 /aɪ/ 與字中 ou"
+          }
+        ],
+        "correctOptionId": "A",
+        "feedback": "boy 用 oy，noise 用 oi，都是 /ɔɪ/ 的寫法。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "Joy has a toy."
+  },
+  {
+    "id": "ENGL-U02-Q020",
+    "subjectId": "english",
+    "unitId": "english-unit-02",
+    "knowledgePointId": "engl-02-kp-04",
+    "knowledgePointName": "綜合辨識",
+    "difficulty": "challenge",
+    "type": "singleChoice",
+    "question": "在 coin、cow、happy、boy 中，哪一組字含有本課的 /ɔɪ/ 音？",
+    "media": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "cow、happy"
+      },
+      {
+        "id": "B",
+        "text": "coin、boy"
+      },
+      {
+        "id": "C",
+        "text": "cow、boy"
+      },
+      {
+        "id": "D",
+        "text": "happy、coin"
+      }
+    ],
+    "answer": {
+      "correctOptionId": "B"
+    },
+    "hint": "仔細辨認哪一組「兩個字都有 /ɔɪ/」，排除混入 /aʊ/（cow）或 /i/（happy）的選項。",
+    "explanation": {
+      "summary": "coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
+      "steps": [
+        "先辨認題目考查的重點：綜合辨識。",
+        "依據題幹條件判斷：coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
+        "因此應選擇「coin、boy」。"
+      ],
+      "whyCorrect": "coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
+      "wrongOptionsReason": {
+        "A": "選項「cow、happy」的發音、字母組合或拼寫方式與本題設定不同（coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。）；正確選項應為「coin、boy」。",
+        "C": "選項「cow、boy」的發音、字母組合或拼寫方式與本題設定不同（coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。）；正確選項應為「coin、boy」。",
+        "D": "選項「happy、coin」的發音、字母組合或拼寫方式與本題設定不同（coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。）；正確選項應為「coin、boy」。"
+      },
+      "similarQuestion": {
+        "prompt": "Which pair of words BOTH contain the /ɔɪ/ sound?",
+        "options": [
+          {
+            "id": "A",
+            "text": "cow, spy"
+          },
+          {
+            "id": "B",
+            "text": "toy, oil"
+          }
+        ],
+        "correctOptionId": "B",
+        "feedback": "toy（oy）和 oil（oi）皆發 /ɔɪ/ 音。"
+      }
+    },
+    "source": {
+      "textbook": "何嘉仁 Super Fun 7",
+      "grade": 6,
+      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "reviewStatus": "Pending",
+      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+    },
+    "audioText": "coin, cow, happy, boy"
   }
 ]
