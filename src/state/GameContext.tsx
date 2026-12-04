@@ -36,7 +36,7 @@ import {
   summarizeSubjects,
 } from '../services/AnalyticsService';
 import { SoundService } from '../services/SoundService';
-import { QuestionRepository, shuffleQuestions } from '../services/QuestionRepository';
+import { QuestionRepository } from '../services/QuestionRepository';
 import { resolveEggyStageConfig } from '../data/eggyStageMatrix';
 
 // 進行中關卡工作階段設定
@@ -538,7 +538,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   );
 
   const startBossQuiz = useCallback(async (subjectId: SubjectId) => {
-    const bossQs = shuffleQuestions(await ContentLoader.loadBossQuestions(subjectId));
+    const bossQs = await QuestionRepository.getBossQuestions(subjectId);
     const sub = subjects.find((s) => s.id === subjectId);
     SoundService.playStageIntroCue(subjectId, 6, 'circular_turntable', true);
     setNearbyTarget(null);

@@ -3,21 +3,21 @@
     "id": "math-unit-01",
     "subjectId": "math",
     "order": 1,
-    "title": "5-2 兩量的和",
-    "subtitle": "比的前後項、總量分配與反向求量",
-    "textbookLesson": "翰林六下・第五單元基準量與比較量・5-2 兩量的和",
+    "title": "第五單元：兩量關係－5-2 兩量和問題",
+    "subtitle": "運用兩量的倍數關係與總和，求出未知量",
+    "textbookLesson": "第五單元：兩量關係－5-2 兩量和問題",
     "knowledgePoints": [
       {
         "id": "math-01-kp-01",
-        "name": "比的意義與總份數"
+        "name": "兩量的倍數關係"
       },
       {
         "id": "math-01-kp-02",
-        "name": "依比求兩量"
+        "name": "兩量和問題"
       },
       {
         "id": "math-01-kp-03",
-        "name": "由總量反求每量"
+        "name": "由總和求未知量"
       },
       {
         "id": "math-01-kp-04",
@@ -26,27 +26,28 @@
     ],
     "storyIntro": "把總量依照兩量的比平均分配，先找出總份數，再求每一份代表多少。",
     "questionFile": "data/subjects/math/questions/unit-01.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-02",
     "subjectId": "math",
     "order": 2,
-    "title": "5-3 兩量的差",
-    "subtitle": "比的差份數、由差求每份與兩量",
-    "textbookLesson": "翰林六下・第五單元基準量與比較量・5-3 兩量的差",
+    "title": "第五單元：兩量關係－5-3 兩量差問題",
+    "subtitle": "運用兩量的倍數關係與相差量，求出未知量",
+    "textbookLesson": "第五單元：兩量關係－5-3 兩量差問題",
     "knowledgePoints": [
       {
         "id": "math-02-kp-01",
-        "name": "差份數"
+        "name": "兩量差問題"
       },
       {
         "id": "math-02-kp-02",
-        "name": "由相差量求每份"
+        "name": "由倍數關係求相差量"
       },
       {
         "id": "math-02-kp-03",
-        "name": "求較大與較小的量"
+        "name": "由相差量求未知量"
       },
       {
         "id": "math-02-kp-04",
@@ -55,15 +56,16 @@
     ],
     "storyIntro": "已知兩量的比和相差量時，先用比的前後項相減求差份數，再反推每份。",
     "questionFile": "data/subjects/math/questions/unit-02.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-03",
     "subjectId": "math",
     "order": 3,
-    "title": "6-1 圓周率",
+    "title": "第六單元：圓周長與扇形－6-1 圓周率",
     "subtitle": "圓周率的意義、圓周與直徑的關係及近似值",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・6-1 圓周率",
+    "textbookLesson": "第六單元：圓周長與扇形－6-1 圓周率",
     "knowledgePoints": [
       {
         "id": "math-03-kp-01",
@@ -84,15 +86,16 @@
     ],
     "storyIntro": "透過量測不同圓形物體的圓周和直徑，觀察兩者比值接近固定數，理解圓周率約為 3.14。",
     "questionFile": "data/subjects/math/questions/unit-03.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-04",
     "subjectId": "math",
     "order": 4,
-    "title": "6-2 圓周長",
+    "title": "第六單元：圓周長與扇形－6-2 圓周長",
     "subtitle": "以直徑或半徑計算圓周長及單位轉換",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・6-2 圓周長",
+    "textbookLesson": "第六單元：圓周長與扇形－6-2 圓周長",
     "knowledgePoints": [
       {
         "id": "math-04-kp-01",
@@ -113,15 +116,16 @@
     ],
     "storyIntro": "使用圓周長公式 C＝πd 或 C＝2πr，依題目指定 π 值計算並注意長度單位。",
     "questionFile": "data/subjects/math/questions/unit-04.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-05",
     "subjectId": "math",
     "order": 5,
-    "title": "6-3 扇形弧長與周長",
+    "title": "第六單元：圓周長與扇形－6-3 扇形弧長與周長",
     "subtitle": "扇形角度占整圓的比例、弧長與扇形周長",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・6-3 扇形弧長與周長",
+    "textbookLesson": "第六單元：圓周長與扇形－6-3 扇形弧長與周長",
     "knowledgePoints": [
       {
         "id": "math-05-kp-01",
@@ -142,15 +146,16 @@
     ],
     "storyIntro": "扇形弧長占整個圓周長的比例，等於圓心角占 360 度的比例；周長再加上兩條半徑。",
     "questionFile": "data/subjects/math/questions/unit-05.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-06",
     "subjectId": "math",
     "order": 6,
-    "title": "6-4 圓周長與扇形的應用",
+    "title": "第六單元：圓周長與扇形－6-4 圓周長與弧長的應用",
     "subtitle": "圓形路徑、輪子轉動、扇形剪裁與周界應用",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・6-4 圓周長與扇形的應用",
+    "textbookLesson": "第六單元：圓周長與扇形－6-4 圓周長與弧長的應用",
     "knowledgePoints": [
       {
         "id": "math-06-kp-01",
@@ -171,15 +176,16 @@
     ],
     "storyIntro": "把圓周長與扇形公式用在實際情境，先辨認所求是整圓、部分弧，還是扇形完整周界。",
     "questionFile": "data/subjects/math/questions/unit-06.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-07",
     "subjectId": "math",
     "order": 7,
-    "title": "7-1 放大圖與縮圖",
+    "title": "第七單元：放大、縮小與比例尺－7-1 認識放大圖和縮小圖",
     "subtitle": "相似圖形、對應邊、對應角與比例關係",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・7-1 放大圖與縮圖",
+    "textbookLesson": "第七單元：放大、縮小與比例尺－7-1 認識放大圖和縮小圖",
     "knowledgePoints": [
       {
         "id": "math-07-kp-01",
@@ -200,15 +206,16 @@
     ],
     "storyIntro": "判斷圖形放大或縮小時，對應角相等、對應邊依相同倍數改變，形狀保持不變。",
     "questionFile": "data/subjects/math/questions/unit-07.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-08",
     "subjectId": "math",
     "order": 8,
-    "title": "7-2 繪製放大圖與縮圖",
+    "title": "第七單元：放大、縮小與比例尺－7-2 繪製放大圖和縮小圖",
     "subtitle": "依格點或邊長比例繪製圖形及檢查對應關係",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・7-2 繪製放大圖與縮圖",
+    "textbookLesson": "第七單元：放大、縮小與比例尺－7-2 繪製放大圖和縮小圖",
     "knowledgePoints": [
       {
         "id": "math-08-kp-01",
@@ -229,15 +236,16 @@
     ],
     "storyIntro": "依照指定比例把對應邊放大或縮小，並保留角度、方向與圖形結構。",
     "questionFile": "data/subjects/math/questions/unit-08.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-09",
     "subjectId": "math",
     "order": 9,
-    "title": "7-3 比例尺",
+    "title": "第七單元：放大、縮小與比例尺－7-3 認識比例尺",
     "subtitle": "圖上距離與實際距離的換算、比例尺表示",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・7-3 比例尺",
+    "textbookLesson": "第七單元：放大、縮小與比例尺－7-3 認識比例尺",
     "knowledgePoints": [
       {
         "id": "math-09-kp-01",
@@ -258,15 +266,16 @@
     ],
     "storyIntro": "比例尺 1：n 表示圖上 1 單位代表實際 n 個相同單位，換算時先統一單位。",
     "questionFile": "data/subjects/math/questions/unit-09.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-10",
     "subjectId": "math",
     "order": 10,
-    "title": "8-1 間隔問題",
+    "title": "第八單元：怎樣解題－8-1 間隔問題",
     "subtitle": "直線端點、封閉路線、間隔數與物件數關係",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-1 間隔問題",
+    "textbookLesson": "第八單元：怎樣解題－8-1 間隔問題",
     "knowledgePoints": [
       {
         "id": "math-10-kp-01",
@@ -287,15 +296,16 @@
     ],
     "storyIntro": "間隔問題要先判斷路線是否封閉，以及是否在兩端都放置物件；直線兩端皆放時物件數比間隔數多 1。",
     "questionFile": "data/subjects/math/questions/unit-10.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-11",
     "subjectId": "math",
     "order": 11,
-    "title": "8-2 數字規律",
+    "title": "第八單元：怎樣解題－8-2 數形規則",
     "subtitle": "等差規律、圖形數列、運算規則及推理",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-2 數字規律",
+    "textbookLesson": "第八單元：怎樣解題－8-2 數形規則",
     "knowledgePoints": [
       {
         "id": "math-11-kp-01",
@@ -316,15 +326,16 @@
     ],
     "storyIntro": "觀察連續項之間的差或運算關係，找出規則後再推測下一項或指定位置的數。",
     "questionFile": "data/subjects/math/questions/unit-11.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-12",
     "subjectId": "math",
     "order": 12,
-    "title": "8-3 選擇與組合",
+    "title": "第八單元：怎樣解題－8-3 選擇與組合",
     "subtitle": "乘法原理、兩階段選擇與配對組合",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-3 選擇與組合",
+    "textbookLesson": "第八單元：怎樣解題－8-3 選擇與組合",
     "knowledgePoints": [
       {
         "id": "math-12-kp-01",
@@ -345,15 +356,16 @@
     ],
     "storyIntro": "分辨選擇是否分階段、是否重複，以及配對是否把同一組合重複計算。",
     "questionFile": "data/subjects/math/questions/unit-12.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   },
   {
     "id": "math-unit-13",
     "subjectId": "math",
     "order": 13,
-    "title": "8-4 和與差",
+    "title": "第八單元：怎樣解題－8-4 和差問題",
     "subtitle": "已知兩數和與差，求較大數和較小數",
-    "textbookLesson": "翰林六上・第六至八單元（類翰林版公開教學資源）・8-4 和與差",
+    "textbookLesson": "第八單元：怎樣解題－8-4 和差問題",
     "knowledgePoints": [
       {
         "id": "math-13-kp-01",
@@ -374,6 +386,7 @@
     ],
     "storyIntro": "已知兩數的和與差時，較大數＝（和＋差）÷2，較小數＝（和－差）÷2。",
     "questionFile": "data/subjects/math/questions/unit-13.json",
-    "estimatedMinutes": 9
+    "estimatedMinutes": 9,
+    "version": "依使用者指定翰林第五至第八單元；實際版次待核對"
   }
 ]

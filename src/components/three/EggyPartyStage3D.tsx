@@ -829,6 +829,8 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
 
   const visualRef = useRef<THREE.Group>(null);
   const mascotSpinRef = useRef<THREE.Group>(null);
+  const cameraGoalRef = useRef(new THREE.Vector3());
+  const cameraLookTargetRef = useRef(new THREE.Vector3());
   const { camera } = useThree();
   const { worldInputRef } = useGame();
 
@@ -1275,13 +1277,16 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       mascotSpinRef.current.rotation.x = spinPitchRef.current + flipPitchRef.current;
     }
 
-    const nextTarget = stageLayout.spots[currentStageIndex] || [0, 0, -4];
-    camera.position.lerp(new THREE.Vector3(p.x * 0.5, p.y + 4.5, p.z + 8.0), 0.12);
-    camera.lookAt(
-      THREE.MathUtils.lerp(p.x, nextTarget[0], 0.28),
-      p.y + 1.0,
-      THREE.MathUtils.lerp(p.z - 2.8, nextTarget[2], 0.35)
-    );
+    // 鏡頭只追蹤玩家本身，不累加前一個鏡頭位置或下一個關卡目標，避免長距離移動時逐步偏航。
+    // 使用 delta-based exponential damping，讓追蹤速度不受裝置 FPS 影響；踩格長賽道採較遠視角。
+    const cameraHeight = isHex ? 6.35 : 5.2;
+    const cameraDistance = isHex ? 10.4 : 8.8;
+    cameraGoalRef.current.set(p.x, p.y + cameraHeight, p.z + cameraDistance);
+    cameraLookTargetRef.current.set(p.x, p.y + 0.82, p.z - (isHex ? 1.35 : 1.1));
+    camera.up.set(0, 1, 0);
+    const followAlpha = 1 - Math.exp(-(isHex ? 11 : 9) * dt);
+    camera.position.lerp(cameraGoalRef.current, followAlpha);
+    camera.lookAt(cameraLookTargetRef.current);
   });
 
   const { palette } = config;

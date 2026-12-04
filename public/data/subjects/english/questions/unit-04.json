@@ -40,9 +40,9 @@
       ],
       "whyCorrect": "apple 是蘋果，屬於水果字彙。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「bread」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「apple」（apple 是蘋果，屬於水果字彙。）。",
-        "B": "文法或搭配有誤：「milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「apple」（apple 是蘋果，屬於水果字彙。）。",
-        "C": "「fish」與題目語境、單字意義或對話邏輯不合；依據句意與文法（apple 是蘋果，屬於水果字彙。），應選「apple」。"
+        "A": "選項 bread 的字義是bread 是「麵包」，不是題目所問的「蘋果」；應選能對應該中文意思的單字。",
+        "B": "選項 milk 的字義是milk 是「牛奶」，不是題目所問的「蘋果」；應選能對應該中文意思的單字。",
+        "C": "選項 fish 的字義是fish 是「魚」，不是題目所問的「蘋果」；應選能對應該中文意思的單字。"
       },
       "similarQuestion": {
         "prompt": "Which English word means「麵包」?",
@@ -63,10 +63,95 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
+    },
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "食物字彙",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "Which word means「蘋果」？",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "Which word means「蘋果」？",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "apple 是蘋果，屬於水果字彙。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "apple 是蘋果，屬於水果字彙。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "食物字彙",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：D｜apple。apple 是蘋果，屬於水果字彙。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜apple",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "apple 是蘋果，屬於水果字彙。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜apple",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "bread",
+          "correct": false,
+          "reason": "選項 bread 的字義是bread 是「麵包」，不是題目所問的「蘋果」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "B",
+          "text": "milk",
+          "correct": false,
+          "reason": "選項 milk 的字義是milk 是「牛奶」，不是題目所問的「蘋果」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "C",
+          "text": "fish",
+          "correct": false,
+          "reason": "選項 fish 的字義是fish 是「魚」，不是題目所問的「蘋果」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "D",
+          "text": "apple",
+          "correct": true,
+          "reason": "apple 是蘋果，屬於水果字彙。"
+        }
+      ]
     }
   },
   {
@@ -110,9 +195,9 @@
       ],
       "whyCorrect": "vegetables 是蔬菜的總稱。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「bread」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「vegetables」（vegetables 是蔬菜的總稱。）。",
-        "B": "「dessert」與題目語境、單字意義或對話邏輯不合；依據句意與文法（vegetables 是蔬菜的總稱。），應選「vegetables」。",
-        "C": "「juice」與題目語境、單字意義或對話邏輯不合；依據句意與文法（vegetables 是蔬菜的總稱。），應選「vegetables」。"
+        "A": "選項 bread 的字義是bread 是「麵包」，不是題目所問的「蔬菜」；應選能對應該中文意思的單字。",
+        "B": "選項 dessert 的字義是dessert 是「甜點」，不是題目所問的「蔬菜」；應選能對應該中文意思的單字。",
+        "C": "選項 juice 的字義是juice 是「果汁」，不是題目所問的「蔬菜」；應選能對應該中文意思的單字。"
       },
       "similarQuestion": {
         "prompt": "Which food word means「米飯」?",
@@ -133,10 +218,95 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
+    },
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "食物字彙",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "Which word means「蔬菜」？",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "Which word means「蔬菜」？",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "vegetables 是蔬菜的總稱。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "vegetables 是蔬菜的總稱。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "食物字彙",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：D｜vegetables。vegetables 是蔬菜的總稱。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜vegetables",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "vegetables 是蔬菜的總稱。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜vegetables",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "bread",
+          "correct": false,
+          "reason": "選項 bread 的字義是bread 是「麵包」，不是題目所問的「蔬菜」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "B",
+          "text": "dessert",
+          "correct": false,
+          "reason": "選項 dessert 的字義是dessert 是「甜點」，不是題目所問的「蔬菜」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "C",
+          "text": "juice",
+          "correct": false,
+          "reason": "選項 juice 的字義是juice 是「果汁」，不是題目所問的「蔬菜」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "D",
+          "text": "vegetables",
+          "correct": true,
+          "reason": "vegetables 是蔬菜的總稱。"
+        }
+      ]
     }
   },
   {
@@ -180,9 +350,9 @@
       ],
       "whyCorrect": "milk 是牛奶，常作為早餐飲品或食材。",
       "wrongOptionsReason": {
-        "A": "「meat」與題目語境、單字意義或對話邏輯不合；依據句意與文法（milk 是牛奶，常作為早餐飲品或食材。），應選「milk」。",
-        "B": "「rice」與題目語境、單字意義或對話邏輯不合；依據句意與文法（milk 是牛奶，常作為早餐飲品或食材。），應選「milk」。",
-        "C": "「cake」與題目語境、單字意義或對話邏輯不合；依據句意與文法（milk 是牛奶，常作為早餐飲品或食材。），應選「milk」。"
+        "A": "選項 meat 的字義是meat 是「肉類」，不是題目所問的「牛奶」；應選能對應該中文意思的單字。",
+        "B": "選項 rice 的字義是rice 是「米飯」，不是題目所問的「牛奶」；應選能對應該中文意思的單字。",
+        "C": "選項 cake 的字義是cake 是「蛋糕」，不是題目所問的「牛奶」；應選能對應該中文意思的單字。"
       },
       "similarQuestion": {
         "prompt": "Which drink word means「柳橙汁」?",
@@ -203,10 +373,95 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
+    },
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "食物字彙",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "Which word means「牛奶」？",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "Which word means「牛奶」？",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "milk 是牛奶，常作為早餐飲品或食材。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "milk 是牛奶，常作為早餐飲品或食材。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "食物字彙",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：D｜milk。milk 是牛奶，常作為早餐飲品或食材。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜milk",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "milk 是牛奶，常作為早餐飲品或食材。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜milk",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "meat",
+          "correct": false,
+          "reason": "選項 meat 的字義是meat 是「肉類」，不是題目所問的「牛奶」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "B",
+          "text": "rice",
+          "correct": false,
+          "reason": "選項 rice 的字義是rice 是「米飯」，不是題目所問的「牛奶」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "C",
+          "text": "cake",
+          "correct": false,
+          "reason": "選項 cake 的字義是cake 是「蛋糕」，不是題目所問的「牛奶」；應選能對應該中文意思的單字。"
+        },
+        {
+          "id": "D",
+          "text": "milk",
+          "correct": true,
+          "reason": "milk 是牛奶，常作為早餐飲品或食材。"
+        }
+      ]
     }
   },
   {
@@ -250,9 +505,9 @@
       ],
       "whyCorrect": "bread 是麵包，常由小麥等穀物製成。",
       "wrongOptionsReason": {
-        "A": "「fish」與題目語境、單字意義或對話邏輯不合；依據句意與文法（bread 是麵包，常由小麥等穀物製成。），應選「bread」。",
-        "C": "「orange」與題目語境、單字意義或對話邏輯不合；依據句意與文法（bread 是麵包，常由小麥等穀物製成。），應選「bread」。",
-        "D": "「yogurt」與題目語境、單字意義或對話邏輯不合；依據句意與文法（bread 是麵包，常由小麥等穀物製成。），應選「bread」。"
+        "A": "選項「fish」不屬於本題所問的穀類食物；穀類例子包括 bread、rice 等。",
+        "C": "選項「orange」不屬於本題所問的穀類食物；穀類例子包括 bread、rice 等。",
+        "D": "選項「yogurt」不屬於本題所問的穀類食物；穀類例子包括 bread、rice 等。"
       },
       "similarQuestion": {
         "prompt": "Which food is a source of protein (蛋白質) often eaten at breakfast or dinner?",
@@ -273,12 +528,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "What is a grain food?"
+    "audioText": "What is a grain food?",
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "食物字彙",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "Which food is a grain food?",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "Which food is a grain food?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "bread 是麵包，常由小麥等穀物製成。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "bread 是麵包，常由小麥等穀物製成。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "食物字彙",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：B｜bread。bread 是麵包，常由小麥等穀物製成。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜bread",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "bread 是麵包，常由小麥等穀物製成。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜bread",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "What is a grain food?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "fish",
+          "correct": false,
+          "reason": "選項「fish」不屬於本題所問的穀類食物；穀類例子包括 bread、rice 等。"
+        },
+        {
+          "id": "B",
+          "text": "bread",
+          "correct": true,
+          "reason": "bread 是麵包，常由小麥等穀物製成。"
+        },
+        {
+          "id": "C",
+          "text": "orange",
+          "correct": false,
+          "reason": "選項「orange」不屬於本題所問的穀類食物；穀類例子包括 bread、rice 等。"
+        },
+        {
+          "id": "D",
+          "text": "yogurt",
+          "correct": false,
+          "reason": "選項「yogurt」不屬於本題所問的穀類食物；穀類例子包括 bread、rice 等。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q005",
@@ -321,9 +661,9 @@
       ],
       "whyCorrect": "蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。",
       "wrongOptionsReason": {
-        "B": "「a cup of soda」與題目語境、單字意義或對話邏輯不合；依據句意與文法（蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。），應選「an apple」。",
-        "C": "「a large bag of candy」與題目語境、單字意義或對話邏輯不合；依據句意與文法（蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。），應選「an apple」。",
-        "D": "「a chocolate bar」與題目語境、單字意義或對話邏輯不合；依據句意與文法（蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。），應選「an apple」。"
+        "B": "選項「a cup of soda」以高糖飲料／糖果取代較均衡的食物，不能作為較健康的日常選擇。",
+        "C": "選項「a large bag of candy」以高糖飲料／糖果取代較均衡的食物，不能作為較健康的日常選擇。",
+        "D": "選項「a chocolate bar」沒有提供多樣且適當的食物；健康飲食應注意食物種類與均衡。"
       },
       "similarQuestion": {
         "prompt": "Which lunchbox gives more balanced healthy nutrients?",
@@ -344,12 +684,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Which choice is a healthier snack?"
+    "audioText": "Which choice is a healthier snack?",
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "健康飲食",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "Which choice is a healthier snack?",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "Which choice is a healthier snack?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "健康飲食",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：A｜an apple。蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜an apple",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜an apple",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Which choice is a healthier snack?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "an apple",
+          "correct": true,
+          "reason": "蘋果屬於水果，作為點心通常比大量糖果或含糖飲料更健康。"
+        },
+        {
+          "id": "B",
+          "text": "a cup of soda",
+          "correct": false,
+          "reason": "選項「a cup of soda」以高糖飲料／糖果取代較均衡的食物，不能作為較健康的日常選擇。"
+        },
+        {
+          "id": "C",
+          "text": "a large bag of candy",
+          "correct": false,
+          "reason": "選項「a large bag of candy」以高糖飲料／糖果取代較均衡的食物，不能作為較健康的日常選擇。"
+        },
+        {
+          "id": "D",
+          "text": "a chocolate bar",
+          "correct": false,
+          "reason": "選項「a chocolate bar」沒有提供多樣且適當的食物；健康飲食應注意食物種類與均衡。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q006",
@@ -391,9 +816,9 @@
       ],
       "whyCorrect": "對動物友善代表尊重動物福利，提供安全空間與良好照顧。",
       "wrongOptionsReason": {
-        "A": "「keeping animals in tiny dark cages」與題目語境、單字意義或對話邏輯不合；依據句意與文法（動物友善飼養（animal-friendly farming）重視給農場動物充足的活動空間、乾淨水源與妥善照護。），應選「giving farm animals space to move and good care」。",
-        "B": "「never giving animals clean water」與題目語境、單字意義或對話邏輯不合；依據句意與文法（動物友善飼養（animal-friendly farming）重視給農場動物充足的活動空間、乾淨水源與妥善照護。），應選「giving farm animals space to move and good care」。",
-        "D": "「feeding animals only soda and candy」與題目語境、單字意義或對話邏輯不合；依據句意與文法（動物友善飼養（animal-friendly farming）重視給農場動物充足的活動空間、乾淨水源與妥善照護。），應選「giving farm animals space to move and good care」。"
+        "A": "選項「keeping animals in tiny dark cages」沒有提供動物適當的生活空間、飲水或照護，與友善飼養的重點相反。",
+        "B": "選項「never giving animals clean water」沒有提供動物適當的生活空間、飲水或照護，與友善飼養的重點相反。",
+        "D": "選項「feeding animals only soda and candy」沒有提供動物適當的生活空間、飲水或照護，與友善飼養的重點相反。"
       },
       "similarQuestion": {
         "prompt": "Why do some shoppers look for “animal-friendly” eggs at a store?",
@@ -414,12 +839,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Animal-friendly farming gives farm animals space and good care."
+    "audioText": "Animal-friendly farming gives farm animals space and good care.",
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "健康飲食",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "In Topic 2, what does “animal-friendly” farming care about most?",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "In Topic 2, what does “animal-friendly” farming care about most?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "拆解詞意：animal（動物）＋ friendly（友善的）。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "拆解詞意：animal（動物）＋ friendly（友善的）。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "健康飲食",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：C｜giving farm animals space to move and good care。對動物友善代表尊重動物福利，提供安全空間與良好照顧。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜giving farm animals space to move and good care",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "對動物友善代表尊重動物福利，提供安全空間與良好照顧。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜giving farm animals space to move and good care",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Animal-friendly farming gives farm animals space and good care.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "keeping animals in tiny dark cages",
+          "correct": false,
+          "reason": "選項「keeping animals in tiny dark cages」沒有提供動物適當的生活空間、飲水或照護，與友善飼養的重點相反。"
+        },
+        {
+          "id": "B",
+          "text": "never giving animals clean water",
+          "correct": false,
+          "reason": "選項「never giving animals clean water」沒有提供動物適當的生活空間、飲水或照護，與友善飼養的重點相反。"
+        },
+        {
+          "id": "C",
+          "text": "giving farm animals space to move and good care",
+          "correct": true,
+          "reason": "對動物友善代表尊重動物福利，提供安全空間與良好照顧。"
+        },
+        {
+          "id": "D",
+          "text": "feeding animals only soda and candy",
+          "correct": false,
+          "reason": "選項「feeding animals only soda and candy」沒有提供動物適當的生活空間、飲水或照護，與友善飼養的重點相反。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q007",
@@ -461,9 +971,9 @@
       ],
       "whyCorrect": "飲水能補充身體所需水分，維持正常身體功能。",
       "wrongOptionsReason": {
-        "B": "「To replace every meal」與題目語境、單字意義或對話邏輯不合；依據句意與文法（飲水能補充身體所需水分，維持正常身體功能。），應選「To keep our bodies hydrated.」。",
-        "C": "「Because water is a solid food」與題目語境、單字意義或對話邏輯不合；依據句意與文法（飲水能補充身體所需水分，維持正常身體功能。），應選「To keep our bodies hydrated.」。",
-        "D": "「To make us never feel tired」與題目語境、單字意義或對話邏輯不合；依據句意與文法（飲水能補充身體所需水分，維持正常身體功能。），應選「To keep our bodies hydrated.」。"
+        "B": "選項「To replace every meal」把喝水的作用說成取代正餐、固體食物或保證不疲倦；水的主要作用是補充身體水分。",
+        "C": "選項「Because water is a solid food」把喝水的作用說成取代正餐、固體食物或保證不疲倦；水的主要作用是補充身體水分。",
+        "D": "選項「To make us never feel tired」把喝水的作用說成取代正餐、固體食物或保證不疲倦；水的主要作用是補充身體水分。"
       },
       "similarQuestion": {
         "prompt": "If you feel thirsty after PE class, which drink is the healthiest everyday choice?",
@@ -484,12 +994,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Why should we drink water every day?"
+    "audioText": "Why should we drink water every day?",
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "健康飲食",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "Why should we drink water every day?",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "Why should we drink water every day?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "飲水能補充身體所需水分，維持正常身體功能。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "飲水能補充身體所需水分，維持正常身體功能。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "健康飲食",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：A｜To keep our bodies hydrated.。飲水能補充身體所需水分，維持正常身體功能。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜To keep our bodies hydrated.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "飲水能補充身體所需水分，維持正常身體功能。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜To keep our bodies hydrated.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Why should we drink water every day?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "To keep our bodies hydrated.",
+          "correct": true,
+          "reason": "飲水能補充身體所需水分，維持正常身體功能。"
+        },
+        {
+          "id": "B",
+          "text": "To replace every meal",
+          "correct": false,
+          "reason": "選項「To replace every meal」把喝水的作用說成取代正餐、固體食物或保證不疲倦；水的主要作用是補充身體水分。"
+        },
+        {
+          "id": "C",
+          "text": "Because water is a solid food",
+          "correct": false,
+          "reason": "選項「Because water is a solid food」把喝水的作用說成取代正餐、固體食物或保證不疲倦；水的主要作用是補充身體水分。"
+        },
+        {
+          "id": "D",
+          "text": "To make us never feel tired",
+          "correct": false,
+          "reason": "選項「To make us never feel tired」把喝水的作用說成取代正餐、固體食物或保證不疲倦；水的主要作用是補充身體水分。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q008",
@@ -531,9 +1126,9 @@
       ],
       "whyCorrect": "hot dog 為單數，詢問價格需搭配 How much is。",
       "wrongOptionsReason": {
-        "A": "「Where hot dog are you?」與題目語境、單字意義或對話邏輯不合；依據句意與文法（詢問單數物品價格可用 How much is the hot dog?。），應選「How much is the hot dog?」。",
-        "B": "「How old is the hot dog?」與題目語境、單字意義或對話邏輯不合；依據句意與文法（詢問單數物品價格可用 How much is the hot dog?。），應選「How much is the hot dog?」。",
-        "D": "文法或搭配有誤：「How many hot dog is it?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much is the hot dog?」（詢問單數物品價格可用 How much is the hot dog?。）。"
+        "A": "Where 詢問地點，不是價格；詢問熱狗價錢應用 How much is the hot dog?",
+        "B": "How old 詢問年齡，不是價格；詢問商品價錢使用 How much。",
+        "D": "How many 詢問可數物品的數量，不是單一商品的價格；應說 How much is the hot dog?"
       },
       "similarQuestion": {
         "prompt": "Choose the right question to ask the price of one sandwich:",
@@ -554,12 +1149,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How do you ask the price of one hot dog?"
+    "audioText": "How do you ask the price of one hot dog?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "價格問答",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "How do you ask the price of one hot dog?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "How do you ask the price of one hot dog?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "hot dog 為單數，詢問價格需搭配 How much is。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "hot dog 為單數，詢問價格需搭配 How much is。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜How much is the hot dog?。hot dog 為單數，詢問價格需搭配 How much is。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜How much is the hot dog?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "hot dog 為單數，詢問價格需搭配 How much is。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜How much is the hot dog?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How do you ask the price of one hot dog?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "Where hot dog are you?",
+          "correct": false,
+          "reason": "Where 詢問地點，不是價格；詢問熱狗價錢應用 How much is the hot dog?"
+        },
+        {
+          "id": "B",
+          "text": "How old is the hot dog?",
+          "correct": false,
+          "reason": "How old 詢問年齡，不是價格；詢問商品價錢使用 How much。"
+        },
+        {
+          "id": "C",
+          "text": "How much is the hot dog?",
+          "correct": true,
+          "reason": "hot dog 為單數，詢問價格需搭配 How much is。"
+        },
+        {
+          "id": "D",
+          "text": "How many hot dog is it?",
+          "correct": false,
+          "reason": "How many 詢問可數物品的數量，不是單一商品的價格；應說 How much is the hot dog?"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q009",
@@ -601,9 +1281,9 @@
       ],
       "whyCorrect": "主詞 cookies 為複數，be 動詞應搭配 are。",
       "wrongOptionsReason": {
-        "A": "「How old are the cookies?」與題目語境、單字意義或對話邏輯不合；依據句意與文法（cookies 是複數名詞，問價錢必須使用 How much are the cookies?。），應選「How much are the cookies?」。",
-        "B": "文法或搭配有誤：「How many are the cookies cost?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much are the cookies?」（cookies 是複數名詞，問價錢必須使用 How much are the cookies?。）。",
-        "D": "文法或搭配有誤：「How much is the cookies?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much are the cookies?」（cookies 是複數名詞，問價錢必須使用 How much are the cookies?。）。"
+        "A": "How old 詢問年齡或物品存在多久，不是價格；要問餅乾價錢應用 How much。",
+        "B": "How many 詢問數量，且問價錢時不能把 cost 放在這個錯誤語序中；可直接問 How much are the cookies?",
+        "D": "cookies 是複數主詞，be 動詞應用 are，不是 is；詢問價格的疑問詞 How much 本身是合適的。"
       },
       "similarQuestion": {
         "prompt": "You see three apples on the table. How do you ask their total price?",
@@ -624,12 +1304,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Which sentence asks the price of the cookies?"
+    "audioText": "Which sentence asks the price of the cookies?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "價格問答",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which sentence asks the price of the cookies?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which sentence asks the price of the cookies?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "主詞 cookies 為複數，be 動詞應搭配 are。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "主詞 cookies 為複數，be 動詞應搭配 are。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜How much are the cookies?。主詞 cookies 為複數，be 動詞應搭配 are。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜How much are the cookies?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "主詞 cookies 為複數，be 動詞應搭配 are。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜How much are the cookies?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Which sentence asks the price of the cookies?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How old are the cookies?",
+          "correct": false,
+          "reason": "How old 詢問年齡或物品存在多久，不是價格；要問餅乾價錢應用 How much。"
+        },
+        {
+          "id": "B",
+          "text": "How many are the cookies cost?",
+          "correct": false,
+          "reason": "How many 詢問數量，且問價錢時不能把 cost 放在這個錯誤語序中；可直接問 How much are the cookies?"
+        },
+        {
+          "id": "C",
+          "text": "How much are the cookies?",
+          "correct": true,
+          "reason": "主詞 cookies 為複數，be 動詞應搭配 are。"
+        },
+        {
+          "id": "D",
+          "text": "How much is the cookies?",
+          "correct": false,
+          "reason": "cookies 是複數主詞，be 動詞應用 are，不是 is；詢問價格的疑問詞 How much 本身是合適的。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q010",
@@ -672,9 +1437,9 @@
       ],
       "whyCorrect": "NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「thirty eggs」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「thirty dollars」（NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。）。",
-        "B": "「three dollars」與題目語境、單字意義或對話邏輯不合；依據句意與文法（NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。），應選「thirty dollars」。",
-        "D": "「thirteen dollars」與題目語境、單字意義或對話邏輯不合；依據句意與文法（NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。），應選「thirty dollars」。"
+        "A": "thirty eggs 是「三十顆蛋」，把金額單位錯換成食物；NT$30 應說 thirty dollars。",
+        "B": "three dollars 是 3 元，不是 30 元；thirty 表示 30。",
+        "D": "thirteen 是 13，與 thirty（30）不同；注意 -teen 與 -ty 的數字差異。"
       },
       "similarQuestion": {
         "prompt": "How do you say “NT$45” in English?",
@@ -695,12 +1460,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "thirty eggs, three dollars, thirty dollars, thirteen dollars"
+    "audioText": "thirty eggs, three dollars, thirty dollars, thirteen dollars",
+    "learningAnimation": {
+      "scene": "english-sentence",
+      "title": "把句型中的關鍵位置排清楚",
+      "concept": "價格表達",
+      "stages": [
+        {
+          "title": "先找問句中的主詞與關鍵詞",
+          "narration": "NT$30 in English can be said as what?",
+          "nodes": [
+            {
+              "label": "題目句型",
+              "text": "NT$30 in English can be said as what?",
+              "tone": "blue"
+            },
+            {
+              "label": "學習焦點",
+              "text": "價格表達",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把句型位置和語意連起來",
+          "narration": "依據題幹條件判斷：NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。",
+          "nodes": [
+            {
+              "label": "句型依據",
+              "text": "依據題幹條件判斷：NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。",
+              "tone": "purple"
+            }
+          ]
+        },
+        {
+          "title": "用完整句意核對答案",
+          "narration": "核對答案：C｜thirty dollars。NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜thirty dollars",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜thirty dollars",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "thirty eggs, three dollars, thirty dollars, thirteen dollars",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "thirty eggs",
+          "correct": false,
+          "reason": "thirty eggs 是「三十顆蛋」，把金額單位錯換成食物；NT$30 應說 thirty dollars。"
+        },
+        {
+          "id": "B",
+          "text": "three dollars",
+          "correct": false,
+          "reason": "three dollars 是 3 元，不是 30 元；thirty 表示 30。"
+        },
+        {
+          "id": "C",
+          "text": "thirty dollars",
+          "correct": true,
+          "reason": "NT$30 表示 thirty dollars，需留意 thirty 與 thirteen 的差別。"
+        },
+        {
+          "id": "D",
+          "text": "thirteen dollars",
+          "correct": false,
+          "reason": "thirteen 是 13，與 thirty（30）不同；注意 -teen 與 -ty 的數字差異。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q011",
@@ -743,9 +1593,9 @@
       ],
       "whyCorrect": "45 加 25 等於 70，因此總價為 NT$70。",
       "wrongOptionsReason": {
-        "A": "金額換算錯誤：「NT$90」與題目數字加減乘算出的結果不合；正確金額為「NT$70」（45 加 25 等於 70，因此總價為 NT$70。）。",
-        "B": "金額換算錯誤：「NT$60」與題目數字加減乘算出的結果不合；正確金額為「NT$70」（45 加 25 等於 70，因此總價為 NT$70。）。",
-        "D": "金額換算錯誤：「NT$80」與題目數字加減乘算出的結果不合；正確金額為「NT$70」（45 加 25 等於 70，因此總價為 NT$70。）。"
+        "A": "選項 NT$90 的金額是 90 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "B": "選項 NT$60 的金額是 60 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "D": "選項 NT$80 的金額是 80 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
       },
       "similarQuestion": {
         "prompt": "A banana is NT$15 and milk is NT$25. How much are they in all?",
@@ -766,12 +1616,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "A salad is 45 dollars and a juice is 25 dollars. How much are they together?"
+    "audioText": "A salad is 45 dollars and a juice is 25 dollars. How much are they together?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "價格理解",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "A salad is NT$45 and a juice is NT$25. How much are they together?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "A salad is NT$45 and a juice is NT$25. How much are they together?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "A salad is 45 dollars and a juice is 25 dollars. How much are they together?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "將兩個金額相加：45＋25＝70。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "將兩個金額相加：45＋25＝70。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜NT$70。45 加 25 等於 70，因此總價為 NT$70。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜NT$70",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "45 加 25 等於 70，因此總價為 NT$70。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜NT$70",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "A salad is 45 dollars and a juice is 25 dollars. How much are they together?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "NT$90",
+          "correct": false,
+          "reason": "選項 NT$90 的金額是 90 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "B",
+          "text": "NT$60",
+          "correct": false,
+          "reason": "選項 NT$60 的金額是 60 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "C",
+          "text": "NT$70",
+          "correct": true,
+          "reason": "45 加 25 等於 70，因此總價為 NT$70。"
+        },
+        {
+          "id": "D",
+          "text": "NT$80",
+          "correct": false,
+          "reason": "選項 NT$80 的金額是 80 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q012",
@@ -813,9 +1753,9 @@
       ],
       "whyCorrect": "香蕉15元，蘋果20元；15＜20，所以香蕉較便宜。",
       "wrongOptionsReason": {
-        "A": "「the apple」與題目語境、單字意義或對話邏輯不合；依據句意與文法（香蕉15元，蘋果20元；15＜20，所以香蕉較便宜。），應選「the banana」。",
-        "C": "「They cost the same」與題目語境、單字意義或對話邏輯不合；依據句意與文法（香蕉15元，蘋果20元；15＜20，所以香蕉較便宜。），應選「the banana」。",
-        "D": "「There is not enough information」與題目語境、單字意義或對話邏輯不合；依據句意與文法（香蕉15元，蘋果20元；15＜20，所以香蕉較便宜。），應選「the banana」。"
+        "A": "蘋果是 NT$20，香蕉是 NT$15；把較高的 20 元選成較便宜，大小比較方向顛倒了。",
+        "C": "兩種水果價格分別是 15 元和 20 元，並不相同；差 5 元，香蕉較便宜。",
+        "D": "題目已提供香蕉和蘋果的明確價格，資訊足以比較；不需要額外資料就能判斷香蕉便宜。"
       },
       "similarQuestion": {
         "prompt": "A cookie is NT$18, and a bread roll is NT$28. Which item is cheaper?",
@@ -836,12 +1776,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "A banana costs 15 dollars and an apple costs 20 dollars. Which fruit is cheaper?"
+    "audioText": "A banana costs 15 dollars and an apple costs 20 dollars. Which fruit is cheaper?",
+    "learningAnimation": {
+      "scene": "english-sentence",
+      "title": "把句型中的關鍵位置排清楚",
+      "concept": "價格比較",
+      "stages": [
+        {
+          "title": "先找問句中的主詞與關鍵詞",
+          "narration": "A banana costs NT$15 and an apple costs NT$20. Which fruit is cheaper?",
+          "nodes": [
+            {
+              "label": "題目句型",
+              "text": "A banana costs NT$15 and an apple costs NT$20. Which fruit is cheaper?",
+              "tone": "blue"
+            },
+            {
+              "label": "學習焦點",
+              "text": "價格比較",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把句型位置和語意連起來",
+          "narration": "因為15＜20，香蕉較便宜。",
+          "nodes": [
+            {
+              "label": "句型依據",
+              "text": "因為15＜20，香蕉較便宜。",
+              "tone": "purple"
+            }
+          ]
+        },
+        {
+          "title": "用完整句意核對答案",
+          "narration": "核對答案：B｜the banana。香蕉15元，蘋果20元；15＜20，所以香蕉較便宜。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜the banana",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "香蕉15元，蘋果20元；15＜20，所以香蕉較便宜。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜the banana",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "A banana costs 15 dollars and an apple costs 20 dollars. Which fruit is cheaper?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "the apple",
+          "correct": false,
+          "reason": "蘋果是 NT$20，香蕉是 NT$15；把較高的 20 元選成較便宜，大小比較方向顛倒了。"
+        },
+        {
+          "id": "B",
+          "text": "the banana",
+          "correct": true,
+          "reason": "香蕉15元，蘋果20元；15＜20，所以香蕉較便宜。"
+        },
+        {
+          "id": "C",
+          "text": "They cost the same",
+          "correct": false,
+          "reason": "兩種水果價格分別是 15 元和 20 元，並不相同；差 5 元，香蕉較便宜。"
+        },
+        {
+          "id": "D",
+          "text": "There is not enough information",
+          "correct": false,
+          "reason": "題目已提供香蕉和蘋果的明確價格，資訊足以比較；不需要額外資料就能判斷香蕉便宜。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q013",
@@ -884,9 +1909,9 @@
       ],
       "whyCorrect": "100－85＝15，因此找回 NT$15。",
       "wrongOptionsReason": {
-        "A": "金額換算錯誤：「NT$25」與題目數字加減乘算出的結果不合；正確金額為「NT$15」（100－85＝15，因此找回 NT$15。）。",
-        "B": "金額換算錯誤：「NT$20」與題目數字加減乘算出的結果不合；正確金額為「NT$15」（100－85＝15，因此找回 NT$15。）。",
-        "D": "金額換算錯誤：「NT$10」與題目數字加減乘算出的結果不合；正確金額為「NT$15」（100－85＝15，因此找回 NT$15。）。"
+        "A": "選項 NT$25 的金額是 25 元；題目正確計算結果為 15 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "B": "選項 NT$20 的金額是 20 元；題目正確計算結果為 15 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "D": "選項 NT$10 的金額是 10 元；題目正確計算結果為 15 元，因此金額不符。請依題目重新加總、比較或找零。"
       },
       "similarQuestion": {
         "prompt": "You pay NT$50 for a hot dog that costs NT$35. How much change do you get?",
@@ -907,12 +1932,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "A meal costs 85 dollars. You have 100 dollars. How much money is left?"
+    "audioText": "A meal costs 85 dollars. You have 100 dollars. How much money is left?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "價格比較",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "A meal costs NT$85. You have NT$100. How much money is left?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "A meal costs NT$85. You have NT$100. How much money is left?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "A meal costs 85 dollars. You have 100 dollars. How much money is left?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "用 100－85 計算找零。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "用 100－85 計算找零。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜NT$15。100－85＝15，因此找回 NT$15。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜NT$15",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "100－85＝15，因此找回 NT$15。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜NT$15",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "A meal costs 85 dollars. You have 100 dollars. How much money is left?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "NT$25",
+          "correct": false,
+          "reason": "選項 NT$25 的金額是 25 元；題目正確計算結果為 15 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "B",
+          "text": "NT$20",
+          "correct": false,
+          "reason": "選項 NT$20 的金額是 20 元；題目正確計算結果為 15 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "C",
+          "text": "NT$15",
+          "correct": true,
+          "reason": "100－85＝15，因此找回 NT$15。"
+        },
+        {
+          "id": "D",
+          "text": "NT$10",
+          "correct": false,
+          "reason": "選項 NT$10 的金額是 10 元；題目正確計算結果為 15 元，因此金額不符。請依題目重新加總、比較或找零。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q014",
@@ -955,9 +2070,9 @@
       ],
       "whyCorrect": "30 大於 25 與 12，因此 rice 最貴。",
       "wrongOptionsReason": {
-        "B": "文法或搭配有誤：「milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「rice」（30 大於 25 與 12，因此 rice 最貴。）。",
-        "C": "「all cost the same」與題目語境、單字意義或對話邏輯不合；依據句意與文法（30 大於 25 與 12，因此 rice 最貴。），應選「rice」。",
-        "D": "文法或搭配有誤：「egg」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「rice」（30 大於 25 與 12，因此 rice 最貴。）。"
+        "B": "牛奶是 NT$25，米飯是 NT$30；25 小於 30，所以牛奶不是最貴的品項。",
+        "C": "米飯 30 元、雞蛋 12 元、牛奶 25 元，價格不同；最高的是 30 元的米飯。",
+        "D": "雞蛋只要 12 元，比米飯 30 元及牛奶 25 元都便宜，不是最貴品項。"
       },
       "similarQuestion": {
         "prompt": "Menu: tea NT$20, salad NT$50, soup NT$35. Which item is the cheapest (最便宜)?",
@@ -978,12 +2093,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Rice is 30 dollars, an egg is 12 dollars, and milk is 25 dollars."
+    "audioText": "Rice is 30 dollars, an egg is 12 dollars, and milk is 25 dollars.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "菜單判讀",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "The menu says: rice NT$30, egg NT$12, milk NT$25. Which item is the most expensive?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "The menu says: rice NT$30, egg NT$12, milk NT$25. Which item is the most expensive?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "Rice is 30 dollars, an egg is 12 dollars, and milk is 25 dollars.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "30 大於 25 與 12，因此 rice 最貴。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "30 大於 25 與 12，因此 rice 最貴。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜rice。30 大於 25 與 12，因此 rice 最貴。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜rice",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "30 大於 25 與 12，因此 rice 最貴。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜rice",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Rice is 30 dollars, an egg is 12 dollars, and milk is 25 dollars.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "rice",
+          "correct": true,
+          "reason": "30 大於 25 與 12，因此 rice 最貴。"
+        },
+        {
+          "id": "B",
+          "text": "milk",
+          "correct": false,
+          "reason": "牛奶是 NT$25，米飯是 NT$30；25 小於 30，所以牛奶不是最貴的品項。"
+        },
+        {
+          "id": "C",
+          "text": "all cost the same",
+          "correct": false,
+          "reason": "米飯 30 元、雞蛋 12 元、牛奶 25 元，價格不同；最高的是 30 元的米飯。"
+        },
+        {
+          "id": "D",
+          "text": "egg",
+          "correct": false,
+          "reason": "雞蛋只要 12 元，比米飯 30 元及牛奶 25 元都便宜，不是最貴品項。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q015",
@@ -1026,9 +2231,9 @@
       ],
       "whyCorrect": "只有 bread NT$28 + apple NT$15 = NT$43 ≤ NT$50，是唯一買得起的組合。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「bread and milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「bread and apple」（麵包 28 元加蘋果 15 元共 43 元，在 50 元預算內；牛奶加蘋果 53 元、麵包加牛奶 66 元皆超出預算。）。",
-        "B": "文法或搭配有誤：「milk and apple」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「bread and apple」（麵包 28 元加蘋果 15 元共 43 元，在 50 元預算內；牛奶加蘋果 53 元、麵包加牛奶 66 元皆超出預算。）。",
-        "D": "「all three foods」與題目語境、單字意義或對話邏輯不合；依據句意與文法（麵包 28 元加蘋果 15 元共 43 元，在 50 元預算內；牛奶加蘋果 53 元、麵包加牛奶 66 元皆超出預算。），應選「bread and apple」。"
+        "A": "麵包 28 元加牛奶 38 元共 66 元，超過 50 元預算。",
+        "B": "牛奶 38 元加蘋果 15 元共 53 元，比 50 元多 3 元，無法負擔。",
+        "D": "三樣合計 28+38+15=81 元，超過 50 元；麵包加蘋果才是 43 元。"
       },
       "similarQuestion": {
         "prompt": "You have NT$60. Egg is NT$15, toast is NT$35, milk is NT$30. Which TWO items can you buy together within budget?",
@@ -1049,12 +2254,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "You have 50 dollars. Bread is 28, milk is 38, and an apple is 15."
+    "audioText": "You have 50 dollars. Bread is 28, milk is 38, and an apple is 15.",
+    "learningAnimation": {
+      "scene": "english-sentence",
+      "title": "把句型中的關鍵位置排清楚",
+      "concept": "預算選擇",
+      "stages": [
+        {
+          "title": "先找問句中的主詞與關鍵詞",
+          "narration": "You have NT$50. Which combination can you afford: bread NT$28, milk NT$38, apple NT$15?",
+          "nodes": [
+            {
+              "label": "題目句型",
+              "text": "You have NT$50. Which combination can you afford: bread NT$28, milk NT$38, apple NT$15?",
+              "tone": "blue"
+            },
+            {
+              "label": "學習焦點",
+              "text": "預算選擇",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把句型位置和語意連起來",
+          "narration": "計算 bread + milk：28 + 38 = 66 元（超過 50 元）。",
+          "nodes": [
+            {
+              "label": "句型依據",
+              "text": "計算 bread + milk：28 + 38 = 66 元（超過 50 元）。",
+              "tone": "purple"
+            }
+          ]
+        },
+        {
+          "title": "用完整句意核對答案",
+          "narration": "核對答案：C｜bread and apple。只有 bread NT$28 + apple NT$15 = NT$43 ≤ NT$50，是唯一買得起的組合。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜bread and apple",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "只有 bread NT$28 + apple NT$15 = NT$43 ≤ NT$50，是唯一買得起的組合。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜bread and apple",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "You have 50 dollars. Bread is 28, milk is 38, and an apple is 15.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "bread and milk",
+          "correct": false,
+          "reason": "麵包 28 元加牛奶 38 元共 66 元，超過 50 元預算。"
+        },
+        {
+          "id": "B",
+          "text": "milk and apple",
+          "correct": false,
+          "reason": "牛奶 38 元加蘋果 15 元共 53 元，比 50 元多 3 元，無法負擔。"
+        },
+        {
+          "id": "C",
+          "text": "bread and apple",
+          "correct": true,
+          "reason": "只有 bread NT$28 + apple NT$15 = NT$43 ≤ NT$50，是唯一買得起的組合。"
+        },
+        {
+          "id": "D",
+          "text": "all three foods",
+          "correct": false,
+          "reason": "三樣合計 28+38+15=81 元，超過 50 元；麵包加蘋果才是 43 元。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q016",
@@ -1097,9 +2387,9 @@
       ],
       "whyCorrect": "水果杯35元，糖果包30元；35＞30，因此水果杯較貴。",
       "wrongOptionsReason": {
-        "A": "「the candy pack」與題目語境、單字意義或對話邏輯不合；依據句意與文法（水果杯35元，糖果包30元；35＞30，因此水果杯較貴。），應選「the fruit cup」。",
-        "C": "「They cost the same」與題目語境、單字意義或對話邏輯不合；依據句意與文法（水果杯35元，糖果包30元；35＞30，因此水果杯較貴。），應選「the fruit cup」。",
-        "D": "「Neither item has a price」與題目語境、單字意義或對話邏輯不合；依據句意與文法（水果杯35元，糖果包30元；35＞30，因此水果杯較貴。），應選「the fruit cup」。"
+        "A": "糖果包 30 元，水果杯 35 元；30 比 35 少，因此糖果不是較貴的品項。",
+        "C": "水果杯 35 元、糖果包 30 元，相差 5 元，不是同價。",
+        "D": "題目已清楚列出兩項價格（35 元與 30 元），可以直接比較，不是沒有標價。"
       },
       "similarQuestion": {
         "prompt": "A bowl of fruit is NT$45 and a juice box is NT$20. Which one is more expensive?",
@@ -1120,12 +2410,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "A fruit cup costs 35 dollars and a candy pack costs 30 dollars."
+    "audioText": "A fruit cup costs 35 dollars and a candy pack costs 30 dollars.",
+    "learningAnimation": {
+      "scene": "english-sentence",
+      "title": "把句型中的關鍵位置排清楚",
+      "concept": "健康與價格",
+      "stages": [
+        {
+          "title": "先找問句中的主詞與關鍵詞",
+          "narration": "A fruit cup costs NT$35 and a candy pack costs NT$30. Which item costs more?",
+          "nodes": [
+            {
+              "label": "題目句型",
+              "text": "A fruit cup costs NT$35 and a candy pack costs NT$30. Which item costs more?",
+              "tone": "blue"
+            },
+            {
+              "label": "學習焦點",
+              "text": "健康與價格",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把句型位置和語意連起來",
+          "narration": "35＞30，所以水果杯較貴。",
+          "nodes": [
+            {
+              "label": "句型依據",
+              "text": "35＞30，所以水果杯較貴。",
+              "tone": "purple"
+            }
+          ]
+        },
+        {
+          "title": "用完整句意核對答案",
+          "narration": "核對答案：B｜the fruit cup。水果杯35元，糖果包30元；35＞30，因此水果杯較貴。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜the fruit cup",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "水果杯35元，糖果包30元；35＞30，因此水果杯較貴。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜the fruit cup",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "A fruit cup costs 35 dollars and a candy pack costs 30 dollars.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "the candy pack",
+          "correct": false,
+          "reason": "糖果包 30 元，水果杯 35 元；30 比 35 少，因此糖果不是較貴的品項。"
+        },
+        {
+          "id": "B",
+          "text": "the fruit cup",
+          "correct": true,
+          "reason": "水果杯35元，糖果包30元；35＞30，因此水果杯較貴。"
+        },
+        {
+          "id": "C",
+          "text": "They cost the same",
+          "correct": false,
+          "reason": "水果杯 35 元、糖果包 30 元，相差 5 元，不是同價。"
+        },
+        {
+          "id": "D",
+          "text": "Neither item has a price",
+          "correct": false,
+          "reason": "題目已清楚列出兩項價格（35 元與 30 元），可以直接比較，不是沒有標價。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q017",
@@ -1168,9 +2543,9 @@
       ],
       "whyCorrect": "每份 40 元，兩份為 40×2＝80 元。",
       "wrongOptionsReason": {
-        "A": "金額換算錯誤：「NT$60」與題目數字加減乘算出的結果不合；正確金額為「NT$80」（每份 40 元，兩份為 40×2＝80 元。）。",
-        "B": "金額換算錯誤：「NT$70」與題目數字加減乘算出的結果不合；正確金額為「NT$80」（每份 40 元，兩份為 40×2＝80 元。）。",
-        "C": "金額換算錯誤：「NT$100」與題目數字加減乘算出的結果不合；正確金額為「NT$80」（每份 40 元，兩份為 40×2＝80 元。）。"
+        "A": "選項 NT$60 的金額是 60 元；題目正確計算結果為 80 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "B": "選項 NT$70 的金額是 70 元；題目正確計算結果為 80 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "C": "選項 NT$100 的金額是 100 元；題目正確計算結果為 80 元，因此金額不符。請依題目重新加總、比較或找零。"
       },
       "similarQuestion": {
         "prompt": "One box of cookies is NT$35. How much do TWO boxes cost?",
@@ -1191,12 +2566,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "One egg sandwich costs 40 dollars. How much do two sandwiches cost?"
+    "audioText": "One egg sandwich costs 40 dollars. How much do two sandwiches cost?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "數量與價格",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "One egg sandwich costs NT$40. How much do two sandwiches cost?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "One egg sandwich costs NT$40. How much do two sandwiches cost?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "One egg sandwich costs 40 dollars. How much do two sandwiches cost?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "數量是 2 份，因此 40×2＝80。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "數量是 2 份，因此 40×2＝80。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：D｜NT$80。每份 40 元，兩份為 40×2＝80 元。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜NT$80",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "每份 40 元，兩份為 40×2＝80 元。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜NT$80",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "One egg sandwich costs 40 dollars. How much do two sandwiches cost?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "NT$60",
+          "correct": false,
+          "reason": "選項 NT$60 的金額是 60 元；題目正確計算結果為 80 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "B",
+          "text": "NT$70",
+          "correct": false,
+          "reason": "選項 NT$70 的金額是 70 元；題目正確計算結果為 80 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "C",
+          "text": "NT$100",
+          "correct": false,
+          "reason": "選項 NT$100 的金額是 100 元；題目正確計算結果為 80 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "D",
+          "text": "NT$80",
+          "correct": true,
+          "reason": "每份 40 元，兩份為 40×2＝80 元。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q018",
@@ -1206,7 +2671,7 @@
     "knowledgePointName": "情境推論",
     "difficulty": "challenge",
     "type": "singleChoice",
-    "question": "At a market, which basket matches both “eat healthy food” and “animal-friendly farming”?",
+    "question": "At a market, which basket combines a variety of healthy foods with eggs labelled cage-free?",
     "media": null,
     "options": [
       {
@@ -1229,18 +2694,19 @@
     "answer": {
       "correctOptionId": "A"
     },
-    "hint": "同時兼顧健康飲食（蔬果穀類）與動物友善放牧／非籠飼（cage-free）農牧產品。",
+    "hint": "同時檢查兩個條件：食物是否多樣均衡，以及雞蛋標示是否為 cage-free（非籠飼）。非籠飼不代表一定能到戶外活動。",
     "explanation": {
-      "summary": "蔬菜、水果、全穀麵包兼顧均衡營養，而 cage-free eggs（非籠飼／友善放牧雞蛋）體現對農場動物的友善飼養。",
+      "summary": "The basket includes vegetables, fruit, and whole-grain bread, and the eggs are labelled cage-free. Cage-free describes a housing label; by itself, it does not guarantee outdoor access or every aspect of animal welfare.",
       "steps": [
-        "先找出均衡健康食材：vegetables、fruit、whole-grain bread。",
-        "再檢查友善飼養線索：cage-free eggs 代表給母雞較寬敞友善的生活環境。"
+        "Identify the healthy food choices in the basket.",
+        "Check whether the eggs are labelled cage-free.",
+        "Only basket A meets both conditions."
       ],
-      "whyCorrect": "均衡天然食物搭配友善放牧雞蛋，同時符合健康飲食與動物福利兩大主題。",
+      "whyCorrect": "The basket includes vegetables, fruit, and whole-grain bread, and the eggs are labelled cage-free. Cage-free describes a housing label; by itself, it does not guarantee outdoor access or every aspect of animal welfare.",
       "wrongOptionsReason": {
-        "B": "「only fried chips and three bottles of soda」與題目語境、單字意義或對話邏輯不合；依據句意與文法（蔬菜、水果、全穀麵包兼顧均衡營養，而 cage-free eggs（非籠飼／友善放牧雞蛋）體現對農場動物的友善飼養。），應選「vegetables, fruit, whole-grain bread, and cage-free eggs」。",
-        "C": "「chocolate cake and candy bars for every meal」與題目語境、單字意義或對話邏輯不合；依據句意與文法（蔬菜、水果、全穀麵包兼顧均衡營養，而 cage-free eggs（非籠飼／友善放牧雞蛋）體現對農場動物的友善飼養。），應選「vegetables, fruit, whole-grain bread, and cage-free eggs」。",
-        "D": "「iced cola and sugary cookies without any fruit」與題目語境、單字意義或對話邏輯不合；依據句意與文法（蔬菜、水果、全穀麵包兼顧均衡營養，而 cage-free eggs（非籠飼／友善放牧雞蛋）體現對農場動物的友善飼養。），應選「vegetables, fruit, whole-grain bread, and cage-free eggs」。"
+        "B": "選項「only fried chips and three bottles of soda」未同時考慮動物的生活需求與照護；友善飼養應提供適當空間、環境和照顧。",
+        "C": "選項「chocolate cake and candy bars for every meal」未同時考慮動物的生活需求與照護；友善飼養應提供適當空間、環境和照顧。",
+        "D": "選項「iced cola and sugary cookies without any fruit」未同時考慮動物的生活需求與照護；友善飼養應提供適當空間、環境和照顧。"
       },
       "similarQuestion": {
         "prompt": "Sam wants a healthy lunch that also supports animal-friendly farming. What can he choose?",
@@ -1255,18 +2721,108 @@
           }
         ],
         "correctOptionId": "B",
-        "feedback": "蔬果全穀加上動物友善雞蛋既健康又落實友善農業。"
+        "feedback": "蔬果、穀類等多樣食物有助於均衡飲食；cage-free 指非籠飼，不代表一定有戶外活動。"
       }
     },
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "We choose vegetables, fruit, bread, and animal-friendly eggs."
+    "audioText": "We choose vegetables, fruit, whole-grain bread, and eggs from a cage-free farm.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "情境推論",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "At a market, which basket combines a variety of healthy foods with eggs labelled cage-free?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "At a market, which basket combines a variety of healthy foods with eggs labelled cage-free?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "We choose vegetables, fruit, whole-grain bread, and eggs from a cage-free farm.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "Check whether the eggs are labelled cage-free.",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "Check whether the eggs are labelled cage-free.",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜vegetables, fruit, whole-grain bread, and cage-free eggs。The basket includes vegetables, fruit, and whole-grain bread, and the eggs are labelled cage-free. Cage-free describes a housing label; by itself, it does not guarantee outdoor…",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜vegetables, fruit, whole-grain bread, and cage-free eggs",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "The basket includes vegetables, fruit, and whole-grain bread, and the eggs are labelled cage-free. Cage-free describes a housing label; by itself, it does not guarantee outdoor access or every aspect of animal…",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜vegetables, fruit, whole-grain bread, and cage-free eggs",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "We choose vegetables, fruit, whole-grain bread, and eggs from a cage-free farm.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "vegetables, fruit, whole-grain bread, and cage-free eggs",
+          "correct": true,
+          "reason": "The basket includes vegetables, fruit, and whole-grain bread, and the eggs are labelled cage-free. Cage-free describes a housing label; by itself, it does not guarantee outdoor access or every aspect of animal welfare."
+        },
+        {
+          "id": "B",
+          "text": "only fried chips and three bottles of soda",
+          "correct": false,
+          "reason": "選項「only fried chips and three bottles of soda」未同時考慮動物的生活需求與照護；友善飼養應提供適當空間、環境和照顧。"
+        },
+        {
+          "id": "C",
+          "text": "chocolate cake and candy bars for every meal",
+          "correct": false,
+          "reason": "選項「chocolate cake and candy bars for every meal」未同時考慮動物的生活需求與照護；友善飼養應提供適當空間、環境和照顧。"
+        },
+        {
+          "id": "D",
+          "text": "iced cola and sugary cookies without any fruit",
+          "correct": false,
+          "reason": "選項「iced cola and sugary cookies without any fruit」未同時考慮動物的生活需求與照護；友善飼養應提供適當空間、環境和照顧。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q019",
@@ -1309,9 +2865,9 @@
       ],
       "whyCorrect": "28＋25＋15＝68 元，超過 60 元預算，因此不能再買蘋果。",
       "wrongOptionsReason": {
-        "B": "金額換算錯誤：「Yes. The total is NT$58.」與題目數字加減乘算出的結果不合；正確金額為「No. The total is NT$68.」（28＋25＋15＝68 元，超過 60 元預算，因此不能再買蘋果。）。",
-        "C": "金額換算錯誤：「No. The total is NT$78.」與題目數字加減乘算出的結果不合；正確金額為「No. The total is NT$68.」（28＋25＋15＝68 元，超過 60 元預算，因此不能再買蘋果。）。",
-        "D": "金額換算錯誤：「Yes. The total is NT$60.」與題目數字加減乘算出的結果不合；正確金額為「No. The total is NT$68.」（28＋25＋15＝68 元，超過 60 元預算，因此不能再買蘋果。）。"
+        "B": "選項 Yes. The total is NT$58. 的金額是 58 元；題目正確計算結果為 68 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "C": "選項 No. The total is NT$78. 的金額是 78 元；題目正確計算結果為 68 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "D": "選項 Yes. The total is NT$60. 的金額是 60 元；題目正確計算結果為 68 元，因此金額不符。請依題目重新加總、比較或找零。"
       },
       "similarQuestion": {
         "prompt": "You have NT$70. You want soup (NT$40) and salad (NT$45). Can you buy both?",
@@ -1332,12 +2888,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "You have 60 dollars. Bread is 28 dollars and milk is 25 dollars. Can you also buy an apple for 15 dollars?"
+    "audioText": "You have 60 dollars. Bread is 28 dollars and milk is 25 dollars. Can you also buy an apple for 15 dollars?",
+    "learningAnimation": {
+      "scene": "english-sentence",
+      "title": "把句型中的關鍵位置排清楚",
+      "concept": "綜合應用",
+      "stages": [
+        {
+          "title": "先找問句中的主詞與關鍵詞",
+          "narration": "You have NT$60. You buy bread for NT$28 and milk for NT$25. Can you also buy an apple for NT$15?",
+          "nodes": [
+            {
+              "label": "題目句型",
+              "text": "You have NT$60. You buy bread for NT$28 and milk for NT$25. Can you also buy an apple for NT$15?",
+              "tone": "blue"
+            },
+            {
+              "label": "學習焦點",
+              "text": "綜合應用",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把句型位置和語意連起來",
+          "narration": "先將三項價格相加：28＋25＋15。",
+          "nodes": [
+            {
+              "label": "句型依據",
+              "text": "先將三項價格相加：28＋25＋15。",
+              "tone": "purple"
+            }
+          ]
+        },
+        {
+          "title": "用完整句意核對答案",
+          "narration": "核對答案：A｜No. The total is NT$68.。28＋25＋15＝68 元，超過 60 元預算，因此不能再買蘋果。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜No. The total is NT$68.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "28＋25＋15＝68 元，超過 60 元預算，因此不能再買蘋果。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜No. The total is NT$68.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "You have 60 dollars. Bread is 28 dollars and milk is 25 dollars. Can you also buy an apple for 15 dollars?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "No. The total is NT$68.",
+          "correct": true,
+          "reason": "28＋25＋15＝68 元，超過 60 元預算，因此不能再買蘋果。"
+        },
+        {
+          "id": "B",
+          "text": "Yes. The total is NT$58.",
+          "correct": false,
+          "reason": "選項 Yes. The total is NT$58. 的金額是 58 元；題目正確計算結果為 68 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "C",
+          "text": "No. The total is NT$78.",
+          "correct": false,
+          "reason": "選項 No. The total is NT$78. 的金額是 78 元；題目正確計算結果為 68 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "D",
+          "text": "Yes. The total is NT$60.",
+          "correct": false,
+          "reason": "選項 Yes. The total is NT$60. 的金額是 60 元；題目正確計算結果為 68 元，因此金額不符。請依題目重新加總、比較或找零。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U04-Q020",
@@ -1380,9 +3021,9 @@
       ],
       "whyCorrect": "每顆蘋果 20 元，兩顆共 20×2＝40 元。",
       "wrongOptionsReason": {
-        "A": "金額換算錯誤：「NT$60」與題目數字加減乘算出的結果不合；正確金額為「NT$40」（每顆蘋果 20 元，兩顆共 20×2＝40 元。）。",
-        "C": "金額換算錯誤：「NT$30」與題目數字加減乘算出的結果不合；正確金額為「NT$40」（每顆蘋果 20 元，兩顆共 20×2＝40 元。）。",
-        "D": "金額換算錯誤：「NT$20」與題目數字加減乘算出的結果不合；正確金額為「NT$40」（每顆蘋果 20 元，兩顆共 20×2＝40 元。）。"
+        "A": "選項 NT$60 的金額是 60 元；題目正確計算結果為 40 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "C": "選項 NT$30 的金額是 30 元；題目正確計算結果為 40 元，因此金額不符。請依題目重新加總、比較或找零。",
+        "D": "選項 NT$20 的金額是 20 元；題目正確計算結果為 40 元，因此金額不符。請依題目重新加總、比較或找零。"
       },
       "similarQuestion": {
         "prompt": "Three small apples cost NT$12 each. How much do all three cost?",
@@ -1403,11 +3044,101 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Two apples cost 20 dollars each. How much are they in all?"
+    "audioText": "Two apples cost 20 dollars each. How much are they in all?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "價格閱讀",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Two apples cost NT$20 each. How much are they in all?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Two apples cost NT$20 each. How much are they in all?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "Two apples cost 20 dollars each. How much are they in all?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "買兩顆：20×2＝40。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "買兩顆：20×2＝40。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：B｜NT$40。每顆蘋果 20 元，兩顆共 20×2＝40 元。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜NT$40",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "每顆蘋果 20 元，兩顆共 20×2＝40 元。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜NT$40",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Two apples cost 20 dollars each. How much are they in all?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "NT$60",
+          "correct": false,
+          "reason": "選項 NT$60 的金額是 60 元；題目正確計算結果為 40 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "B",
+          "text": "NT$40",
+          "correct": true,
+          "reason": "每顆蘋果 20 元，兩顆共 20×2＝40 元。"
+        },
+        {
+          "id": "C",
+          "text": "NT$30",
+          "correct": false,
+          "reason": "選項 NT$30 的金額是 30 元；題目正確計算結果為 40 元，因此金額不符。請依題目重新加總、比較或找零。"
+        },
+        {
+          "id": "D",
+          "text": "NT$20",
+          "correct": false,
+          "reason": "選項 NT$20 的金額是 20 元；題目正確計算結果為 40 元，因此金額不符。請依題目重新加總、比較或找零。"
+        }
+      ]
+    }
   }
 ]

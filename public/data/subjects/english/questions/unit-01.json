@@ -40,9 +40,9 @@
       ],
       "whyCorrect": "本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。",
       "wrongOptionsReason": {
-        "B": "「/ɔɪ/（如 boy）」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。），正確音標應選「/aɪ/（如 eye）」。",
-        "C": "「/aʊ/（如 cow）」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。），正確音標應選「/aɪ/（如 eye）」。",
-        "D": "「/i/（如 happy 的尾音）」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。），正確音標應選「/aɪ/（如 eye）」。"
+        "B": "單字 sky 的字尾／目標字母組合發 /aɪ/；選項 /ɔɪ/（如 boy） 所列的 /ɔɪ/ 與實際發音不同。",
+        "C": "單字 sky 的字尾／目標字母組合發 /aɪ/；選項 /aʊ/（如 cow） 所列的 /aʊ/ 與實際發音不同。",
+        "D": "單字 sky 的字尾／目標字母組合發 /aɪ/；選項 /i/（如 happy 的尾音） 所列的 /i/ 與實際發音不同。"
       },
       "similarQuestion": {
         "prompt": "Which single-syllable word ends with -y pronounced /aɪ/?",
@@ -63,12 +63,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "sky, cry, fly"
+    "audioText": "sky, cry, fly",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "字尾 -y 的 /aɪ/",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "單音節字 sky 的字尾 y 通常發什麼音？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "單音節字 sky 的字尾 y 通常發什麼音？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "sky",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：A｜/aɪ/（如 eye）。本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜/aɪ/（如 eye）",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜/aɪ/（如 eye）",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "sky",
+      "phonicsSound": "aɪ",
+      "phonicsSounds": [
+        "aɪ"
+      ],
+      "audioText": "sky, cry, fly",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "/aɪ/（如 eye）",
+          "correct": true,
+          "reason": "本課常見的例字包含 cry、fly、sky、spy 作為 -y 發 /aɪ/ 的例字。"
+        },
+        {
+          "id": "B",
+          "text": "/ɔɪ/（如 boy）",
+          "correct": false,
+          "reason": "單字 sky 的字尾／目標字母組合發 /aɪ/；選項 /ɔɪ/（如 boy） 所列的 /ɔɪ/ 與實際發音不同。"
+        },
+        {
+          "id": "C",
+          "text": "/aʊ/（如 cow）",
+          "correct": false,
+          "reason": "單字 sky 的字尾／目標字母組合發 /aɪ/；選項 /aʊ/（如 cow） 所列的 /aʊ/ 與實際發音不同。"
+        },
+        {
+          "id": "D",
+          "text": "/i/（如 happy 的尾音）",
+          "correct": false,
+          "reason": "單字 sky 的字尾／目標字母組合發 /aɪ/；選項 /i/（如 happy 的尾音） 所列的 /i/ 與實際發音不同。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q002",
@@ -111,9 +205,9 @@
       ],
       "whyCorrect": "shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。",
       "wrongOptionsReason": {
-        "A": "選項「baby」的發音、字母組合或拼寫方式與本題設定不同（shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。）；正確選項應為「shy」。",
-        "B": "選項「jelly」的發音、字母組合或拼寫方式與本題設定不同（shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。）；正確選項應為「shy」。",
-        "C": "選項「happy」的發音、字母組合或拼寫方式與本題設定不同（shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。）；正確選項應為「shy」。"
+        "A": "選項中的單字發音為：baby 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。",
+        "B": "選項中的單字發音為：jelly 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。",
+        "C": "選項中的單字發音為：happy 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
       },
       "similarQuestion": {
         "prompt": "In the word “fly”, what sound does the letter y make?",
@@ -134,12 +228,107 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "baby, jelly, happy, shy"
+    "audioText": "baby, jelly, happy, shy",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "字尾 -y 的 /aɪ/",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "下列哪一個字的字尾 y 發 /aɪ/？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "下列哪一個字的字尾 y 發 /aɪ/？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "shy",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：D｜shy。shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜shy",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜shy",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "shy",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "aɪ",
+        "i"
+      ],
+      "audioText": "baby, jelly, happy, shy",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "baby",
+          "correct": false,
+          "reason": "選項中的單字發音為：baby 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+        },
+        {
+          "id": "B",
+          "text": "jelly",
+          "correct": false,
+          "reason": "選項中的單字發音為：jelly 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+        },
+        {
+          "id": "C",
+          "text": "happy",
+          "correct": false,
+          "reason": "選項中的單字發音為：happy 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+        },
+        {
+          "id": "D",
+          "text": "shy",
+          "correct": true,
+          "reason": "shy 是單音節例字，字尾 y 發 /aɪ/；baby、happy、jelly 的字尾 y 常發 /i/。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q003",
@@ -182,9 +371,9 @@
       ],
       "whyCorrect": "本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。",
       "wrongOptionsReason": {
-        "A": "「/aɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。），正確音標應選「/i/（接近長 e 音）」。",
-        "B": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。），正確音標應選「/i/（接近長 e 音）」。",
-        "C": "「/aʊ/」的發音與本題目標字母或音節規則有別；依讀音規則（本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。），正確音標應選「/i/（接近長 e 音）」。"
+        "A": "單字 happy 的字尾／目標字母組合發 /i/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。",
+        "B": "單字 happy 的字尾／目標字母組合發 /i/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。",
+        "C": "單字 happy 的字尾／目標字母組合發 /i/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
       },
       "similarQuestion": {
         "prompt": "Which word has a final -y sound /i/, just like “happy”?",
@@ -205,12 +394,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "happy"
+    "audioText": "happy",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "字尾 -y 的 /i/",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "單字 happy 的字尾 y 通常發什麼音？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "單字 happy 的字尾 y 通常發什麼音？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "happy",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：D｜/i/（接近長 e 音）。本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜/i/（接近長 e 音）",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜/i/（接近長 e 音）",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "happy",
+      "phonicsSound": "i",
+      "phonicsSounds": [
+        "i"
+      ],
+      "audioText": "happy",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "/aɪ/",
+          "correct": false,
+          "reason": "單字 happy 的字尾／目標字母組合發 /i/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。"
+        },
+        {
+          "id": "B",
+          "text": "/ɔɪ/",
+          "correct": false,
+          "reason": "單字 happy 的字尾／目標字母組合發 /i/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。"
+        },
+        {
+          "id": "C",
+          "text": "/aʊ/",
+          "correct": false,
+          "reason": "單字 happy 的字尾／目標字母組合發 /i/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
+        },
+        {
+          "id": "D",
+          "text": "/i/（接近長 e 音）",
+          "correct": true,
+          "reason": "本課常見的例字包含 baby、happy、jelly、kitty 為多音節字尾 y 發 /i/ 的例字。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q004",
@@ -252,9 +535,9 @@
       ],
       "whyCorrect": "baby 是多音節字，字尾 y 常發 /i/。",
       "wrongOptionsReason": {
-        "A": "「/aɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（baby 是多音節字，字尾 y 常發 /i/。），正確音標應選「/i/（接近長 e 音）」。",
-        "B": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（baby 是多音節字，字尾 y 常發 /i/。），正確音標應選「/i/（接近長 e 音）」。",
-        "D": "「/aʊ/」的發音與本題目標字母或音節規則有別；依讀音規則（baby 是多音節字，字尾 y 常發 /i/。），正確音標應選「/i/（接近長 e 音）」。"
+        "A": "單字 baby 的字尾／目標字母組合發 /i/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。",
+        "B": "單字 baby 的字尾／目標字母組合發 /i/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。",
+        "D": "單字 baby 的字尾／目標字母組合發 /i/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
       },
       "similarQuestion": {
         "prompt": "In “jelly”, what vowel sound do you hear at the very end?",
@@ -275,12 +558,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "baby"
+    "audioText": "baby",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "字尾 -y 的 /i/",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "單字 baby 的字尾 y 通常發什麼音？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "單字 baby 的字尾 y 通常發什麼音？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "baby 是多音節字，字尾 y 常發 /i/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "baby",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "baby 是多音節字，字尾 y 常發 /i/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：C｜/i/（接近長 e 音）。baby 是多音節字，字尾 y 常發 /i/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜/i/（接近長 e 音）",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "baby 是多音節字，字尾 y 常發 /i/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜/i/（接近長 e 音）",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "baby",
+      "phonicsSound": "i",
+      "phonicsSounds": [
+        "i"
+      ],
+      "audioText": "baby",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "/aɪ/",
+          "correct": false,
+          "reason": "單字 baby 的字尾／目標字母組合發 /i/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。"
+        },
+        {
+          "id": "B",
+          "text": "/ɔɪ/",
+          "correct": false,
+          "reason": "單字 baby 的字尾／目標字母組合發 /i/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。"
+        },
+        {
+          "id": "C",
+          "text": "/i/（接近長 e 音）",
+          "correct": true,
+          "reason": "baby 是多音節字，字尾 y 常發 /i/。"
+        },
+        {
+          "id": "D",
+          "text": "/aʊ/",
+          "correct": false,
+          "reason": "單字 baby 的字尾／目標字母組合發 /i/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q005",
@@ -322,9 +699,9 @@
       ],
       "whyCorrect": "happy 可分為 hap-py，有兩個音節；fly 是一個音節。",
       "wrongOptionsReason": {
-        "A": "「fly 有兩個音節」與題目語境、單字意義或對話邏輯不合；依據句意與文法（happy 可分為 hap-py，有兩個音節；fly 是一個音節。），應選「happy 有兩個音節」。",
-        "B": "「兩個字都是一個音節」與題目語境、單字意義或對話邏輯不合；依據句意與文法（happy 可分為 hap-py，有兩個音節；fly 是一個音節。），應選「happy 有兩個音節」。",
-        "C": "「兩個字都是三個音節」與題目語境、單字意義或對話邏輯不合；依據句意與文法（happy 可分為 hap-py，有兩個音節；fly 是一個音節。），應選「happy 有兩個音節」。"
+        "A": "選項列出的單字音節數是：fly 有 1 個音節；依題目比較的單字音節數，不能把單音節與雙音節顛倒。",
+        "B": "fly 是單音節，但 happy 有兩個音節（hap-py）；把兩個字都判成一個音節，漏掉 happy 的第二個音節。",
+        "C": "fly 只有一個音節、happy 有兩個音節，兩個字都不是三音節；不能把字母數量當成音節數。"
       },
       "similarQuestion": {
         "prompt": "Which word contains TWO syllables?",
@@ -345,12 +722,104 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "fly, happy"
+    "audioText": "fly, happy",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "音節判斷",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "比較 fly 與 happy，哪個字的音節數比較多？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "比較 fly 與 happy，哪個字的音節數比較多？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "happy 可分為 hap-py，共兩個音節。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "happy",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "happy 可分為 hap-py，共兩個音節。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：D｜happy 有兩個音節。happy 可分為 hap-py，有兩個音節；fly 是一個音節。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜happy 有兩個音節",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "happy 可分為 hap-py，有兩個音節；fly 是一個音節。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜happy 有兩個音節",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "happy",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "fly, happy",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "fly 有兩個音節",
+          "correct": false,
+          "reason": "選項列出的單字音節數是：fly 有 1 個音節；依題目比較的單字音節數，不能把單音節與雙音節顛倒。"
+        },
+        {
+          "id": "B",
+          "text": "兩個字都是一個音節",
+          "correct": false,
+          "reason": "fly 是單音節，但 happy 有兩個音節（hap-py）；把兩個字都判成一個音節，漏掉 happy 的第二個音節。"
+        },
+        {
+          "id": "C",
+          "text": "兩個字都是三個音節",
+          "correct": false,
+          "reason": "fly 只有一個音節、happy 有兩個音節，兩個字都不是三音節；不能把字母數量當成音節數。"
+        },
+        {
+          "id": "D",
+          "text": "happy 有兩個音節",
+          "correct": true,
+          "reason": "happy 可分為 hap-py，有兩個音節；fly 是一個音節。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q006",
@@ -393,9 +862,9 @@
       ],
       "whyCorrect": "cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。",
       "wrongOptionsReason": {
-        "A": "選項「baby、kitty」的發音、字母組合或拼寫方式與本題設定不同（cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。）；正確選項應為「cry、sky」。",
-        "C": "選項「funny、sunny」的發音、字母組合或拼寫方式與本題設定不同（cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。）；正確選項應為「cry、sky」。",
-        "D": "選項「happy、jelly」的發音、字母組合或拼寫方式與本題設定不同（cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。）；正確選項應為「cry、sky」。"
+        "A": "選項中的單字發音為：baby 的目標發音為 /i/；kitty 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。",
+        "C": "選項中的單字發音為：funny 的目標發音為 /i/；sunny 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。",
+        "D": "選項中的單字發音為：happy 的目標發音為 /i/；jelly 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
       },
       "similarQuestion": {
         "prompt": "Which pair of words BOTH end with the /i/ sound?",
@@ -416,12 +885,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "baby, kitty, cry, sky, funny, sunny, happy, jelly"
+    "audioText": "baby, kitty, cry, sky, funny, sunny, happy, jelly",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "音節判斷",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "下列哪一組兩個字的字尾 y 都發 /aɪ/？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "下列哪一組兩個字的字尾 y 都發 /aɪ/？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "cry",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：B｜cry、sky。cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜cry、sky",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜cry、sky",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "cry",
+      "phonicsSound": "aɪ",
+      "phonicsSounds": [
+        "aɪ"
+      ],
+      "audioText": "baby, kitty, cry, sky, funny, sunny, happy, jelly",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "baby、kitty",
+          "correct": false,
+          "reason": "選項中的單字發音為：baby 的目標發音為 /i/；kitty 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+        },
+        {
+          "id": "B",
+          "text": "cry、sky",
+          "correct": true,
+          "reason": "cry 和 sky 都是單音節字，字尾 y 發 /aɪ/。"
+        },
+        {
+          "id": "C",
+          "text": "funny、sunny",
+          "correct": false,
+          "reason": "選項中的單字發音為：funny 的目標發音為 /i/；sunny 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+        },
+        {
+          "id": "D",
+          "text": "happy、jelly",
+          "correct": false,
+          "reason": "選項中的單字發音為：happy 的目標發音為 /i/；jelly 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q007",
@@ -464,9 +1027,9 @@
       ],
       "whyCorrect": "spy 是正確拼字，字尾 y 發 /aɪ/。",
       "wrongOptionsReason": {
-        "A": "選項「spue」的發音、字母組合或拼寫方式與本題設定不同（spy 是正確拼字，字尾 y 發 /aɪ/。）；正確選項應為「spy」。",
-        "B": "選項「spie」的發音、字母組合或拼寫方式與本題設定不同（spy 是正確拼字，字尾 y 發 /aɪ/。）；正確選項應為「spy」。",
-        "D": "選項「spoy」的發音、字母組合或拼寫方式與本題設定不同（spy 是正確拼字，字尾 y 發 /aɪ/。）；正確選項應為「spy」。"
+        "A": "spue 不是表示「間諜」的標準單字，而且結尾是 ue，不符合題目指定的字尾 y。",
+        "B": "spie 把 spy 的字母 y 改成 ie；這個拼法不是本題表示「間諜」的單字。",
+        "D": "spoy 多了字母 o，形成 oy 組合；本題正確拼字是 spy，只有 s-p-y 三個字母。"
       },
       "similarQuestion": {
         "prompt": "Which spelling correctly matches the action “哭泣” with final /aɪ/?",
@@ -487,10 +1050,104 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
+    },
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "拼字辨識",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "表示「間諜」且以字母 y 結尾的英文單字是哪一個？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "表示「間諜」且以字母 y 結尾的英文單字是哪一個？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "spy 是正確拼字，字尾 y 發 /aɪ/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "spy",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "spy 是正確拼字，字尾 y 發 /aɪ/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：C｜spy。spy 是正確拼字，字尾 y 發 /aɪ/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜spy",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "spy 是正確拼字，字尾 y 發 /aɪ/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜spy",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "spy",
+      "phonicsSound": "aɪ",
+      "phonicsSounds": [
+        "aɪ"
+      ],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "spue",
+          "correct": false,
+          "reason": "spue 不是表示「間諜」的標準單字，而且結尾是 ue，不符合題目指定的字尾 y。"
+        },
+        {
+          "id": "B",
+          "text": "spie",
+          "correct": false,
+          "reason": "spie 把 spy 的字母 y 改成 ie；這個拼法不是本題表示「間諜」的單字。"
+        },
+        {
+          "id": "C",
+          "text": "spy",
+          "correct": true,
+          "reason": "spy 是正確拼字，字尾 y 發 /aɪ/。"
+        },
+        {
+          "id": "D",
+          "text": "spoy",
+          "correct": false,
+          "reason": "spoy 多了字母 o，形成 oy 組合；本題正確拼字是 spy，只有 s-p-y 三個字母。"
+        }
+      ]
     }
   },
   {
@@ -534,9 +1191,9 @@
       ],
       "whyCorrect": "「果凍」的英文是 jelly，拼字為 j-e-l-l-y。",
       "wrongOptionsReason": {
-        "A": "「jely」與題目語境、單字意義或對話邏輯不合；依據句意與文法（「果凍」的英文是 jelly，拼字為 j-e-l-l-y。），應選「jelly」。",
-        "B": "「jellye」與題目語境、單字意義或對話邏輯不合；依據句意與文法（「果凍」的英文是 jelly，拼字為 j-e-l-l-y。），應選「jelly」。",
-        "D": "「jeliy」與題目語境、單字意義或對話邏輯不合；依據句意與文法（「果凍」的英文是 jelly，拼字為 j-e-l-l-y。），應選「jelly」。"
+        "A": "jely 少了一個 l；jelly 的字母 l 要連寫兩次，拼字是 j-e-l-l-y。",
+        "B": "jellye 在正確拼字 jelly 後多加了 e；這個字以 y 結尾，不再加 e。",
+        "D": "jeliy 把 jelly 中的第二個 l 誤寫成 i；正確字母順序是 j-e-l-l-y。"
       },
       "similarQuestion": {
         "prompt": "Choose the correct English spelling for「小貓咪」(ending with -y /i/):",
@@ -557,10 +1214,95 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
+    },
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "拼字辨識",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "What is the correct spelling of 「果凍」？",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "What is the correct spelling of 「果凍」？",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "完整拼字：j-e-l-l-y。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "完整拼字：j-e-l-l-y。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "拼字辨識",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：C｜jelly。「果凍」的英文是 jelly，拼字為 j-e-l-l-y。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜jelly",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "「果凍」的英文是 jelly，拼字為 j-e-l-l-y。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜jelly",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "jely",
+          "correct": false,
+          "reason": "jely 少了一個 l；jelly 的字母 l 要連寫兩次，拼字是 j-e-l-l-y。"
+        },
+        {
+          "id": "B",
+          "text": "jellye",
+          "correct": false,
+          "reason": "jellye 在正確拼字 jelly 後多加了 e；這個字以 y 結尾，不再加 e。"
+        },
+        {
+          "id": "C",
+          "text": "jelly",
+          "correct": true,
+          "reason": "「果凍」的英文是 jelly，拼字為 j-e-l-l-y。"
+        },
+        {
+          "id": "D",
+          "text": "jeliy",
+          "correct": false,
+          "reason": "jeliy 把 jelly 中的第二個 l 誤寫成 i；正確字母順序是 j-e-l-l-y。"
+        }
+      ]
     }
   },
   {
@@ -604,9 +1346,9 @@
       ],
       "whyCorrect": "sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。",
       "wrongOptionsReason": {
-        "A": "選項「baby」的發音、字母組合或拼寫方式與本題設定不同（sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。）；正確選項應為「sky」。",
-        "C": "選項「happy」的發音、字母組合或拼寫方式與本題設定不同（sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。）；正確選項應為「sky」。",
-        "D": "選項「kitty」的發音、字母組合或拼寫方式與本題設定不同（sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。）；正確選項應為「sky」。"
+        "A": "選項中的單字發音為：baby 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
+        "C": "選項中的單字發音為：happy 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
+        "D": "選項中的單字發音為：kitty 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
       },
       "similarQuestion": {
         "prompt": "Odd one out (by final -y sound): fly, cry, sunny, my",
@@ -627,12 +1369,107 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "baby, sky, happy, kitty"
+    "audioText": "baby, sky, happy, kitty",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "發音比較",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "下列哪一個單字的字尾 y 發音不同於其他三個？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "下列哪一個單字的字尾 y 發音不同於其他三個？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "sky",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：B｜sky。sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜sky",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜sky",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "sky",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "aɪ",
+        "i"
+      ],
+      "audioText": "baby, sky, happy, kitty",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "baby",
+          "correct": false,
+          "reason": "選項中的單字發音為：baby 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        },
+        {
+          "id": "B",
+          "text": "sky",
+          "correct": true,
+          "reason": "sky 是單音節，字尾 y 發 /aɪ/；其他多音節字常發 /i/。"
+        },
+        {
+          "id": "C",
+          "text": "happy",
+          "correct": false,
+          "reason": "選項中的單字發音為：happy 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        },
+        {
+          "id": "D",
+          "text": "kitty",
+          "correct": false,
+          "reason": "選項中的單字發音為：kitty 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q010",
@@ -642,7 +1479,7 @@
     "knowledgePointName": "情境拼讀",
     "difficulty": "intermediate",
     "type": "listening",
-    "question": "請點擊播放英語發音，並選出聽到的正確單字：",
+    "question": "請聽單字發音，選出字尾 -y 發 /i/ 音的單字：",
     "media": null,
     "options": [
       {
@@ -667,16 +1504,17 @@
     },
     "hint": "注意聽這個單字有兩個音節，而且字尾的 y 發長母音 /i/。",
     "explanation": {
-      "summary": "語音唸出的是 /ˈhæpi/（happy），有兩個音節，字尾 y 發 /i/。",
+      "summary": "字尾 y 在 happy 中發 /i/；fly、cry、spy 的字尾 y 發 /aɪ/。",
       "steps": [
-        "先辨認音檔開頭音 /hæ/ 與兩個音節的節拍。",
-        "再聽出字尾的長音 /i/，對應單字 happy。"
+        "聽辨單字中的字母組合。",
+        "確認題目指定的字尾或字母組合及其發音。",
+        "字尾 y 在 happy 中發 /i/；fly、cry、spy 的字尾 y 發 /aɪ/。"
       ],
-      "whyCorrect": "語音唸出的是 /ˈhæpi/（happy），對應兩個音節的 happy。",
+      "whyCorrect": "字尾 y 在 happy 中發 /i/；fly、cry、spy 的字尾 y 發 /aɪ/。",
       "wrongOptionsReason": {
-        "A": "選項「fly」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 /ˈhæpi/（happy），有兩個音節，字尾 y 發 /i/。）；正確選項應為「happy」。",
-        "B": "選項「cry」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 /ˈhæpi/（happy），有兩個音節，字尾 y 發 /i/。）；正確選項應為「happy」。",
-        "D": "選項「spy」的發音、字母組合或拼寫方式與本題設定不同（語音唸出的是 /ˈhæpi/（happy），有兩個音節，字尾 y 發 /i/。）；正確選項應為「happy」。"
+        "A": "選項中的單字發音為：fly 的目標發音為 /aɪ/。題目要求的是 /i/，因此這組不符合。",
+        "B": "選項中的單字發音為：cry 的目標發音為 /aɪ/。題目要求的是 /i/，因此這組不符合。",
+        "D": "選項中的單字發音為：spy 的目標發音為 /aɪ/。題目要求的是 /i/，因此這組不符合。"
       },
       "similarQuestion": {
         "prompt": "If a short word is spelled s-h-y (one syllable), how should you pronounce the y?",
@@ -697,12 +1535,107 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "happy"
+    "audioText": "happy",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "情境拼讀",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "請聽單字發音，選出字尾 -y 發 /i/ 音的單字：",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "請聽單字發音，選出字尾 -y 發 /i/ 音的單字：",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "確認題目指定的字尾或字母組合及其發音。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "happy",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "確認題目指定的字尾或字母組合及其發音。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：C｜happy。字尾 y 在 happy 中發 /i/；fly、cry、spy 的字尾 y 發 /aɪ/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜happy",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "字尾 y 在 happy 中發 /i/；fly、cry、spy 的字尾 y 發 /aɪ/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜happy",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "happy",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "i",
+        "aɪ"
+      ],
+      "audioText": "happy",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "fly",
+          "correct": false,
+          "reason": "選項中的單字發音為：fly 的目標發音為 /aɪ/。題目要求的是 /i/，因此這組不符合。"
+        },
+        {
+          "id": "B",
+          "text": "cry",
+          "correct": false,
+          "reason": "選項中的單字發音為：cry 的目標發音為 /aɪ/。題目要求的是 /i/，因此這組不符合。"
+        },
+        {
+          "id": "C",
+          "text": "happy",
+          "correct": true,
+          "reason": "字尾 y 在 happy 中發 /i/；fly、cry、spy 的字尾 y 發 /aɪ/。"
+        },
+        {
+          "id": "D",
+          "text": "spy",
+          "correct": false,
+          "reason": "選項中的單字發音為：spy 的目標發音為 /aɪ/。題目要求的是 /i/，因此這組不符合。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q011",
@@ -745,9 +1678,9 @@
       ],
       "whyCorrect": "sunny 是多音節字，字尾 y 常發 /i/。",
       "wrongOptionsReason": {
-        "B": "「/aɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（sunny 是多音節字，字尾 y 常發 /i/。），正確音標應選「/i/」。",
-        "C": "「/aʊ/」的發音與本題目標字母或音節規則有別；依讀音規則（sunny 是多音節字，字尾 y 常發 /i/。），正確音標應選「/i/」。",
-        "D": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（sunny 是多音節字，字尾 y 常發 /i/。），正確音標應選「/i/」。"
+        "B": "單字 funny 的字尾／目標字母組合發 /i/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。",
+        "C": "單字 funny 的字尾／目標字母組合發 /i/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。",
+        "D": "單字 funny 的字尾／目標字母組合發 /i/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。"
       },
       "similarQuestion": {
         "prompt": "Look at the two-syllable word “puppy”. How does the final y sound?",
@@ -768,12 +1701,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "funny, sunny"
+    "audioText": "funny, sunny",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "字尾規則應用",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "單字 funny 與 sunny 的 y 都在字尾，較可能發哪個音？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "單字 funny 與 sunny 的 y 都在字尾，較可能發哪個音？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "sunny 是多音節字，字尾 y 常發 /i/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "funny",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "sunny 是多音節字，字尾 y 常發 /i/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：A｜/i/。sunny 是多音節字，字尾 y 常發 /i/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜/i/",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "sunny 是多音節字，字尾 y 常發 /i/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜/i/",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "funny",
+      "phonicsSound": "i",
+      "phonicsSounds": [
+        "i"
+      ],
+      "audioText": "funny, sunny",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "/i/",
+          "correct": true,
+          "reason": "sunny 是多音節字，字尾 y 常發 /i/。"
+        },
+        {
+          "id": "B",
+          "text": "/aɪ/",
+          "correct": false,
+          "reason": "單字 funny 的字尾／目標字母組合發 /i/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。"
+        },
+        {
+          "id": "C",
+          "text": "/aʊ/",
+          "correct": false,
+          "reason": "單字 funny 的字尾／目標字母組合發 /i/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
+        },
+        {
+          "id": "D",
+          "text": "/ɔɪ/",
+          "correct": false,
+          "reason": "單字 funny 的字尾／目標字母組合發 /i/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q012",
@@ -816,9 +1843,9 @@
       ],
       "whyCorrect": "try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。",
       "wrongOptionsReason": {
-        "A": "「/eɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。），正確音標應選「/aɪ/」。",
-        "C": "「/ɔɪ/」的發音與本題目標字母或音節規則有別；依讀音規則（try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。），正確音標應選「/aɪ/」。",
-        "D": "「/i/」的發音與本題目標字母或音節規則有別；依讀音規則（try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。），正確音標應選「/aɪ/」。"
+        "A": "選項 /eɪ/ 把目標音標成 /eɪ/；依題目例字，應辨認的發音是 /aɪ/，兩者不同。",
+        "C": "選項 /ɔɪ/ 把目標音標成 /ɔɪ/；依題目例字，應辨認的發音是 /aɪ/，兩者不同。",
+        "D": "選項 /i/ 把目標音標成 /i/；依題目例字，應辨認的發音是 /aɪ/，兩者不同。"
       },
       "similarQuestion": {
         "prompt": "In the word “dry” (only one syllable), what does the final y sound like?",
@@ -839,12 +1866,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "try, cry, fly, sky"
+    "audioText": "try, cry, fly, sky",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "音節與發音推論",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "如果一個字只有一個音節且最後是 y，如 try，最可能採用哪種讀音？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "如果一個字只有一個音節且最後是 y，如 try，最可能採用哪種讀音？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "try",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：B｜/aɪ/。try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜/aɪ/",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜/aɪ/",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "try",
+      "phonicsSound": "aɪ",
+      "phonicsSounds": [
+        "aɪ"
+      ],
+      "audioText": "try, cry, fly, sky",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "/eɪ/",
+          "correct": false,
+          "reason": "選項 /eɪ/ 把目標音標成 /eɪ/；依題目例字，應辨認的發音是 /aɪ/，兩者不同。"
+        },
+        {
+          "id": "B",
+          "text": "/aɪ/",
+          "correct": true,
+          "reason": "try 與 cry、fly、sky 同為單音節 -y 例字，字尾 y 發 /aɪ/。"
+        },
+        {
+          "id": "C",
+          "text": "/ɔɪ/",
+          "correct": false,
+          "reason": "選項 /ɔɪ/ 把目標音標成 /ɔɪ/；依題目例字，應辨認的發音是 /aɪ/，兩者不同。"
+        },
+        {
+          "id": "D",
+          "text": "/i/",
+          "correct": false,
+          "reason": "選項 /i/ 把目標音標成 /i/；依題目例字，應辨認的發音是 /aɪ/，兩者不同。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q013",
@@ -854,42 +1975,43 @@
     "knowledgePointName": "拼字應用",
     "difficulty": "intermediate",
     "type": "singleChoice",
-    "question": "下列哪個單字的拼字和發音配對正確？",
+    "question": "下列哪一組「單字－字尾 y 的發音」配對正確？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "ski"
+        "text": "sky－/aɪ/"
       },
       {
         "id": "B",
-        "text": "skey"
+        "text": "happy－/aɪ/"
       },
       {
         "id": "C",
-        "text": "sky"
+        "text": "boy－/aɪ/"
       },
       {
         "id": "D",
-        "text": "skoy"
+        "text": "cow－/i/"
       }
     ],
     "answer": {
-      "correctOptionId": "C"
+      "correctOptionId": "A"
     },
-    "hint": "表示「天空」的單字由 s、k 加上結尾發 /aɪ/ 的母音字母拼成。",
+    "hint": "比較每個單字的實際發音：sky 的字尾 y、happy 的字尾 y，以及 boy 的 oy。",
     "explanation": {
-      "summary": "sky 的拼字是 s-k-y，字尾 y 發 /aɪ/，讀音接近 /skaɪ/。",
+      "summary": "sky 是單音節字，字尾 y 發 /aɪ/；happy 的字尾 y 常發 /i/，boy 的 oy 發 /ɔɪ/，cow 的 ow 發 /aʊ/。",
       "steps": [
-        "先辨認題目考查的重點：拼字應用。",
-        "依據題幹條件判斷：sky 的拼字是 s-k-y，字尾 y 發 /aɪ/，讀音接近 /skaɪ/。",
-        "因此應選擇「sky」。"
+        "sky 的字尾 y 發 /aɪ/。",
+        "happy 是多音節字，字尾 y 常發 /i/。",
+        "boy 的 oy 發 /ɔɪ/；cow 的 ow 發 /aʊ/。",
+        "因此只有 A 的配對正確。"
       ],
-      "whyCorrect": "sky 的拼字是 s-k-y，字尾 y 發 /aɪ/，讀音接近 /skaɪ/。",
+      "whyCorrect": "sky 是單音節字，字尾 y 發 /aɪ/；happy 的字尾 y 常發 /i/，boy 的 oy 發 /ɔɪ/，cow 的 ow 發 /aʊ/。",
       "wrongOptionsReason": {
-        "A": "選項「ski」的發音、字母組合或拼寫方式與本題設定不同（sky 的拼字是 s-k-y，字尾 y 發 /aɪ/，讀音接近 /skaɪ/。）；正確選項應為「sky」。",
-        "B": "選項「skey」的發音、字母組合或拼寫方式與本題設定不同（sky 的拼字是 s-k-y，字尾 y 發 /aɪ/，讀音接近 /skaɪ/。）；正確選項應為「sky」。",
-        "D": "選項「skoy」的發音、字母組合或拼寫方式與本題設定不同（sky 的拼字是 s-k-y，字尾 y 發 /aɪ/，讀音接近 /skaɪ/。）；正確選項應為「sky」。"
+        "B": "選項中的單字發音為：happy 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
+        "C": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
+        "D": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
       },
       "similarQuestion": {
         "prompt": "Which spelling matches the sound /flaɪ/ (飛翔)?",
@@ -910,10 +2032,107 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
+    },
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "拼字應用",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "下列哪一組「單字－字尾 y 的發音」配對正確？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "下列哪一組「單字－字尾 y 的發音」配對正確？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "sky 是單音節字，字尾 y 發 /aɪ/；happy 的字尾 y 常發 /i/，boy 的 oy 發 /ɔɪ/，cow 的 ow 發 /aʊ/。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "sky",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "sky 是單音節字，字尾 y 發 /aɪ/；happy 的字尾 y 常發 /i/，boy 的 oy 發 /ɔɪ/，cow 的 ow 發 /aʊ/。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：A｜sky－/aɪ/。sky 是單音節字，字尾 y 發 /aɪ/；happy 的字尾 y 常發 /i/，boy 的 oy 發 /ɔɪ/，cow 的 ow 發 /aʊ/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜sky－/aɪ/",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "sky 是單音節字，字尾 y 發 /aɪ/；happy 的字尾 y 常發 /i/，boy 的 oy 發 /ɔɪ/，cow 的 ow 發 /aʊ/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜sky－/aɪ/",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "sky",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "aɪ",
+        "i",
+        "ɔɪ",
+        "aʊ"
+      ],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "sky－/aɪ/",
+          "correct": true,
+          "reason": "sky 是單音節字，字尾 y 發 /aɪ/；happy 的字尾 y 常發 /i/，boy 的 oy 發 /ɔɪ/，cow 的 ow 發 /aʊ/。"
+        },
+        {
+          "id": "B",
+          "text": "happy－/aɪ/",
+          "correct": false,
+          "reason": "選項中的單字發音為：happy 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        },
+        {
+          "id": "C",
+          "text": "boy－/aɪ/",
+          "correct": false,
+          "reason": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        },
+        {
+          "id": "D",
+          "text": "cow－/i/",
+          "correct": false,
+          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        }
+      ]
     }
   },
   {
@@ -957,9 +2176,9 @@
       ],
       "whyCorrect": "happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。",
       "wrongOptionsReason": {
-        "A": "「很高的」與題目語境、單字意義或對話邏輯不合；依據句意與文法（happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。），應選「開心的」。",
-        "B": "「害怕的」與題目語境、單字意義或對話邏輯不合；依據句意與文法（happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。），應選「開心的」。",
-        "D": "「飢餓的」與題目語境、單字意義或對話邏輯不合；依據句意與文法（happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。），應選「開心的」。"
+        "A": "happy 表示「開心的／快樂的」，不是身高；表示很高可用 tall。",
+        "B": "happy 是正向的「開心、快樂」，不是「害怕的」；害怕可用 afraid。",
+        "D": "happy 描述心情愉快，不是肚子餓；飢餓應用 hungry。"
       },
       "similarQuestion": {
         "prompt": "In “It is a sunny day.”, what does “sunny” describe?",
@@ -980,12 +2199,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "The baby is happy."
+    "audioText": "The baby is happy.",
+    "learningAnimation": {
+      "scene": "english-word",
+      "title": "把英文拼字、字義與選項配對",
+      "concept": "句意理解",
+      "stages": [
+        {
+          "title": "看清題目要找的單字或意思",
+          "narration": "句子 “The baby is happy.” 中，happy 最接近哪個意思？",
+          "nodes": [
+            {
+              "label": "語意任務",
+              "text": "句子 “The baby is happy.” 中，happy 最接近哪個意思？",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把拼字與字義配成一組",
+          "narration": "happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。",
+          "nodes": [
+            {
+              "label": "字義依據",
+              "text": "happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。",
+              "tone": "purple"
+            },
+            {
+              "label": "字母／拼字焦點",
+              "text": "句意理解",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "用正確配對檢查干擾選項",
+          "narration": "核對答案：C｜開心的。happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜開心的",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜開心的",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "The baby is happy.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "很高的",
+          "correct": false,
+          "reason": "happy 表示「開心的／快樂的」，不是身高；表示很高可用 tall。"
+        },
+        {
+          "id": "B",
+          "text": "害怕的",
+          "correct": false,
+          "reason": "happy 是正向的「開心、快樂」，不是「害怕的」；害怕可用 afraid。"
+        },
+        {
+          "id": "C",
+          "text": "開心的",
+          "correct": true,
+          "reason": "happy 是常見形容詞，意思是開心的；此題同時檢查字彙理解。"
+        },
+        {
+          "id": "D",
+          "text": "飢餓的",
+          "correct": false,
+          "reason": "happy 描述心情愉快，不是肚子餓；飢餓應用 hungry。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q015",
@@ -995,7 +2299,7 @@
     "knowledgePointName": "辨音應用",
     "difficulty": "challenge",
     "type": "singleChoice",
-    "question": "聽到單字結尾的 /aɪ/ 時，若在本課 -y 範圍內，較可能是哪種字？",
+    "question": "若單字字尾 y 發出 /aɪ/，在本課 -y 範圍內較可能是哪一類字？",
     "media": null,
     "options": [
       {
@@ -1018,19 +2322,19 @@
     "answer": {
       "correctOptionId": "A"
     },
-    "hint": "回想本課對照的兩類 -y 單字中，發出像「eye」結尾音的是音節多還是只有一音節的字？",
+    "hint": "回想本課對照的兩類 -y 單字：發出 /aɪ/ 的字通常有幾個音節？",
     "explanation": {
-      "summary": "本課對照單音節 -y 的 /aɪ/ 與多音節 -y 的 /i/，需先辨識音節與尾音。",
+      "summary": "本課對照單音節字尾 -y 的 /aɪ/ 與多音節字尾 -y 的 /i/。",
       "steps": [
-        "先辨認題目考查的重點：辨音應用。",
-        "依據題幹條件判斷：本課對照單音節 -y 的 /aɪ/ 與多音節 -y 的 /i/，需先辨識音節與尾音。",
-        "因此應選擇「單音節字尾 -y」。"
+        "先辨認題目問的是字尾 y 的發音。",
+        "本課例字中，單音節字如 try、fly、sky 的字尾 y 發 /aɪ/；多音節字如 happy 的字尾 y 常發 /i/。",
+        "因此應選「單音節字尾 -y」。"
       ],
-      "whyCorrect": "本課對照單音節 -y 的 /aɪ/ 與多音節 -y 的 /i/，需先辨識音節與尾音。",
+      "whyCorrect": "本課例字中，單音節字尾 -y 常發 /aɪ/，多音節字尾 -y 常發 /i/。",
       "wrongOptionsReason": {
-        "B": "選項「字中 oi」的發音、字母組合或拼寫方式與本題設定不同（本課對照單音節 -y 的 /aɪ/ 與多音節 -y 的 /i/，需先辨識音節與尾音。）；正確選項應為「單音節字尾 -y」。",
-        "C": "選項「字尾 ow」的發音、字母組合或拼寫方式與本題設定不同（本課對照單音節 -y 的 /aɪ/ 與多音節 -y 的 /i/，需先辨識音節與尾音。）；正確選項應為「單音節字尾 -y」。",
-        "D": "選項「多音節字尾 -y」的發音、字母組合或拼寫方式與本題設定不同（本課對照單音節 -y 的 /aɪ/ 與多音節 -y 的 /i/，需先辨識音節與尾音。）；正確選項應為「單音節字尾 -y」。"
+        "B": "oi 是字中常見的 /ɔɪ/ 拼字組合，不是字尾 y 發 /aɪ/ 的分類。",
+        "C": "字尾 ow 常見 /aʊ/ 音（如 cow），不是本題要找的字尾 y /aɪ/ 類型。",
+        "D": "本題指定字尾 y 發 /aɪ/，課堂例字主要是單音節字（如 sky、fly）；多音節字尾 y 常讀 /i/。"
       },
       "similarQuestion": {
         "prompt": "When a teacher writes “cry, fly, sky” on the board, what rule do all three share?",
@@ -1051,12 +2355,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
-    "audioText": "cry, fly, sky"
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "辨音應用",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "若單字字尾 y 發出 /aɪ/，在本課 -y 範圍內較可能是哪一類字？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "若單字字尾 y 發出 /aɪ/，在本課 -y 範圍內較可能是哪一類字？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "因此應選「單音節字尾 -y」。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "try",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "因此應選「單音節字尾 -y」。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：A｜單音節字尾 -y。本課例字中，單音節字尾 -y 常發 /aɪ/，多音節字尾 -y 常發 /i/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜單音節字尾 -y",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "本課例字中，單音節字尾 -y 常發 /aɪ/，多音節字尾 -y 常發 /i/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜單音節字尾 -y",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "try",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "aɪ",
+        "i"
+      ],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "單音節字尾 -y",
+          "correct": true,
+          "reason": "本課例字中，單音節字尾 -y 常發 /aɪ/，多音節字尾 -y 常發 /i/。"
+        },
+        {
+          "id": "B",
+          "text": "字中 oi",
+          "correct": false,
+          "reason": "oi 是字中常見的 /ɔɪ/ 拼字組合，不是字尾 y 發 /aɪ/ 的分類。"
+        },
+        {
+          "id": "C",
+          "text": "字尾 ow",
+          "correct": false,
+          "reason": "字尾 ow 常見 /aʊ/ 音（如 cow），不是本題要找的字尾 y /aɪ/ 類型。"
+        },
+        {
+          "id": "D",
+          "text": "多音節字尾 -y",
+          "correct": false,
+          "reason": "本題指定字尾 y 發 /aɪ/，課堂例字主要是單音節字（如 sky、fly）；多音節字尾 y 常讀 /i/。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q016",
@@ -1099,9 +2497,9 @@
       ],
       "whyCorrect": "課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。",
       "wrongOptionsReason": {
-        "A": "選項「所有 y 都只發 /aɪ/」的發音、字母組合或拼寫方式與本題設定不同（課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。）；正確選項應為「要看音節與例字規則，y 可能發 /i/ 或 /aɪ/」。",
-        "C": "選項「所有 y 都不發音」的發音、字母組合或拼寫方式與本題設定不同（課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。）；正確選項應為「要看音節與例字規則，y 可能發 /i/ 或 /aɪ/」。",
-        "D": "選項「y 只會發 /ɔɪ/」的發音、字母組合或拼寫方式與本題設定不同（課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。）；正確選項應為「要看音節與例字規則，y 可能發 /i/ 或 /aɪ/」。"
+        "A": "字尾 y 的讀音會依單字而變：單音節 sky 常發 /aɪ/，多音節 happy、kitty 常發 /i/，不能說所有 y 都只發 /aɪ/。",
+        "C": "字尾 y 通常是母音字母的一部分，會發出 /i/ 或 /aɪ/ 等音，不是完全不發音。",
+        "D": "/ɔɪ/ 通常由 oi 或 oy 表示（如 coin、toy）；字尾 y 不會一律讀成這個音。"
       },
       "similarQuestion": {
         "prompt": "Compare “try” and “jelly”. Do their final -y letters make the same sound?",
@@ -1122,12 +2520,107 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "sky, happy"
+    "audioText": "sky, happy",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "規則比較",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "為什麼不能把所有字尾 y 都讀成 /aɪ/？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "為什麼不能把所有字尾 y 都讀成 /aɪ/？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "看題目中的例字",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：B｜要看音節與例字規則，y 可能發 /i/ 或 /aɪ/。課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜要看音節與例字規則，y 可能發 /i/ 或 /aɪ/",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜要看音節與例字規則，y 可能發 /i/ 或 /aɪ/",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "aɪ",
+        "i"
+      ],
+      "audioText": "sky, happy",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "所有 y 都只發 /aɪ/",
+          "correct": false,
+          "reason": "字尾 y 的讀音會依單字而變：單音節 sky 常發 /aɪ/，多音節 happy、kitty 常發 /i/，不能說所有 y 都只發 /aɪ/。"
+        },
+        {
+          "id": "B",
+          "text": "要看音節與例字規則，y 可能發 /i/ 或 /aɪ/",
+          "correct": true,
+          "reason": "課程主題正是辨別字尾 y 的兩種常見讀音，不可一律套用同一發音。"
+        },
+        {
+          "id": "C",
+          "text": "所有 y 都不發音",
+          "correct": false,
+          "reason": "字尾 y 通常是母音字母的一部分，會發出 /i/ 或 /aɪ/ 等音，不是完全不發音。"
+        },
+        {
+          "id": "D",
+          "text": "y 只會發 /ɔɪ/",
+          "correct": false,
+          "reason": "/ɔɪ/ 通常由 oi 或 oy 表示（如 coin、toy）；字尾 y 不會一律讀成這個音。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q017",
@@ -1170,9 +2663,9 @@
       ],
       "whyCorrect": "音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。",
       "wrongOptionsReason": {
-        "A": "「只讀第一個字母」與題目語境、單字意義或對話邏輯不合；依據句意與文法（音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。），應選「先辨認音節，再對照字尾 y 的常見模式」。",
-        "B": "「把 y 當成靜音」與題目語境、單字意義或對話邏輯不合；依據句意與文法（音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。），應選「先辨認音節，再對照字尾 y 的常見模式」。",
-        "C": "「不看字母直接猜意思」與題目語境、單字意義或對話邏輯不合；依據句意與文法（音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。），應選「先辨認音節，再對照字尾 y 的常見模式」。"
+        "A": "只讀第一個字母無法判斷字尾 y 的音；還要看整個單字的音節數和結尾模式。",
+        "B": "把 y 一律當成靜音會漏掉它在 sky、happy 等字中的母音功能；應先辨認音節再判斷。",
+        "C": "猜詞義不能取代發音分析；本題要判斷讀音，必須觀察字母組合並對照已學例字。"
       },
       "similarQuestion": {
         "prompt": "Before guessing how to read “lady” (la-dy), counting syllables helps you expect the end sound to be:",
@@ -1193,12 +2686,104 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "cry, baby"
+    "audioText": "cry, baby",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "拼讀策略",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "看到一個陌生的字尾 y 單字時，哪個步驟較有助於讀音判斷？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "看到一個陌生的字尾 y 單字時，哪個步驟較有助於讀音判斷？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "看題目中的例字",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：D｜先辨認音節，再對照字尾 y 的常見模式。音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜先辨認音節，再對照字尾 y 的常見模式",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜先辨認音節，再對照字尾 y 的常見模式",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "cry, baby",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "只讀第一個字母",
+          "correct": false,
+          "reason": "只讀第一個字母無法判斷字尾 y 的音；還要看整個單字的音節數和結尾模式。"
+        },
+        {
+          "id": "B",
+          "text": "把 y 當成靜音",
+          "correct": false,
+          "reason": "把 y 一律當成靜音會漏掉它在 sky、happy 等字中的母音功能；應先辨認音節再判斷。"
+        },
+        {
+          "id": "C",
+          "text": "不看字母直接猜意思",
+          "correct": false,
+          "reason": "猜詞義不能取代發音分析；本題要判斷讀音，必須觀察字母組合並對照已學例字。"
+        },
+        {
+          "id": "D",
+          "text": "先辨認音節，再對照字尾 y 的常見模式",
+          "correct": true,
+          "reason": "音節數和常見例字有助於辨認字尾 y 的讀音，但仍需留意例外並查證。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q018",
@@ -1241,9 +2826,9 @@
       ],
       "whyCorrect": "baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。",
       "wrongOptionsReason": {
-        "B": "選項「cloud、cow、house」的發音、字母組合或拼寫方式與本題設定不同（baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。）；正確選項應為「baby、happy、jelly」。",
-        "C": "選項「coin、boy、toy」的發音、字母組合或拼寫方式與本題設定不同（baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。）；正確選項應為「baby、happy、jelly」。",
-        "D": "選項「cry、fly、sky」的發音、字母組合或拼寫方式與本題設定不同（baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。）；正確選項應為「baby、happy、jelly」。"
+        "B": "cloud、cow、house 都是單音節例字，且分別使用 ou／ow 表示 /aʊ/，不是多音節字尾 y 發 /i/。",
+        "C": "coin、boy、toy 的目標音是 /ɔɪ/，不是多音節字尾 y 的 /i/；而且它們多為單音節字。",
+        "D": "cry、fly、sky 都是單音節字，字尾 y 常發 /aɪ/；題目要找多音節字尾 y 發 /i/ 的例字。"
       },
       "similarQuestion": {
         "prompt": "Pick the group where every word ends in -y /aɪ/:",
@@ -1264,12 +2849,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "baby, happy, jelly"
+    "audioText": "baby, happy, jelly",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "綜合辨音",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "哪一組完全符合「多音節字尾 y 常發 /i/」的例字？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "哪一組完全符合「多音節字尾 y 常發 /i/」的例字？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "baby",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：A｜baby、happy、jelly。baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜baby、happy、jelly",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜baby、happy、jelly",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "baby",
+      "phonicsSound": "i",
+      "phonicsSounds": [
+        "i"
+      ],
+      "audioText": "baby, happy, jelly",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "baby、happy、jelly",
+          "correct": true,
+          "reason": "baby、happy、jelly 是課程表列的多音節 -y /i/ 例字。"
+        },
+        {
+          "id": "B",
+          "text": "cloud、cow、house",
+          "correct": false,
+          "reason": "cloud、cow、house 都是單音節例字，且分別使用 ou／ow 表示 /aʊ/，不是多音節字尾 y 發 /i/。"
+        },
+        {
+          "id": "C",
+          "text": "coin、boy、toy",
+          "correct": false,
+          "reason": "coin、boy、toy 的目標音是 /ɔɪ/，不是多音節字尾 y 的 /i/；而且它們多為單音節字。"
+        },
+        {
+          "id": "D",
+          "text": "cry、fly、sky",
+          "correct": false,
+          "reason": "cry、fly、sky 都是單音節字，字尾 y 常發 /aɪ/；題目要找多音節字尾 y 發 /i/ 的例字。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q019",
@@ -1312,9 +2991,9 @@
       ],
       "whyCorrect": "利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。",
       "wrongOptionsReason": {
-        "B": "選項「只要字母相同，發音就必定相同」的發音、字母組合或拼寫方式與本題設定不同（利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。）；正確選項應為「kitty 是多音節字，字尾 y 常發 /i/；sky 是單音節字，發 /aɪ/」。",
-        "C": "選項「兩個字的 y 都不發音」的發音、字母組合或拼寫方式與本題設定不同（利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。）；正確選項應為「kitty 是多音節字，字尾 y 常發 /i/；sky 是單音節字，發 /aɪ/」。",
-        "D": "選項「所有字尾 y 都讀 /aɪ/」的發音、字母組合或拼寫方式與本題設定不同（利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。）；正確選項應為「kitty 是多音節字，字尾 y 常發 /i/；sky 是單音節字，發 /aɪ/」。"
+        "B": "相同字母不保證發音相同；kitty 是多音節字，字尾 y 常讀 /i/，sky 是單音節字，y 常讀 /aɪ/。",
+        "C": "kitty 和 sky 的字尾 y 都會發音；差別在音節與單字模式，不能把 y 當成靜音。",
+        "D": "kitty 與 sky 已說明字尾 y 可能有不同發音；不能把所有單字的 y 都一律讀成 /aɪ/。"
       },
       "similarQuestion": {
         "prompt": "A classmate reads “baby” as /ˈbeɪbaɪ/. Why should you remind them to say /ˈbeɪbi/?",
@@ -1335,12 +3014,107 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "kitty, sky"
+    "audioText": "kitty, sky",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "綜合應用",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "若學生把 kitty 的字尾 y 念成 /aɪ/，老師應如何引導修正？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "若學生把 kitty 的字尾 y 念成 /aɪ/，老師應如何引導修正？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "kitty",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：A｜kitty 是多音節字，字尾 y 常發 /i/；sky 是單音節字，發 /aɪ/。利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜kitty 是多音節字，字尾 y 常發 /i/；sky 是單音節字，發 /aɪ/",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜kitty 是多音節字，字尾 y 常發 /i/；sky 是單音節字，發 /aɪ/",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "kitty",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "aɪ",
+        "i"
+      ],
+      "audioText": "kitty, sky",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "kitty 是多音節字，字尾 y 常發 /i/；sky 是單音節字，發 /aɪ/",
+          "correct": true,
+          "reason": "利用音節比較可以清楚辨認 kitty 與 sky 的不同讀音。"
+        },
+        {
+          "id": "B",
+          "text": "只要字母相同，發音就必定相同",
+          "correct": false,
+          "reason": "相同字母不保證發音相同；kitty 是多音節字，字尾 y 常讀 /i/，sky 是單音節字，y 常讀 /aɪ/。"
+        },
+        {
+          "id": "C",
+          "text": "兩個字的 y 都不發音",
+          "correct": false,
+          "reason": "kitty 和 sky 的字尾 y 都會發音；差別在音節與單字模式，不能把 y 當成靜音。"
+        },
+        {
+          "id": "D",
+          "text": "所有字尾 y 都讀 /aɪ/",
+          "correct": false,
+          "reason": "kitty 與 sky 已說明字尾 y 可能有不同發音；不能把所有單字的 y 都一律讀成 /aɪ/。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U01-Q020",
@@ -1383,9 +3157,9 @@
       ],
       "whyCorrect": "本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。",
       "wrongOptionsReason": {
-        "A": "選項「依首字母是否相同分組」的發音、字母組合或拼寫方式與本題設定不同（本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。）；正確選項應為「依字尾 y 的發音 /aɪ/ 與 /i/ 分組」。",
-        "B": "選項「依單字字母數量分組」的發音、字母組合或拼寫方式與本題設定不同（本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。）；正確選項應為「依字尾 y 的發音 /aɪ/ 與 /i/ 分組」。",
-        "C": "選項「依單字是否有母音分組」的發音、字母組合或拼寫方式與本題設定不同（本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。）；正確選項應為「依字尾 y 的發音 /aɪ/ 與 /i/ 分組」。"
+        "A": "首字母分組看不出字尾 y 的讀音差異；活動應依 /aɪ/ 與 /i/ 的實際發音分類。",
+        "B": "單字長短不等於字尾 y 的發音；例如 fly 與 happy 的字母數量不同，應分類的是 y 的音。",
+        "C": "只看單字是否含母音沒有辨別力，英文單字大多含母音；本課要比較的是字尾 y 發 /aɪ/ 或 /i/。"
       },
       "similarQuestion": {
         "prompt": "For a sorting game between Box A (/aɪ/) and Box B (/i/), where does “jelly” go?",
@@ -1406,11 +3180,106 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "Phonics Fun 3：-y / -_y",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "fly, sky, happy, kitty"
+    "audioText": "fly, sky, happy, kitty",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "綜合應用",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "要設計一個 -y 發音分類活動，哪個分類方式最符合本課學習目標？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "y",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "要設計一個 -y 發音分類活動，哪個分類方式最符合本課學習目標？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "看題目中的例字",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：D｜依字尾 y 的發音 /aɪ/ 與 /i/ 分組。本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜依字尾 y 的發音 /aɪ/ 與 /i/ 分組",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜依字尾 y 的發音 /aɪ/ 與 /i/ 分組",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "y",
+      "phonicsPatterns": [
+        "y"
+      ],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [
+        "aɪ",
+        "i"
+      ],
+      "audioText": "fly, sky, happy, kitty",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "依首字母是否相同分組",
+          "correct": false,
+          "reason": "首字母分組看不出字尾 y 的讀音差異；活動應依 /aɪ/ 與 /i/ 的實際發音分類。"
+        },
+        {
+          "id": "B",
+          "text": "依單字字母數量分組",
+          "correct": false,
+          "reason": "單字長短不等於字尾 y 的發音；例如 fly 與 happy 的字母數量不同，應分類的是 y 的音。"
+        },
+        {
+          "id": "C",
+          "text": "依單字是否有母音分組",
+          "correct": false,
+          "reason": "只看單字是否含母音沒有辨別力，英文單字大多含母音；本課要比較的是字尾 y 發 /aɪ/ 或 /i/。"
+        },
+        {
+          "id": "D",
+          "text": "依字尾 y 的發音 /aɪ/ 與 /i/ 分組",
+          "correct": true,
+          "reason": "本課重點是辨識字尾 y 的兩種常見發音，分類時應依發音而非字母數量。"
+        }
+      ]
+    }
   }
 ]

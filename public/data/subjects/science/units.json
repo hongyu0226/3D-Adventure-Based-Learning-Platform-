@@ -3,9 +3,9 @@
     "id": "science-unit-01",
     "subjectId": "science",
     "order": 1,
-    "title": "動物與生活：動物的運動",
+    "title": "第三單元：動物大解密－動物如何運動",
     "subtitle": "骨骼、關節、肌肉與不同動物的移動方式",
-    "textbookLesson": "康軒自然（年版待確認）・動物與生活：動物的運動",
+    "textbookLesson": "康軒自然：第三單元：動物大解密－動物如何運動",
     "knowledgePoints": [
       {
         "id": "scie-01-kp-01",
@@ -32,9 +32,9 @@
     "id": "science-unit-02",
     "subjectId": "science",
     "order": 2,
-    "title": "動物與生活：動物的呼吸",
+    "title": "第三單元：動物大解密－動物如何呼吸",
     "subtitle": "肺、鰓、皮膚、氣管及氣體交換",
-    "textbookLesson": "康軒自然（年版待確認）・動物與生活：動物的呼吸",
+    "textbookLesson": "康軒自然：第三單元：動物大解密－動物如何呼吸",
     "knowledgePoints": [
       {
         "id": "scie-02-kp-01",
@@ -61,28 +61,28 @@
     "id": "science-unit-03",
     "subjectId": "science",
     "order": 3,
-    "title": "動物與生活：動物生活的關係",
-    "subtitle": "食物關係、棲地、互動、生態平衡與保育",
-    "textbookLesson": "康軒自然（年版待確認）・動物與生活：動物生活的關係",
+    "title": "第三單元：動物大解密－動物與我們生活有關",
+    "subtitle": "認識動物對生活的幫助，學習照護、尊重與負責任的相處方式",
+    "textbookLesson": "康軒自然：第三單元：動物大解密－動物與我們生活有關",
     "knowledgePoints": [
       {
         "id": "scie-03-kp-01",
-        "name": "食物鏈與能量"
+        "name": "動物與人類生活的關係"
       },
       {
         "id": "scie-03-kp-02",
-        "name": "捕食與競爭"
+        "name": "動物提供的資源與協助"
       },
       {
         "id": "scie-03-kp-03",
-        "name": "棲地與生態平衡"
+        "name": "動物飼養與照護責任"
       },
       {
         "id": "scie-03-kp-04",
-        "name": "人類活動與保育"
+        "name": "尊重生命與友善相處"
       }
     ],
-    "storyIntro": "從食物鏈、棲地和物種互動理解動物彼此及與環境的關係，思考人類活動對生態的影響。",
+    "storyIntro": "探索動物如何與人類生活相連，認識動物提供的資源與協助，並學習飼養照護、尊重生命及友善相處。",
     "questionFile": "data/subjects/science/questions/unit-03.json",
     "estimatedMinutes": 9
   },
@@ -90,9 +90,9 @@
     "id": "science-unit-04",
     "subjectId": "science",
     "order": 4,
-    "title": "電磁作用：指北針",
+    "title": "第四單元：電磁作用－指北針為何能辨認方位",
     "subtitle": "磁鐵磁極、地球磁場、指北針方向與干擾",
-    "textbookLesson": "康軒自然（年版待確認）・電磁作用：指北針",
+    "textbookLesson": "康軒自然：第四單元：電磁作用－指北針為何能辨認方位",
     "knowledgePoints": [
       {
         "id": "scie-04-kp-01",
@@ -119,9 +119,9 @@
     "id": "science-unit-05",
     "subjectId": "science",
     "order": 5,
-    "title": "電磁作用：電磁鐵",
+    "title": "第四單元：電磁作用－電磁鐵是什麼",
     "subtitle": "通電線圈、鐵芯、磁力強弱與電磁鐵控制",
-    "textbookLesson": "康軒自然（年版待確認）・電磁作用：電磁鐵",
+    "textbookLesson": "康軒自然：第四單元：電磁作用－電磁鐵是什麼",
     "knowledgePoints": [
       {
         "id": "scie-05-kp-01",
@@ -148,9 +148,9 @@
     "id": "science-unit-06",
     "subjectId": "science",
     "order": 6,
-    "title": "電磁作用：電磁作用的影響",
+    "title": "第四單元：電磁作用－電磁作用對生活有什麼影響",
     "subtitle": "電流磁效應、電磁鐵應用、電鈴與電動裝置",
-    "textbookLesson": "康軒自然（年版待確認）・電磁作用：電磁作用的影響",
+    "textbookLesson": "康軒自然：第四單元：電磁作用－電磁作用對生活有什麼影響",
     "knowledgePoints": [
       {
         "id": "scie-06-kp-01",

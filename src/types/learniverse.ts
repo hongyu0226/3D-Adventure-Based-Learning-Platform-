@@ -96,6 +96,43 @@ export interface QuestionExplanation {
   similarQuestion: SimilarCheckQuestion;
 }
 
+// 每題專屬的解題動畫教學資料：包含學科場景、內容節點、公式／音韻焦點與選項核對
+export interface LearningAnimationNode {
+  label: string;
+  text: string;
+  tone?: 'blue' | 'gold' | 'purple' | 'green';
+}
+
+export interface LearningAnimationStage {
+  title: string;
+  narration: string;
+  nodes: LearningAnimationNode[];
+}
+
+export interface LearningAnimationOptionReview {
+  id: string;
+  text: string;
+  correct: boolean;
+  reason: string;
+}
+
+export interface QuestionLearningAnimation {
+  scene: string;
+  title: string;
+  concept: string;
+  stages: LearningAnimationStage[];
+  answerText: string;
+  formula?: string;
+  mathValues?: string[];
+  phonicsPattern?: string;
+  phonicsPatterns?: string[];
+  phonicsWord?: string;
+  phonicsSound?: string;
+  phonicsSounds?: string[];
+  audioText?: string;
+  optionReview: LearningAnimationOptionReview[];
+}
+
 // 單一題目資料模型（與 public/data/subjects/*/questions/*.json 對應）
 export interface QuestionItem {
   id: string;
@@ -117,6 +154,7 @@ export interface QuestionItem {
   };
   hint: string;
   explanation: QuestionExplanation;
+  learningAnimation?: QuestionLearningAnimation;
   source: {
     textbook: string;
     grade: number;
@@ -357,6 +395,32 @@ const VisualDiagramKindSchema = z.enum([
   'science-animal', 'science-compass', 'science-electromagnet', 'english-phonics',
   'english-dialogue', 'chinese-story', 'social-civic',
 ]);
+const LearningAnimationSchema = z.object({
+  scene: z.string().min(3),
+  title: z.string().min(1),
+  concept: z.string().min(1),
+  stages: z.array(z.object({
+    title: z.string().min(1),
+    narration: z.string().min(1),
+    nodes: z.array(z.object({
+      label: z.string().min(1),
+      text: z.string().min(1),
+      tone: z.enum(['blue', 'gold', 'purple', 'green']).optional(),
+    })).min(1),
+  })).length(3),
+  answerText: z.string(),
+  formula: z.string().optional(),
+  mathValues: z.array(z.string()).optional(),
+  phonicsPattern: z.string().optional(),
+  phonicsPatterns: z.array(z.string()).optional(),
+  phonicsWord: z.string().optional(),
+  phonicsSound: z.string().optional(),
+  phonicsSounds: z.array(z.string()).optional(),
+  audioText: z.string().optional(),
+  optionReview: z.array(z.object({
+    id: z.string(), text: z.string().min(1), correct: z.boolean(), reason: z.string(),
+  })).optional(),
+});
 
 export const QuestionSchema = z.object({
   id: z.string().min(3),
@@ -398,6 +462,7 @@ export const QuestionSchema = z.object({
       }
     }),
   }),
+  learningAnimation: LearningAnimationSchema.optional(),
   source: z.object({
     textbook: z.string().min(1),
     grade: z.literal(6),

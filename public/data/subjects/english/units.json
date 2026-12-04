@@ -3,9 +3,9 @@
     "id": "english-unit-01",
     "subjectId": "english",
     "order": 1,
-    "title": "Phonics Fun 3：-y / _-y",
+    "title": "Phonics Fun 3：-y / -_y",
     "subtitle": "字尾 y 的兩種常見發音、音節與拼讀",
-    "textbookLesson": "何嘉仁 Super Fun 第七冊・Phonics Fun 3：-y / _-y",
+    "textbookLesson": "何嘉仁 Super Fun 7：Phonics Fun 3：-y / -_y",
     "knowledgePoints": [
       {
         "id": "engl-01-kp-01",
@@ -34,7 +34,7 @@
     "order": 2,
     "title": "Phonics Fun 4：oi / oy",
     "subtitle": "雙母音 oi / oy 的 /ɔɪ/ 發音與拼字位置",
-    "textbookLesson": "何嘉仁 Super Fun 第七冊・Phonics Fun 4：oi / oy",
+    "textbookLesson": "何嘉仁 Super Fun 7：Phonics Fun 4：oi / oy",
     "knowledgePoints": [
       {
         "id": "engl-02-kp-01",
@@ -63,7 +63,7 @@
     "order": 3,
     "title": "Phonics Fun 5：ou / ow",
     "subtitle": "ou / ow 的 /aʊ/ 發音、例字與拼讀",
-    "textbookLesson": "何嘉仁 Super Fun 第七冊・Phonics Fun 5：ou / ow",
+    "textbookLesson": "何嘉仁 Super Fun 7：Phonics Fun 5：ou / ow",
     "knowledgePoints": [
       {
         "id": "engl-03-kp-01",
@@ -92,7 +92,7 @@
     "order": 4,
     "title": "Topic 2：Eat Healthy Food（食物與價格）",
     "subtitle": "食物字彙、健康選擇、價格問答與金額判讀",
-    "textbookLesson": "何嘉仁 Super Fun 第七冊・Topic 2：Eat Healthy Food（食物與價格）",
+    "textbookLesson": "何嘉仁 Super Fun 7：Topic 2：Eat Healthy Food（食物與價格）",
     "knowledgePoints": [
       {
         "id": "engl-04-kp-01",
@@ -121,7 +121,7 @@
     "order": 5,
     "title": "How Many Eggs Do You Need?",
     "subtitle": "可數名詞、How many 問句與數量回答",
-    "textbookLesson": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
+    "textbookLesson": "何嘉仁 Super Fun 7：How Many Eggs Do You Need?",
     "knowledgePoints": [
       {
         "id": "engl-05-kp-01",
@@ -150,7 +150,7 @@
     "order": 6,
     "title": "What Would You Like for Breakfast?",
     "subtitle": "早餐食物字彙、Would like 禮貌點餐與回答",
-    "textbookLesson": "何嘉仁 Super Fun 第七冊・What Would You Like for Breakfast?",
+    "textbookLesson": "何嘉仁 Super Fun 7：What Would You Like for Breakfast?",
     "knowledgePoints": [
       {
         "id": "engl-06-kp-01",
@@ -179,7 +179,7 @@
     "order": 7,
     "title": "Review 2",
     "subtitle": "Phonics、食物與價格、數量及早餐點餐整合複習",
-    "textbookLesson": "何嘉仁 Super Fun 第七冊・Review 2",
+    "textbookLesson": "何嘉仁 Super Fun 7：Review 2",
     "knowledgePoints": [
       {
         "id": "engl-07-kp-01",

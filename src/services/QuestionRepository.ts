@@ -28,6 +28,12 @@ class QuestionRepositoryService {
     }
     return shuffled;
   }
+  // 魔王關也共用入口洗牌與首題防重邏輯，避免每次從固定題目開始。
+  async getBossQuestions(subjectId: SubjectId): Promise<QuestionItem[]> {
+    const all = await ContentLoader.loadBossQuestions(subjectId);
+    return this.shuffleForEntry(all, `${subjectId}:boss`);
+  }
+
   // 依科目、單元與難度取得題目（支援 single difficulty 或 full 全部 20 題）
   async getUnitQuestions(
     subjectId: SubjectId,
@@ -73,21 +79,23 @@ class QuestionRepositoryService {
     }));
     for (const unitPools of subjectPools) for (const questions of unitPools) pool.push(...questions);
 
-    // 將弱點題目優先排序，其餘隨機洗牌抽取
+    // 保留約一半弱點題目的比例，再將整份題組洗牌；進出模擬考也避免首題連續重複。
     const weakPool = pool.filter((q) => weakKnowledgePointIds.includes(q.knowledgePointId));
     const otherPool = pool.filter((q) => !weakKnowledgePointIds.includes(q.knowledgePointId));
-
-    const shuffle = <T,>(arr: T[]): T[] => {
-      const copy = [...arr];
-      for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [copy[i], copy[j]] = [copy[j], copy[i]];
-      }
-      return copy;
-    };
-
-    const selected = [...shuffle(weakPool).slice(0, Math.ceil(count / 2)), ...shuffle(otherPool)];
-    return selected.slice(0, count);
+    const weakShuffled = shuffleQuestions(weakPool);
+    const otherShuffled = shuffleQuestions(otherPool);
+    const weakCount = Math.min(Math.ceil(count / 2), weakShuffled.length);
+    const otherCount = Math.min(count - weakCount, otherShuffled.length);
+    const selectedWeak = weakShuffled.slice(0, weakCount);
+    const selectedOther = otherShuffled.slice(0, otherCount);
+    const selectedIds = new Set([...selectedWeak, ...selectedOther].map((q) => q.id));
+    const remainder = Math.max(0, count - selectedWeak.length - selectedOther.length);
+    const selected = [
+      ...selectedWeak,
+      ...selectedOther,
+      ...shuffleQuestions(pool.filter((q) => !selectedIds.has(q.id))).slice(0, remainder),
+    ];
+    return this.shuffleForEntry(selected, `mock:${subjectFilter}:${count}`);
   }
 }
 

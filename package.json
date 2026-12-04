@@ -10,7 +10,11 @@
     "verify-questions": "node scripts/verify-questions.mjs",
     "test:answer-evaluation": "node scripts/test-answer-evaluation.mjs",
     "test:schemas": "node scripts/test-json-schemas.mjs",
-    "test:rewards": "node scripts/test-reward-service.mjs"
+    "test:rewards": "node scripts/test-reward-service.mjs",
+    "audit:questions": "node scripts/audit-question-bank.mjs",
+    "verify:final-curriculum": "node scripts/verify-final-curriculum.mjs",
+    "verify:english-audio": "node scripts/verify-english-audio.mjs",
+    "verify:round8-fixes": "node scripts/verify-round8-fixes.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

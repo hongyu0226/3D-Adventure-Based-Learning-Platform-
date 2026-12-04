@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { KeyRound, Map, Volume2, Languages } from 'lucide-react';
 import { QuestionItem } from '../../types/learniverse';
 import { SoundService } from '../../services/SoundService';
@@ -12,13 +12,18 @@ export const TreasureEscapePanel: React.FC<{
 }> = ({ question, keysCollected, totalKeys }) => {
   const { save, updateSettings } = useGame();
   const isEnglishOnlyHint = save?.settings.englishHintLanguage === 'english';
+  const [audioUnavailable, setAudioUnavailable] = useState(false);
+
+  useEffect(() => {
+    setAudioUnavailable(false);
+  }, [question.id]);
 
   return (
-    <div className="rounded-2xl bg-gradient-to-r from-[#E6F3FF] to-[#D4EAFF] border-2 border-[#75B6FF] p-3 md:p-4 mb-3">
+    <div className="rounded-2xl bg-gradient-to-r from-[#E6F3FF] to-[#D4EAFF] border-2 border-[#75B6FF] p-3 sm:p-4 mb-3 min-w-0">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2 text-sm font-black text-[#1B4A8A]">
+        <div className="flex items-center gap-2 min-w-0 text-sm font-black text-[#1B4A8A]">
           <Map className="w-5 h-5 text-[#3784E8]" />
-          <span>知識逃脫尋寶・English Adventure Harbor</span>
+          <span className="break-words">知識逃脫尋寶・English Adventure Harbor</span>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -42,20 +47,38 @@ export const TreasureEscapePanel: React.FC<{
       </div>
 
       <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white/90 px-3 py-2 border border-[#A5D3FF]">
-        <div className="text-xs font-bold text-[#254F8C]">
+        <div className="min-w-0 flex-1 text-xs font-bold text-[#254F8C] break-words">
           {isEnglishOnlyHint
             ? `Mission: Focus on "${question.knowledgePointId}" to unlock the golden key!`
             : `⚓ 尋寶任務：破解「${question.knowledgePointName}」機關即可收下通往出口的金鑰匙！`}
         </div>
         {question.audioText && (
-          <button
-            type="button"
-            onClick={() => SoundService.speakEnglish(question.audioText!)}
-            className="candy-btn px-3.5 py-1.5 rounded-full bg-[#479BFF] text-white text-xs font-black inline-flex items-center gap-1.5 shadow"
-          >
-            <Volume2 className="w-4 h-4" />
-            播放 / 重聽英語發音
-          </button>
+          <div className="flex flex-col items-end gap-1">
+            <button
+              type="button"
+              aria-label="播放或重播英文語音"
+              onClick={() => {
+                setAudioUnavailable(false);
+                const started = SoundService.speakEnglish(
+                  question.audioText!,
+                  () => setAudioUnavailable(true)
+                );
+                if (!started) setAudioUnavailable(true);
+              }}
+              className="candy-btn px-3.5 py-1.5 rounded-full bg-[#479BFF] text-white text-xs font-black inline-flex items-center gap-1.5 shadow"
+            >
+              <Volume2 className="w-4 h-4" />
+              播放／重播英語語音
+            </button>
+            <span className="text-[10px] font-bold text-[#315A88]">
+              瀏覽器語音合成（TTS）｜非教材原版音檔
+            </span>
+            {audioUnavailable && (
+              <span role="alert" className="max-w-[260px] text-right text-[10px] font-bold text-rose-700">
+                此瀏覽器無法播放語音，請檢查裝置語音設定。
+              </span>
+            )}
+          </div>
         )}
       </div>
     </div>

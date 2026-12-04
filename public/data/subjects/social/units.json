@@ -3,9 +3,9 @@
     "id": "social-unit-01",
     "subjectId": "social",
     "order": 1,
-    "title": "第 3 單元：資訊科技",
+    "title": "第三單元：迎向科技發展新挑戰－第一課：資訊科技如何改變生活帶來挑戰？",
     "subtitle": "資訊科技的應用、資訊判讀、隱私與數位公民",
-    "textbookLesson": "翰林社會（課次與年版待確認）・第 3 單元：資訊科技",
+    "textbookLesson": "翰林社會：第三單元：迎向科技發展新挑戰－第一課：資訊科技如何改變生活帶來挑戰？",
     "knowledgePoints": [
       {
         "id": "soci-01-kp-01",
@@ -32,9 +32,9 @@
     "id": "social-unit-02",
     "subjectId": "social",
     "order": 2,
-    "title": "第 3 單元：能源與環境",
+    "title": "第三單元：迎向科技發展新挑戰－第二課：能源科技如何兼顧用電與環保？",
     "subtitle": "能源來源、使用影響、節能與永續選擇",
-    "textbookLesson": "翰林社會（課次與年版待確認）・第 3 單元：能源與環境",
+    "textbookLesson": "翰林社會：第三單元：迎向科技發展新挑戰－第二課：能源科技如何兼顧用電與環保？",
     "knowledgePoints": [
       {
         "id": "soci-02-kp-01",
@@ -61,9 +61,9 @@
     "id": "social-unit-03",
     "subjectId": "social",
     "order": 3,
-    "title": "第 3 單元：生物科技的規範",
+    "title": "第三單元：迎向科技發展新挑戰－第三課：生物科技為什麼需要規範管理？",
     "subtitle": "生物科技應用、生物安全、倫理與知情選擇",
-    "textbookLesson": "翰林社會（課次與年版待確認）・第 3 單元：生物科技的規範",
+    "textbookLesson": "翰林社會：第三單元：迎向科技發展新挑戰－第三課：生物科技為什麼需要規範管理？",
     "knowledgePoints": [
       {
         "id": "soci-03-kp-01",
@@ -90,9 +90,9 @@
     "id": "social-unit-04",
     "subjectId": "social",
     "order": 4,
-    "title": "第 4 單元：規範與權利",
+    "title": "第四單元：生活中的規範與運作－第一課：規範如何維持秩序並守護權益？",
     "subtitle": "生活規範、法律功能、權利保障與責任",
-    "textbookLesson": "翰林社會（課次與年版待確認）・第 4 單元：規範與權利",
+    "textbookLesson": "翰林社會：第四單元：生活中的規範與運作－第一課：規範如何維持秩序並守護權益？",
     "knowledgePoints": [
       {
         "id": "soci-04-kp-01",
@@ -119,9 +119,9 @@
     "id": "social-unit-05",
     "subjectId": "social",
     "order": 5,
-    "title": "第 4 單元：民主生活",
+    "title": "第四單元：生活中的規範與運作－第二課：民主社會是如何運作與維繫？",
     "subtitle": "民主原則、參與、表達意見、少數尊重與公共決策",
-    "textbookLesson": "翰林社會（課次與年版待確認）・第 4 單元：民主生活",
+    "textbookLesson": "翰林社會：第四單元：生活中的規範與運作－第二課：民主社會是如何運作與維繫？",
     "knowledgePoints": [
       {
         "id": "soci-05-kp-01",
@@ -148,9 +148,9 @@
     "id": "social-unit-06",
     "subjectId": "social",
     "order": 6,
-    "title": "第 5 單元：四角辯論",
+    "title": "第五單元：四角辯論會",
     "subtitle": "四種立場選擇、主張理由證據、聆聽與修正觀點",
-    "textbookLesson": "翰林社會（課次與年版待確認）・第 5 單元：四角辯論",
+    "textbookLesson": "翰林社會：第五單元：四角辯論會",
     "knowledgePoints": [
       {
         "id": "soci-06-kp-01",

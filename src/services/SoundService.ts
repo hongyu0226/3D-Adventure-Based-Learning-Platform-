@@ -570,19 +570,33 @@ class SoundEngine {
 
   /** 立即停止正在播放的英語朗讀語音並恢復背景音樂音量 */
   stopEnglishSpeech() {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    try {
-      window.speechSynthesis.cancel();
-    } catch {
-      // 忽略部分瀏覽器語音模組例外
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // 忽略部分瀏覽器語音模組例外
+      }
+      if (this.duckRestoreTimer !== null) {
+        window.clearTimeout(this.duckRestoreTimer);
+        this.duckRestoreTimer = null;
+      }
     }
     this.duckMultiplier = 1;
     this.applyEffectiveBgmGain(0.2);
   }
 
-  // 播放英語單字或句子朗讀（優先使用 en-US 語音，播放時短暫降低背景音樂）
-  speakEnglish(text: string) {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  /**
+   * 使用瀏覽器內建語音合成朗讀英文，不代表教材原版錄音。
+   * 回傳 false 代表目前環境無法啟動語音；非取消類錯誤會呼叫 onError。
+   */
+  speakEnglish(text: string, onError?: () => void): boolean {
+    const normalizedText = text.trim();
+    if (!normalizedText || typeof window === 'undefined' || !('speechSynthesis' in window)) {
+      onError?.();
+      return false;
+    }
+
+    let restoreGain: () => void = () => {};
     try {
       window.speechSynthesis.cancel();
       if (window.speechSynthesis.paused) {
@@ -592,17 +606,20 @@ class SoundEngine {
       this.applyEffectiveBgmGain(0.08);
       if (this.duckRestoreTimer !== null) {
         window.clearTimeout(this.duckRestoreTimer);
+        this.duckRestoreTimer = null;
       }
 
-      const utter = new SpeechSynthesisUtterance(text);
+      const utter = new SpeechSynthesisUtterance(normalizedText);
       utter.lang = 'en-US';
       utter.rate = this.speechRate;
-      utter.pitch = 1.05;
+      utter.pitch = 1;
       const voices = window.speechSynthesis.getVoices();
-      const enVoice = voices.find((v) => v.lang.startsWith('en-US')) || voices.find((v) => v.lang.startsWith('en'));
+      // 優先使用美式英文；若系統未提供，使用其他英文語音，避免落到非英文預設聲線。
+      const enVoice = voices.find((voice) => voice.lang.toLowerCase() === 'en-us')
+        || voices.find((voice) => voice.lang.toLowerCase().startsWith('en-'));
       if (enVoice) utter.voice = enVoice;
 
-      const restoreGain = () => {
+      restoreGain = () => {
         if (this.duckRestoreTimer !== null) {
           window.clearTimeout(this.duckRestoreTimer);
           this.duckRestoreTimer = null;
@@ -611,13 +628,19 @@ class SoundEngine {
         this.applyEffectiveBgmGain(0.3);
       };
       utter.onend = restoreGain;
-      utter.onerror = restoreGain;
-      // 防止少數系統未觸發 onend 事件造成音量一直被壓低
-      this.duckRestoreTimer = window.setTimeout(restoreGain, 4500);
+      utter.onerror = (event) => {
+        restoreGain();
+        if (event.error !== 'canceled' && event.error !== 'interrupted') onError?.();
+      };
+      // 只作背景音量保護，不中斷語音；長音檔也不會因此被截斷。
+      this.duckRestoreTimer = window.setTimeout(restoreGain, 30000);
 
       window.speechSynthesis.speak(utter);
+      return true;
     } catch {
-      // 忽略部分無語音模組瀏覽器的例外
+      restoreGain();
+      onError?.();
+      return false;
     }
   }
 }

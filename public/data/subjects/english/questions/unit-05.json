@@ -40,9 +40,9 @@
       ],
       "whyCorrect": "egg 是可數名詞，可以說 one egg、two eggs。",
       "wrongOptionsReason": {
-        "A": "「water」與題目語境、單字意義或對話邏輯不合；依據句意與文法（egg 是可數名詞，可以說 one egg、two eggs。），應選「egg」。",
-        "B": "「rice」與題目語境、單字意義或對話邏輯不合；依據句意與文法（egg 是可數名詞，可以說 one egg、two eggs。），應選「egg」。",
-        "C": "文法或搭配有誤：「milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「egg」（egg 是可數名詞，可以說 one egg、two eggs。）。"
+        "A": "選項「water」不是本題要找的可數單位名詞；本題正確答案「egg」可直接以 one、two、three 等數字計數。",
+        "B": "選項「rice」不是本題要找的可數單位名詞；本題正確答案「egg」可直接以 one、two、three 等數字計數。",
+        "C": "選項「milk」不是本題要找的可數單位名詞；本題正確答案「egg」可直接以 one、two、three 等數字計數。"
       },
       "similarQuestion": {
         "prompt": "Which of these food nouns is countable (可以用數字直接數幾顆、幾個)?",
@@ -63,12 +63,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "water, rice, milk, egg"
+    "audioText": "water, rice, milk, egg",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "可數名詞",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which noun is countable?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which noun is countable?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "water, rice, milk, egg",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "egg 是可數名詞，可以說 one egg、two eggs。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "egg 是可數名詞，可以說 one egg、two eggs。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：D｜egg。egg 是可數名詞，可以說 one egg、two eggs。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜egg",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "egg 是可數名詞，可以說 one egg、two eggs。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜egg",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "water, rice, milk, egg",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "water",
+          "correct": false,
+          "reason": "選項「water」不是本題要找的可數單位名詞；本題正確答案「egg」可直接以 one、two、three 等數字計數。"
+        },
+        {
+          "id": "B",
+          "text": "rice",
+          "correct": false,
+          "reason": "選項「rice」不是本題要找的可數單位名詞；本題正確答案「egg」可直接以 one、two、three 等數字計數。"
+        },
+        {
+          "id": "C",
+          "text": "milk",
+          "correct": false,
+          "reason": "選項「milk」不是本題要找的可數單位名詞；本題正確答案「egg」可直接以 one、two、three 等數字計數。"
+        },
+        {
+          "id": "D",
+          "text": "egg",
+          "correct": true,
+          "reason": "egg 是可數名詞，可以說 one egg、two eggs。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q002",
@@ -111,9 +201,9 @@
       ],
       "whyCorrect": "一般名詞 egg 加 s 形成複數 eggs。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「eggies」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（一般名詞 egg 加 s 形成複數 eggs。）。",
-        "B": "文法或搭配有誤：「egges」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（一般名詞 egg 加 s 形成複數 eggs。）。",
-        "D": "文法或搭配有誤：「egg」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（一般名詞 egg 加 s 形成複數 eggs。）。"
+        "A": "題目問的是 egg 的複數形式；選項「eggies」沒有依名詞複數拼字規則變化，應使用「eggs」。",
+        "B": "題目問的是 egg 的複數形式；選項「egges」沒有依名詞複數拼字規則變化，應使用「eggs」。",
+        "D": "題目問的是 egg 的複數形式；選項「egg」沒有依名詞複數拼字規則變化，應使用「eggs」。"
       },
       "similarQuestion": {
         "prompt": "What is the plural form of “apple”?",
@@ -134,12 +224,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "What is the plural form of egg?"
+    "audioText": "What is the plural form of egg?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "複數名詞",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "What is the plural form of egg?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "What is the plural form of egg?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "一般名詞 egg 加 s 形成複數 eggs。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "一般名詞 egg 加 s 形成複數 eggs。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜eggs。一般名詞 egg 加 s 形成複數 eggs。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜eggs",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "一般名詞 egg 加 s 形成複數 eggs。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜eggs",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "What is the plural form of egg?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "eggies",
+          "correct": false,
+          "reason": "題目問的是 egg 的複數形式；選項「eggies」沒有依名詞複數拼字規則變化，應使用「eggs」。"
+        },
+        {
+          "id": "B",
+          "text": "egges",
+          "correct": false,
+          "reason": "題目問的是 egg 的複數形式；選項「egges」沒有依名詞複數拼字規則變化，應使用「eggs」。"
+        },
+        {
+          "id": "C",
+          "text": "eggs",
+          "correct": true,
+          "reason": "一般名詞 egg 加 s 形成複數 eggs。"
+        },
+        {
+          "id": "D",
+          "text": "egg",
+          "correct": false,
+          "reason": "題目問的是 egg 的複數形式；選項「egg」沒有依名詞複數拼字規則變化，應使用「eggs」。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q003",
@@ -182,9 +357,9 @@
       ],
       "whyCorrect": "How many 用來詢問可數名詞的數量。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「How much」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many」（How many 用來詢問可數名詞的數量。）。",
-        "B": "「How long」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 用來詢問可數名詞的數量。），應選「How many」。",
-        "C": "「How old」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 用來詢問可數名詞的數量。），應選「How many」。"
+        "A": "How much 通常詢問不可數物質的量或價格；詢問可數的 eggs 有幾顆要用 How many。",
+        "B": "How long 詢問長度或時間，不是蛋的數量；可數名詞 eggs 要搭配 How many。",
+        "C": "How old 詢問年齡，不是數量；要問有幾顆蛋應用 How many。"
       },
       "similarQuestion": {
         "prompt": "If you want to ask the number of oranges, which question starter is right?",
@@ -205,12 +380,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Which phrase asks about the number of eggs?"
+    "audioText": "Which phrase asks about the number of eggs?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "How many 句型",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which phrase asks about the number of eggs?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which phrase asks about the number of eggs?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "How many 用來詢問可數名詞的數量。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "How many 用來詢問可數名詞的數量。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：D｜How many。How many 用來詢問可數名詞的數量。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜How many",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "How many 用來詢問可數名詞的數量。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜How many",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Which phrase asks about the number of eggs?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How much",
+          "correct": false,
+          "reason": "How much 通常詢問不可數物質的量或價格；詢問可數的 eggs 有幾顆要用 How many。"
+        },
+        {
+          "id": "B",
+          "text": "How long",
+          "correct": false,
+          "reason": "How long 詢問長度或時間，不是蛋的數量；可數名詞 eggs 要搭配 How many。"
+        },
+        {
+          "id": "C",
+          "text": "How old",
+          "correct": false,
+          "reason": "How old 詢問年齡，不是數量；要問有幾顆蛋應用 How many。"
+        },
+        {
+          "id": "D",
+          "text": "How many",
+          "correct": true,
+          "reason": "How many 用來詢問可數名詞的數量。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q004",
@@ -253,9 +513,9 @@
       ],
       "whyCorrect": "正確語序為 How many＋複數名詞＋do you need?",
       "wrongOptionsReason": {
-        "B": "文法或搭配有誤：「How many egg you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（正確語序為 How many＋複數名詞＋do you need?）。",
-        "C": "文法或搭配有誤：「How much eggs do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（正確語序為 How many＋複數名詞＋do you need?）。",
-        "D": "文法或搭配有誤：「How many do you need eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（正確語序為 How many＋複數名詞＋do you need?）。"
+        "B": "How many 後面要接可數複數 eggs，且一般現在式問句需要助動詞 do；此選項同時漏掉複數標記與 do。",
+        "C": "eggs 是可數複數名詞，詢問顆數要用 How many，不是 How much；後者通常問價格或不可數物質的量。",
+        "D": "疑問詞後應先接名詞 eggs，再接 do you need；把 eggs 放到句尾會打亂 How many eggs do you need? 的語序。"
       },
       "similarQuestion": {
         "prompt": "Choose the grammatically correct question:",
@@ -276,12 +536,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Which question correctly asks someone the number of eggs they need?"
+    "audioText": "Which question correctly asks someone the number of eggs they need?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "問句語序",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which question correctly asks someone the number of eggs they need?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which question correctly asks someone the number of eggs they need?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "正確語序為 How many＋複數名詞＋do you need?",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "正確語序為 How many＋複數名詞＋do you need?",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜How many eggs do you need?。正確語序為 How many＋複數名詞＋do you need?",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜How many eggs do you need?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "正確語序為 How many＋複數名詞＋do you need?",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜How many eggs do you need?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Which question correctly asks someone the number of eggs they need?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How many eggs do you need?",
+          "correct": true,
+          "reason": "正確語序為 How many＋複數名詞＋do you need?"
+        },
+        {
+          "id": "B",
+          "text": "How many egg you need?",
+          "correct": false,
+          "reason": "How many 後面要接可數複數 eggs，且一般現在式問句需要助動詞 do；此選項同時漏掉複數標記與 do。"
+        },
+        {
+          "id": "C",
+          "text": "How much eggs do you need?",
+          "correct": false,
+          "reason": "eggs 是可數複數名詞，詢問顆數要用 How many，不是 How much；後者通常問價格或不可數物質的量。"
+        },
+        {
+          "id": "D",
+          "text": "How many do you need eggs?",
+          "correct": false,
+          "reason": "疑問詞後應先接名詞 eggs，再接 do you need；把 eggs 放到句尾會打亂 How many eggs do you need? 的語序。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q005",
@@ -324,9 +669,9 @@
       ],
       "whyCorrect": "回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「I am six eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need six eggs.」（回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。）。",
-        "C": "文法或搭配有誤：「I need six egg.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need six eggs.」（回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。）。",
-        "D": "文法或搭配有誤：「I has six eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need six eggs.」（回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。）。"
+        "A": "I am 表示身分或狀態，不能用來表達「需要幾顆蛋」；應用 I need 加數量與複數 eggs。",
+        "C": "數量大於一時，可數名詞 egg 必須用複數 eggs；句子其他部分即使正確，單複數仍要一致。",
+        "D": "主詞 I 必須搭配 have 或 need 的原形，不能用 has；此外題目詢問需要的數量，回答應使用 I need six eggs。"
       },
       "similarQuestion": {
         "prompt": "A: “How many cookies do you need?” B needs five. Which answer is correct?",
@@ -347,12 +692,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How many eggs do you need?"
+    "audioText": "How many eggs do you need?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "數量回答",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "How should you answer “How many eggs do you need?” if you need six?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "How should you answer “How many eggs do you need?” if you need six?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "How many eggs do you need?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：B｜I need six eggs.。回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜I need six eggs.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜I need six eggs.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How many eggs do you need?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "I am six eggs.",
+          "correct": false,
+          "reason": "I am 表示身分或狀態，不能用來表達「需要幾顆蛋」；應用 I need 加數量與複數 eggs。"
+        },
+        {
+          "id": "B",
+          "text": "I need six eggs.",
+          "correct": true,
+          "reason": "回答可用 I need＋數字＋複數名詞，six eggs 的複數形式正確。"
+        },
+        {
+          "id": "C",
+          "text": "I need six egg.",
+          "correct": false,
+          "reason": "數量大於一時，可數名詞 egg 必須用複數 eggs；句子其他部分即使正確，單複數仍要一致。"
+        },
+        {
+          "id": "D",
+          "text": "I has six eggs.",
+          "correct": false,
+          "reason": "主詞 I 必須搭配 have 或 need 的原形，不能用 has；此外題目詢問需要的數量，回答應使用 I need six eggs。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q006",
@@ -395,9 +830,9 @@
       ],
       "whyCorrect": "數量 one 後面使用單數名詞 egg。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「one egges」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「one egg」（數量 one 後面使用單數名詞 egg。）。",
-        "C": "文法或搭配有誤：「one eggies」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「one egg」（數量 one 後面使用單數名詞 egg。）。",
-        "D": "文法或搭配有誤：「one eggs」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「one egg」（數量 one 後面使用單數名詞 egg。）。"
+        "A": "egg 的複數形式是 eggs，直接加 s；不是在字尾加 es。",
+        "C": "eggies 不是 egg 的標準複數拼法；egg 只需加 s 成為 eggs。",
+        "D": "one 表示一個，後面的可數名詞應使用單數 egg，而不是複數 eggs。"
       },
       "similarQuestion": {
         "prompt": "When you only want ONE banana, what do you say?",
@@ -418,12 +853,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "When you need one egg, which phrase is correct?"
+    "audioText": "When you need one egg, which phrase is correct?",
+    "learningAnimation": {
+      "scene": "english-sentence",
+      "title": "把句型中的關鍵位置排清楚",
+      "concept": "單複數判斷",
+      "stages": [
+        {
+          "title": "先找問句中的主詞與關鍵詞",
+          "narration": "When you need one egg, which phrase is correct?",
+          "nodes": [
+            {
+              "label": "題目句型",
+              "text": "When you need one egg, which phrase is correct?",
+              "tone": "blue"
+            },
+            {
+              "label": "學習焦點",
+              "text": "單複數判斷",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把句型位置和語意連起來",
+          "narration": "數量 one 後面使用單數名詞 egg。",
+          "nodes": [
+            {
+              "label": "句型依據",
+              "text": "數量 one 後面使用單數名詞 egg。",
+              "tone": "purple"
+            }
+          ]
+        },
+        {
+          "title": "用完整句意核對答案",
+          "narration": "核對答案：B｜one egg。數量 one 後面使用單數名詞 egg。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜one egg",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "數量 one 後面使用單數名詞 egg。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜one egg",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "When you need one egg, which phrase is correct?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "one egges",
+          "correct": false,
+          "reason": "egg 的複數形式是 eggs，直接加 s；不是在字尾加 es。"
+        },
+        {
+          "id": "B",
+          "text": "one egg",
+          "correct": true,
+          "reason": "數量 one 後面使用單數名詞 egg。"
+        },
+        {
+          "id": "C",
+          "text": "one eggies",
+          "correct": false,
+          "reason": "eggies 不是 egg 的標準複數拼法；egg 只需加 s 成為 eggs。"
+        },
+        {
+          "id": "D",
+          "text": "one eggs",
+          "correct": false,
+          "reason": "one 表示一個，後面的可數名詞應使用單數 egg，而不是複數 eggs。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q007",
@@ -466,9 +986,9 @@
       ],
       "whyCorrect": "數量大於 one 時，通常使用複數 eggs。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「egges」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（數量大於 one 時，通常使用複數 eggs。）。",
-        "B": "文法或搭配有誤：「egg」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（數量大於 one 時，通常使用複數 eggs。）。",
-        "C": "文法或搭配有誤：「egg’s」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「eggs」（數量大於 one 時，通常使用複數 eggs。）。"
+        "A": "egg 的複數直接加 s，成為 eggs；不需要在字尾加 e 再加 s。",
+        "B": "題目要表達 twelve（十二）顆蛋，數量大於一，名詞必須用複數 eggs。",
+        "C": "egg’s 是所有格形式，表示「蛋的……」，不是複數；十二顆蛋應寫 eggs。"
       },
       "similarQuestion": {
         "prompt": "Complete the phrase for 8 bananas: eight ___",
@@ -489,12 +1009,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "twelve eggs"
+    "audioText": "twelve eggs",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "複數數量",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "When you need twelve eggs, which noun form is correct?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "When you need twelve eggs, which noun form is correct?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "twelve eggs",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "數量大於 one 時，通常使用複數 eggs。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "數量大於 one 時，通常使用複數 eggs。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：D｜eggs。數量大於 one 時，通常使用複數 eggs。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜eggs",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "數量大於 one 時，通常使用複數 eggs。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜eggs",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "twelve eggs",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "egges",
+          "correct": false,
+          "reason": "egg 的複數直接加 s，成為 eggs；不需要在字尾加 e 再加 s。"
+        },
+        {
+          "id": "B",
+          "text": "egg",
+          "correct": false,
+          "reason": "題目要表達 twelve（十二）顆蛋，數量大於一，名詞必須用複數 eggs。"
+        },
+        {
+          "id": "C",
+          "text": "egg’s",
+          "correct": false,
+          "reason": "egg’s 是所有格形式，表示「蛋的……」，不是複數；十二顆蛋應寫 eggs。"
+        },
+        {
+          "id": "D",
+          "text": "eggs",
+          "correct": true,
+          "reason": "數量大於 one 時，通常使用複數 eggs。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q008",
@@ -537,9 +1147,9 @@
       ],
       "whyCorrect": "How many eggs do you need? 正確詢問蛋的數量。",
       "wrongOptionsReason": {
-        "B": "文法或搭配有誤：「Where are the eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（How many eggs do you need? 正確詢問蛋的數量。）。",
-        "C": "文法或搭配有誤：「What time do you eat eggs?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（How many eggs do you need? 正確詢問蛋的數量。）。",
-        "D": "文法或搭配有誤：「How much milk do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many eggs do you need?」（How many eggs do you need? 正確詢問蛋的數量。）。"
+        "B": "Where 詢問地點，題目問的是需要幾顆蛋的數量，應使用 How many。",
+        "C": "What time 詢問時間，不是數量；詢問蛋的顆數要用 How many eggs。",
+        "D": "How much milk 詢問牛奶的量，不是蛋的顆數；題目要問 eggs，應使用 How many eggs。"
       },
       "similarQuestion": {
         "prompt": "How do you say「你需要幾根香蕉？」in English?",
@@ -560,10 +1170,95 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
+    },
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "問句應用",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which question asks “你需要幾顆蛋？”",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which question asks “你需要幾顆蛋？”",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "How many eggs do you need? 正確詢問蛋的數量。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "How many eggs do you need? 正確詢問蛋的數量。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜How many eggs do you need?。How many eggs do you need? 正確詢問蛋的數量。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜How many eggs do you need?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "How many eggs do you need? 正確詢問蛋的數量。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜How many eggs do you need?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How many eggs do you need?",
+          "correct": true,
+          "reason": "How many eggs do you need? 正確詢問蛋的數量。"
+        },
+        {
+          "id": "B",
+          "text": "Where are the eggs?",
+          "correct": false,
+          "reason": "Where 詢問地點，題目問的是需要幾顆蛋的數量，應使用 How many。"
+        },
+        {
+          "id": "C",
+          "text": "What time do you eat eggs?",
+          "correct": false,
+          "reason": "What time 詢問時間，不是數量；詢問蛋的顆數要用 How many eggs。"
+        },
+        {
+          "id": "D",
+          "text": "How much milk do you need?",
+          "correct": false,
+          "reason": "How much milk 詢問牛奶的量，不是蛋的顆數；題目要問 eggs，應使用 How many eggs。"
+        }
+      ]
     }
   },
   {
@@ -607,9 +1302,9 @@
       ],
       "whyCorrect": "apples 是可數複數名詞，適合接在 How many 後面。",
       "wrongOptionsReason": {
-        "A": "「water」與題目語境、單字意義或對話邏輯不合；依據句意與文法（apples 是可數複數名詞，適合接在 How many 後面。），應選「apples」。",
-        "B": "「rice」與題目語境、單字意義或對話邏輯不合；依據句意與文法（apples 是可數複數名詞，適合接在 How many 後面。），應選「apples」。",
-        "D": "文法或搭配有誤：「milk」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「apples」（apples 是可數複數名詞，適合接在 How many 後面。）。"
+        "A": "water 是不可數名詞，不能直接逐個計數；How many 後面應接 apples 這類可數複數名詞。",
+        "B": "rice 通常作不可數名詞；詢問它的量用 How much，How many 應接可數名詞。",
+        "D": "milk 是不可數名詞，應用 How much 詢問量；How many 要搭配可數複數名詞。"
       },
       "similarQuestion": {
         "prompt": "Which word can fit cleanly after “How many ___ do you need?”",
@@ -630,12 +1325,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "water, rice, apples, milk"
+    "audioText": "water, rice, apples, milk",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "問句與名詞",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which noun should follow “How many”?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which noun should follow “How many”?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "water, rice, apples, milk",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "apples 是可數複數名詞，適合接在 How many 後面。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "apples 是可數複數名詞，適合接在 How many 後面。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜apples。apples 是可數複數名詞，適合接在 How many 後面。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜apples",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "apples 是可數複數名詞，適合接在 How many 後面。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜apples",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "water, rice, apples, milk",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "water",
+          "correct": false,
+          "reason": "water 是不可數名詞，不能直接逐個計數；How many 後面應接 apples 這類可數複數名詞。"
+        },
+        {
+          "id": "B",
+          "text": "rice",
+          "correct": false,
+          "reason": "rice 通常作不可數名詞；詢問它的量用 How much，How many 應接可數名詞。"
+        },
+        {
+          "id": "C",
+          "text": "apples",
+          "correct": true,
+          "reason": "apples 是可數複數名詞，適合接在 How many 後面。"
+        },
+        {
+          "id": "D",
+          "text": "milk",
+          "correct": false,
+          "reason": "milk 是不可數名詞，應用 How much 詢問量；How many 要搭配可數複數名詞。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q010",
@@ -678,9 +1463,9 @@
       ],
       "whyCorrect": "milk 通常作不可數名詞，詢問其量用 How much。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「How much milks do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much milk do you need?」（milk 通常作不可數名詞，詢問其量用 How much。）。",
-        "C": "文法或搭配有誤：「How many milks do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much milk do you need?」（milk 通常作不可數名詞，詢問其量用 How much。）。",
-        "D": "文法或搭配有誤：「How many milk do you need?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much milk do you need?」（milk 通常作不可數名詞，詢問其量用 How much。）。"
+        "A": "milk 是不可數名詞，通常不加複數 -s；How much 後面直接接 milk 即可。",
+        "C": "milk 在本句表示牛奶，屬不可數名詞，不能用 How many 詢問；應用 How much milk。",
+        "D": "milk 是不可數名詞，應用 How much 詢問量；How many 要搭配可逐一計數的複數名詞。"
       },
       "similarQuestion": {
         "prompt": "Choose the correct question when asking about rice (不可數名詞):",
@@ -701,12 +1486,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Which question is correct for asking about milk?"
+    "audioText": "Which question is correct for asking about milk?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "How much 比較",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which question is correct for asking about milk?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which question is correct for asking about milk?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "milk 通常作不可數名詞，詢問其量用 How much。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "milk 通常作不可數名詞，詢問其量用 How much。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：B｜How much milk do you need?。milk 通常作不可數名詞，詢問其量用 How much。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜How much milk do you need?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "milk 通常作不可數名詞，詢問其量用 How much。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜How much milk do you need?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Which question is correct for asking about milk?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How much milks do you need?",
+          "correct": false,
+          "reason": "milk 是不可數名詞，通常不加複數 -s；How much 後面直接接 milk 即可。"
+        },
+        {
+          "id": "B",
+          "text": "How much milk do you need?",
+          "correct": true,
+          "reason": "milk 通常作不可數名詞，詢問其量用 How much。"
+        },
+        {
+          "id": "C",
+          "text": "How many milks do you need?",
+          "correct": false,
+          "reason": "milk 在本句表示牛奶，屬不可數名詞，不能用 How many 詢問；應用 How much milk。"
+        },
+        {
+          "id": "D",
+          "text": "How many milk do you need?",
+          "correct": false,
+          "reason": "milk 是不可數名詞，應用 How much 詢問量；How many 要搭配可逐一計數的複數名詞。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q011",
@@ -749,9 +1619,9 @@
       ],
       "whyCorrect": "eight 表示八；句子中 eggs 保持複數。",
       "wrongOptionsReason": {
-        "A": "「eighteen」與題目語境、單字意義或對話邏輯不合；依據句意與文法（eight 表示八；句子中 eggs 保持複數。），應選「eight」。",
-        "C": "「eighty」與題目語境、單字意義或對話邏輯不合；依據句意與文法（eight 表示八；句子中 eggs 保持複數。），應選「eight」。",
-        "D": "「eighth」與題目語境、單字意義或對話邏輯不合；依據句意與文法（eight 表示八；句子中 eggs 保持複數。），應選「eight」。"
+        "A": "eighteen 是 18，不是題目指定的 eight（8）；注意 eighteen 比 eight 多一個 teen 音節。",
+        "C": "eighty 是 80，與 eight（8）不同；teen 表示十幾，-ty 表示整十。",
+        "D": "eighth 是序數「第八」，不是數量 eight；句子需要回答顆數的基數詞。"
       },
       "similarQuestion": {
         "prompt": "How do you spell the English number for「十二」in “I need twelve eggs.”?",
@@ -772,12 +1642,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How many eggs do you need?"
+    "audioText": "How many eggs do you need?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "數量表達",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which answer matches “How many eggs do you need?”—“I need ___ eggs.”",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which answer matches “How many eggs do you need?”—“I need ___ eggs.”",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "How many eggs do you need?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "eight 表示八；句子中 eggs 保持複數。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "eight 表示八；句子中 eggs 保持複數。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：B｜eight。eight 表示八；句子中 eggs 保持複數。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜eight",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "eight 表示八；句子中 eggs 保持複數。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜eight",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How many eggs do you need?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "eighteen",
+          "correct": false,
+          "reason": "eighteen 是 18，不是題目指定的 eight（8）；注意 eighteen 比 eight 多一個 teen 音節。"
+        },
+        {
+          "id": "B",
+          "text": "eight",
+          "correct": true,
+          "reason": "eight 表示八；句子中 eggs 保持複數。"
+        },
+        {
+          "id": "C",
+          "text": "eighty",
+          "correct": false,
+          "reason": "eighty 是 80，與 eight（8）不同；teen 表示十幾，-ty 表示整十。"
+        },
+        {
+          "id": "D",
+          "text": "eighth",
+          "correct": false,
+          "reason": "eighth 是序數「第八」，不是數量 eight；句子需要回答顆數的基數詞。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q012",
@@ -820,9 +1780,9 @@
       ],
       "whyCorrect": "I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「I am ten egg.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need ten eggs, please.」（I need ten eggs, please. 使用數量、複數名詞與禮貌語。）。",
-        "B": "文法或搭配有誤：「I need much eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need ten eggs, please.」（I need ten eggs, please. 使用數量、複數名詞與禮貌語。）。",
-        "C": "文法或搭配有誤：「Ten milk, please.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need ten eggs, please.」（I need ten eggs, please. 使用數量、複數名詞與禮貌語。）。"
+        "A": "I am 表示身分或狀態，不能用來表達「需要幾顆蛋」；應用 I need 加數量與複數 eggs。",
+        "B": "eggs 是可數複數名詞，要用數字或 many 表示數量；much 用於不可數名詞。",
+        "C": "milk 是不可數飲品，且題目問蛋的數量；回答要說 I need ten eggs，而非 ten milk。"
       },
       "similarQuestion": {
         "prompt": "The baker asks, “How many buns do you need?” You need three. Reply politely:",
@@ -843,12 +1803,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How many eggs do you need?"
+    "audioText": "How many eggs do you need?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "情境對話",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "A cook asks, “How many eggs do you need?” You need ten. What do you say?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "A cook asks, “How many eggs do you need?” You need ten. What do you say?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "How many eggs do you need?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：D｜I need ten eggs, please.。I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜I need ten eggs, please.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "I need ten eggs, please. 使用數量、複數名詞與禮貌語。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜I need ten eggs, please.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How many eggs do you need?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "I am ten egg.",
+          "correct": false,
+          "reason": "I am 表示身分或狀態，不能用來表達「需要幾顆蛋」；應用 I need 加數量與複數 eggs。"
+        },
+        {
+          "id": "B",
+          "text": "I need much eggs.",
+          "correct": false,
+          "reason": "eggs 是可數複數名詞，要用數字或 many 表示數量；much 用於不可數名詞。"
+        },
+        {
+          "id": "C",
+          "text": "Ten milk, please.",
+          "correct": false,
+          "reason": "milk 是不可數飲品，且題目問蛋的數量；回答要說 I need ten eggs，而非 ten milk。"
+        },
+        {
+          "id": "D",
+          "text": "I need ten eggs, please.",
+          "correct": true,
+          "reason": "I need ten eggs, please. 使用數量、複數名詞與禮貌語。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q013",
@@ -891,9 +1941,9 @@
       ],
       "whyCorrect": "apples 是可數複數名詞，所以 How many apples 正確。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「How much eggs do you want?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you want?」（apples 是可數複數名詞，所以 How many apples 正確。）。",
-        "B": "文法或搭配有誤：「How many rice do you want?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you want?」（apples 是可數複數名詞，所以 How many apples 正確。）。",
-        "D": "文法或搭配有誤：「How many water do you want?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How many apples do you want?」（apples 是可數複數名詞，所以 How many apples 正確。）。"
+        "A": "選項「How much eggs do you want?」用 How much 詢問可數複數名詞；詢問數量應用 How many，詢問價格才用 How much。",
+        "B": "選項「How many rice do you want?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。",
+        "D": "選項「How many water do you want?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
       },
       "similarQuestion": {
         "prompt": "Find the sentence without any grammar mistakes:",
@@ -914,12 +1964,97 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Which sentence uses how many with a plural countable noun?"
+    "audioText": "Which sentence uses how many with a plural countable noun?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "句型辨識",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which sentence uses how many with a plural countable noun?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which sentence uses how many with a plural countable noun?",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "apples 是可數複數名詞，所以 How many apples 正確。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "apples 是可數複數名詞，所以 How many apples 正確。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜How many apples do you want?。apples 是可數複數名詞，所以 How many apples 正確。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜How many apples do you want?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "apples 是可數複數名詞，所以 How many apples 正確。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜How many apples do you want?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Which sentence uses how many with a plural countable noun?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How much eggs do you want?",
+          "correct": false,
+          "reason": "選項「How much eggs do you want?」用 How much 詢問可數複數名詞；詢問數量應用 How many，詢問價格才用 How much。"
+        },
+        {
+          "id": "B",
+          "text": "How many rice do you want?",
+          "correct": false,
+          "reason": "選項「How many rice do you want?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+        },
+        {
+          "id": "C",
+          "text": "How many apples do you want?",
+          "correct": true,
+          "reason": "apples 是可數複數名詞，所以 How many apples 正確。"
+        },
+        {
+          "id": "D",
+          "text": "How many water do you want?",
+          "correct": false,
+          "reason": "選項「How many water do you want?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q014",
@@ -962,9 +2097,9 @@
       ],
       "whyCorrect": "How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
       "wrongOptionsReason": {
-        "A": "「Change need to needs.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 後面應接可數複數名詞，因此 egg 要改為 eggs。），應選「Change egg to eggs.」。",
-        "B": "「Delete do.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 後面應接可數複數名詞，因此 egg 要改為 eggs。），應選「Change egg to eggs.」。",
-        "C": "「Change many to much.」與題目語境、單字意義或對話邏輯不合；依據句意與文法（How many 後面應接可數複數名詞，因此 egg 要改為 eggs。），應選「Change egg to eggs.」。"
+        "A": "主詞 you 搭配助動詞 do 時，後面的主要動詞用原形 need；不能改成第三人稱 needs。",
+        "B": "一般現在式疑問句「How many ... do you need?」需要助動詞 do；刪掉 do 會破壞問句結構。",
+        "C": "egg 是可數名詞，詢問數量要用 How many；本句只需把單數 egg 改成複數 eggs。"
       },
       "similarQuestion": {
         "prompt": "Fix the mistake in: “How many banana do we need?”",
@@ -985,12 +2120,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How many eggs do you need?"
+    "audioText": "How many eggs do you need?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "問句錯誤修正",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "What is wrong with “How many egg do you need?”",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "What is wrong with “How many egg do you need?”",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "How many eggs do you need?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：D｜Change egg to eggs.。How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜Change egg to eggs.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "How many 後面應接可數複數名詞，因此 egg 要改為 eggs。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜Change egg to eggs.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How many eggs do you need?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "Change need to needs.",
+          "correct": false,
+          "reason": "主詞 you 搭配助動詞 do 時，後面的主要動詞用原形 need；不能改成第三人稱 needs。"
+        },
+        {
+          "id": "B",
+          "text": "Delete do.",
+          "correct": false,
+          "reason": "一般現在式疑問句「How many ... do you need?」需要助動詞 do；刪掉 do 會破壞問句結構。"
+        },
+        {
+          "id": "C",
+          "text": "Change many to much.",
+          "correct": false,
+          "reason": "egg 是可數名詞，詢問數量要用 How many；本句只需把單數 egg 改成複數 eggs。"
+        },
+        {
+          "id": "D",
+          "text": "Change egg to eggs.",
+          "correct": true,
+          "reason": "How many 後面應接可數複數名詞，因此 egg 要改為 eggs。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q015",
@@ -1033,9 +2258,9 @@
       ],
       "whyCorrect": "two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
       "wrongOptionsReason": {
-        "B": "文法或搭配有誤：「It needs two egg and one milks.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「It needs two eggs and one cup of milk.」（two 後使用複數 eggs；one cup of milk 是常見量詞結構。）。",
-        "C": "文法或搭配有誤：「It needs much eggs and one milk.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「It needs two eggs and one cup of milk.」（two 後使用複數 eggs；one cup of milk 是常見量詞結構。）。",
-        "D": "文法或搭配有誤：「It needs two water and one egg.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「It needs two eggs and one cup of milk.」（two 後使用複數 eggs；one cup of milk 是常見量詞結構。）。"
+        "B": "two 後面的可數名詞必須用複數 eggs；one cup of milk 才是正確的不可數量詞結構。",
+        "C": "eggs 是可數複數，不能用 much 修飾；應用 two eggs 或 many eggs。",
+        "D": "water 是不可數名詞，不能直接接 two；要計量需用 two glasses/bottles of water。"
       },
       "similarQuestion": {
         "prompt": "Choose the accurate sentence for a pancake recipe:",
@@ -1056,12 +2281,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "A recipe needs two eggs and one cup of milk."
+    "audioText": "A recipe needs two eggs and one cup of milk.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "數量與單位",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "A recipe needs two eggs and one cup of milk. Which statement is correct?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "A recipe needs two eggs and one cup of milk. Which statement is correct?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "A recipe needs two eggs and one cup of milk.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜It needs two eggs and one cup of milk.。two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜It needs two eggs and one cup of milk.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "two 後使用複數 eggs；one cup of milk 是常見量詞結構。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜It needs two eggs and one cup of milk.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "A recipe needs two eggs and one cup of milk.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "It needs two eggs and one cup of milk.",
+          "correct": true,
+          "reason": "two 後使用複數 eggs；one cup of milk 是常見量詞結構。"
+        },
+        {
+          "id": "B",
+          "text": "It needs two egg and one milks.",
+          "correct": false,
+          "reason": "two 後面的可數名詞必須用複數 eggs；one cup of milk 才是正確的不可數量詞結構。"
+        },
+        {
+          "id": "C",
+          "text": "It needs much eggs and one milk.",
+          "correct": false,
+          "reason": "eggs 是可數複數，不能用 much 修飾；應用 two eggs 或 many eggs。"
+        },
+        {
+          "id": "D",
+          "text": "It needs two water and one egg.",
+          "correct": false,
+          "reason": "water 是不可數名詞，不能直接接 two；要計量需用 two glasses/bottles of water。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q016",
@@ -1103,9 +2418,9 @@
       ],
       "whyCorrect": "主詞 I 搭配動詞 need，且數量為 4，故名詞使用複數 eggs。",
       "wrongOptionsReason": {
-        "B": "文法或搭配有誤：「B: “I need four egg.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「B: “I need four eggs.”」（回答需要的雞蛋數量可用「I need + 數字 + 複數 eggs」，four eggs 拼寫與文法皆正確。）。",
-        "C": "文法或搭配有誤：「B: “I am four eggs.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「B: “I need four eggs.”」（回答需要的雞蛋數量可用「I need + 數字 + 複數 eggs」，four eggs 拼寫與文法皆正確。）。",
-        "D": "文法或搭配有誤：「B: “I need much eggs.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「B: “I need four eggs.”」（回答需要的雞蛋數量可用「I need + 數字 + 複數 eggs」，four eggs 拼寫與文法皆正確。）。"
+        "B": "four 是大於一的數量，後面的可數名詞 egg 必須用複數 eggs；正確句子是 I need four eggs。",
+        "C": "I am 表示「我是／我處於某狀態」，不能回答需要幾顆蛋；表達需求要用 I need four eggs。",
+        "D": "eggs 是可數複數名詞，要用 four 或 many 表示數量；much 用於不可數名詞，不能說 much eggs。"
       },
       "similarQuestion": {
         "prompt": "At a friendly farm market, Ben needs 6 eggs. What does Ben say?",
@@ -1126,12 +2441,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How many eggs do you need? I need four friendly-farm eggs."
+    "audioText": "How many eggs do you need? I need four eggs.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "綜合對話",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "At an animal-friendly farm shop, A asks how many eggs B needs (4 eggs). Choose the best reply.",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "At an animal-friendly farm shop, A asks how many eggs B needs (4 eggs). Choose the best reply.",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "How many eggs do you need? I need four eggs.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "數量 4 大於 1，egg 需加 s 變成 four eggs。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "數量 4 大於 1，egg 需加 s 變成 four eggs。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜B: “I need four eggs.”。主詞 I 搭配動詞 need，且數量為 4，故名詞使用複數 eggs。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜B: “I need four eggs.”",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "主詞 I 搭配動詞 need，且數量為 4，故名詞使用複數 eggs。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜B: “I need four eggs.”",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How many eggs do you need? I need four eggs.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "B: “I need four eggs.”",
+          "correct": true,
+          "reason": "主詞 I 搭配動詞 need，且數量為 4，故名詞使用複數 eggs。"
+        },
+        {
+          "id": "B",
+          "text": "B: “I need four egg.”",
+          "correct": false,
+          "reason": "four 是大於一的數量，後面的可數名詞 egg 必須用複數 eggs；正確句子是 I need four eggs。"
+        },
+        {
+          "id": "C",
+          "text": "B: “I am four eggs.”",
+          "correct": false,
+          "reason": "I am 表示「我是／我處於某狀態」，不能回答需要幾顆蛋；表達需求要用 I need four eggs。"
+        },
+        {
+          "id": "D",
+          "text": "B: “I need much eggs.”",
+          "correct": false,
+          "reason": "eggs 是可數複數名詞，要用 four 或 many 表示數量；much 用於不可數名詞，不能說 much eggs。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q017",
@@ -1174,9 +2579,9 @@
       ],
       "whyCorrect": "3＋2＝5，因此總共需要 five eggs。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「I need three eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need five eggs.」（3＋2＝5，因此總共需要 five eggs。）。",
-        "B": "文法或搭配有誤：「I need six eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need five eggs.」（3＋2＝5，因此總共需要 five eggs。）。",
-        "D": "文法或搭配有誤：「I need four eggs.」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「I need five eggs.」（3＋2＝5，因此總共需要 five eggs。）。"
+        "A": "選項「I need three eggs.」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「I need five eggs.」。",
+        "B": "選項「I need six eggs.」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「I need five eggs.」。",
+        "D": "選項「I need four eggs.」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「I need five eggs.」。"
       },
       "similarQuestion": {
         "prompt": "Mom needs 4 eggs for breakfast and 4 eggs for dinner. How many eggs in total?",
@@ -1197,12 +2602,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Three eggs for one cake and two eggs for another."
+    "audioText": "Three eggs for one cake and two eggs for another.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "綜合應用",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "You need 3 eggs for one cake and 2 eggs for another. How many eggs do you need in all?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "You need 3 eggs for one cake and 2 eggs for another. How many eggs do you need in all?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "Three eggs for one cake and two eggs for another.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "3＋2＝5，所以答案是 five eggs。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "3＋2＝5，所以答案是 five eggs。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：C｜I need five eggs.。3＋2＝5，因此總共需要 five eggs。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "C｜I need five eggs.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "3＋2＝5，因此總共需要 five eggs。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "C｜I need five eggs.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "Three eggs for one cake and two eggs for another.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "I need three eggs.",
+          "correct": false,
+          "reason": "選項「I need three eggs.」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「I need five eggs.」。"
+        },
+        {
+          "id": "B",
+          "text": "I need six eggs.",
+          "correct": false,
+          "reason": "選項「I need six eggs.」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「I need five eggs.」。"
+        },
+        {
+          "id": "C",
+          "text": "I need five eggs.",
+          "correct": true,
+          "reason": "3＋2＝5，因此總共需要 five eggs。"
+        },
+        {
+          "id": "D",
+          "text": "I need four eggs.",
+          "correct": false,
+          "reason": "選項「I need four eggs.」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「I need five eggs.」。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q018",
@@ -1245,9 +2740,9 @@
       ],
       "whyCorrect": "water 通常用 How much；eggs 是可數複數，用 How many。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「How many water...? / How much eggs...?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much water...? / How many eggs...?」（water 通常用 How much；eggs 是可數複數，用 How many。）。",
-        "C": "文法或搭配有誤：「How much waters...? / How many egg...?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much water...? / How many eggs...?」（water 通常用 How much；eggs 是可數複數，用 How many。）。",
-        "D": "文法或搭配有誤：「How many waters...? / How many eggs...?」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「How much water...? / How many eggs...?」（water 通常用 How much；eggs 是可數複數，用 How many。）。"
+        "A": "選項「How many water...? / How much eggs...?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。",
+        "C": "選項「How much waters...? / How many egg...?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。",
+        "D": "選項「How many waters...? / How many eggs...?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
       },
       "similarQuestion": {
         "prompt": "Pick the correct pair of questions for juice (液體) and cookies (餅乾):",
@@ -1268,12 +2763,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How much water and how many eggs do you need?"
+    "audioText": "How much water and how many eggs do you need?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "問句選擇",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "You want to ask how much water is needed and how many eggs are needed. Which pair is correct?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "You want to ask how much water is needed and how many eggs are needed. Which pair is correct?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "How much water and how many eggs do you need?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "water 通常用 How much；eggs 是可數複數，用 How many。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "water 通常用 How much；eggs 是可數複數，用 How many。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：B｜How much water...? / How many eggs...?。water 通常用 How much；eggs 是可數複數，用 How many。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜How much water...? / How many eggs...?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "water 通常用 How much；eggs 是可數複數，用 How many。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜How much water...? / How many eggs...?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How much water and how many eggs do you need?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How many water...? / How much eggs...?",
+          "correct": false,
+          "reason": "選項「How many water...? / How much eggs...?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+        },
+        {
+          "id": "B",
+          "text": "How much water...? / How many eggs...?",
+          "correct": true,
+          "reason": "water 通常用 How much；eggs 是可數複數，用 How many。"
+        },
+        {
+          "id": "C",
+          "text": "How much waters...? / How many egg...?",
+          "correct": false,
+          "reason": "選項「How much waters...? / How many egg...?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+        },
+        {
+          "id": "D",
+          "text": "How many waters...? / How many eggs...?",
+          "correct": false,
+          "reason": "選項「How many waters...? / How many eggs...?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q019",
@@ -1316,9 +2901,9 @@
       ],
       "whyCorrect": "six 後需要複數 eggs，主詞 I 搭配 need。",
       "wrongOptionsReason": {
-        "A": "文法或搭配有誤：「Say “I need much egg.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「Say “I need six eggs.”」（six 後需要複數 eggs，主詞 I 搭配 need。）。",
-        "C": "文法或搭配有誤：「Say “I needs six eggs.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「Say “I need six eggs.”」（six 後需要複數 eggs，主詞 I 搭配 need。）。",
-        "D": "文法或搭配有誤：「Say “I need six egges.”」在單複數可數與否、be 動詞一致、助動詞後接原形或禮貌表達上出現錯誤；正確表達應為「Say “I need six eggs.”」（six 後需要複數 eggs，主詞 I 搭配 need。）。"
+        "A": "題目要表達六顆蛋，是可數複數的明確數量；應說 six eggs，不是 much egg。",
+        "C": "主詞 I 使用原形 need，不加 -s；正確句型是 I need six eggs。",
+        "D": "egg 的複數拼字是 eggs，直接加 s；egges 多了一個 e。"
       },
       "similarQuestion": {
         "prompt": "Tom wrote “I needs five egg.” How should he fix both mistakes?",
@@ -1339,12 +2924,102 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "A student answers: I need six egg. What is the best feedback?"
+    "audioText": "A student answers: I need six egg. What is the best feedback?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "綜合推論",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "A student answers “I need six egg.” What is the best feedback?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "A student answers “I need six egg.” What is the best feedback?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "A student answers: I need six egg. What is the best feedback?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "six 後需要複數 eggs，主詞 I 搭配 need。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "six 後需要複數 eggs，主詞 I 搭配 need。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：B｜Say “I need six eggs.”。six 後需要複數 eggs，主詞 I 搭配 need。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "B｜Say “I need six eggs.”",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "six 後需要複數 eggs，主詞 I 搭配 need。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "B｜Say “I need six eggs.”",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "A student answers: I need six egg. What is the best feedback?",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "Say “I need much egg.”",
+          "correct": false,
+          "reason": "題目要表達六顆蛋，是可數複數的明確數量；應說 six eggs，不是 much egg。"
+        },
+        {
+          "id": "B",
+          "text": "Say “I need six eggs.”",
+          "correct": true,
+          "reason": "six 後需要複數 eggs，主詞 I 搭配 need。"
+        },
+        {
+          "id": "C",
+          "text": "Say “I needs six eggs.”",
+          "correct": false,
+          "reason": "主詞 I 使用原形 need，不加 -s；正確句型是 I need six eggs。"
+        },
+        {
+          "id": "D",
+          "text": "Say “I need six egges.”",
+          "correct": false,
+          "reason": "egg 的複數拼字是 eggs，直接加 s；egges 多了一個 e。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-U05-Q020",
@@ -1387,9 +3062,9 @@
       ],
       "whyCorrect": "7－4＝3，因此還會剩下 three eggs。",
       "wrongOptionsReason": {
-        "A": "「four」與題目語境、單字意義或對話邏輯不合；依據句意與文法（7－4＝3，因此還會剩下 three eggs。），應選「three」。",
-        "B": "「eleven」與題目語境、單字意義或對話邏輯不合；依據句意與文法（7－4＝3，因此還會剩下 three eggs。），應選「three」。",
-        "C": "「two」與題目語境、單字意義或對話邏輯不合；依據句意與文法（7－4＝3，因此還會剩下 three eggs。），應選「three」。"
+        "A": "選項「four」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「three」。",
+        "B": "選項「eleven」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「three」。",
+        "C": "選項「two」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「three」。"
       },
       "similarQuestion": {
         "prompt": "You have 10 eggs in the fridge and use 4 for a cake. How many eggs remain?",
@@ -1410,11 +3085,101 @@
     "source": {
       "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "何嘉仁 Super Fun 第七冊・How Many Eggs Do You Need?",
-      "version": "Super Fun 第七冊（依使用者指定；學年度／印次待確認）",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "依公開課程／教學參考自編；待指定版課本及授課教師覆核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "A recipe asks for 4 eggs and you have 7 eggs."
+    "audioText": "A recipe asks for 4 eggs and you have 7 eggs.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "綜合應用",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "A recipe asks for 4 eggs. You have 7 eggs. How many eggs will be left?",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "A recipe asks for 4 eggs. You have 7 eggs. How many eggs will be left?",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "A recipe asks for 4 eggs and you have 7 eggs.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "食譜使用 4 顆，計算 7－4。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "食譜使用 4 顆，計算 7－4。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：D｜three。7－4＝3，因此還會剩下 three eggs。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "D｜three",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "7－4＝3，因此還會剩下 three eggs。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "D｜three",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "A recipe asks for 4 eggs and you have 7 eggs.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "four",
+          "correct": false,
+          "reason": "選項「four」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「three」。"
+        },
+        {
+          "id": "B",
+          "text": "eleven",
+          "correct": false,
+          "reason": "選項「eleven」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「three」。"
+        },
+        {
+          "id": "C",
+          "text": "two",
+          "correct": false,
+          "reason": "選項「two」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「three」。"
+        },
+        {
+          "id": "D",
+          "text": "three",
+          "correct": true,
+          "reason": "7－4＝3，因此還會剩下 three eggs。"
+        }
+      ]
+    }
   }
 ]

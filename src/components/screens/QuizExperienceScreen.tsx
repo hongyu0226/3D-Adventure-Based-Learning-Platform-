@@ -13,6 +13,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { QuestionItem } from '../../types/learniverse';
+import { shuffleQuestions } from '../../services/QuestionRepository';
 import { useGame } from '../../state/GameContext';
 import { evaluateQuestionAnswer, formatCorrectAnswerText } from '../../services/AnswerEvaluation';
 import { SoundService } from '../../services/SoundService';
@@ -290,9 +291,8 @@ export const QuizExperienceScreen: React.FC = () => {
   // 排序題預先洗牌顯示選項
   const shuffledOrderingOptions = useMemo(() => {
     if (!currentQ || currentQ.type !== 'ordering') return [];
-    const copy = [...currentQ.options];
-    // 依題號產生穩定但打亂的初始順序
-    return copy.sort((a, b) => (a.text.length % 5) - (b.text.length % 5) || b.id.localeCompare(a.id));
+    // 每次題目進入畫面時重新打亂排序素材，避免固定排序讓答案線索可被背熟。
+    return shuffleQuestions(currentQ.options);
   }, [currentQ]);
 
   if (!activeQuiz || !save || !currentQ) {
@@ -452,12 +452,12 @@ export const QuizExperienceScreen: React.FC = () => {
     }
   };
 
-  // 最後一題完成時若尚未解完 3D 指定任務，嚴禁結算或跳出返回畫面，導回 3D 場景完成剩餘目標
+  // 最後一題完成時若尚未解完 3D 指定任務，禁止通關結算；玩家仍可透過頂部退出按鈕安全離開
   const unfinishedMissionReminder =
     qIndex + 1 >= totalCount && isMissionLocked ? (
       <div className="rounded-2xl bg-amber-100 border-2 border-amber-400 p-3.5 text-xs md:text-sm font-black text-amber-950 flex flex-wrap items-center justify-between gap-2">
         <span>
-          🔒 題目已作答完！還需在 3D 場景把剩餘任務「{stageMission.emoji} {stageMission.title}（目前進度 {missionProgressText}）」全部完成才算通關，無法直接結算或返回喔！
+          🔒 題目已作答完！還需在 3D 場景把剩餘任務「{stageMission.emoji} {stageMission.title}（目前進度 {missionProgressText}）」全部完成才算通關。你仍可使用上方「退出」暫時離開，但未完成任務不會取得通關結算或獎勵。
         </span>
       </div>
     ) : null;
@@ -580,7 +580,7 @@ export const QuizExperienceScreen: React.FC = () => {
   }
 
   return (
-    <div className="fixed inset-0 z-20 overflow-hidden bg-gradient-to-b from-[#6CC4FF] to-[#DFF3FF]">
+    <div className="fixed inset-0 z-20 flex flex-col overflow-hidden bg-gradient-to-b from-[#6CC4FF] to-[#DFF3FF]">
       {/* 依「科目 × 章節 × 難易度」動態生成的專屬蛋仔派對 3D 冒險關卡舞台！ */}
       {has3DLevelGame && eggyStageConfig && (
         <div className="absolute inset-0 z-0">
@@ -605,35 +605,36 @@ export const QuizExperienceScreen: React.FC = () => {
       )}
 
       {/* 頂部統一遊戲控制列（進度・Boss HP・暫停・退出） */}
-      <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 p-3 md:px-6 bg-[#1C2F66]/85 text-white border-b-2 border-white/30 backdrop-blur-md">
-        <div className="flex items-center gap-2.5 min-w-0">
+      <div className="relative z-30 shrink-0 w-full flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 p-2.5 sm:p-3 md:px-6 bg-[#1C2F66]/90 text-white border-b-2 border-white/30 backdrop-blur-md">
+        <div className="flex items-center gap-2.5 min-w-0 w-full sm:w-auto">
           <button
             onClick={() => {
               SoundService.playClick();
               pausedFromPhaseRef.current = phase;
               setPhase('paused');
             }}
-            className="px-3 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-xs font-black inline-flex items-center gap-1 shrink-0"
+            aria-label="暫停關卡"
+            className="px-2.5 sm:px-3 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-xs font-black inline-flex items-center gap-1 shrink-0"
           >
             <Pause className="w-3.5 h-3.5" />
             暫停
           </button>
           {currentSubject && <SubjectBadgeIcon subjectId={currentSubject.id} className="w-7 h-7 shrink-0" />}
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1 sm:flex-none">
             <div className="text-xs md:text-sm font-black truncate">{activeQuiz.title}</div>
-            <div className="text-sm font-bold text-amber-200">
+            <div className="text-xs sm:text-sm font-bold text-amber-200 truncate">
               第 {qIndex + 1} / {totalCount} 題・{currentQ.knowledgePointName}
             </div>
           </div>
         </div>
 
         {/* 魔王關血條或一般關卡進度條 */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center justify-between sm:justify-end gap-2 sm:gap-3 w-full sm:w-auto min-w-0 flex-wrap">
           {has3DLevelGame && stagePanelOpen && (
             <button
               type="button"
               onClick={() => setStagePanelOpen(false)}
-              className="px-3 py-1.5 rounded-full bg-amber-400 text-[#4A2805] text-xs font-black shadow"
+              className="px-2.5 sm:px-3 py-1.5 rounded-full bg-amber-400 text-[#4A2805] text-[11px] sm:text-xs font-black shadow"
             >
               🗺️ 回到 3D 遊戲畫面
             </button>
@@ -641,48 +642,43 @@ export const QuizExperienceScreen: React.FC = () => {
           {isBoss ? (
             <div className="flex items-center gap-2">
               <span className="text-xs font-black text-rose-300">👾 魔王體力</span>
-              <div className="w-28 md:w-40 h-3 rounded-full bg-slate-900 border border-white/40 overflow-hidden">
+              <div className="w-20 sm:w-28 md:w-40 h-3 rounded-full bg-slate-900 border border-white/40 overflow-hidden">
                 <div className="h-full bg-gradient-to-r from-rose-500 to-orange-400 transition-all" style={{ width: `${bossHpPct}%` }} />
               </div>
             </div>
           ) : (
-            <div className="w-28 md:w-44 h-3 rounded-full bg-slate-900/70 border border-white/35 overflow-hidden">
+            <div className="w-20 sm:w-28 md:w-44 h-3 rounded-full bg-slate-900/70 border border-white/35 overflow-hidden">
               <div
                 className="h-full bg-gradient-to-r from-[#FFE875] to-[#FFAC24] transition-all"
                 style={{ width: `${Math.round(((qIndex + 1) / totalCount) * 100)}%` }}
               />
             </div>
           )}
-          {isMissionLocked ? (
-            <span className="px-3 py-1.5 rounded-full bg-amber-400/20 border border-amber-300/60 text-amber-100 text-xs font-black">
-              🔒 先完成 3D 任務解鎖返回 ({missionProgressText})
-            </span>
-          ) : (
-            <button
-              onClick={() => {
-                void confirm({
-                  title: '要暫時離開冒險嗎？',
-                  text: '已經完成的作答紀錄會安全保留，之後仍可繼續挑戰。',
-                  confirmText: '離開關卡',
-                  cancelText: '繼續挑戰',
-                  tone: 'warning',
-                }).then((accepted) => {
-                  if (accepted) exitQuizToChapterOrLobby();
-                });
-              }}
-              className="px-3 py-1.5 rounded-full bg-rose-500/80 hover:bg-rose-500 text-xs font-black inline-flex items-center gap-1"
-            >
-              <ArrowLeft className="w-3.5 h-3.5" />
-              退出
-            </button>
-          )}
+          <button
+            onClick={() => {
+              void confirm({
+                title: '要暫時離開冒險嗎？',
+                text: '離開不會判定通關；已完成的作答紀錄會保留。指定 3D 任務仍須完成才能取得通關結算。',
+                confirmText: '離開關卡',
+                cancelText: '繼續挑戰',
+                tone: 'warning',
+              }).then((accepted) => {
+                if (accepted) exitQuizToChapterOrLobby();
+              });
+            }}
+            aria-label="退出目前關卡"
+            className="px-3 py-1.5 rounded-full bg-rose-500/90 hover:bg-rose-500 text-xs font-black inline-flex items-center gap-1 shrink-0"
+          >
+            <ArrowLeft className="w-3.5 h-3.5" />
+            退出
+          </button>
         </div>
       </div>
 
       {/* 3D 關卡場景探索提示（精簡清爽膠囊不遮擋蛋仔賽道全景） */}
       {has3DLevelGame && !stagePanelOpen && phase !== 'paused' && (
         <>
-          <div className="fixed top-[4.65rem] left-1/2 -translate-x-1/2 z-20 px-4 py-2 rounded-full bg-white/90 border-2 border-[#FFB82E] shadow-lg text-xs md:text-sm font-bold text-[#4B2C08] flex flex-wrap items-center justify-center gap-2.5 max-w-[94vw] backdrop-blur-sm">
+          <div className="fixed top-[7.35rem] sm:top-[4.65rem] left-1/2 -translate-x-1/2 z-20 px-3 sm:px-4 py-2 rounded-full bg-white/90 border-2 border-[#FFB82E] shadow-lg text-xs md:text-sm font-bold text-[#4B2C08] flex flex-wrap items-center justify-center gap-2.5 max-w-[94vw] backdrop-blur-sm">
             {eggyStageConfig && (
               <span className="px-3 py-1 rounded-full bg-gradient-to-r from-[#FF7DA8] to-[#FFBE2E] text-white text-xs md:text-sm font-black shadow-sm">
                 {eggyStageConfig.mechanicEmoji} {eggyStageConfig.stageName}｜{eggyStageConfig.mechanicLabel}
@@ -743,18 +739,22 @@ export const QuizExperienceScreen: React.FC = () => {
                 <Play className="w-4 h-4 fill-current" />
                 繼續闖關
               </button>
-              {isMissionLocked ? (
-                <div className="rounded-2xl bg-amber-50 border border-amber-300 px-3 py-2 text-xs font-black text-amber-900">
-                  🔒 尚未完成 3D 任務「{stageMission.emoji} {stageMission.title}（{missionProgressText}）」，需先回到場景完成才能離開或結算！
-                </div>
-              ) : (
-                <button
-                  onClick={exitQuizToChapterOrLobby}
-                  className="cream-pill w-full py-2.5 rounded-full font-black text-[#5C3408]"
-                >
-                  儲存已完成紀錄並離開
-                </button>
-              )}
+              <button
+                onClick={() => {
+                  void confirm({
+                    title: '確認退出關卡？',
+                    text: '退出只會離開關卡，不會算作通關。指定任務未完成時，通關結算與獎勵仍不會解鎖。',
+                    confirmText: '退出關卡',
+                    cancelText: '繼續挑戰',
+                    tone: 'warning',
+                  }).then((accepted) => {
+                    if (accepted) exitQuizToChapterOrLobby();
+                  });
+                }}
+                className="cream-pill w-full py-2.5 rounded-full font-black text-[#5C3408]"
+              >
+                儲存已完成紀錄並退出
+              </button>
             </div>
           </div>
         </div>
@@ -762,8 +762,8 @@ export const QuizExperienceScreen: React.FC = () => {
 
       {/* 主題遊戲題目操作核心卡片 */}
       {(stagePanelOpen || !has3DLevelGame) && phase !== 'paused' && (
-        <div className="relative z-10 h-[calc(100%-64px)] overflow-y-auto custom-scroll p-3 md:p-6 flex justify-center items-start">
-          <div className="w-full max-w-3xl modal-card rounded-[30px] p-5 md:p-7 my-auto">
+        <div className="relative z-10 flex-1 min-h-0 overflow-y-auto custom-scroll p-2.5 sm:p-3 md:p-6 flex justify-center items-start">
+          <div className="w-full max-w-3xl min-w-0 modal-card rounded-2xl sm:rounded-[30px] p-3.5 sm:p-5 md:p-7 my-1 sm:my-auto">
             {/* 本關通關雙條件提示列（即時顯示 3D 指定任務完成狀態） */}
             {has3DLevelGame && (
               <div
@@ -794,7 +794,7 @@ export const QuizExperienceScreen: React.FC = () => {
 
             {/* 依科目呈現專屬玩法互動物件區 */}
             {currentQ.subjectId === 'chinese' && (
-              <DetectiveModePanel question={currentQ} collectedClues={cluesCollected} />
+              <DetectiveModePanel key={currentQ.id} question={currentQ} collectedClues={cluesCollected} />
             )}
             {currentQ.subjectId === 'english' && (
               <TreasureEscapePanel question={currentQ} keysCollected={keysCollected} totalKeys={totalCount} />
@@ -815,14 +815,14 @@ export const QuizExperienceScreen: React.FC = () => {
 
             {/* 閱讀短文或圖表框 */}
             {currentQ.readingPassage && (
-              <div className="rounded-2xl bg-[#FFFDF8] border-2 border-[#E2C287] p-5 mb-4 text-base md:text-[17px] font-bold text-[#3F2A10] whitespace-pre-line leading-[1.85] tracking-[0.025em]">
+              <div className="min-w-0 break-words rounded-2xl bg-[#FFFDF8] border-2 border-[#E2C287] p-3 sm:p-5 mb-4 text-base md:text-[17px] font-bold text-[#3F2A10] whitespace-pre-line leading-[1.85] tracking-[0.025em]">
                 {currentQ.readingPassage}
               </div>
             )}
 
             {/* 題目主幹 */}
-            <div className="flex items-start justify-between gap-4 mb-5">
-              <div>
+            <div className="flex items-start justify-between gap-2 sm:gap-4 mb-5 min-w-0">
+              <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2 mb-3">
                   <span className="px-3.5 py-1 rounded-full text-xs font-black tracking-wider bg-[#3A569E] text-white">
                     {currentQ.difficulty === 'basic'
@@ -832,16 +832,17 @@ export const QuizExperienceScreen: React.FC = () => {
                       : '挑戰 ★★★'}
                   </span>
                   <span className="px-3.5 py-1 rounded-full text-xs font-black tracking-wide bg-[#FFF2CE] text-[#6E4917] border border-[#E5C37C]">
-                    {currentQ.source.textbook}・{currentQ.source.reviewStatus === 'Verified' ? '✓ 公式驗算通過' : '待核對課本原頁'}
+                    {currentQ.source.textbook}・{currentQ.source.reviewStatus === 'Verified' ? '✓ 已核對' : '依指定教材範圍自編'}
                   </span>
                 </div>
-                <h3 className="text-lg md:text-2xl font-black text-[#3B2308] leading-[1.55] tracking-[0.025em]">{currentQ.question}</h3>
+                <h3 className="text-lg md:text-2xl font-black text-[#3B2308] leading-[1.55] tracking-[0.025em] break-words">{currentQ.question}</h3>
               </div>
 
               {currentQ.audioText && currentQ.subjectId !== 'english' && (
                 <button
                   type="button"
                   onClick={() => SoundService.speakEnglish(currentQ.audioText!)}
+                  aria-label="播放題目語音"
                   className="p-2.5 rounded-full bg-sky-100 text-sky-700 shrink-0"
                 >
                   <Volume2 className="w-5 h-5" />
@@ -900,7 +901,7 @@ export const QuizExperienceScreen: React.FC = () => {
                           >
                             {opt.id}
                           </span>
-                          <span className="pt-0.5 leading-[1.6] tracking-[0.02em]">{opt.text}</span>
+                          <span className="min-w-0 break-words pt-0.5 leading-[1.6] tracking-[0.02em]">{opt.text}</span>
                         </button>
                       );
                     })}

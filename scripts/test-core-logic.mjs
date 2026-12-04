@@ -64,22 +64,23 @@ function gradeAnswer(question, submitted) {
 
 function testGradingCases() {
   const chU1 = readJson('subjects/chinese/questions/unit-01.json');
-  const enU1 = readJson('subjects/english/questions/unit-01.json');
+  const enBoss = readJson('subjects/english/boss.json');
+  const socialBoss = readJson('subjects/social/boss.json');
   const maU3 = readJson('subjects/math/questions/unit-03.json');
 
   const singleQ = chU1[0];
   assert(gradeAnswer(singleQ, singleQ.answer.correctOptionId), '國語單選正確答案應判定為通過');
   assert(!gradeAnswer(singleQ, 'Z'), '國語單選錯誤答案應判定為未通過');
 
-  const orderQ = chU1.find((q) => q.type === 'ordering');
+  const orderQ = socialBoss.find((q) => q.type === 'ordering');
   assert(orderQ && gradeAnswer(orderQ, orderQ.answer.orderedIds), '排序題正確順序應通過');
   assert(orderQ && !gradeAnswer(orderQ, [...orderQ.answer.orderedIds].reverse()), '排序題反序應不通過');
 
-  const spellQ = enU1.find((q) => q.type === 'spelling');
+  const spellQ = enBoss.find((q) => q.type === 'spelling');
   assert(spellQ && gradeAnswer(spellQ, `  ${spellQ.answer.acceptableText[0].toUpperCase()} `), '拼字題應忽略大小寫與前後空白');
 
-  const mathFill = maU3.find((q) => q.type === 'fillBlank');
-  assert(mathFill && gradeAnswer(mathFill, mathFill.answer.acceptableText[0]), '數學填空題應判定正確');
+  const mathSingle = maU3[0];
+  assert(mathSingle && gradeAnswer(mathSingle, mathSingle.answer.correctOptionId), '數學單選題正確答案應判定為通過');
 }
 
 function main() {

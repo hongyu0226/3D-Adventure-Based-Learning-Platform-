@@ -56,12 +56,12 @@ export const StrategyArenaPanel: React.FC<{
   ];
 
   return (
-    <div className="rounded-2xl bg-gradient-to-r from-[#EAF9EE] to-[#D8F3E0] border-2 border-[#7BD694] p-3 md:p-4 mb-3">
+    <div className="rounded-2xl bg-gradient-to-r from-[#EAF9EE] to-[#D8F3E0] border-2 border-[#7BD694] p-3 sm:p-4 mb-3 min-w-0">
       <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-        <div className="text-sm font-black text-[#1B5E31]">
+        <div className="min-w-0 break-words text-sm font-black text-[#1B5E31]">
           🏛️ 知識技能競技場・公民決策推演
         </div>
-        <div className="flex flex-wrap gap-2 text-sm font-black">
+        <div className="flex flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm font-black">
           <span className="px-2.5 py-0.5 rounded-full bg-white border border-emerald-300 text-emerald-800">
             ⚡ 知識能量 {arenaResources.energy}
           </span>
@@ -75,7 +75,7 @@ export const StrategyArenaPanel: React.FC<{
       </div>
 
       {/* 五大功能知識卡牌手牌區 */}
-      <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2">
         {cards.map((c) => {
           const used = usedCardsThisQuestion.includes(c.id);
           const disabled = used || (c.id === 'analyze' && question.options.length < 3);
@@ -85,7 +85,7 @@ export const StrategyArenaPanel: React.FC<{
               type="button"
               disabled={disabled}
               onClick={() => onUseCard(c.id)}
-              className={`rounded-xl p-2 text-left text-white shadow transition cursor-pointer bg-gradient-to-b ${c.color} ${
+              className={`min-w-0 rounded-xl p-2 sm:p-2.5 text-left text-white shadow transition cursor-pointer bg-gradient-to-b ${c.color} ${
                 disabled ? 'opacity-45 cursor-not-allowed' : 'hover:-translate-y-0.5'
               }`}
             >
@@ -93,7 +93,7 @@ export const StrategyArenaPanel: React.FC<{
                 {c.icon}
                 <span>{c.name}</span>
               </div>
-              <div className="text-xs font-bold opacity-95 mt-0.5">{used ? '已發動效果' : c.desc}</div>
+              <div className="text-[11px] sm:text-xs font-bold opacity-95 mt-0.5 break-words">{used ? '已發動效果' : c.desc}</div>
             </button>
           );
         })}

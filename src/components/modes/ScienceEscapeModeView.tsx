@@ -20,7 +20,7 @@ export const ScienceEscapePanel: React.FC<{
   const paperClipsPicked = batteryDir === 'off' ? 0 : (coilTurns === 60 ? 11 : 5) * batteryCount;
 
   return (
-    <div className="rounded-2xl bg-gradient-to-r from-[#F2ECFF] to-[#E6DCFF] border-2 border-[#B399F8] p-3 md:p-4 mb-3 space-y-2.5">
+    <div className="rounded-2xl bg-gradient-to-r from-[#F2ECFF] to-[#E6DCFF] border-2 border-[#B399F8] p-3 sm:p-4 mb-3 space-y-2.5 min-w-0">
       {/* 安全提醒橫幅（SRS 13.2.5） */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-sm font-black text-[#4B2F99]">
@@ -32,9 +32,9 @@ export const ScienceEscapePanel: React.FC<{
         </span>
       </div>
 
-      <div className="flex items-center gap-2 rounded-xl bg-amber-50 border border-amber-300 px-3 py-1.5 text-sm font-bold text-amber-900">
+      <div className="flex flex-wrap items-start gap-2 rounded-xl bg-amber-50 border border-amber-300 px-3 py-1.5 text-xs sm:text-sm font-bold text-amber-900">
         <ShieldAlert className="w-4 h-4 text-amber-600 shrink-0" />
-        <span>
+        <span className="min-w-0 flex-1 break-words">
           實驗安全守則：{isCompass || isElectro ? '通電測試完請立刻斷電避免電線短路發燙；' : '觀察小動物請勿拍打驚嚇或傷害生命；'}請依實際因果現象推理機關！
         </span>
       </div>
@@ -42,7 +42,7 @@ export const ScienceEscapePanel: React.FC<{
       {/* 互動科學模擬器 */}
       {isCompass ? (
         <div className="rounded-xl bg-white p-3 border border-purple-200 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 min-w-0 flex-1">
             <div className="relative w-16 h-16 rounded-full border-3 border-[#4B2F99] bg-slate-50 flex items-center justify-center">
               <Compass
                 className="w-11 h-11 text-rose-500 transition-transform duration-300"
@@ -50,7 +50,7 @@ export const ScienceEscapePanel: React.FC<{
               />
               <span className="absolute -top-2 bg-white px-1 text-xs font-black text-slate-600">N</span>
             </div>
-            <div className="text-xs font-bold text-[#473380]">
+            <div className="min-w-0 flex-1 text-xs font-bold text-[#473380] break-words">
               <div className="font-black">互動觀察：通電直導線（南北向正上方）</div>
               <div>
                 目前狀態：
@@ -62,7 +62,7 @@ export const ScienceEscapePanel: React.FC<{
               </div>
             </div>
           </div>
-          <div className="flex gap-1.5">
+          <div className="flex flex-wrap gap-1.5">
             <button
               type="button"
               onClick={() => setBatteryDir('forward')}
@@ -94,12 +94,12 @@ export const ScienceEscapePanel: React.FC<{
         </div>
       ) : isElectro ? (
         <div className="rounded-xl bg-white p-3 border border-purple-200 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 min-w-0 flex-1">
             <div className="w-14 h-14 rounded-2xl bg-purple-100 flex flex-col items-center justify-center text-purple-800">
               <Cpu className="w-6 h-6" />
               <span className="text-sm font-black">{paperClipsPicked} 根</span>
             </div>
-            <div className="text-xs font-bold text-[#473380]">
+            <div className="min-w-0 flex-1 text-xs font-bold text-[#473380] break-words">
               <div className="font-black">互動實驗：電磁鐵吸力操縱變因台</div>
               <div>
                 設定：{coilTurns} 圈 × 串聯 {batteryCount} 顆電池 → 可吸起約 {paperClipsPicked} 根迴紋針
@@ -134,16 +134,16 @@ export const ScienceEscapePanel: React.FC<{
         </div>
       ) : (
         <div className="rounded-xl bg-white p-3 border border-purple-200 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-xs font-bold text-[#473380]">
+          <div className="flex items-center gap-2 min-w-0 flex-1 text-xs font-bold text-[#473380] break-words">
             <AlertCircle className="w-5 h-5 text-purple-600 shrink-0" />
-            <div>
+            <div className="min-w-0 break-words">
               <span className="font-black">生物生態觀察鏡（{animalEnv === 'water' ? '水域環境' : '陸地環境'}）：</span>
               {animalEnv === 'water'
                 ? '魚類用鰓交換水中溶氧、流線體型擺動尾鰭；但鯨豚與海龜仍須浮出水面用肺呼吸！'
                 : '成蛙、鳥類與哺乳類用肺呼吸；昆蟲用氣門與氣管；蚯蚓須保持皮膚濕潤呼吸！'}
             </div>
           </div>
-          <div className="flex gap-1.5">
+          <div className="flex flex-wrap gap-1.5">
             <button
               type="button"
               onClick={() => setAnimalEnv('water')}

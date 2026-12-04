@@ -29,6 +29,10 @@ function validateQuestion(q, fileLabel, seenIds, knowledgePointIds, checkPending
   if (checkPending) assert(q.source.reviewStatus === 'Pending', `${q.id} 新題狀態應保持 Pending，實際為 ${q.source.reviewStatus}`);
   if (knowledgePointIds) assert(knowledgePointIds.has(q.knowledgePointId), `${q.id} 的 knowledgePointId 不存在於單元目錄：${q.knowledgePointId}`);
 
+  if (q.type === 'listening') {
+    assert(typeof q.audioText === 'string' && q.audioText.trim().length > 0, `${q.id} 聽力題缺少可播放的 audioText`);
+  }
+
   if (q.type === 'singleChoice' || q.type === 'trueFalse' || q.type === 'listening') {
     assert(Array.isArray(q.options) && q.options.length === 4, `${q.id} 選擇題應有 4 個選項`);
     const ids = q.options.map((o) => o.id);

@@ -2,168 +2,338 @@
   {
     "id": "ENGL-BOSS-Q001",
     "subjectId": "english",
-    "unitId": "english-boss",
-    "knowledgePointId": "en-y-ai",
-    "knowledgePointName": "Phonics 3–5 跨單元辨音大檢核",
+    "unitId": "english-unit-07",
+    "knowledgePointId": "engl-07-kp-01",
+    "knowledgePointName": "發音規則整合",
     "difficulty": "challenge",
     "type": "singleChoice",
-    "question": "【Phonics 期末辨音魔王】下列四組單字畫線／斜體字母的母音發音比較，哪一組兩個字的「發音完全相同」？",
+    "question": "下列哪一組單字都以 oy 結尾，而且 oy 都發 /ɔɪ/？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "cry 與 candy（分別發 /aɪ/ 與 /i/）"
+        "text": "boy / toy（字尾 oy 發 /ɔɪ/）"
       },
       {
         "id": "B",
-        "text": "cow 與 snow（分別發 /aʊ/ 與 /oʊ/）"
+        "text": "coin / boil（字中 oi 發 /ɔɪ/）"
       },
       {
         "id": "C",
-        "text": "house 與 yellow（分別發 /aʊ/ 與 /oʊ/）"
+        "text": "cow / house（ou 或 ow 發 /aʊ/）"
       },
       {
         "id": "D",
-        "text": "boil 與 toy（均發 /ɔɪ/）"
+        "text": "snow / yellow（ow 發 /oʊ/）"
       }
     ],
     "answer": {
-      "correctOptionId": "D"
+      "correctOptionId": "A"
     },
-    "hint": "唸唸看四組字：cry(/aɪ/) vs candy(/i/)、cow(/aʊ/) vs snow(/oʊ/)、boil vs toy……！",
+    "hint": "先辨認字母組合的位置，再比較發音。",
     "explanation": {
-      "summary": "只有 boil (/bɔɪl/) 與 toy (/tɔɪ/) 的 oi/oy 都發相同的 /ɔɪ/；字尾 -y 與字中/字尾 ow 皆各有兩套發音規則！",
+      "summary": "boy 和 toy 的字尾 oy 都發 /ɔɪ/。",
       "steps": [
-        "Phonics 3：單音節字尾 y (cry /aɪ/) ≠ 多音節字尾 y (candy /i/)。",
-        "Phonics 4：字中 oi 與字尾 oy 皆發 /ɔɪ/。",
-        "Phonics 5：cow/house (/aʊ/) ≠ snow/yellow (/oʊ/)。"
+        "boy、toy 的字尾都是 oy。",
+        "這兩個字的 oy 發 /ɔɪ/。",
+        "其他選項的發音或字母組合不同。"
       ],
-      "whyCorrect": "同時涵蓋 Phonics Fun 3、4、5 三課最愛考的辨音陷阱！",
+      "whyCorrect": "boy 和 toy 的字尾 oy 都發 /ɔɪ/。",
       "wrongOptionsReason": {
-        "A": "「cry 與 candy（分別發 /aɪ/ 與 /i/）」沒有符合本題的「Phonics 3–5 跨單元辨音大檢核」要求。題目要你判斷：【Phonics 期末辨音魔王】下列四組單字畫線／斜體字母的母音發音比較，哪一組兩個字的「發音完全相同」？；符合題意的是「boil 與 toy（均發 /ɔɪ/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「cow 與 snow（分別發 /aʊ/ 與 /oʊ/）」沒有符合本題的「Phonics 3–5 跨單元辨音大檢核」要求。題目要你判斷：【Phonics 期末辨音魔王】下列四組單字畫線／斜體字母的母音發音比較，哪一組兩個字的「發音完全相同」？；符合題意的是「boil 與 toy（均發 /ɔɪ/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「house 與 yellow（分別發 /aʊ/ 與 /oʊ/）」沒有符合本題的「Phonics 3–5 跨單元辨音大檢核」要求。題目要你判斷：【Phonics 期末辨音魔王】下列四組單字畫線／斜體字母的母音發音比較，哪一組兩個字的「發音完全相同」？；符合題意的是「boil 與 toy（均發 /ɔɪ/）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "Phonics 3–5 跨單元辨音大檢核"
-        },
-        "caption": "Phonics 3–5 跨單元辨音大檢核"
+        "B": "coin 和 boil 的 oi 在字中發 /ɔɪ/，但它們不是以 oy 結尾。",
+        "C": "cow 和 house 的 ow／ou 發 /aʊ/，不是題目要求的字尾 oy /ɔɪ/。",
+        "D": "snow 和 yellow 的 ow 在這些字中發 /oʊ/，而且不是字尾 oy。"
       },
       "similarQuestion": {
-        "prompt": "下列哪一組與「mouth 和 crown」一樣都發 /aʊ/？",
+        "prompt": "延伸確認（發音規則整合）：下列哪個敘述正確？",
         "options": [
           {
             "id": "A",
-            "text": "out 與 town"
+            "text": "boy / toy（字尾 oy 發 /ɔɪ/）"
           },
           {
             "id": "B",
-            "text": "snow 與 cloud"
+            "text": "coin / boil（字中 oi 發 /ɔɪ/）"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Exact match! out 與 town 都發 /aʊ/!"
+        "feedback": "本題延伸檢查「發音規則整合」；正確觀念是：boy / toy（字尾 oy 發 /ɔɪ/）"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Super Fun 8 跨單元期末總複習魔王關",
-      "version": "1.2.0",
+      "unit": "Review 2",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 國小六上英語期末考 Phonics 辨音高頻考古題"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "cry, puppy, snow, flower, coin, enjoy"
+    "audioText": "boy, toy, coin, boil, cow, house, snow, yellow",
+    "learningAnimation": {
+      "scene": "english-phonics",
+      "title": "把字母組合與實際發音連起來",
+      "concept": "發音規則整合",
+      "stages": [
+        {
+          "title": "先鎖定要聽辨的字母或字尾",
+          "narration": "下列哪一組單字都以 oy 結尾，而且 oy 都發 /ɔɪ/？",
+          "nodes": [
+            {
+              "label": "字母線索",
+              "text": "oy",
+              "tone": "blue"
+            },
+            {
+              "label": "題目任務",
+              "text": "下列哪一組單字都以 oy 結尾，而且 oy 都發 /ɔɪ/？",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "把字母組合放回例字中觀察",
+          "narration": "其他選項的發音或字母組合不同。",
+          "nodes": [
+            {
+              "label": "例字",
+              "text": "boy",
+              "tone": "purple"
+            },
+            {
+              "label": "發音／規則",
+              "text": "其他選項的發音或字母組合不同。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "用發音規則核對選項",
+          "narration": "核對答案：A｜boy / toy（字尾 oy 發 /ɔɪ/）。boy 和 toy 的字尾 oy 都發 /ɔɪ/。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜boy / toy（字尾 oy 發 /ɔɪ/）",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "boy 和 toy 的字尾 oy 都發 /ɔɪ/。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜boy / toy（字尾 oy 發 /ɔɪ/）",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "oy",
+      "phonicsPatterns": [
+        "oy"
+      ],
+      "phonicsWord": "boy",
+      "phonicsSound": "ɔɪ",
+      "phonicsSounds": [
+        "ɔɪ"
+      ],
+      "audioText": "boy, toy, coin, boil, cow, house, snow, yellow",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "boy / toy（字尾 oy 發 /ɔɪ/）",
+          "correct": true,
+          "reason": "boy 和 toy 的字尾 oy 都發 /ɔɪ/。"
+        },
+        {
+          "id": "B",
+          "text": "coin / boil（字中 oi 發 /ɔɪ/）",
+          "correct": false,
+          "reason": "coin 和 boil 的 oi 在字中發 /ɔɪ/，但它們不是以 oy 結尾。"
+        },
+        {
+          "id": "C",
+          "text": "cow / house（ou 或 ow 發 /aʊ/）",
+          "correct": false,
+          "reason": "cow 和 house 的 ow／ou 發 /aʊ/，不是題目要求的字尾 oy /ɔɪ/。"
+        },
+        {
+          "id": "D",
+          "text": "snow / yellow（ow 發 /oʊ/）",
+          "correct": false,
+          "reason": "snow 和 yellow 的 ow 在這些字中發 /oʊ/，而且不是字尾 oy。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-BOSS-Q002",
     "subjectId": "english",
-    "unitId": "english-boss",
-    "knowledgePointId": "en-how-much",
-    "knowledgePointName": "價格單複數與結帳實戰推論",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "engl-04-kp-03",
+    "knowledgePointName": "價格問答",
     "difficulty": "challenge",
     "type": "singleChoice",
-    "question": "在百貨公司櫃檯購買兩件以上或成雙物品（如 sunglasses 太陽眼鏡、jeans 牛仔褲）時，下列哪一組「問句＋答句」文法最正確？",
+    "question": "一盒雞蛋售價 NT$60。要詢問複數物品 eggs 的價格，哪組問答正確？",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "How many are the jeans? — They are seven hundred fifty dollar."
+        "text": "How much are the eggs? — They are NT$60."
       },
       {
         "id": "B",
-        "text": "What is the jeans? — There are seven hundred dollars."
+        "text": "How many are the eggs? — It is NT$60."
       },
       {
         "id": "C",
-        "text": "How much are the jeans? — They are seven hundred and fifty dollars."
+        "text": "How much is the eggs? — They are NT$60."
       },
       {
         "id": "D",
-        "text": "How much is the jeans? — It is seven hundred and fifty dollars."
+        "text": "How many egg do you need? — It are NT$60."
       }
     ],
     "answer": {
-      "correctOptionId": "C"
+      "correctOptionId": "A"
     },
-    "hint": "成對／兩條褲管的物品 jeans/shoes/socks 在英文永遠當複數！問價格用 How much，be動詞用 are，回答用 They are 且超過 1 元 dollar 要加 s！",
+    "hint": "問價格用 How much；eggs 是複數，be 動詞用 are。",
     "explanation": {
-      "summary": "成對物品用複數 be 動詞 are 與代名詞 They are；百元數字 hundred 不加 s，貨幣 dollars 要加 s。",
+      "summary": "eggs 是複數名詞，詢問價格用 How much are the eggs?，回答用 They are。",
       "steps": [
-        "確認疑問詞：問價格用 How much（不用 How many）。",
-        "確認單複數一致：jeans → are / They are。",
-        "檢查幣別單位：hundred 不加 s，dollars 加 s。"
+        "eggs 是複數。",
+        "價格問句使用 How much are the eggs?",
+        "複數回答使用 They are NT$60.。"
       ],
-      "whyCorrect": "這道期末魔王題集合了台灣小六英檢最容易失分的三個文法陷阱。",
+      "whyCorrect": "eggs 是複數名詞，詢問價格用 How much are the eggs?，回答用 They are。",
       "wrongOptionsReason": {
-        "A": "「How many are the jeans? — They are seven hundred fifty dollar.」沒有符合本題的「價格單複數與結帳實戰推論」要求。題目要你判斷：在百貨公司櫃檯購買兩件以上或成雙物品（如 sunglasses 太陽眼鏡、jeans 牛仔褲）時，下列哪一組「問句＋答句」文法最正確？；符合題意的是「How much are the jeans? — They are seven hundred and fifty dollars.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「What is the jeans? — There are seven hundred dollars.」沒有符合本題的「價格單複數與結帳實戰推論」要求。題目要你判斷：在百貨公司櫃檯購買兩件以上或成雙物品（如 sunglasses 太陽眼鏡、jeans 牛仔褲）時，下列哪一組「問句＋答句」文法最正確？；符合題意的是「How much are the jeans? — They are seven hundred and fifty dollars.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「How much is the jeans? — It is seven hundred and fifty dollars.」沒有符合本題的「價格單複數與結帳實戰推論」要求。題目要你判斷：在百貨公司櫃檯購買兩件以上或成雙物品（如 sunglasses 太陽眼鏡、jeans 牛仔褲）時，下列哪一組「問句＋答句」文法最正確？；符合題意的是「How much are the jeans? — They are seven hundred and fifty dollars.」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "價格單複數與結帳實戰推論"
-        },
-        "caption": "價格單複數與結帳實戰推論"
+        "B": "How many 用來問可數名詞的數量，不是詢問價格；回答的 It is 也沒有和複數 eggs 搭配。",
+        "C": "eggs 是複數名詞，問句應用 are，不能說 How much is the eggs。",
+        "D": "How many egg 少了複數 s；回答複數物品的價格也應用 They are，而不是 It are。"
       },
       "similarQuestion": {
-        "prompt": "購買單一頂帽子 cap (190元) 時，正確對話是？",
+        "prompt": "延伸確認（價格問答）：下列哪個敘述正確？",
         "options": [
           {
             "id": "A",
-            "text": "How much is the cap? — It’s one hundred and ninety dollars."
+            "text": "How much are the eggs? — They are NT$60."
           },
           {
             "id": "B",
-            "text": "How much are the cap? — They’re one ninety dollar."
+            "text": "How many are the eggs? — It is NT$60."
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Perfect! 單數用 is / It’s!"
+        "feedback": "本題延伸檢查「價格問答」；正確觀念是：How much are the eggs? — They are NT$60."
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Super Fun 8 跨單元期末總複習魔王關",
-      "version": "1.2.0",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 Topic 2 月考文法高頻陷阱題"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "How much are the sunglasses? They are four hundred and eighty dollars."
+    "audioText": "How much are the eggs? They are sixty dollars.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "價格問答",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "一盒雞蛋售價 NT$60。要詢問複數物品 eggs 的價格，哪組問答正確？",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "一盒雞蛋售價 NT$60。要詢問複數物品 eggs 的價格，哪組問答正確？",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "How much are the eggs? They are sixty dollars.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "複數回答使用 They are NT$60.。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "複數回答使用 They are NT$60.。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜How much are the eggs? — They are NT$60.。eggs 是複數名詞，詢問價格用 How much are the eggs?，回答用 They are。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜How much are the eggs? — They are NT$60.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "eggs 是複數名詞，詢問價格用 How much are the eggs?，回答用 They are。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜How much are the eggs? — They are NT$60.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "How much are the eggs? They are sixty dollars.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "How much are the eggs? — They are NT$60.",
+          "correct": true,
+          "reason": "eggs 是複數名詞，詢問價格用 How much are the eggs?，回答用 They are。"
+        },
+        {
+          "id": "B",
+          "text": "How many are the eggs? — It is NT$60.",
+          "correct": false,
+          "reason": "How many 用來問可數名詞的數量，不是詢問價格；回答的 It is 也沒有和複數 eggs 搭配。"
+        },
+        {
+          "id": "C",
+          "text": "How much is the eggs? — They are NT$60.",
+          "correct": false,
+          "reason": "eggs 是複數名詞，問句應用 are，不能說 How much is the eggs。"
+        },
+        {
+          "id": "D",
+          "text": "How many egg do you need? — It are NT$60.",
+          "correct": false,
+          "reason": "How many egg 少了複數 s；回答複數物品的價格也應用 They are，而不是 It are。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-BOSS-Q003",
     "subjectId": "english",
-    "unitId": "english-boss",
-    "knowledgePointId": "en-ordering-dialogue",
-    "knowledgePointName": "餐廳點餐完整句型重組",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "engl-06-kp-02",
+    "knowledgePointName": "Would like 問句",
     "difficulty": "challenge",
     "type": "ordering",
-    "question": "【魔王句型重組】請將下列詞彙排成文法正確的問句（你姊姊晚餐想吃什麼？）：",
+    "question": "將下列詞語排成正確問句：「你早餐想吃什麼？」",
     "media": null,
     "options": [
       {
@@ -172,229 +342,447 @@
       },
       {
         "id": "2",
-        "text": "your sister"
+        "text": "you like"
       },
       {
         "id": "3",
-        "text": "like"
-      },
-      {
-        "id": "4",
-        "text": "for dinner?"
+        "text": "for breakfast?"
       }
     ],
     "answer": {
       "orderedIds": [
         "1",
         "2",
-        "3",
-        "4"
+        "3"
       ]
     },
-    "hint": "疑問詞 What ＋ 情態助動詞 would ＋ 主詞 your sister ＋ 原形動詞 like ＋ for dinner?",
+    "hint": "What would you like ...? 用來有禮貌地詢問想要什麼。",
     "explanation": {
-      "summary": "What would your sister like for dinner?",
+      "summary": "正確句子是 What would you like for breakfast?",
       "steps": [
-        "注意 would 是助動詞，所以就算主詞是第三人稱單數 your sister，like 依然維持原形！"
+        "句首使用 What would。",
+        "主詞 you 後接 like。",
+        "最後用 for breakfast 詢問早餐想吃什麼。"
       ],
-      "whyCorrect": "合併了 Topic 2 的 would you like 句型與 Review 2 的三餐表達。",
+      "whyCorrect": "What would you like for breakfast? 是符合本單元的早餐詢問句型。",
       "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-dialogue",
-        "params": {
-          "sentence": "What would your sister like for dinner?"
-        },
-        "caption": "英文句型語序重組"
-      },
       "similarQuestion": {
-        "prompt": "這題如果她決定點一份牛排，應該幫她回答？",
+        "prompt": "句型確認：要問「你午餐想吃什麼？」應使用哪個開頭？",
         "options": [
           {
             "id": "A",
-            "text": "She would like steak for dinner."
+            "text": "What would you like"
           },
           {
             "id": "B",
-            "text": "She would likes a steak."
+            "text": "How many would"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Super! would 後面一樣接原形 like!"
+        "feedback": "What would you like ...? 用來詢問想要的餐點。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Super Fun 8 跨單元期末總複習魔王關",
-      "version": "1.2.0",
+      "unit": "What Would You Like for Breakfast?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 國小六上句型重組段考題"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "What would your sister like for dinner?"
+    "audioText": "What would you like for breakfast?",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "Would like 問句",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "將下列詞語排成正確問句：「你早餐想吃什麼？」",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "將下列詞語排成正確問句：「你早餐想吃什麼？」",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "What would you like for breakfast?",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "What would you like for breakfast? 是符合本單元的早餐詢問句型。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "What would you like for breakfast? 是符合本單元的早餐詢問句型。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：What would → you like → for breakfast?。What would you like for breakfast? 是符合本單元的早餐詢問句型。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "What would → you like → for breakfast?",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "What would you like for breakfast? 是符合本單元的早餐詢問句型。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "What would → you like → for breakfast?",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "What would you like for breakfast?",
+      "optionReview": []
+    }
   },
   {
     "id": "ENGL-BOSS-Q004",
     "subjectId": "english",
-    "unitId": "english-boss",
-    "knowledgePointId": "en-chart-reading",
-    "knowledgePointName": "菜單折扣與對話結帳素養題",
+    "unitId": "english-unit-04",
+    "knowledgePointId": "engl-04-kp-02",
+    "knowledgePointName": "健康飲食",
     "difficulty": "challenge",
     "type": "singleChoice",
-    "question": "閱讀菜單與對話，Amy 在店裡內用點完餐後拿出 500 元鈔票結帳，店員應該找給她多少元？",
+    "question": "Which choice is a healthy and balanced breakfast?（哪一個是健康且均衡的早餐選擇？）",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "270 dollars（總消費 230 元，找回 270 元）"
+        "text": "Choose a balanced breakfast with eggs, fruit, and milk."
       },
       {
         "id": "B",
-        "text": "255 dollars（總消費 245 元）"
+        "text": "Eat only candy for breakfast every day."
       },
       {
         "id": "C",
-        "text": "310 dollars（總消費 190 元）"
+        "text": "Skip breakfast and drink only soda."
       },
       {
         "id": "D",
-        "text": "150 dollars（只算了套餐價錢）"
+        "text": "Choose food without checking what it is."
       }
     ],
     "answer": {
       "correctOptionId": "A"
     },
-    "hint": "注意讀懂 \"Combo A\" ($150) ＋ \"two ice creams\" ($40 × 2)！算完總價後再用 500 元減掉喔！",
+    "hint": "想想早餐是否包含不同類型的食物，而不是只有甜食或汽水。",
     "explanation": {
-      "summary": "Combo A = $150；two ice creams = $40 × 2 = $80；總共 $230；$500 - $230 = $270。",
+      "summary": "含有蛋、蔬果與牛奶的早餐能提供不同種類的營養。",
       "steps": [
-        "看清點餐清單：Combo A ($150) + 2 個冰淇淋 ($80) = $230。",
-        "確認付款計算找零：$500 - $230 = $270。"
+        "均衡早餐可包含不同類型的食物。",
+        "只吃糖果或只喝汽水不均衡。",
+        "因此選擇包含 eggs, fruit, and milk 的選項。"
       ],
-      "whyCorrect": "真實結合餐廳英語閱讀、複數計算與購物找零推理！",
+      "whyCorrect": "含有蛋、蔬果與牛奶的早餐能提供不同種類的營養。",
       "wrongOptionsReason": {
-        "B": "「255 dollars（總消費 245 元）」沒有符合本題的「菜單折扣與對話結帳素養題」要求。題目要你判斷：閱讀菜單與對話，Amy 在店裡內用點完餐後拿出 500 元鈔票結帳，店員應該找給她多少元？；符合題意的是「270 dollars（總消費 230 元，找回 270 元）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「310 dollars（總消費 190 元）」沒有符合本題的「菜單折扣與對話結帳素養題」要求。題目要你判斷：閱讀菜單與對話，Amy 在店裡內用點完餐後拿出 500 元鈔票結帳，店員應該找給她多少元？；符合題意的是「270 dollars（總消費 230 元，找回 270 元）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "D": "「150 dollars（只算了套餐價錢）」沒有符合本題的「菜單折扣與對話結帳素養題」要求。題目要你判斷：閱讀菜單與對話，Amy 在店裡內用點完餐後拿出 500 元鈔票結帳，店員應該找給她多少元？；符合題意的是「270 dollars（總消費 230 元，找回 270 元）」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "菜單折扣與對話結帳素養題"
-        },
-        "caption": "菜單折扣與對話結帳素養題"
+        "B": "只吃糖果無法提供均衡早餐所需的不同食物種類，也不適合作為每天的早餐。",
+        "C": "跳過早餐且只喝汽水，沒有提供適當的早餐食物和均衡營養。",
+        "D": "不確認食物內容就選擇，無法判斷營養與食物是否適合早餐。"
       },
       "similarQuestion": {
-        "prompt": "如果店員另外問 Amy: \"For here or to go?\" 從上文對話她選哪一種？",
+        "prompt": "延伸確認（健康飲食）：下列哪個敘述正確？",
         "options": [
           {
             "id": "A",
-            "text": "For here（內用）"
+            "text": "Choose a balanced breakfast with eggs, fruit, and milk."
           },
           {
             "id": "B",
-            "text": "To go（外帶）"
+            "text": "Eat only candy for breakfast every day."
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Reading detail 100 分！她清楚說了 for here!"
+        "feedback": "本題延伸檢查「健康飲食」；正確觀念是：Choose a balanced breakfast with eggs, fruit, and milk."
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Super Fun 8 跨單元期末總複習魔王關",
-      "version": "1.2.0",
+      "unit": "Topic 2：Eat Healthy Food（食物與價格）",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 Review 2 素養導向閱讀理解題"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
-    "readingPassage": "【Happy Diner Weekend Menu】\n• Hamburger: $85   • French Fries: $45\n• Corn Soup: $35   • Ice Cream: $40\n• Combo A (Hamburger + Fries + Corn Soup): $150\nClerk: \"May I take your order?\"\nAmy: \"I’d like Combo A and two ice creams, for here, please.\""
+    "readingPassage": "Breakfast choices: eggs, fruit, milk, candy, and soda.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "健康飲食",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Which choice is a healthy and balanced breakfast?（哪一個是健康且均衡的早餐選擇？）",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Which choice is a healthy and balanced breakfast?（哪一個是健康且均衡的早餐選擇？）",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "含有蛋、蔬果與牛奶的早餐能提供不同種類的營養。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "含有蛋、蔬果與牛奶的早餐能提供不同種類的營養。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜Choose a balanced breakfast with eggs, fruit, and milk.。含有蛋、蔬果與牛奶的早餐能提供不同種類的營養。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜Choose a balanced breakfast with eggs, fruit, and milk.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "含有蛋、蔬果與牛奶的早餐能提供不同種類的營養。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜Choose a balanced breakfast with eggs, fruit, and milk.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "Choose a balanced breakfast with eggs, fruit, and milk.",
+          "correct": true,
+          "reason": "含有蛋、蔬果與牛奶的早餐能提供不同種類的營養。"
+        },
+        {
+          "id": "B",
+          "text": "Eat only candy for breakfast every day.",
+          "correct": false,
+          "reason": "只吃糖果無法提供均衡早餐所需的不同食物種類，也不適合作為每天的早餐。"
+        },
+        {
+          "id": "C",
+          "text": "Skip breakfast and drink only soda.",
+          "correct": false,
+          "reason": "跳過早餐且只喝汽水，沒有提供適當的早餐食物和均衡營養。"
+        },
+        {
+          "id": "D",
+          "text": "Choose food without checking what it is.",
+          "correct": false,
+          "reason": "不確認食物內容就選擇，無法判斷營養與食物是否適合早餐。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-BOSS-Q005",
     "subjectId": "english",
-    "unitId": "english-boss",
-    "knowledgePointId": "en-food-vocab",
-    "knowledgePointName": "跨單元聽力情境綜合判斷",
+    "unitId": "english-unit-05",
+    "knowledgePointId": "engl-05-kp-02",
+    "knowledgePointName": "How Many 句型",
     "difficulty": "challenge",
     "type": "listening",
-    "question": "【魔王聽力挑戰】仔細聽結帳對話，下面哪一個選項同時符合「金額」與「男孩的回應」？",
+    "question": "Listen to the speaker. How many boxes of eggs does the speaker need, and what is the total price?（聽說話者說明：需要幾盒蛋？兩盒合計多少錢？）",
     "media": null,
     "options": [
       {
         "id": "A",
-        "text": "總金額 $316；男孩向店員買了三個塑膠袋"
+        "text": "Two boxes; NT$60 in total."
       },
       {
         "id": "B",
-        "text": "總金額 $360；男孩點了一杯紅茶並要求外帶袋子"
+        "text": "Two boxes; NT$16 in total."
       },
       {
         "id": "C",
-        "text": "總金額 $260；男孩覺得太貴決定不買了"
+        "text": "Six boxes; NT$60 in total."
       },
       {
         "id": "D",
-        "text": "總金額 $360；男孩自備購物袋所以禮貌拒絕袋子"
+        "text": "One box; NT$60 in total."
       }
     ],
     "answer": {
-      "correctOptionId": "D"
+      "correctOptionId": "A"
     },
-    "hint": "注意聽數字 three hundred and _____(60 還是 16？)，再聽 Boy 說 \"No, thank you. I have my own bag.\"！",
+    "hint": "先聽清楚數量 two boxes，再確認總價 sixty dollars。",
     "explanation": {
-      "summary": "金額為 three hundred and sixty ($360)；男孩因自備購物袋（my own bag）而說 No, thank you.",
+      "summary": "對話說需要 two boxes of eggs，且兩盒合計 sixty dollars（NT$60）。",
       "steps": [
-        "辨識數字：sixty (60) 非 sixteen (16)。",
-        "理解回應：自備袋子拒買袋子，環保又有禮貌。"
+        "數量：two boxes，表示兩盒。",
+        "價格：the total ... is sixty dollars，表示總價 60 元。",
+        "因此答案是兩盒，合計 NT$60。"
       ],
-      "whyCorrect": "將數字聽辨、禮貌對話與生活環保素養完美融合。",
+      "whyCorrect": "two boxes 表示兩盒；the total for the two boxes is sixty dollars 表示兩盒合計 60 元。",
       "wrongOptionsReason": {
-        "A": "「總金額 $316；男孩向店員買了三個塑膠袋」沒有符合本題的「跨單元聽力情境綜合判斷」要求。題目要你判斷：【魔王聽力挑戰】仔細聽結帳對話，下面哪一個選項同時符合「金額」與「男孩的回應」？；符合題意的是「總金額 $360；男孩自備購物袋所以禮貌拒絕袋子」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "B": "「總金額 $360；男孩點了一杯紅茶並要求外帶袋子」沒有符合本題的「跨單元聽力情境綜合判斷」要求。題目要你判斷：【魔王聽力挑戰】仔細聽結帳對話，下面哪一個選項同時符合「金額」與「男孩的回應」？；符合題意的是「總金額 $360；男孩自備購物袋所以禮貌拒絕袋子」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。",
-        "C": "「總金額 $260；男孩覺得太貴決定不買了」沒有符合本題的「跨單元聽力情境綜合判斷」要求。題目要你判斷：【魔王聽力挑戰】仔細聽結帳對話，下面哪一個選項同時符合「金額」與「男孩的回應」？；符合題意的是「總金額 $360；男孩自備購物袋所以禮貌拒絕袋子」。請再核對關鍵單字的意思、句型結構，以及主詞和動詞是否一致。"
-      },
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "pattern": "跨單元聽力情境綜合判斷"
-        },
-        "caption": "跨單元聽力情境綜合判斷"
+        "B": "對話說的是 sixty dollars（NT$60），不是 sixteen dollars（NT$16）；盒數雖然正確，價格聽錯。",
+        "C": "對話說 two boxes（兩盒），不是 six boxes（六盒）；總價 60 元正確，但數量聽錯。",
+        "D": "對話說 two boxes（兩盒），不是 one box（一盒）；總價 60 元正確，但數量聽錯。"
       },
       "similarQuestion": {
-        "prompt": "當店員問要不要購物袋而我們不需要時，哪句話最得體？",
+        "prompt": "延伸聽力確認：聽到「three cartons of milk; forty-five dollars in total」時，哪個答案正確？",
         "options": [
           {
             "id": "A",
-            "text": "No, thank you. I have a bag."
+            "text": "Three cartons; NT$45 in total."
           },
           {
             "id": "B",
-            "text": "Go away!"
+            "text": "Three cartons; NT$15 in total."
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Polite and clear! 真有禮貌！"
+        "feedback": "先確認數量 three cartons，再確認 total price forty-five dollars；總價是 NT$45。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Super Fun 8 跨單元期末總複習魔王關",
-      "version": "1.2.0",
+      "unit": "How Many Eggs Do You Need?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "國小六上英語期末聽力綜合評量仿真題"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；音訊文字由瀏覽器語音合成（TTS）朗讀，非教材原版錄音。"
     },
-    "audioText": "Clerk: That’s three hundred and sixty dollars. Would you like a bag? Boy: No, thank you. I have my own bag."
+    "audioText": "I need two boxes of eggs. The total for the two boxes is sixty dollars.",
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "How Many 句型",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "Listen to the speaker. How many boxes of eggs does the speaker need, and what is the total price?（聽說話者說明：需要幾盒蛋？兩盒合計多少錢？）",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "Listen to the speaker. How many boxes of eggs does the speaker need, and what is the total price?（聽說話者說明：需要幾盒蛋？兩盒合計多少錢？）",
+              "tone": "blue"
+            },
+            {
+              "label": "聽力原文／語音文字",
+              "text": "I need two boxes of eggs. The total for the two boxes is sixty dollars.",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "價格：the total ... is sixty dollars，表示總價 60 元。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "價格：the total ... is sixty dollars，表示總價 60 元。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：A｜Two boxes; NT$60 in total.。two boxes 表示兩盒；the total for the two boxes is sixty dollars 表示兩盒合計 60 元。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "A｜Two boxes; NT$60 in total.",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "two boxes 表示兩盒；the total for the two boxes is sixty dollars 表示兩盒合計 60 元。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "A｜Two boxes; NT$60 in total.",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "I need two boxes of eggs. The total for the two boxes is sixty dollars.",
+      "optionReview": [
+        {
+          "id": "A",
+          "text": "Two boxes; NT$60 in total.",
+          "correct": true,
+          "reason": "two boxes 表示兩盒；the total for the two boxes is sixty dollars 表示兩盒合計 60 元。"
+        },
+        {
+          "id": "B",
+          "text": "Two boxes; NT$16 in total.",
+          "correct": false,
+          "reason": "對話說的是 sixty dollars（NT$60），不是 sixteen dollars（NT$16）；盒數雖然正確，價格聽錯。"
+        },
+        {
+          "id": "C",
+          "text": "Six boxes; NT$60 in total.",
+          "correct": false,
+          "reason": "對話說 two boxes（兩盒），不是 six boxes（六盒）；總價 60 元正確，但數量聽錯。"
+        },
+        {
+          "id": "D",
+          "text": "One box; NT$60 in total.",
+          "correct": false,
+          "reason": "對話說 two boxes（兩盒），不是 one box（一盒）；總價 60 元正確，但數量聽錯。"
+        }
+      ]
+    }
   },
   {
     "id": "ENGL-BOSS-Q006",
     "subjectId": "english",
-    "unitId": "english-boss",
-    "knowledgePointId": "en-ou",
-    "knowledgePointName": "Phonics + 三餐主題終極拼寫解鎖",
+    "unitId": "english-unit-06",
+    "knowledgePointId": "engl-06-kp-01",
+    "knowledgePointName": "早餐字彙",
     "difficulty": "challenge",
     "type": "spelling",
-    "question": "【最終英文拼字密碼】一天最重要的一餐「早餐」（共 9 個字母，可拆為 break + fast）：",
+    "question": "請拼出「早餐」的英文單字。",
     "media": null,
     "options": [
       {
@@ -423,15 +811,15 @@
       },
       {
         "id": "6",
-        "text": "s"
+        "text": "a"
       },
       {
         "id": "7",
-        "text": "t"
+        "text": "s"
       },
       {
         "id": "8",
-        "text": "l"
+        "text": "t"
       }
     ],
     "answer": {
@@ -439,45 +827,99 @@
         "breakfast"
       ]
     },
-    "hint": "先拼「休息 break」(5字)，再拼「禁食/快 fast」(4字)，合起來就是打破整夜空腹的第一餐！",
+    "hint": "這個單字由 break + fast 組成，注意字母順序。",
     "explanation": {
-      "summary": "b-r-e-a-k-f-a-s-t ＝ breakfast（早餐）。",
+      "summary": "「早餐」是 breakfast。",
       "steps": [
-        "break (b-r-e-a-k) ＋ fast (f-a-s-t) ＝ breakfast。"
+        "先確認中文「早餐」對應的英文單字。",
+        "依序拼出 b-r-e-a-k-f-a-s-t。",
+        "確認共 9 個字母，答案是 breakfast。"
       ],
-      "whyCorrect": "掌握詞源拆字法能幫助永遠拼對這個六年級最容易拼錯的高難度單字！",
+      "whyCorrect": "breakfast 是「早餐」的英文拼字。",
       "wrongOptionsReason": {},
-      "visualDiagram": {
-        "kind": "english-phonics",
-        "params": {
-          "word": "breakfast"
-        },
-        "caption": "拼字規則：breakfast"
-      },
       "similarQuestion": {
-        "prompt": "早餐常吃的雞蛋與牛奶，在句中「I have milk and eggs _____ breakfast.」介系詞用哪一個？",
+        "prompt": "拼字確認：請拼出「午餐」的英文單字。",
         "options": [
           {
             "id": "A",
-            "text": "for"
+            "text": "lunch"
           },
           {
             "id": "B",
-            "text": "to"
+            "text": "dinner"
           }
         ],
         "correctOptionId": "A",
-        "feedback": "Congratulations! for breakfast / lunch / dinner 完全滿分破關！"
+        "feedback": "lunch 是午餐。"
       }
     },
     "source": {
-      "textbook": "何嘉仁 Super Fun 8",
+      "textbook": "何嘉仁 Super Fun 7",
       "grade": 6,
-      "unit": "Super Fun 8 跨單元期末總複習魔王關",
-      "version": "1.2.0",
+      "unit": "What Would You Like for Breakfast?",
+      "version": "何嘉仁 Super Fun 7；依使用者指定 Phonics Fun 3–5、Topic 2、Review 2 自編，非教材原題",
       "reviewStatus": "Pending",
-      "verifiedBy": "何嘉仁 Super Fun 8 全冊字彙總檢核"
+      "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
-    "audioText": "breakfast"
+    "learningAnimation": {
+      "scene": "english-dialogue",
+      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "concept": "早餐字彙",
+      "stages": [
+        {
+          "title": "先確認問句要找哪種資訊",
+          "narration": "請拼出「早餐」的英文單字。",
+          "nodes": [
+            {
+              "label": "問句焦點",
+              "text": "請拼出「早餐」的英文單字。",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "從對話中抓出數量、價格或偏好",
+          "narration": "依序拼出 b-r-e-a-k-f-a-s-t。",
+          "nodes": [
+            {
+              "label": "關鍵資訊",
+              "text": "依序拼出 b-r-e-a-k-f-a-s-t。",
+              "tone": "purple"
+            },
+            {
+              "label": "要核對",
+              "text": "數量、單位、價格或回答是否一致",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "title": "把聽到的內容和選項逐項核對",
+          "narration": "核對答案：breakfast。breakfast 是「早餐」的英文拼字。",
+          "nodes": [
+            {
+              "label": "正確答案",
+              "text": "breakfast",
+              "tone": "green"
+            },
+            {
+              "label": "判斷依據",
+              "text": "breakfast 是「早餐」的英文拼字。",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "answerText": "breakfast",
+      "formula": "",
+      "mathValues": [],
+      "phonicsPattern": "",
+      "phonicsPatterns": [],
+      "phonicsWord": "",
+      "phonicsSound": "",
+      "phonicsSounds": [],
+      "audioText": "",
+      "optionReview": []
+    }
   }
 ]
