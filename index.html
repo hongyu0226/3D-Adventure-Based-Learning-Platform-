@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <title>LEARNIVERSE — 探索知識，成就更大的自己！</title>
     <meta name="theme-color" content="#5BAEE8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob: data:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -24,7 +23,18 @@
     />
   </head>
   <body class="overflow-hidden select-none bg-[#5BAEE8]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div id="root">
+      <div
+        role="status"
+        aria-live="polite"
+        style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;background:linear-gradient(180deg,#5BAEE8,#BFE6FF);color:#263b62;font-family:system-ui,sans-serif;"
+      >
+        <strong style="font-size:clamp(24px,5vw,36px);">LEARNIVERSE</strong>
+        <span>正在啟動冒險學習世界⋯</span>
+        <small>若畫面持續停留，請檢查開發伺服器終端機與瀏覽器 Console。</small>
+      </div>
+    </div>
+    <noscript>請啟用 JavaScript，才能使用 LEARNIVERSE。</noscript>
+    <script type="module" src="./src/main.tsx"></script>
   </body>
 </html>

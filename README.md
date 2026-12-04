@@ -11,6 +11,13 @@ npm ci
 npm run dev
 ```
 
+## 啟動方式與空白畫面排查
+
+- 請在專案根目錄執行 `npm ci`，再執行 `npm run dev`，並開啟終端機顯示的 `Local` 網址（通常是 `http://localhost:5173/`）。
+- 不要直接雙擊 `index.html` 使用 `file://` 開啟；教材 JSON 與 ES module 需要透過本機 HTTP 開發伺服器載入。
+- 開發環境不套用正式版 CSP，避免阻擋 Vite／React Fast Refresh；正式建置仍保留 CSP。
+- 若瀏覽器仍顯示舊畫面，請先硬重新整理；仍有問題時，開啟開發者工具 Console，查看第一筆紅色錯誤及 Network 中失敗的資源請求。
+
 ## 建置與品質檢查
 
 ```bash

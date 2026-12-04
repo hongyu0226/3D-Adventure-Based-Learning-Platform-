@@ -30,6 +30,52 @@ const ProfileModal = lazy(() => import('./components/screens/ProfileModal').then
 const SettingsModal = lazy(() => import('./components/screens/SettingsModal').then((m) => ({ default: m.SettingsModal })));
 
 // 3D 場景錯誤邊界保護（防止低階裝置 WebGL 異常導致整個學習平台白屏）
+class AppErrorBoundary extends React.Component<
+  { children: React.ReactNode },
+  { error: Error | null }
+> {
+  constructor(props: { children: React.ReactNode }) {
+    super(props);
+    this.state = { error: null };
+  }
+
+  static getDerivedStateFromError(error: Error) {
+    return { error };
+  }
+
+  componentDidCatch(error: Error, info: React.ErrorInfo) {
+    console.error('LEARNIVERSE application startup error:', error, info.componentStack);
+  }
+
+  render() {
+    if (this.state.error) {
+      return (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-gradient-to-b from-[#59B5FA] to-[#BFE6FF] p-6">
+          <div className="modal-card w-full max-w-lg space-y-4 rounded-3xl p-6 text-center">
+            <h1 className="text-2xl font-black text-[#4B2C08]">冒險世界暫時無法載入</h1>
+            <p className="text-sm font-bold text-[#7A5928]">
+              程式啟動時遇到錯誤。請重新整理頁面；如果問題持續，請將瀏覽器 Console 的錯誤訊息提供給開發者。
+            </p>
+            {import.meta.env.DEV && (
+              <pre className="max-h-36 overflow-auto rounded-xl bg-black/5 p-3 text-left text-xs text-[#4B2C08] whitespace-pre-wrap">
+                {this.state.error.message}
+              </pre>
+            )}
+            <button
+              type="button"
+              onClick={() => window.location.reload()}
+              className="gold-cta rounded-full px-6 py-3 text-sm font-black text-[#4A2805]"
+            >
+              重新整理
+            </button>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
+
 class SceneErrorBoundary extends React.Component<
   { children: React.ReactNode; onFallbackToHub: () => void },
   { hasError: boolean; message: string }
@@ -203,10 +249,12 @@ const AppContent: React.FC = () => {
 
 export default function App() {
   return (
-    <GameProvider>
-      <SweetAlertProvider>
-        <AppContent />
-      </SweetAlertProvider>
-    </GameProvider>
+    <AppErrorBoundary>
+      <GameProvider>
+        <SweetAlertProvider>
+          <AppContent />
+        </SweetAlertProvider>
+      </GameProvider>
+    </AppErrorBoundary>
   );
 }
