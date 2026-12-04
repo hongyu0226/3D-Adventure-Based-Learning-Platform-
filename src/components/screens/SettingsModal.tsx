@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { Calendar, Download, Monitor, Settings, ShieldCheck, Upload, Volume2 } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
-import { parseAndValidateBackup, triggerBackupDownload } from '../../services/BackupService';
+import { parseAndValidateBackupFile, triggerBackupDownload } from '../../services/BackupService';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 
@@ -18,8 +18,7 @@ export const SettingsModal: React.FC = () => {
   const handleImport = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
-    const text = await file.text();
-    const res = parseAndValidateBackup(text);
+    const res = await parseAndValidateBackupFile(file);
     if (!res.ok || !res.data) {
       SoundService.playWrong();
       setStatusMsg({ ok: false, text: res.errorMessage || '備份檔驗證失敗' });

@@ -458,7 +458,7 @@ export const QuestionSchema = z.object({
       feedback: z.string().min(1),
     }).superRefine((similar, ctx) => {
       if (!similar.options.some((option) => option.id === similar.correctOptionId)) {
-        ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['correctOptionId'], message: '相似題正確答案必須存在於 options' });
+        ctx.addIssue({ code: 'custom', path: ['correctOptionId'], message: '相似題正確答案必須存在於 options' });
       }
     }),
   }),
@@ -474,22 +474,22 @@ export const QuestionSchema = z.object({
 }).superRefine((question, ctx) => {
   const optionIds = question.options.map((option) => option.id);
   if (new Set(optionIds).size !== optionIds.length) {
-    ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['options'], message: '選項 ID 不可重複' });
+    ctx.addIssue({ code: 'custom', path: ['options'], message: '選項 ID 不可重複' });
   }
   if (['singleChoice', 'trueFalse', 'listening'].includes(question.type)) {
-    if (question.options.length < 2) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['options'], message: '選擇題至少需要兩個選項' });
+    if (question.options.length < 2) ctx.addIssue({ code: 'custom', path: ['options'], message: '選擇題至少需要兩個選項' });
     if (!question.answer.correctOptionId || !optionIds.includes(question.answer.correctOptionId)) {
-      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['answer', 'correctOptionId'], message: '正確選項 ID 必須存在於 options' });
+      ctx.addIssue({ code: 'custom', path: ['answer', 'correctOptionId'], message: '正確選項 ID 必須存在於 options' });
     }
   }
   if (['fillBlank', 'spelling'].includes(question.type) && !(question.answer.acceptableText?.length)) {
-    ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['answer', 'acceptableText'], message: '填空／拼字題至少需要一個可接受答案' });
+    ctx.addIssue({ code: 'custom', path: ['answer', 'acceptableText'], message: '填空／拼字題至少需要一個可接受答案' });
   }
   if (question.type === 'ordering') {
     const ordered = question.answer.orderedIds || [];
     if (question.options.length < 2 || ordered.length !== question.options.length ||
         new Set(ordered).size !== ordered.length || ordered.some((id) => !optionIds.includes(id))) {
-      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['answer', 'orderedIds'], message: '排序答案必須與選項 ID 一一對應' });
+      ctx.addIssue({ code: 'custom', path: ['answer', 'orderedIds'], message: '排序答案必須與選項 ID 一一對應' });
     }
   }
 });

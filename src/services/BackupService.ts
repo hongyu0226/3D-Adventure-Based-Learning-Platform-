@@ -3,6 +3,7 @@ import { validateBackupBundle } from './JsonValidator';
 import { LocalDatabase, PlayerSaveData } from './LocalDatabase';
 
 const BACKUP_SCHEMA_VERSION = 'learniverse-backup-1.2';
+export const MAX_BACKUP_FILE_SIZE_BYTES = 10 * 1024 * 1024;
 
 /**
  * 將本機所有學習檔案與遊戲進度匯出為可供下載的 JSON 備份檔案
@@ -36,11 +37,26 @@ export function triggerBackupDownload(save: PlayerSaveData): void {
   const a = document.createElement('a');
   const datePart = new Date().toISOString().slice(0, 10);
   a.href = url;
-  a.download = `LEARNIVERSE備份_${save.profile.name}_${datePart}.json`;
+  const safeProfileName = save.profile.name.replace(/[^\p{L}\p{N}_-]/gu, '_').slice(0, 32) || 'Player';
+  a.download = `LEARNIVERSE備份_${safeProfileName}_${datePart}.json`;
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
-  URL.revokeObjectURL(url);
+  // 延後回收 Blob URL，避免瀏覽器尚未開始下載就失去資源。
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+
+/** 先檢查檔案大小再讀取文字，供所有備份匯入入口共用。 */
+export async function parseAndValidateBackupFile(file: File) {
+  if (file.size > MAX_BACKUP_FILE_SIZE_BYTES) {
+    return { ok: false as const, errorMessage: '備份檔超過 10 MB 上限，請選擇較小的檔案。' };
+  }
+  try {
+    return parseAndValidateBackup(await file.text());
+  } catch {
+    return { ok: false as const, errorMessage: '無法讀取所選檔案，請確認檔案完整後再試一次。' };
+  }
 }
 
 /**
@@ -51,6 +67,10 @@ export function parseAndValidateBackup(rawJsonText: string): {
   data?: PlayerSaveData;
   errorMessage?: string;
 } {
+  if (new Blob([rawJsonText]).size > MAX_BACKUP_FILE_SIZE_BYTES) {
+    return { ok: false, errorMessage: '備份檔超過 10 MB 上限，為避免瀏覽器記憶體負擔，請改用較小的備份檔。' };
+  }
+
   let parsedJson: unknown;
   try {
     parsedJson = JSON.parse(rawJsonText);
@@ -64,6 +84,32 @@ export function parseAndValidateBackup(rawJsonText: string): {
 
   // 先以共用遷移器補齊舊版備份新增的欄位，再進行完整結構驗證。
   const source = parsedJson as Record<string, unknown>;
+  // 在呼叫 Zod 前先限制可變長度集合，減少超大備份造成的 CPU／記憶體消耗。
+  const arrayLimits: Array<[string, number]> = [
+    ['answerRecords', 20000], ['inventoryIds', 2000], ['claimedAchievements', 2000],
+    ['rewardTransactions', 20000], ['activeDates', 5000],
+  ];
+  for (const [key, limit] of arrayLimits) {
+    const value = source[key];
+    if (Array.isArray(value) && value.length > limit) {
+      return { ok: false, errorMessage: `備份檔的「${key}」資料量超過安全上限，已拒絕匯入。` };
+    }
+  }
+  const recordLimits: Array<[string, number]> = [['progress', 500], ['wrongAnswers', 10000]];
+  for (const [key, limit] of recordLimits) {
+    const value = source[key];
+    if (value && typeof value === 'object' && !Array.isArray(value) && Object.keys(value).length > limit) {
+      return { ok: false, errorMessage: `備份檔的「${key}」資料量超過安全上限，已拒絕匯入。` };
+    }
+  }
+  const islandLayout = source.islandLayout as Record<string, unknown> | null;
+  if (islandLayout && typeof islandLayout === 'object' && Array.isArray(islandLayout.placedItems) && islandLayout.placedItems.length > 1000) {
+    return { ok: false, errorMessage: '備份檔的島嶼擺設數量超過安全上限，已拒絕匯入。' };
+  }
+  const dailyTaskState = source.dailyTaskState as Record<string, unknown> | null;
+  if (dailyTaskState && typeof dailyTaskState === 'object' && Array.isArray(dailyTaskState.tasks) && dailyTaskState.tasks.length > 100) {
+    return { ok: false, errorMessage: '備份檔的每日任務數量超過安全上限，已拒絕匯入。' };
+  }
   const rawProfile = source.profile as Record<string, unknown> | null;
   if (!rawProfile || typeof rawProfile !== 'object' || (!rawProfile.id && !rawProfile.name)) {
     return { ok: false, errorMessage: '備份檔的玩家識別資料不完整，無法還原。' };

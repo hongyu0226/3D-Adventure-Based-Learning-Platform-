@@ -2,7 +2,7 @@ import React from 'react';
 import { Compass, Palmtree, Shirt, BarChart3, ChevronRight } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
-import { CartoonModal, StarRatingRow } from '../ui/CartoonPrimitives';
+import { CartoonModal } from '../ui/CartoonPrimitives';
 import { SubjectBadgeIcon } from '../ui/MascotIllustrations';
 
 // 點擊「開始冒險」後彈出的五大科目與夢幻島嶼快速傳送中樞

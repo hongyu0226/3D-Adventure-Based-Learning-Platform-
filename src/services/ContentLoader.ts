@@ -88,6 +88,11 @@ class ContentLoaderService {
 
   // 載入特定題庫檔案（單元或魔王關）並做結構檢查
   async loadQuestionsByPath(relativeFile: string): Promise<QuestionItem[]> {
+    // 題庫路徑只允許已知科目與題庫檔名格式，拒絕 ../、反斜線及外部 URL。
+    const allowedPath = /^data\/subjects\/(chinese|english|math|social|science)\/(?:questions\/unit-\d{2}\.json|boss\.json)$/;
+    if (!allowedPath.test(relativeFile)) {
+      throw new Error('題庫路徑格式不合法，已拒絕載入非授權資源。');
+    }
     const cached = this.questionsCache.get(relativeFile);
     if (cached) return cached;
     const raw = await this.fetchJson<unknown>(relativeFile);

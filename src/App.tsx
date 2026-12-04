@@ -1,30 +1,33 @@
-import React, { useEffect } from 'react';
+import React, { Suspense, lazy, useEffect } from 'react';
 import { ArrowLeft, Map } from 'lucide-react';
 import { GameProvider, useGame } from './state/GameContext';
 import { BgmTrackId, SoundService } from './services/SoundService';
 import { resolveEggyStageConfig } from './data/eggyStageMatrix';
-import { MainLobbyScene } from './components/three/MainLobbyScene';
-import { SubjectWorldScene } from './components/three/SubjectWorldScene';
-import { MainLobbyHUD } from './components/screens/MainLobbyHUD';
 import { LoadingScreen } from './components/screens/LoadingScreen';
-import { ProfileSetupScreen } from './components/screens/ProfileSetupScreen';
-import { CharacterCreationScreen } from './components/screens/CharacterCreationScreen';
-import { TutorialModal } from './components/screens/TutorialModal';
-import { SubjectHubModal } from './components/screens/SubjectHubModal';
-import { ChapterMapScreen } from './components/screens/ChapterMapScreen';
-import { LevelIntroModal } from './components/screens/LevelIntroModal';
-import { QuizExperienceScreen } from './components/screens/QuizExperienceScreen';
-import { VideoLessonModal } from './components/screens/VideoLessonModal';
-import { WrongAnswerBookModal } from './components/screens/WrongAnswerBookModal';
-import { LearningCenterModal } from './components/screens/LearningCenterModal';
-import { DailyTasksModal } from './components/screens/DailyTasksModal';
-import { AchievementsModal } from './components/screens/AchievementsModal';
-import { BackpackModal } from './components/screens/BackpackModal';
-import { IslandCustomizationScreen } from './components/screens/IslandCustomizationScreen';
-import { ProfileModal } from './components/screens/ProfileModal';
-import { SettingsModal } from './components/screens/SettingsModal';
 import { VirtualJoystick } from './components/ui/VirtualJoystick';
 import { SweetAlertProvider } from './components/ui/SweetAlert';
+
+
+// 依畫面需求載入獨立 chunk，避免初次進站同時下載所有 3D 場景與次要彈窗。
+const MainLobbyScene = lazy(() => import('./components/three/MainLobbyScene').then((m) => ({ default: m.MainLobbyScene })));
+const SubjectWorldScene = lazy(() => import('./components/three/SubjectWorldScene').then((m) => ({ default: m.SubjectWorldScene })));
+const MainLobbyHUD = lazy(() => import('./components/screens/MainLobbyHUD').then((m) => ({ default: m.MainLobbyHUD })));
+const ProfileSetupScreen = lazy(() => import('./components/screens/ProfileSetupScreen').then((m) => ({ default: m.ProfileSetupScreen })));
+const CharacterCreationScreen = lazy(() => import('./components/screens/CharacterCreationScreen').then((m) => ({ default: m.CharacterCreationScreen })));
+const TutorialModal = lazy(() => import('./components/screens/TutorialModal').then((m) => ({ default: m.TutorialModal })));
+const SubjectHubModal = lazy(() => import('./components/screens/SubjectHubModal').then((m) => ({ default: m.SubjectHubModal })));
+const ChapterMapScreen = lazy(() => import('./components/screens/ChapterMapScreen').then((m) => ({ default: m.ChapterMapScreen })));
+const LevelIntroModal = lazy(() => import('./components/screens/LevelIntroModal').then((m) => ({ default: m.LevelIntroModal })));
+const QuizExperienceScreen = lazy(() => import('./components/screens/QuizExperienceScreen').then((m) => ({ default: m.QuizExperienceScreen })));
+const VideoLessonModal = lazy(() => import('./components/screens/VideoLessonModal').then((m) => ({ default: m.VideoLessonModal })));
+const WrongAnswerBookModal = lazy(() => import('./components/screens/WrongAnswerBookModal').then((m) => ({ default: m.WrongAnswerBookModal })));
+const LearningCenterModal = lazy(() => import('./components/screens/LearningCenterModal').then((m) => ({ default: m.LearningCenterModal })));
+const DailyTasksModal = lazy(() => import('./components/screens/DailyTasksModal').then((m) => ({ default: m.DailyTasksModal })));
+const AchievementsModal = lazy(() => import('./components/screens/AchievementsModal').then((m) => ({ default: m.AchievementsModal })));
+const BackpackModal = lazy(() => import('./components/screens/BackpackModal').then((m) => ({ default: m.BackpackModal })));
+const IslandCustomizationScreen = lazy(() => import('./components/screens/IslandCustomizationScreen').then((m) => ({ default: m.IslandCustomizationScreen })));
+const ProfileModal = lazy(() => import('./components/screens/ProfileModal').then((m) => ({ default: m.ProfileModal })));
+const SettingsModal = lazy(() => import('./components/screens/SettingsModal').then((m) => ({ default: m.SettingsModal })));
 
 // 3D 場景錯誤邊界保護（防止低階裝置 WebGL 異常導致整個學習平台白屏）
 class SceneErrorBoundary extends React.Component<
@@ -73,7 +76,6 @@ const AppContent: React.FC = () => {
     screen,
     setScreen,
     modal,
-    setModal,
     subjects,
     selectedSubjectId,
     activeQuiz,
@@ -118,6 +120,7 @@ const AppContent: React.FC = () => {
 
   return (
     <div className="relative w-full h-full overflow-hidden">
+      <Suspense fallback={<LoadingScreen />}>
       {/* 主要場景路由 */}
       {screen === 'loading' && <LoadingScreen />}
       {screen === 'profileSetup' && <ProfileSetupScreen />}
@@ -193,6 +196,7 @@ const AppContent: React.FC = () => {
           onClose={() => setVideoLessonQuestion(null)}
         />
       )}
+      </Suspense>
     </div>
   );
 };

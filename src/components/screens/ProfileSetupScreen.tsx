@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { Plus, Trash2, Upload, Sparkles } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
-import { parseAndValidateBackup } from '../../services/BackupService';
+import { parseAndValidateBackupFile } from '../../services/BackupService';
 import { SoundService } from '../../services/SoundService';
 import { LearniverseLogo } from '../ui/LearniverseLogo';
 import { GlossyCoinIcon, GlossyStarIcon, HeroBeanPortrait } from '../ui/MascotIllustrations';
@@ -18,8 +18,7 @@ export const ProfileSetupScreen: React.FC = () => {
     const file = e.target.files?.[0];
     if (!file) return;
     setImportError(null);
-    const text = await file.text();
-    const res = parseAndValidateBackup(text);
+    const res = await parseAndValidateBackupFile(file);
     if (!res.ok || !res.data) {
       SoundService.playWrong();
       setImportError(res.errorMessage || '備份檔驗證失敗');

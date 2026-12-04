@@ -76,7 +76,8 @@ export function validateUnitsPayload(raw: unknown, subjectId: string): Validatio
     const parsed = UnitPayloadSchema.safeParse(item);
     if (!parsed.success) return { ok: false, errorMessage: `科目「${subjectId}」第 ${index + 1} 個單元驗證失敗（${parsed.error.issues[0]?.path.join('.') || '欄位不符'}）。` };
     if (parsed.data.subjectId !== subjectId) return { ok: false, errorMessage: `單元「${parsed.data.id}」的 subjectId 與所在科目不一致。` };
-    if (!parsed.data.questionFile.startsWith(`data/subjects/${subjectId}/questions/`) || !parsed.data.questionFile.endsWith('.json')) return { ok: false, errorMessage: `單元「${parsed.data.id}」的題庫路徑不在指定科目目錄內。` };
+    const expectedQuestionPath = new RegExp(`^data/subjects/${subjectId}/questions/unit-\\d{2}\\.json$`);
+    if (!expectedQuestionPath.test(parsed.data.questionFile)) return { ok: false, errorMessage: `單元「${parsed.data.id}」的題庫路徑格式不合法或不在指定科目目錄內。` };
     if (ids.has(parsed.data.id) || orders.has(parsed.data.order)) return { ok: false, errorMessage: `科目「${subjectId}」存在重複單元 ID 或排序序號。` };
     ids.add(parsed.data.id); orders.add(parsed.data.order); validated.push(parsed.data);
   }

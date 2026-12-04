@@ -4,34 +4,55 @@ React 19 + TypeScript + Vite + Three.js / React Three Fiber 的純前端五科�
 
 ## 開始使用
 
+建議使用 Node.js 24（與 GitHub Actions workflow 相同）。取得專案後安裝 lockfile 指定的依賴：
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## 題庫驗證
-
-```bash
-npm run verify-questions
-npm run audit:questions
-npm run verify:final-curriculum
-npm run verify:english-audio
-npm run verify:round8-fixes
-```
-
-## 建置
+## 建置與品質檢查
 
 ```bash
 npm run build
+npm run verify-questions
+npm run test:answer-evaluation
+npm run test:schemas
+npm run test:rewards
+npm run verify:final-curriculum
+npm run verify:english-audio
+npm run verify:round8-fixes
+node scripts/test-core-logic.mjs
+npm run audit:dependencies
 ```
+
+## 架構導覽
+
+- `src/components/screens/`：頁面、關卡與彈窗 UI。
+- `src/components/three/`：3D 場景、關卡舞台及場景互動。
+- `src/components/three/mascot/`：角色外觀子層。
+- `src/components/lesson/`：教學動畫與概念視覺。
+- `src/components/modes/`：五科遊戲模式互動面板。
+- `src/state/`：跨頁面遊戲狀態。
+- `src/services/`：教材載入、題目抽取、答題判定、存檔、備份、獎勵與音訊。
+- `src/data/`、`public/data/`：靜態設定與教材題庫。
+- `scripts/`：題庫整理、維護與測試工具。
+- `ARCHITECTURE.md`：主要模組責任與資料流說明。
 
 ## 題庫資料
 
 - 題庫 JSON：`public/data/subjects/`
 - 各科單元目錄：`public/data/subjects/<subject>/units.json`
 - Boss 題：`public/data/subjects/<subject>/boss.json`
-- 使用者指定教材範圍：`LEARNIVERSE_最終教材範圍依據.md`
-- 最終檢查及限制：`LEARNIVERSE_最終版交付說明.md`
-- 逐題盤點：`LEARNIVERSE_最終版_逐題盤點.csv`
 
-注意：題目依使用者指定教材範圍自編。因未取得使用者手上實際課本完整頁面及版次，題目來源狀態保留 `Pending`，不可視為已由出版社或教師逐題核章。
+題目依教材範圍自編。題庫來源狀態以各題 `source.reviewStatus` 欄位為準；未經實際課本版本及教師逐題核對的內容，不應視為出版社或教師正式核章。
+
+## 相依套件安全
+
+- Zod 已升級至 `^4.6.7`，用來避開 GHSA-mrhx-c7xc-m3w5 所列的 `<4.6.6` 受影響版本。
+- 執行 `npm audit --audit-level=high` 檢查完整依賴樹；Zod 修補不代表其他依賴也必然沒有漏洞。
+- 備份匯入仍須保留檔案大小與資料筆數限制。
+
+## 專案整理
+
+交付包不包含 `node_modules`、`.git` 歷史、建置輸出、系統暫存檔或已完成的維護回報。請使用 `npm ci` 依照 `package-lock.json` 安裝相依套件。

@@ -14,19 +14,19 @@
     "audit:questions": "node scripts/audit-question-bank.mjs",
     "verify:final-curriculum": "node scripts/verify-final-curriculum.mjs",
     "verify:english-audio": "node scripts/verify-english-audio.mjs",
-    "verify:round8-fixes": "node scripts/verify-round8-fixes.mjs"
+    "verify:round8-fixes": "node scripts/verify-round8-fixes.mjs",
+    "audit:dependencies": "npm audit --audit-level=high"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@react-three/rapier": "^2.2.0",
     "canvas-confetti": "^1.9.3",
-    "gsap": "^3.15.1",
     "lucide-react": "^1.84.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "three": "^0.187.0",
-    "zod": "^3.24.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
