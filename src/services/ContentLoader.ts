@@ -38,7 +38,11 @@ class ContentLoaderService {
   private gameModesCache: GameModeMeta[] | null = null;
 
   private async fetchJson<T>(relativePath: string): Promise<T> {
-    const cleanPath = relativePath.startsWith('./') ? relativePath : `./${relativePath.replace(/^\//, '')}`;
+    const basePath = import.meta.env.BASE_URL.endsWith('/')
+      ? import.meta.env.BASE_URL
+      : `${import.meta.env.BASE_URL}/`;
+    const cleanRelativePath = relativePath.replace(/^\/+/, '').replace(/^\.\//, '');
+    const cleanPath = `${basePath}${cleanRelativePath}`;
     const res = await fetch(cleanPath);
     if (!res.ok) {
       throw new Error(`無法載入教材資源檔（${cleanPath}，狀態碼 ${res.status}）。`);

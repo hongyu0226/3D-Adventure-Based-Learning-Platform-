@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { GraphicsQualityController } from './GraphicsQualityController';
+import { WebGLFallback } from './WebGLFallback';
 import { Sparkles } from '@react-three/drei';
 import { CapsuleCollider, CuboidCollider, CylinderCollider, Physics, RapierRigidBody, RigidBody } from '@react-three/rapier';
 import * as THREE from 'three';
@@ -489,6 +490,8 @@ export const MainLobbyScene: React.FC = () => {
   return (
     <div className="fixed inset-0 z-0 bg-gradient-to-b from-[#55B2FA] via-[#9AD6FF] to-[#E6F7FF]">
       <Canvas
+        fallback={<WebGLFallback sceneName="學院大廳" />}
+        gl={{ antialias: false, powerPreference: 'default' }}
         onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }}
         shadows={!lowQuality}
         dpr={quality === 'high' ? [1, 2] : quality === 'balanced' ? [1, 1.5] : 1}

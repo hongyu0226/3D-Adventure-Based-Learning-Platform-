@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { GraphicsQualityController } from './GraphicsQualityController';
+import { WebGLFallback } from './WebGLFallback';
 import { OrbitControls, Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, IslandLayout, IslandPlacedItem } from '../../types/learniverse';
@@ -551,7 +552,7 @@ export const DreamIsland3D: React.FC<{
   const { save } = useGame();
 
   return (
-    <Canvas onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save?.settings.graphicsQuality !== 'low'} dpr={save?.settings.graphicsQuality === 'high' ? [1, 2] : save?.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 6.2, 11.5], fov: 46 }}>
+    <Canvas fallback={<WebGLFallback sceneName="夢幻島嶼" />} gl={{ antialias: false, powerPreference: 'default' }} onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save?.settings.graphicsQuality !== 'low'} dpr={save?.settings.graphicsQuality === 'high' ? [1, 2] : save?.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 6.2, 11.5], fov: 46 }}>
         <GraphicsQualityController quality={save?.settings.graphicsQuality || 'high'} />
       <ResponsivePerspectiveCamera baseFov={46} />
       <color attach="background" args={['#7EC8FF']} />

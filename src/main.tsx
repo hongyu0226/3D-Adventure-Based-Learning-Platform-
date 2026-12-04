@@ -19,7 +19,7 @@ createRoot(rootElement).render(
 if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
   if (import.meta.env.PROD) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {
+      navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {
         // Service Worker 僅於正式版註冊；註冊失敗不影響遊戲載入。
       });
     });

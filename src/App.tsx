@@ -89,15 +89,23 @@ class SceneErrorBoundary extends React.Component<
     return { hasError: true, message: error.message };
   }
 
+  componentDidCatch(error: Error, info: React.ErrorInfo) {
+    console.error('LEARNIVERSE 3D scene initialization error:', error, info.componentStack);
+  }
+
   render() {
     if (this.state.hasError) {
       return (
         <div className="fixed inset-0 bg-gradient-to-b from-[#59B5FA] to-[#BFE6FF] flex items-center justify-center p-6">
           <div className="modal-card rounded-3xl p-6 max-w-md text-center space-y-3">
-            <h2 className="text-xl font-black text-[#4B2C08]">3D 場景初始化遇到環境限制</h2>
+            <h2 className="text-xl font-black text-[#4B2C08]">3D 場景無法初始化</h2>
             <p className="text-xs font-bold text-[#7A5928]">
-              你可以直接點擊下方按鈕打開學習中樞進行所有科目冒險，或重新整理網頁再試一次！
+              這通常與瀏覽器 WebGL 2／WASM 執行環境或 3D 資源載入有關，不代表 GitHub Pages 禁止 3D。你可以先進入不依賴 3D 的章節地圖繼續學習。
             </p>
+            <details className="rounded-xl bg-black/5 p-3 text-left">
+              <summary className="cursor-pointer text-xs font-black text-[#4B2C08]">查看技術錯誤訊息</summary>
+              <pre className="mt-2 max-h-32 overflow-auto whitespace-pre-wrap break-words text-[11px] text-[#5B3C18]">{this.state.message || '沒有提供錯誤訊息'}</pre>
+            </details>
             <div className="flex justify-center gap-2">
               <button
                 onClick={() => {
@@ -106,7 +114,7 @@ class SceneErrorBoundary extends React.Component<
                 }}
                 className="gold-cta px-5 py-2.5 rounded-full text-sm font-black text-[#4A2805]"
               >
-                開啟科目選單繼續學習
+                前往章節地圖繼續學習
               </button>
             </div>
           </div>
@@ -216,7 +224,11 @@ const AppContent: React.FC = () => {
       )}
 
       {screen === 'chapterMap' && <ChapterMapScreen />}
-      {screen === 'quizMode' && <QuizExperienceScreen />}
+      {screen === 'quizMode' && (
+        <SceneErrorBoundary onFallbackToHub={() => openChapterMap(activeQuiz?.subjectId || selectedSubjectId)}>
+          <QuizExperienceScreen />
+        </SceneErrorBoundary>
+      )}
       {screen === 'islandCustomization' && (
         <SceneErrorBoundary onFallbackToHub={() => setScreen('lobby')}>
           <IslandCustomizationScreen />

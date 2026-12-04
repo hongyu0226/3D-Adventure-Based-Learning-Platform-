@@ -1,6 +1,7 @@
 import React, { Suspense, useMemo, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
+import { WebGLFallback } from '../three/WebGLFallback';
 import { Check, Eye, Lock, Shirt, Sparkles, X } from 'lucide-react';
 import { CharacterAppearance, RewardCatalogItem } from '../../types/learniverse';
 import { useGame } from '../../state/GameContext';
@@ -173,7 +174,7 @@ export const BackpackModal: React.FC = () => {
         {/* 左側 3D 即時換裝展示區 */}
         <div className="lg:col-span-5 space-y-3">
           <div className="relative h-80 lg:h-96 rounded-3xl overflow-hidden bg-gradient-to-b from-[#69BFFF] to-[#BFE6FF] border-3 border-[#DFB975] shadow-inner">
-            <Canvas shadows camera={{ position: [0, 1.32, 4.6], fov: 38 }}>
+            <Canvas fallback={<WebGLFallback sceneName="角色預覽" />} gl={{ antialias: false, powerPreference: 'default' }} shadows camera={{ position: [0, 1.32, 4.6], fov: 38 }}>
               <ambientLight intensity={0.68} />
               <hemisphereLight args={['#FFFFFF', '#FFE8BD', 1.05]} />
               <directionalLight position={[4, 7, 5]} intensity={1.15} castShadow />

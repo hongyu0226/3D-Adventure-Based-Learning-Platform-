@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { GraphicsQualityController } from './GraphicsQualityController';
+import { WebGLFallback } from './WebGLFallback';
 import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, SubjectId } from '../../types/learniverse';
@@ -1157,7 +1158,7 @@ export const EggyPartyStage3D: React.FC<EggyPartyStage3DProps> = (props) => {
   const { save } = useGame();
   return (
     <div className="w-full h-full">
-      <Canvas onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save?.settings.graphicsQuality !== 'low'} dpr={save?.settings.graphicsQuality === 'high' ? [1, 2] : save?.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 4.4, 10], fov: 46 }}>
+      <Canvas fallback={<WebGLFallback sceneName="冒險關卡" />} gl={{ antialias: false, powerPreference: 'default' }} onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save?.settings.graphicsQuality !== 'low'} dpr={save?.settings.graphicsQuality === 'high' ? [1, 2] : save?.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 4.4, 10], fov: 46 }}>
         <GraphicsQualityController quality={save?.settings.graphicsQuality || 'high'} />
         <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={[props.config.palette.skyBg]} />

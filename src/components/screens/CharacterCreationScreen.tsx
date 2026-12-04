@@ -1,6 +1,7 @@
 import React, { Suspense, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
+import { WebGLFallback } from '../three/WebGLFallback';
 import { ArrowLeft, Check } from 'lucide-react';
 import { CharacterAppearance } from '../../types/learniverse';
 import { useGame } from '../../state/GameContext';
@@ -62,7 +63,7 @@ export const CharacterCreationScreen: React.FC = () => {
       <div className="w-full max-w-5xl modal-card rounded-[32px] overflow-hidden grid grid-cols-1 md:grid-cols-2">
         {/* 左半邊：即時 3D 角色旋轉展示舞台 */}
         <div className="relative h-80 md:h-[540px] bg-gradient-to-b from-[#69BFFF] to-[#BCE7FF]">
-          <Canvas shadows camera={{ position: [0, 1.35, 4.7], fov: 38 }}>
+          <Canvas fallback={<WebGLFallback sceneName="角色創建預覽" />} gl={{ antialias: false, powerPreference: 'default' }} shadows camera={{ position: [0, 1.35, 4.7], fov: 38 }}>
             <ambientLight intensity={0.68} />
             <hemisphereLight args={['#FFFFFF', '#FFE8BD', 1.05]} />
             <directionalLight position={[4, 8, 6]} intensity={1.15} castShadow />

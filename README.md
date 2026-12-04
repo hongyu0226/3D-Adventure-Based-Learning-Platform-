@@ -63,3 +63,11 @@ npm run audit:dependencies
 ## 專案整理
 
 交付包不包含 `node_modules`、`.git` 歷史、建置輸出、系統暫存檔或已完成的維護回報。請使用 `npm ci` 依照 `package-lock.json` 安裝相依套件。
+
+
+## GitHub Pages 部署注意事項
+
+- `.github/workflows/deploy.yml` 會自動依 Repository 名稱設定 Vite `base`（例如 `/LEARNIVERSE/`）；`*.github.io` 個人網站則使用 `/`。
+- 專案使用 Rapier WebAssembly 物理引擎，正式 CSP 只額外允許 `wasm-unsafe-eval`，不開放一般 JavaScript `unsafe-eval`。
+- 若使用 GitHub Pages 自訂網域，請在 Repository → Settings → Secrets and variables → Actions → Variables 新增 `VITE_BASE_PATH`，值設為 `/`。
+- 若瀏覽器本身停用 WebGL 2，3D 畫布會顯示網頁版替代提示；周邊學習操作仍可使用。

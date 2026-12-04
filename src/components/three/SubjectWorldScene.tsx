@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { GraphicsQualityController } from './GraphicsQualityController';
+import { WebGLFallback } from './WebGLFallback';
 import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, SubjectId, SubjectInfo } from '../../types/learniverse';
@@ -401,7 +402,7 @@ export const SubjectWorldScene: React.FC<{
 
   return (
     <div className="fixed inset-0 z-0">
-      <Canvas onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save.settings.graphicsQuality !== 'low'} dpr={save.settings.graphicsQuality === 'high' ? [1, 2] : save.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 3.8, 10.6], fov: 46 }}>
+      <Canvas fallback={<WebGLFallback sceneName="科目世界" />} gl={{ antialias: false, powerPreference: 'default' }} onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save.settings.graphicsQuality !== 'low'} dpr={save.settings.graphicsQuality === 'high' ? [1, 2] : save.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 3.8, 10.6], fov: 46 }}>
         <GraphicsQualityController quality={save.settings.graphicsQuality} />
         <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={['#88CEFF']} />
