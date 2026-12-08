@@ -1,11 +1,14 @@
 import React, { useRef, useState } from 'react';
-import { Plus, Trash2, Upload, Sparkles } from 'lucide-react';
+import { Plus, Trash2, Upload, Download, Sparkles } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
-import { parseAndValidateBackupFile } from '../../services/BackupService';
+import { parseAndValidateBackupFile, triggerBackupDownload } from '../../services/BackupService';
+import { LocalDatabase } from '../../services/LocalDatabase';
 import { SoundService } from '../../services/SoundService';
 import { LearniverseLogo } from '../ui/LearniverseLogo';
 import { GlossyCoinIcon, GlossyStarIcon, HeroBeanPortrait } from '../ui/MascotIllustrations';
 import { useSweetAlert } from '../ui/SweetAlert';
+import { TITLE_CATALOG } from '../../data/titleCatalog';
+import { TitleInsignia } from '../ui/TitleInsignia';
 
 // 本機個人檔案建立與選擇畫面（不需連線註冊登入，所有資料皆存於目前瀏覽器）
 export const ProfileSetupScreen: React.FC = () => {
@@ -13,6 +16,23 @@ export const ProfileSetupScreen: React.FC = () => {
   const fileRef = useRef<HTMLInputElement>(null);
   const { confirm } = useSweetAlert();
   const [importError, setImportError] = useState<string | null>(null);
+  const [exportingProfileId, setExportingProfileId] = useState<string | null>(null);
+
+  const handleExportProfile = async (profileId: string) => {
+    setImportError(null);
+    setExportingProfileId(profileId);
+    try {
+      const save = await LocalDatabase.loadPlayerData(profileId);
+      if (!save) throw new Error('找不到這個冒險者的完整存檔，請重新整理檔案清單後再試。');
+      triggerBackupDownload(save);
+      SoundService.playFanfare();
+    } catch (error) {
+      setImportError(error instanceof Error ? error.message : '匯出備份失敗，請稍後再試。');
+      SoundService.playWrong();
+    } finally {
+      setExportingProfileId(null);
+    }
+  };
 
   const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -34,7 +54,7 @@ export const ProfileSetupScreen: React.FC = () => {
         <LearniverseLogo size="lg" />
       </div>
 
-      <div className="w-full max-w-2xl modal-card rounded-[32px] p-5 md:p-7">
+      <div className="w-full max-w-[980px] modal-card rounded-[32px] p-5 md:p-7">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
           <div>
             <h2 className="text-xl md:text-2xl font-black text-[#4B2C08]">選擇冒險者檔案</h2>
@@ -75,7 +95,7 @@ export const ProfileSetupScreen: React.FC = () => {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-64 overflow-y-auto custom-scroll pr-1">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 max-h-[min(52vh,520px)] overflow-y-auto custom-scroll pr-1">
             {localProfiles.map((p) => (
               <div
                 key={p.id}
@@ -83,7 +103,7 @@ export const ProfileSetupScreen: React.FC = () => {
                   SoundService.playClick();
                   selectExistingProfile(p.id);
                 }}
-                className="group relative flex items-center gap-3 p-3.5 rounded-2xl bg-white border-2 border-[#E4BE7E] hover:border-[#F29E1C] hover:shadow-md cursor-pointer transition"
+                className="group relative flex items-center gap-3 p-3.5 rounded-2xl bg-white border-2 border-[#E4BE7E] hover:border-[#F29E1C] hover:shadow-md cursor-pointer transition w-full max-w-[460px] justify-self-center"
               >
                 <HeroBeanPortrait bodyColor={p.appearance?.bodyColor || '#FFD140'} className="w-14 h-14 shrink-0" />
                 <div className="flex-1 min-w-0">
@@ -103,8 +123,28 @@ export const ProfileSetupScreen: React.FC = () => {
                       {p.coins.toLocaleString()}
                     </span>
                   </div>
+                  <div className="mt-2 min-w-0">
+                    {(() => {
+                      const title = TITLE_CATALOG.find((item) => item.id === p.equippedTitleId);
+                      return title
+                        ? <TitleInsignia title={title} compact className="max-w-full" />
+                        : <span className="inline-flex items-center rounded-full border border-dashed border-[#D7C59D] bg-[#FFF9EA] px-2 py-1 text-[10px] font-black text-[#9A7A4A]">🏷️ 尚未裝備頭銜</span>;
+                    })()}
+                  </div>
                 </div>
-                <button
+                <div className="flex flex-col items-center gap-1 shrink-0">
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      void handleExportProfile(p.id);
+                    }}
+                    title={`匯出 ${p.name} 的 JSON 備份`}
+                    disabled={exportingProfileId === p.id}
+                    className="inline-flex items-center gap-1 rounded-full border border-sky-300 bg-sky-50 px-2.5 py-1.5 text-sky-700 text-xs font-black hover:bg-sky-100 disabled:opacity-50 transition shadow-sm"
+                  >
+                    <Download className="w-3.5 h-3.5" /><span>匯出備份</span>
+                  </button>
+                  <button
                   onClick={(e) => {
                     e.stopPropagation();
                     void confirm({
@@ -119,9 +159,10 @@ export const ProfileSetupScreen: React.FC = () => {
                   }}
                   title="刪除此本機檔案"
                   className="p-2 rounded-full text-slate-400 hover:text-rose-500 hover:bg-rose-50 transition"
-                >
-                  <Trash2 className="w-4 h-4" />
-                </button>
+                  >
+                    <Trash2 className="w-4 h-4" />
+                  </button>
+                </div>
               </div>
             ))}
           </div>
@@ -130,7 +171,7 @@ export const ProfileSetupScreen: React.FC = () => {
         {/* 匯入 JSON 備份還原區 */}
         <div className="mt-5 pt-4 border-t-2 border-[#EAD09B] flex flex-wrap items-center justify-between gap-2">
           <div className="text-xs font-bold text-[#7F5C2D]">
-            在其他瀏覽器或裝置有存檔備份嗎？可匯入 JSON 備份檔還原：
+            每個冒險者卡片右側可匯出該角色備份；也可匯入其他裝置的 JSON 備份：
           </div>
           <input ref={fileRef} type="file" accept=".json,application/json" className="hidden" onChange={handleImportFile} />
           <button

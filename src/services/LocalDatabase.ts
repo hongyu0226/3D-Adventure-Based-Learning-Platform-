@@ -1,5 +1,6 @@
 import {
   AnswerRecord,
+  AnswerTotals,
   DailyTaskState,
   GameSettings,
   IslandLayout,
@@ -7,7 +8,10 @@ import {
   RewardTransaction,
   UnitProgressRecord,
   WrongAnswerEntry,
+  WeeklyTaskState,
 } from '../types/learniverse';
+
+import { countAnswer } from './RewardService';
 
 // 本機玩家完整資料結構（搭配 localStorage 與 IndexedDB 分層儲存）
 export interface PlayerSaveData {
@@ -15,12 +19,16 @@ export interface PlayerSaveData {
   settings: GameSettings;
   progress: Record<string, UnitProgressRecord>;
   answerRecords: AnswerRecord[];
+  answerTotals: AnswerTotals;
   wrongAnswers: Record<string, WrongAnswerEntry>;
   inventoryIds: string[];
   islandLayout: IslandLayout;
   claimedAchievements: string[];
   rewardTransactions: RewardTransaction[];
   dailyTaskState: DailyTaskState;
+  weeklyTaskState: WeeklyTaskState;
+  unlockedTitleIds: string[];
+  equippedTitleId: string | null;
   activeDates: string[];
 }
 
@@ -51,6 +59,26 @@ export function createDefaultSettings(): GameSettings {
     englishHintLanguage: 'bilingual',
     unlockAllPreview: false,
   };
+}
+
+export function getWeekKey(date = new Date()): string {
+  const monday = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const day = (monday.getDay() + 6) % 7;
+  monday.setDate(monday.getDate() - day);
+  const y = monday.getFullYear();
+  const m = String(monday.getMonth() + 1).padStart(2, '0');
+  const d = String(monday.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function createDefaultWeeklyTasks(weekKey = getWeekKey()): WeeklyTaskState {
+  return { weekKey, subjectIds: [], unitIds: [], tasks: [
+    { templateId: 'weekly_answers_40', progress: 0, claimed: false },
+    { templateId: 'weekly_sessions_5', progress: 0, claimed: false },
+    { templateId: 'weekly_units_3', progress: 0, claimed: false },
+    { templateId: 'weekly_subjects_3', progress: 0, claimed: false },
+    { templateId: 'weekly_boss_1', progress: 0, claimed: false },
+  ] };
 }
 
 export function createDefaultDailyTasks(dateKey = getTodayKey()): DailyTaskState {
@@ -100,9 +128,19 @@ function openIdb(): Promise<IDBDatabase> {
   });
 }
 
+interface SaveSnapshot {
+  revision?: number;
+  payload: PlayerSaveData;
+}
+
+function snapshotTime(snapshot: SaveSnapshot | null): number {
+  if (!snapshot) return 0;
+  return snapshot.revision ?? (Date.parse(snapshot.payload.profile.lastActiveAt) || 0);
+}
+
 class LocalDatabaseService {
   // 讀取 localStorage 中紀錄的本機檔案清單摘要
-  listLocalProfiles(): Array<Pick<PlayerProfile, 'id' | 'name' | 'level' | 'stars' | 'coins' | 'appearance' | 'lastActiveAt'>> {
+  listLocalProfiles(): Array<Pick<PlayerProfile, 'id' | 'name' | 'level' | 'stars' | 'coins' | 'appearance' | 'lastActiveAt'> & { equippedTitleId?: string | null }> {
     try {
       const raw = localStorage.getItem(PROFILES_INDEX_KEY);
       if (!raw) return [];
@@ -145,6 +183,7 @@ class LocalDatabaseService {
         coins: save.profile.coins,
         appearance: save.profile.appearance,
         lastActiveAt: save.profile.lastActiveAt,
+        equippedTitleId: save.equippedTitleId || null,
       });
       localStorage.setItem(PROFILES_INDEX_KEY, JSON.stringify(list));
       localStorage.setItem(`${SETTINGS_PREFIX}${save.profile.id}`, JSON.stringify(save.settings));
@@ -153,60 +192,103 @@ class LocalDatabaseService {
     }
   }
 
-  // 將大量作答紀錄、錯題、背包與島嶼擺設寫入 IndexedDB（同時備援至 localStorage）
-  async savePlayerData(save: PlayerSaveData): Promise<void> {
-    this.syncProfileSummaryToLocalStorage(save);
-    try {
-      const db = await openIdb();
-      await new Promise<void>((resolve, reject) => {
-        const tx = db.transaction(IDB_STORE, 'readwrite');
-        const store = tx.objectStore(IDB_STORE);
-        store.put({ profileId: save.profile.id, payload: save });
-        tx.oncomplete = () => { db.close(); resolve(); };
-        tx.onerror = () => { db.close(); reject(tx.error || new Error('儲存 IndexedDB 失敗')); };
-        tx.onabort = () => { db.close(); reject(tx.error || new Error('IndexedDB 儲存交易已中止')); };
-      });
-    } catch (idbError) {
-      // IndexedDB 不可用時改用 localStorage；若備援也失敗，保留明確錯誤供 UI 提示。
-      try {
-        localStorage.setItem(`learniverse_fallback_${save.profile.id}`, JSON.stringify(save));
-      } catch (fallbackError) {
-        throw new Error(`玩家資料儲存失敗（IndexedDB：${String(idbError)}；localStorage：${String(fallbackError)}）`);
+  private queue: Promise<unknown> = Promise.resolve();
+  private lastRevision = 0;
+
+  private inOrder<T>(profileId: string, operation: () => Promise<T>): Promise<T> {
+    const result = this.queue.then(async () => {
+      if (typeof navigator !== 'undefined' && navigator.locks) {
+        return await navigator.locks.request(`learniverse-save-${profileId}`, operation);
       }
-    }
+      return operation();
+    });
+    this.queue = result.catch(() => undefined);
+    return result;
   }
 
-  // 載入指定玩家完整紀錄
-  async loadPlayerData(profileId: string): Promise<PlayerSaveData | null> {
+  private readFallback(profileId: string): SaveSnapshot | null {
     try {
-      const db = await openIdb();
-      const record = await new Promise<{ profileId: string; payload: PlayerSaveData } | undefined>((resolve, reject) => {
-        const tx = db.transaction(IDB_STORE, 'readonly');
-        const store = tx.objectStore(IDB_STORE);
-        const req = store.get(profileId);
-        req.onsuccess = () => resolve(req.result);
-        req.onerror = () => reject(req.error || new Error('讀取 IndexedDB 失敗'));
-        tx.oncomplete = () => db.close();
-        tx.onerror = () => db.close();
-        tx.onabort = () => db.close();
+      const raw = localStorage.getItem(`learniverse_fallback_${profileId}`);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed?.payload?.profile?.id === profileId) return parsed;
+      // 舊版備援直接存放玩家資料。
+      if (parsed?.profile?.id === profileId) return { payload: parsed };
+    } catch { /* 仍可使用 IndexedDB */ }
+    return null;
+  }
+
+  private clearFallback(profileId: string) {
+    try { localStorage.removeItem(`learniverse_fallback_${profileId}`); } catch { /* 主庫已提交 */ }
+  }
+
+  private async writePrimary(snapshot: SaveSnapshot): Promise<void> {
+    const db = await openIdb();
+    try {
+      await new Promise<void>((resolve, reject) => {
+        const tx = db.transaction(IDB_STORE, 'readwrite');
+        tx.oncomplete = () => resolve();
+        tx.onabort = tx.onerror = () => reject(tx.error || new Error('玩家存檔交易失敗'));
+        tx.objectStore(IDB_STORE).put({ profileId: snapshot.payload.profile.id, ...snapshot });
       });
-      if (record?.payload) {
-        return this.normalizeLoadedSave(record.payload, profileId);
+    } finally { db.close(); }
+  }
+
+  savePlayerData(save: PlayerSaveData): Promise<void> {
+    return this.inOrder(save.profile.id, async () => {
+      const fallback = this.readFallback(save.profile.id);
+      const revision = Math.max(Date.now(), this.lastRevision + 1, snapshotTime(fallback) + 1);
+      this.lastRevision = revision;
+      const snapshot = { revision, payload: save };
+      try {
+        await this.writePrimary(snapshot);
+        this.clearFallback(save.profile.id);
+      } catch {
+        localStorage.setItem(`learniverse_fallback_${save.profile.id}`, JSON.stringify(snapshot));
       }
-    } catch {
-      // 改由備援讀取
-    }
-    try {
-      const fallbackRaw = localStorage.getItem(`learniverse_fallback_${profileId}`);
-      if (!fallbackRaw) return null;
-      return this.normalizeLoadedSave(JSON.parse(fallbackRaw) as PlayerSaveData, profileId);
-    } catch {
-      return null;
-    }
+      this.syncProfileSummaryToLocalStorage(save);
+    });
+  }
+
+  loadPlayerData(profileId: string): Promise<PlayerSaveData | null> {
+    return this.inOrder(profileId, async () => {
+      const fallback = this.readFallback(profileId);
+      let primary: SaveSnapshot | null = null;
+      let primaryReadable = false;
+      try {
+        const db = await openIdb();
+        try {
+          primary = await new Promise<SaveSnapshot | null>((resolve, reject) => {
+            const tx = db.transaction(IDB_STORE, 'readonly');
+            const req = tx.objectStore(IDB_STORE).get(profileId);
+            tx.oncomplete = () => resolve(req.result ?? null);
+            tx.onabort = tx.onerror = () => reject(tx.error || new Error('讀取玩家存檔失敗'));
+          });
+          primaryReadable = true;
+        } finally { db.close(); }
+      } catch { /* 主庫暫時無法讀取時保留備援 */ }
+      const useFallback = fallback && (!primary || snapshotTime(fallback) >= snapshotTime(primary));
+      const selected = useFallback ? fallback : primary;
+      if (!selected) return null;
+      this.lastRevision = Math.max(this.lastRevision, snapshotTime(selected));
+      if (useFallback && primaryReadable) {
+        try {
+          await this.writePrimary(selected);
+          this.clearFallback(profileId);
+        } catch { /* 下次載入會再次嘗試同步 */ }
+      } else if (fallback && primaryReadable) {
+        this.clearFallback(profileId);
+      }
+      return this.normalizeLoadedSave(selected.payload, profileId);
+    });
   }
 
   // 刪除本機玩家檔案
-  async deletePlayerData(profileId: string): Promise<void> {
+  deletePlayerData(profileId: string): Promise<void> {
+    return this.inOrder(profileId, () => this.deleteStoredProfile(profileId));
+  }
+
+  private async deleteStoredProfile(profileId: string): Promise<void> {
     const errors: string[] = [];
     try {
       const remaining = this.listLocalProfiles().filter((p) => p.id !== profileId);
@@ -290,18 +372,28 @@ class LocalDatabaseService {
     const dailyTaskState = raw.dailyTaskState?.dateKey === today && Array.isArray(raw.dailyTaskState.tasks)
       ? raw.dailyTaskState
       : createDefaultDailyTasks(today);
+    const currentWeekKey = getWeekKey();
+    const weeklyTaskState: WeeklyTaskState = raw.weeklyTaskState?.weekKey === currentWeekKey && Array.isArray(raw.weeklyTaskState.tasks)
+      ? { ...raw.weeklyTaskState, subjectIds: Array.isArray(raw.weeklyTaskState.subjectIds) ? raw.weeklyTaskState.subjectIds : [], unitIds: Array.isArray(raw.weeklyTaskState.unitIds) ? raw.weeklyTaskState.unitIds : [] }
+      : createDefaultWeeklyTasks(currentWeekKey);
 
     return {
       profile,
       settings,
       progress: raw.progress && typeof raw.progress === 'object' ? raw.progress : {},
       answerRecords: Array.isArray(raw.answerRecords) ? raw.answerRecords : [],
+      answerTotals: raw.answerTotals ?? (Array.isArray(raw.answerRecords) ? raw.answerRecords : [])
+        .filter(record => record && ['math', 'chinese', 'english', 'science', 'social'].includes(record.subjectId))
+        .reduce(countAnswer, {}),
       wrongAnswers: raw.wrongAnswers && typeof raw.wrongAnswers === 'object' ? raw.wrongAnswers : {},
       inventoryIds: Array.isArray(raw.inventoryIds) ? raw.inventoryIds : [],
       islandLayout,
       claimedAchievements: Array.isArray(raw.claimedAchievements) ? raw.claimedAchievements : [],
       rewardTransactions: Array.isArray(raw.rewardTransactions) ? raw.rewardTransactions : [],
       dailyTaskState,
+      weeklyTaskState,
+      unlockedTitleIds: Array.isArray(raw.unlockedTitleIds) && raw.unlockedTitleIds.length ? raw.unlockedTitleIds : ['title_newcomer'],
+      equippedTitleId: typeof raw.equippedTitleId === 'string' ? raw.equippedTitleId : 'title_newcomer',
       activeDates: Array.isArray(raw.activeDates) ? [...new Set(raw.activeDates.filter((d): d is string => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d)))].sort().slice(-400) : [],
     };
   }

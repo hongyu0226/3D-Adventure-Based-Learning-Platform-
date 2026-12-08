@@ -260,6 +260,8 @@ export interface AnswerRecord {
   answeredAt: string;
 }
 
+export type AnswerTotals = Partial<Record<SubjectId, { answered: number; correct: number; unaided: number }>>;
+
 // 錯題本紀錄（依 SRS 4.6 節規範）
 export interface WrongAnswerEntry {
   id: string;
@@ -327,13 +329,52 @@ export interface AchievementDef {
   id: string;
   title: string;
   description: string;
-  category: 'exploration' | 'learning' | 'mastery' | 'persistence';
+  category: 'exploration' | 'learning' | 'mastery' | 'persistence' | 'secret';
   target: number;
-  metric: 'questionsAnswered' | 'unitsCompleted' | 'wrongFixed' | 'streakDays' | 'islandItems' | 'bossCleared';
+  metric: 'questionsAnswered' | 'correctAnswers' | 'noHintCorrectAnswers' | 'subjectCorrectAnswers' | 'unitsCompleted' | 'wrongFixed' | 'streakDays' | 'islandItems' | 'bossCleared' | 'subjectsBossCleared' | 'fiveSubjectAnswered';
+  subjectId?: SubjectId;
   rewardCoins: number;
   rewardXp: number;
   rewardItemId?: string;
+  rewardTitleId?: string;
+  isHidden?: boolean;
   icon: string;
+}
+
+export type TitleRarity = 'common' | 'rare' | 'epic' | 'legendary';
+export type TitleFrameStyle = 'medallion' | 'shield' | 'hex' | 'diamond' | 'rounded';
+export interface TitleVisualStyle {
+  /** 每款頭銜自己的徽章主色。 */
+  accentColor: string;
+  /** 每款頭銜自己的光效顏色。 */
+  glowColor: string;
+  /** 頭銜專屬外框輪廓。 */
+  frameStyle: TitleFrameStyle;
+}
+export interface TitleDefinition {
+  id: string;
+  name: string;
+  description: string;
+  rarity: TitleRarity;
+  emblem: string;
+  /** 無論稀有度，每款頭銜都有專屬外框、徽章與光效。 */
+  visual: TitleVisualStyle;
+}
+
+export interface WeeklyTaskTemplate {
+  id: string;
+  title: string;
+  description: string;
+  target: number;
+  rewardCoins: number;
+  rewardXp: number;
+  metric: 'answers' | 'sessions' | 'units' | 'subjects' | 'bosses';
+}
+export interface WeeklyTaskState {
+  weekKey: string;
+  subjectIds: SubjectId[];
+  unitIds: string[];
+  tasks: Array<{ templateId: string; progress: number; claimed: boolean }>;
 }
 
 // 每日任務項目
@@ -378,12 +419,16 @@ export interface LearniverseBackupBundle {
   settings: GameSettings;
   progress: Record<string, UnitProgressRecord>;
   answerRecords: AnswerRecord[];
+  answerTotals?: AnswerTotals;
   wrongAnswers: Record<string, WrongAnswerEntry>;
   inventoryIds: string[];
   islandLayout: IslandLayout;
   claimedAchievements: string[];
   rewardTransactions: RewardTransaction[];
   dailyTaskState: DailyTaskState;
+  weeklyTaskState?: WeeklyTaskState;
+  unlockedTitleIds?: string[];
+  equippedTitleId?: string | null;
   activeDates?: string[];
 }
 
@@ -563,6 +608,11 @@ export const BackupBundleSchema = z.object({
   }),
   progress: z.record(z.string(), UnitProgressSchema),
   answerRecords: z.array(AnswerRecordSchema),
+  answerTotals: z.partialRecord(SubjectIdSchema, z.object({
+    answered: z.number().int().nonnegative(),
+    correct: z.number().int().nonnegative(),
+    unaided: z.number().int().nonnegative(),
+  }).refine(t => t.unaided <= t.correct && t.correct <= t.answered)).optional(),
   wrongAnswers: z.record(z.string(), WrongAnswerSchema),
   inventoryIds: z.array(z.string()),
   islandLayout: z.object({
@@ -578,5 +628,8 @@ export const BackupBundleSchema = z.object({
     dateKey: z.string(),
     tasks: z.array(DailyTaskProgressSchema),
   }),
+  weeklyTaskState: z.object({ weekKey: z.string(), subjectIds: z.array(SubjectIdSchema).optional(), unitIds: z.array(z.string()).optional(), tasks: z.array(DailyTaskProgressSchema) }).optional(),
+  unlockedTitleIds: z.array(z.string()).optional(),
+  equippedTitleId: z.string().nullable().optional(),
   activeDates: z.array(z.string().regex(/^\d{4}-\d{2}-\d{2}$/)).optional(),
 });

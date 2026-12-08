@@ -160,11 +160,13 @@ export const LevelIntroModal: React.FC = () => {
                       </span>
                       <span className="text-xs font-black text-[#825921]">{d.count}</span>
                     </div>
-                    <div className="mt-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-300 text-xs font-black text-[#8A4E08]">
+                    <div className="mt-2 text-xs font-black text-[#76512A]">本關場景：{eggyCfg.stageName}</div>
+                    <div className="mt-1.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-300 text-xs font-black text-[#8A4E08]">
                       <span>{eggyCfg.mechanicEmoji}</span>
-                      <span>蛋仔玩法：{eggyCfg.mechanicLabel}</span>
+                      <span>實際玩法：{eggyCfg.mechanicLabel}</span>
                     </div>
-                    <p className="mt-1.5 text-xs font-bold text-[#6E5025] leading-relaxed">{d.desc}</p>
+                    <p className="mt-1.5 text-xs font-bold text-[#6E5025] leading-relaxed">{eggyCfg.gameplayTip}</p>
+                    <p className="mt-1 text-[11px] font-semibold text-[#8A7558] leading-relaxed">{d.desc}</p>
                   </div>
                   <div className="mt-3 flex items-center justify-between text-xs font-black">
                     {isCompleted ? (

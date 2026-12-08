@@ -23,6 +23,7 @@ interface ChibiBeanMascotProps {
   scale?: number;
   isMoving?: boolean;
   isBouncing?: boolean;
+  isAttacking?: boolean;
   isLabCoat?: boolean;
   onClick?: () => void;
 }
@@ -35,6 +36,7 @@ export const ChibiBeanMascot: React.FC<ChibiBeanMascotProps> = ({
   scale = 1,
   isMoving = false,
   isBouncing = false,
+  isAttacking = false,
   isLabCoat = false,
   onClick,
 }) => {
@@ -43,13 +45,23 @@ export const ChibiBeanMascot: React.FC<ChibiBeanMascotProps> = ({
   const rightFootRef = useRef<THREE.Group>(null);
   const leftArmRef = useRef<THREE.Group>(null);
   const rightArmRef = useRef<THREE.Group>(null);
+  const attackStartedAtRef = useRef<number | null>(null);
 
   useFrame(({ clock }) => {
     const t = clock.getElapsedTime();
+    if (isAttacking && attackStartedAtRef.current === null) attackStartedAtRef.current = t;
+    if (!isAttacking) attackStartedAtRef.current = null;
+    const attackProgress = isAttacking && attackStartedAtRef.current !== null
+      ? THREE.MathUtils.clamp((t - attackStartedAtRef.current) / 0.46, 0, 1)
+      : 0;
+    const punchStrength = !isAttacking ? 0 : attackProgress < 0.3
+      ? Math.sin((attackProgress / 0.3) * Math.PI * 0.5)
+      : attackProgress < 0.56 ? 1
+        : 1 - Math.sin(((attackProgress - 0.56) / 0.44) * Math.PI * 0.5) * 0.9;
     if (rootRef.current) {
       if (isMoving) {
-        rootRef.current.position.y = Math.abs(Math.sin(t * 11)) * 0.14;
-        rootRef.current.rotation.z = Math.sin(t * 11) * 0.05;
+        rootRef.current.position.y = Math.abs(Math.sin(t * 11)) * 0.045;
+        rootRef.current.rotation.z = Math.sin(t * 11) * 0.025;
       } else if (isBouncing) {
         rootRef.current.position.y = Math.sin(t * 2.6) * 0.07;
         rootRef.current.rotation.z = 0;
@@ -57,6 +69,7 @@ export const ChibiBeanMascot: React.FC<ChibiBeanMascotProps> = ({
         rootRef.current.position.y = Math.sin(t * 2) * 0.03;
         rootRef.current.rotation.z = 0;
       }
+      rootRef.current.rotation.x = isAttacking ? -0.08 - punchStrength * 0.16 : 0;
     }
 
     const swing = isMoving ? Math.sin(t * 11) * 0.35 : 0;
@@ -67,8 +80,18 @@ export const ChibiBeanMascot: React.FC<ChibiBeanMascotProps> = ({
       rightFootRef.current.position.y = 0.14 + Math.max(0, -swing) * 0.12;
     }
     if (leftArmRef.current && rightArmRef.current) {
-      leftArmRef.current.rotation.x = 0.08 - swing * 0.85;
-      rightArmRef.current.rotation.x = 0.08 + swing * 0.85;
+      if (isAttacking) {
+        // 右手向前揮拳，左手向後張開平衡，攻擊姿勢維持完整命中時段。
+        leftArmRef.current.rotation.x = 0.18 + punchStrength * 0.28;
+        leftArmRef.current.rotation.z = -0.42 - punchStrength * 0.34;
+        rightArmRef.current.rotation.x = 0.08 - punchStrength * 2.0;
+        rightArmRef.current.rotation.z = 0.24 + punchStrength * 0.78;
+      } else {
+        leftArmRef.current.rotation.x = 0.08 - swing * 0.85;
+        leftArmRef.current.rotation.z = -0.24;
+        rightArmRef.current.rotation.x = 0.08 + swing * 0.85;
+        rightArmRef.current.rotation.z = 0.24;
+      }
     }
   });
 

@@ -37,3 +37,15 @@
 3. 大型資料常數與音樂／關卡設定應獨立於渲染元件。
 4. 新增程式後必須保持 `noUnusedLocals`、`noUnusedParameters` 檢查通過。
 5. 題庫內容更新後執行 `npm run verify-questions`、`npm run verify:final-curriculum` 及相關科目測試。
+
+
+## 五科專屬世界與 42 張獨立關卡（2026-12-08）
+
+- `src/data/eggyStageMatrix.ts`：42 個教材單元各自定義 `sceneId`、主題場景、玩法名稱、玩法提示與路線形狀；玩法名稱直接對應實際機關，不再由另一套隨機玩法標籤決定。
+- `src/components/three/EggyStageLayout.ts`：使用單元 ID、路線形狀與玩法類型，確定性地產生每關獨立平台座標、平台幾何、旋轉角度、問答節點、檢查點及機關配置；每題區段配置 2～5 座中繼平台，42 個單元都有不同的五題平台數序列。六種機關分別為彈床、方向輸送帶、旋轉擺錘、消失磚、升降平台與碰碰柱。
+- `src/components/three/EggyPartyStage3D.tsx`：渲染不同幾何的平台路線與玩法機關，並以平台實際旋轉角度及形狀進行落地支撐判定；升降平台會帶動站在上面的玩家。保留角色控制、相機、題目觸發、金幣／箱子／開關／星星球任務與通關流程。
+- `src/components/three/SubjectWorldScene.tsx`、`src/components/three/EggyWorldScenery3D.tsx`：五科使用不同的生態環境、天空／地貌、建築群與關卡地標配置；單元主地標放在關卡終點，不再沿路重複複製相同模型。
+- `src/components/screens/LevelIntroModal.tsx`：關卡進入前直接顯示場景名稱、實際玩法及玩法提示，與舞台配置共用同一份單元資料。
+- 五科魔王關使用不同競技場半徑、旋臂數量、碰碰柱數量、輸送帶路線與彈跳裝置組合。
+- `npm run verify:stage-worlds` 會檢查 42 個單元設定、玩法名稱與機關對應、42 條實際路線與五題區段拓樸是否重複、五科地貌及魔王場景，而不只檢查場景 ID。
+

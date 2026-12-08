@@ -1,6 +1,5 @@
 import React, { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
-import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 
 /** 關卡 3D 動作互動統計（同時記錄已完成與場景總數量，支援全場景通關目標檢查） */
@@ -20,17 +19,10 @@ export const BreakableCrate3D: React.FC<{
   position: [number, number, number];
   broken: boolean;
 }> = ({ position, broken }) => {
-  const ref = useRef<THREE.Group>(null);
-  useFrame(({ clock }) => {
-    if (ref.current && !broken) {
-      ref.current.rotation.y = Math.sin(clock.getElapsedTime() * 1.4 + position[2]) * 0.08;
-    }
-  });
-
   if (broken) return null;
 
   return (
-    <group ref={ref} position={position}>
+    <group position={position}>
       <mesh position={[0, 0.52, 0]} castShadow receiveShadow>
         <boxGeometry args={[1.04, 1.04, 1.04]} />
         <meshStandardMaterial color="#E5A24B" roughness={0.65} />
@@ -71,8 +63,6 @@ export const CityFloorSwitch3D: React.FC<{
           emissiveIntensity={pressed ? 0.75 : 0.45}
         />
       </mesh>
-      {!pressed && <Sparkles count={12} scale={1.8} size={3.2} color="#FF9EB8" position={[0, 0.65, 0]} />}
-      {pressed && <Sparkles count={16} scale={2.0} size={3.8} color="#4ADE80" position={[0, 0.85, 0]} />}
     </group>
   );
 };
@@ -122,17 +112,9 @@ export const GoalRingZone3D: React.FC<{
   position: [number, number, number];
   scored: boolean;
 }> = ({ position, scored }) => {
-  const ringRef = useRef<THREE.Mesh>(null);
-  useFrame(({ clock }) => {
-    if (ringRef.current) {
-      const s = 1 + Math.sin(clock.getElapsedTime() * 3.5) * 0.06;
-      ringRef.current.scale.set(s, s, 1);
-    }
-  });
-
   return (
     <group position={position}>
-      <mesh ref={ringRef} position={[0, 0.06, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+      <mesh position={[0, 0.06, 0]} rotation={[-Math.PI / 2, 0, 0]}>
         <ringGeometry args={[1.15, 1.5, 28]} />
         <meshBasicMaterial
           color={scored ? '#22C55E' : '#FFD13F'}
@@ -157,7 +139,6 @@ export const GoalRingZone3D: React.FC<{
           emissiveIntensity={0.4}
         />
       </mesh>
-      {scored && <Sparkles count={22} scale={3.0} size={4.2} color="#6EE7B7" position={[0, 1.2, 0]} />}
     </group>
   );
 };

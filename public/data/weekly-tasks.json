@@ -1,0 +1,47 @@
+[
+  {
+    "id": "weekly_answers_40",
+    "title": "知識累積家",
+    "description": "本週完成 40 題作答。",
+    "target": 40,
+    "rewardCoins": 220,
+    "rewardXp": 100,
+    "metric": "answers"
+  },
+  {
+    "id": "weekly_sessions_5",
+    "title": "冒險常客",
+    "description": "本週完成 5 場關卡。",
+    "target": 5,
+    "rewardCoins": 260,
+    "rewardXp": 130,
+    "metric": "sessions"
+  },
+  {
+    "id": "weekly_units_3",
+    "title": "單元巡禮",
+    "description": "本週通過 3 個單元。",
+    "target": 3,
+    "rewardCoins": 320,
+    "rewardXp": 160,
+    "metric": "units"
+  },
+  {
+    "id": "weekly_subjects_3",
+    "title": "跨科探索",
+    "description": "本週至少遊玩 3 個不同科目。",
+    "target": 3,
+    "rewardCoins": 300,
+    "rewardXp": 150,
+    "metric": "subjects"
+  },
+  {
+    "id": "weekly_boss_1",
+    "title": "魔王討伐令",
+    "description": "本週成功擊敗 1 位科目魔王。",
+    "target": 1,
+    "rewardCoins": 500,
+    "rewardXp": 240,
+    "metric": "bosses"
+  }
+]

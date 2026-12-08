@@ -17,6 +17,8 @@ import {
   UnitInfo,
   UnitProgressRecord,
   WrongAnswerEntry,
+  WeeklyTaskTemplate,
+  TitleDefinition,
 } from '../types/learniverse';
 import { ContentLoader, GameModeMeta, LevelConfigData } from '../services/ContentLoader';
 import {
@@ -24,10 +26,12 @@ import {
   createDefaultIslandLayout,
   createDefaultSettings,
   getTodayKey,
+  getWeekKey,
+  createDefaultWeeklyTasks,
   LocalDatabase,
   PlayerSaveData,
 } from '../services/LocalDatabase';
-import { grantRewards, xpRequiredForLevel } from '../services/RewardService';
+import { countAnswer, computeAchievementProgress, grantRewards, xpRequiredForLevel } from '../services/RewardService';
 import {
   analyzeKnowledgePoints,
   calculateExamCountdown,
@@ -38,6 +42,7 @@ import {
 import { SoundService } from '../services/SoundService';
 import { QuestionRepository } from '../services/QuestionRepository';
 import { resolveEggyStageConfig } from '../data/eggyStageMatrix';
+import { STARTER_TITLE_ID, TITLE_CATALOG } from '../data/titleCatalog';
 
 // 進行中關卡工作階段設定
 export interface ActiveQuizSession {
@@ -68,6 +73,8 @@ interface GameContextValue {
   rewardsCatalog: RewardCatalogItem[];
   achievements: AchievementDef[];
   dailyTaskTemplates: DailyTaskTemplate[];
+  weeklyTaskTemplates: WeeklyTaskTemplate[];
+  titles: TitleDefinition[];
   levelConfig: LevelConfigData | null;
   loadError: string | null;
 
@@ -140,6 +147,8 @@ interface GameContextValue {
   markWrongAnswerReviewed: (questionId: string, understoodNow: boolean) => void;
   claimUnitChest: (unitId: string) => boolean;
   claimDailyTaskReward: (templateId: string) => boolean;
+  claimWeeklyTaskReward: (templateId: string) => boolean;
+  equipTitle: (titleId: string) => boolean;
   claimAchievementReward: (achievementId: string) => boolean;
   retryLoadContent: () => void;
 }
@@ -158,7 +167,10 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   });
   const [rewardsCatalog, setRewardsCatalog] = useState<RewardCatalogItem[]>([]);
   const [achievements, setAchievements] = useState<AchievementDef[]>([]);
+  const achievementsRef = useRef<AchievementDef[]>([]);
   const [dailyTaskTemplates, setDailyTaskTemplates] = useState<DailyTaskTemplate[]>([]);
+  const [weeklyTaskTemplates, setWeeklyTaskTemplates] = useState<WeeklyTaskTemplate[]>([]);
+  const [titles] = useState<TitleDefinition[]>(TITLE_CATALOG);
   const [levelConfig, setLevelConfig] = useState<LevelConfigData | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
 
@@ -166,6 +178,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const saveRef = useRef<PlayerSaveData | null>(null);
   const quizSettlementClaimedRef = useRef(false);
   useEffect(() => { saveRef.current = save; }, [save]);
+  useEffect(() => { achievementsRef.current = achievements; }, [achievements]);
   const [localProfiles, setLocalProfiles] = useState(() => LocalDatabase.listLocalProfiles());
   const [screen, setScreen] = useState<AppScreen>('loading');
   const [modal, setModal] = useState<OverlayModal>(null);
@@ -190,10 +203,19 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const current = saveRef.current;
     if (!current) return;
     const updated = updater(current);
-    const today = getTodayKey();
+    const activeDates = updated.activeDates || [];
+    const alreadyUnlocked = new Set(updated.unlockedTitleIds || [STARTER_TITLE_ID]);
+    const achievementProgressSave = updated;
+    // 成就達標即自動永久收藏對應頭銜；金幣／XP 獎勵仍由玩家在成就館領取。
+    achievementsRef.current.forEach((achievement) => {
+      if (achievement.rewardTitleId && computeAchievementProgress(achievementProgressSave, achievement.metric, achievement.subjectId) >= achievement.target) {
+        alreadyUnlocked.add(achievement.rewardTitleId);
+      }
+    });
     const next: PlayerSaveData = {
       ...updated,
-      activeDates: [...new Set([...(updated.activeDates || []), today])].sort().slice(-400),
+      unlockedTitleIds: [...alreadyUnlocked],
+      activeDates,
       profile: { ...updated.profile, lastActiveAt: new Date().toISOString() },
     };
     // 先同步 ref，避免同一個事件迴圈內連續操作讀到舊存檔；React updater 保持純函式。
@@ -207,18 +229,54 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     });
   }, []);
 
+  // 舊玩家載入後也會依既有紀錄補發已達標的永久頭銜，不需重新完成成就。
+  useEffect(() => {
+    if (!save || !achievements.length) return;
+    const unlocked = new Set(save.unlockedTitleIds || [STARTER_TITLE_ID]);
+    achievements.forEach((achievement) => {
+      if (achievement.rewardTitleId && computeAchievementProgress(save, achievement.metric, achievement.subjectId) >= achievement.target) {
+        unlocked.add(achievement.rewardTitleId);
+      }
+    });
+    if (unlocked.size !== save.unlockedTitleIds.length) {
+      commitSave((prev) => ({ ...prev, unlockedTitleIds: [...unlocked] }));
+    }
+  }, [save, achievements, commitSave]);
+
+  // 玩家若讓遊戲跨夜保持開啟，回到分頁時也立即刷新每日與每週任務，不必重新整理網頁。
+  useEffect(() => {
+    const refreshDailyTasksForToday = () => {
+      if (typeof document !== 'undefined' && document.visibilityState !== 'visible') return;
+      const current = saveRef.current;
+      if (!current) return;
+      const today = getTodayKey();
+      const weekKey = getWeekKey();
+      const dailyTaskState = current.dailyTaskState.dateKey === today ? current.dailyTaskState : createDefaultDailyTasks(today);
+      const weeklyTaskState = current.weeklyTaskState?.weekKey === weekKey ? current.weeklyTaskState : createDefaultWeeklyTasks(weekKey);
+      if (dailyTaskState === current.dailyTaskState && weeklyTaskState === current.weeklyTaskState) return;
+      commitSave((prev) => ({ ...prev, dailyTaskState, weeklyTaskState }));
+    };
+    window.addEventListener('focus', refreshDailyTasksForToday);
+    document.addEventListener('visibilitychange', refreshDailyTasksForToday);
+    return () => {
+      window.removeEventListener('focus', refreshDailyTasksForToday);
+      document.removeEventListener('visibilitychange', refreshDailyTasksForToday);
+    };
+  }, [commitSave]);
+
   // 載入靜態教材與恢復上次使用的本機檔案
   const bootstrap = useCallback(async () => {
     setLoadError(null);
     setScreen('loading');
     try {
-      const [subs, modes, unitsMap, rewards, achs, daily, lvlCfg] = await Promise.all([
+      const [subs, modes, unitsMap, rewards, achs, daily, weekly, lvlCfg] = await Promise.all([
         ContentLoader.loadSubjects(),
         ContentLoader.loadGameModes(),
         ContentLoader.loadAllUnits(),
         ContentLoader.loadRewardsCatalog(),
         ContentLoader.loadAchievements(),
         ContentLoader.loadDailyTasks(),
+        ContentLoader.loadWeeklyTasks(),
         ContentLoader.loadLevelConfigs(),
       ]);
       setSubjects(subs);
@@ -227,6 +285,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setRewardsCatalog(rewards);
       setAchievements(achs);
       setDailyTaskTemplates(daily);
+      setWeeklyTaskTemplates(weekly);
       setLevelConfig(lvlCfg);
 
       const profiles = LocalDatabase.listLocalProfiles();
@@ -239,13 +298,14 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
           // 補齊新版本新增的初始免費造型與裝飾品，確保舊存檔也能立即使用
           const starterIds = rewards.filter((r) => r.starterUnlocked).map((r) => r.id);
           const mergedIds = Array.from(new Set([...loaded.inventoryIds, ...starterIds]));
-          const today = getTodayKey();
           const hydratedSave = {
             ...loaded,
             inventoryIds: mergedIds,
-            activeDates: [...new Set([...(loaded.activeDates || []), today])].sort().slice(-400),
+            activeDates: loaded.activeDates || [],
           };
-          void LocalDatabase.savePlayerData(hydratedSave).catch((error) => console.error('玩家登入日期儲存失敗：', error));
+          void LocalDatabase.savePlayerData(hydratedSave).catch((error) => console.error('玩家存檔同步失敗：', error));
+          // 舊版檔案摘要在同步後補入目前裝備頭銜，讓「選擇冒險者檔案」立即顯示正確狀態。
+          setLocalProfiles(LocalDatabase.listLocalProfiles());
           SoundService.setConfig(hydratedSave.settings.sfxEnabled, hydratedSave.settings.speechRate, hydratedSave.settings.bgmEnabled, hydratedSave.settings.bgmVolume ?? 0.22);
           saveRef.current = hydratedSave;
           setSave(hydratedSave);
@@ -311,13 +371,17 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         settings: createDefaultSettings(),
         progress: initialProgress,
         answerRecords: [],
+        answerTotals: {},
         wrongAnswers: {},
         inventoryIds: starterItems,
         islandLayout: createDefaultIslandLayout(),
         claimedAchievements: [],
         rewardTransactions: [],
         dailyTaskState: createDefaultDailyTasks(getTodayKey()),
-        activeDates: [getTodayKey()],
+        weeklyTaskState: createDefaultWeeklyTasks(getWeekKey()),
+        unlockedTitleIds: [STARTER_TITLE_ID],
+        equippedTitleId: STARTER_TITLE_ID,
+        activeDates: [],
       };
 
       await LocalDatabase.savePlayerData(newSave);
@@ -343,13 +407,12 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     // 補齊新版本新增的初始免費造型與裝飾品
     const starterIds = rewardsCatalog.filter((r) => r.starterUnlocked).map((r) => r.id);
     const mergedIds = Array.from(new Set([...loaded.inventoryIds, ...starterIds]));
-    const today = getTodayKey();
     const hydrated = {
       ...loaded,
       inventoryIds: mergedIds,
-      activeDates: [...new Set([...(loaded.activeDates || []), today])].sort().slice(-400),
+      activeDates: loaded.activeDates || [],
     };
-    void LocalDatabase.savePlayerData(hydrated).catch((error) => console.error('玩家登入日期儲存失敗：', error));
+    void LocalDatabase.savePlayerData(hydrated).catch((error) => console.error('玩家存檔同步失敗：', error));
     LocalDatabase.setActiveProfileId(profileId);
     SoundService.setConfig(hydrated.settings.sfxEnabled, hydrated.settings.speechRate, hydrated.settings.bgmEnabled, hydrated.settings.bgmVolume ?? 0.22);
     saveRef.current = hydrated;
@@ -359,9 +422,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, [rewardsCatalog]);
 
   const importRestoredSave = useCallback(async (restored: PlayerSaveData) => {
-    const normalizedBase = LocalDatabase.normalizeLoadedSave(restored);
-    const today = getTodayKey();
-    const normalized = { ...normalizedBase, activeDates: [...new Set([...(normalizedBase.activeDates || []), today])].sort().slice(-400) };
+    const normalized = LocalDatabase.normalizeLoadedSave(restored);
     await LocalDatabase.savePlayerData(normalized);
     LocalDatabase.setActiveProfileId(normalized.profile.id);
     SoundService.setConfig(normalized.settings.sfxEnabled, normalized.settings.speechRate, normalized.settings.bgmEnabled, normalized.settings.bgmVolume ?? 0.22);
@@ -664,12 +725,23 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         const nextTasks = dtState.tasks.map((t) =>
           t.templateId === 'daily_short_review' ? { ...t, progress: t.progress + 1 } : t
         );
+        const weekKey = getWeekKey();
+        const weekState = prev.weeklyTaskState?.weekKey === weekKey ? prev.weeklyTaskState : createDefaultWeeklyTasks(weekKey);
+        const subjectIds = Array.from(new Set([...weekState.subjectIds, payload.question.subjectId]));
+        const weeklyTasks = weekState.tasks.map((t) => {
+          if (t.templateId === 'weekly_answers_40') return { ...t, progress: t.progress + 1 };
+          if (t.templateId === 'weekly_subjects_3') return { ...t, progress: subjectIds.length };
+          return t;
+        });
 
         return {
           ...prev,
+          answerTotals: countAnswer(prev.answerTotals, rec),
           answerRecords: [rec, ...prev.answerRecords].slice(0, 600),
+          activeDates: [...new Set([...(prev.activeDates || []), today])].sort().slice(-400),
           wrongAnswers: nextWrong,
           dailyTaskState: { ...dtState, tasks: nextTasks },
+          weeklyTaskState: { ...weekState, subjectIds, tasks: weeklyTasks },
         };
       });
     },
@@ -860,6 +932,18 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         });
 
         working.dailyTaskState = { ...dtState, tasks: nextTasks };
+        const weekKey = getWeekKey();
+        const weekState = working.weeklyTaskState?.weekKey === weekKey ? working.weeklyTaskState : createDefaultWeeklyTasks(weekKey);
+        const weekSubjects = Array.from(new Set([...weekState.subjectIds, activeQuiz.subjectId]));
+        const weekUnits = activeQuiz.unit && passed ? Array.from(new Set([...(weekState.unitIds || []), activeQuiz.unit.id])) : (weekState.unitIds || []);
+        const weeklyTasks = weekState.tasks.map((task) => {
+          if (task.templateId === 'weekly_sessions_5') return { ...task, progress: task.progress + 1 };
+          if (task.templateId === 'weekly_units_3') return { ...task, progress: weekUnits.length };
+          if (task.templateId === 'weekly_subjects_3') return { ...task, progress: weekSubjects.length };
+          if (task.templateId === 'weekly_boss_1' && activeQuiz.isBoss && passed) return { ...task, progress: task.progress + 1 };
+          return task;
+        });
+        working.weeklyTaskState = { ...weekState, subjectIds: weekSubjects, unitIds: weekUnits, tasks: weeklyTasks };
         return working;
       });
 
@@ -960,6 +1044,37 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     [save, dailyTaskTemplates, commitSave]
   );
 
+  const claimWeeklyTaskReward = useCallback(
+    (templateId: string) => {
+      if (!save) return false;
+      const tpl = weeklyTaskTemplates.find((task) => task.id === templateId);
+      const state = save.weeklyTaskState.tasks.find((task) => task.templateId === templateId);
+      if (!tpl || !state || state.claimed || state.progress < tpl.target) return false;
+      SoundService.playFanfare();
+      commitSave((prev) => {
+        const taskState = prev.weeklyTaskState.weekKey === getWeekKey() ? prev.weeklyTaskState : createDefaultWeeklyTasks(getWeekKey());
+        return grantRewards({
+          ...prev,
+          weeklyTaskState: { ...taskState, tasks: taskState.tasks.map((task) => task.templateId === templateId ? { ...task, claimed: true } : task) },
+        }, {
+          sourceKey: `weekly_${taskState.weekKey}_${templateId}`,
+          sourceLabel: `每週挑戰：${tpl.title}`,
+          xp: tpl.rewardXp,
+          coins: tpl.rewardCoins,
+        }).save;
+      });
+      return true;
+    },
+    [save, weeklyTaskTemplates, commitSave]
+  );
+
+  const equipTitle = useCallback((titleId: string) => {
+    if (!save || !save.unlockedTitleIds.includes(titleId) || !titles.some((title) => title.id === titleId)) return false;
+    commitSave((prev) => ({ ...prev, equippedTitleId: titleId }));
+    SoundService.playClick();
+    return true;
+  }, [save, titles, commitSave]);
+
   const claimAchievementReward = useCallback(
     (achievementId: string) => {
       if (!save) return false;
@@ -972,6 +1087,9 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
         const updated = {
           ...prev,
           claimedAchievements: [...prev.claimedAchievements, achievementId],
+          unlockedTitleIds: ach.rewardTitleId
+            ? Array.from(new Set([...prev.unlockedTitleIds, ach.rewardTitleId]))
+            : prev.unlockedTitleIds,
         };
         return grantRewards(updated, {
           sourceKey: `ach_${achievementId}`,
@@ -993,6 +1111,8 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     rewardsCatalog,
     achievements,
     dailyTaskTemplates,
+    weeklyTaskTemplates,
+    titles,
     levelConfig,
     loadError,
     save,
@@ -1040,6 +1160,8 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     markWrongAnswerReviewed,
     claimUnitChest,
     claimDailyTaskReward,
+    claimWeeklyTaskReward,
+    equipTitle,
     claimAchievementReward,
     retryLoadContent: bootstrap,
   };

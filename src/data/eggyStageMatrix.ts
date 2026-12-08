@@ -2,6 +2,8 @@ import { DifficultyLevel, SubjectId } from '../types/learniverse';
 import type { EggyActionStats } from '../components/three/EggyInteractables3D';
 
 /** 蛋仔派對風格七大互動機關玩法 */
+export type EggyModeVariant = DifficultyLevel | 'full' | 'boss';
+
 export type EggyMechanicType =
   | 'bounce_rush'
   | 'conveyor_factory'
@@ -18,6 +20,12 @@ export type EggyLayoutStyle =
   | 'hex_survival'
   | 'island_zigzag'
   | 'circular_turntable';
+
+/** 42 個單元各自指定路線骨架；路線會影響平台隊形，不只是裝飾名稱。 */
+export type EggyCourseForm =
+  | 'serpentine' | 'spiral' | 'orbit' | 'zigzag' | 'switchback' | 'ribbon'
+  | 'staircase' | 'grid' | 'maze' | 'fan' | 'helix' | 'crescent'
+  | 'branch' | 'wave' | 'double-loop' | 'stepping-stones';
 
 /** 專屬精緻裝飾主題鍵值（對應 42 個章節與 5 科魔王關卡） */
 export type EggyDecorTheme =
@@ -63,12 +71,22 @@ export interface EggyPalette {
 }
 
 export interface EggyStageConfig {
+  /** 每個教材單元的唯一 3D 世界識別碼；魔王關使用科目專屬 ID。 */
+  sceneId: string;
   stageName: string;
   mechanic: EggyMechanicType;
+  /** 依題次切換的玩法序列；全單元連戰會分段輪替多種真實機關。 */
+  mechanicSequence?: EggyMechanicType[];
   mechanicLabel: string;
   mechanicEmoji: string;
   gameplayTip: string;
   layoutStyle: EggyLayoutStyle;
+  /** 四種遊玩模式有各自的賽道主題布景與路線語彙。 */
+  modeVariant: EggyModeVariant;
+  /** 單元專屬路線骨架，會生成不同的平台座標、形狀與機關位置。 */
+  courseForm: EggyCourseForm;
+  /** 五科 42 個單元的全域索引，用來配置不重複的區段拓樸。 */
+  courseCode: number;
   decorTheme: EggyDecorTheme;
   palette: EggyPalette;
   obstacleSpeed: number;
@@ -89,7 +107,7 @@ interface ChapterBlueprint {
   layoutByDiff: Record<DifficultyLevel | 'full', EggyLayoutStyle>;
 }
 
-/** 五大科目共 42 個單元（場景主題可輪替）的蛋仔主題舞台與玩法配置矩陣 */
+/** 五科單元的章節主題色盤與裝飾備援設定；實際玩法由下方 COURSE_DESIGNS 唯一指定。 */
 const CHAPTER_MATRIX: Record<SubjectId, Record<number, ChapterBlueprint>> = {
   chinese: {
     1: {
@@ -306,6 +324,166 @@ const CHAPTER_MATRIX: Record<SubjectId, Record<number, ChapterBlueprint>> = {
   },
 };
 
+/**
+ * 42 個教材單元各自擁有唯一場景識別碼與主題名稱；五科環境地貌由 SubjectWorldScene 分科渲染。
+ * 實際地形拓樸與玩法機關則由 COURSE_DESIGNS / EggyStageLayout 產生。
+ */
+interface EggyWorldProfile { sceneId: string; stageName: string; paletteIndex: number; }
+const WORLD_PROFILES: Record<SubjectId, EggyWorldProfile[]> = {
+  chinese: [
+    { sceneId: 'chinese-fire-companion', stageName: '火伴雲端日記島', paletteIndex: 0 },
+    { sceneId: 'chinese-red-cliffs', stageName: '赤壁戰船水道城', paletteIndex: 1 },
+    { sceneId: 'chinese-language-workshop', stageName: '語文齒輪筆記工坊', paletteIndex: 2 },
+    { sceneId: 'chinese-holmes-mystery', stageName: '福爾摩斯放大鏡迷城', paletteIndex: 3 },
+    { sceneId: 'chinese-illusion-theatre', stageName: '戲術幻影劇場', paletteIndex: 4 },
+    { sceneId: 'chinese-photo-memory', stageName: '紀念照時光相館', paletteIndex: 5 },
+    { sceneId: 'chinese-young-scribe', stageName: '少年筆耕墨水山谷', paletteIndex: 6 },
+    { sceneId: 'chinese-language-garden', stageName: '語文天地彩字花園', paletteIndex: 7 },
+    { sceneId: 'chinese-career-city', stageName: '職業探索立體街區', paletteIndex: 8 },
+    { sceneId: 'chinese-wulin-wisdom', stageName: '黃蓉智退奇幻擂台', paletteIndex: 9 },
+  ],
+  english: [
+    { sceneId: 'english-y-phonics', stageName: 'Y 音標彈跳雲島', paletteIndex: 0 },
+    { sceneId: 'english-oi-phonics', stageName: 'Oi Oy 音浪唱片城', paletteIndex: 1 },
+    { sceneId: 'english-ou-phonics', stageName: 'Ou Ow 風聲滑翔谷', paletteIndex: 2 },
+    { sceneId: 'english-healthy-market', stageName: 'Healthy Food 彩虹市集', paletteIndex: 3 },
+    { sceneId: 'english-egg-farm', stageName: 'Eggs 雞蛋農場樂園', paletteIndex: 4 },
+    { sceneId: 'english-breakfast-town', stageName: 'Breakfast 早餐餐車小鎮', paletteIndex: 5 },
+    { sceneId: 'english-review-airport', stageName: 'English Review 星空機場', paletteIndex: 6 },
+  ],
+  math: [
+    { sceneId: 'math-sum-balance', stageName: '兩量和黃金天平城', paletteIndex: 0 },
+    { sceneId: 'math-difference-canyon', stageName: '兩量差水晶峽谷', paletteIndex: 1 },
+    { sceneId: 'math-pi-observatory', stageName: '圓周率星環天文台', paletteIndex: 2 },
+    { sceneId: 'math-circumference-wheel', stageName: '圓周長巨輪工坊', paletteIndex: 3 },
+    { sceneId: 'math-sector-arc', stageName: '扇形弧長披薩島', paletteIndex: 4 },
+    { sceneId: 'math-circle-application', stageName: '圓弧應用摩天輪城', paletteIndex: 5 },
+    { sceneId: 'math-enlarge-shrink', stageName: '放大縮小魔方城', paletteIndex: 6 },
+    { sceneId: 'math-drawing-grid', stageName: '比例繪圖格線工坊', paletteIndex: 7 },
+    { sceneId: 'math-scale-map', stageName: '比例尺縮放地圖島', paletteIndex: 8 },
+    { sceneId: 'math-interval-bridge', stageName: '間隔問題節拍橋', paletteIndex: 9 },
+    { sceneId: 'math-number-pattern', stageName: '數形規則星光塔', paletteIndex: 0 },
+    { sceneId: 'math-combination-garden', stageName: '選擇組合分岔花園', paletteIndex: 1 },
+    { sceneId: 'math-sum-difference-lab', stageName: '和差問題雙核心實驗室', paletteIndex: 2 },
+  ],
+  social: [
+    { sceneId: 'social-digital-city', stageName: '資訊科技霓虹未來城', paletteIndex: 0 },
+    { sceneId: 'social-green-energy', stageName: '綠能風車雲海島', paletteIndex: 1 },
+    { sceneId: 'social-biotech-garden', stageName: '生物科技 DNA 水晶園', paletteIndex: 2 },
+    { sceneId: 'social-law-courthouse', stageName: '權利守護法治城', paletteIndex: 3 },
+    { sceneId: 'social-democracy-square', stageName: '民主生活議事廣場', paletteIndex: 4 },
+    { sceneId: 'social-debate-arena', stageName: '四角辯論星際競技場', paletteIndex: 5 },
+  ],
+  science: [
+    { sceneId: 'science-animal-motion', stageName: '動物運動叢林樂園', paletteIndex: 0 },
+    { sceneId: 'science-animal-breath', stageName: '呼吸循環泡泡森林', paletteIndex: 1 },
+    { sceneId: 'science-ecosystem-life', stageName: '動物與生活生態島', paletteIndex: 2 },
+    { sceneId: 'science-compass-magnetic', stageName: '指北針磁力羅盤港', paletteIndex: 3 },
+    { sceneId: 'science-electromagnet', stageName: '電磁鐵線圈實驗廠', paletteIndex: 4 },
+    { sceneId: 'science-magnetic-life', stageName: '磁力科技未來城', paletteIndex: 5 },
+  ],
+};
+
+/**
+ * 每個教材單元的實際玩法配置。玩法名稱與 3D 機關一對一綁定：
+ * bounce=彈床、conveyor=輸送帶、sweeper=旋轉擺錘、memory=消失磚、
+ * elevators=升降台、bumper=碰碰柱。難度只調整尺寸與速度，不偷換成另一種玩法。
+ */
+interface CourseDesign {
+  form: EggyCourseForm;
+  mechanic: EggyMechanicType;
+  label: string;
+  emoji: string;
+  tip: string;
+}
+const MECHANIC_TITLE: Record<Exclude<EggyMechanicType, 'boss_colosseum'>, string> = {
+  bounce_rush: '彈床飛躍賽',
+  conveyor_factory: '方向輸送帶挑戰',
+  sweeper_arena: '旋轉擺錘閃避賽',
+  memory_tiles: '消失磚記憶挑戰',
+  sky_elevators: '升降平台跳躍賽',
+  pinball_bumper: '碰碰柱彈射賽',
+};
+const course = (form: EggyCourseForm, mechanic: Exclude<EggyMechanicType, 'boss_colosseum'>, label: string, emoji: string, tip: string): CourseDesign => ({
+  form, mechanic, label: `${label}｜${MECHANIC_TITLE[mechanic]}`, emoji, tip,
+});
+
+const COURSE_DESIGNS: Record<SubjectId, CourseDesign[]> = {
+  chinese: [
+    course('ribbon', 'bounce_rush', '飛頁彈簧・雲端日記跳島', '📖', '沿著翻飛書頁跳島前進，踩中彈簧頁台才能越過墨水雲谷'),
+    course('zigzag', 'sweeper_arena', '赤壁旋槳・戰船水道穿梭', '🚢', '沿船艦甲板穿梭，抓準旋槳空隙通過赤壁水道'),
+    course('grid', 'conveyor_factory', '九宮齒輪・筆記輸送工坊', '⚙️', '沿九宮格齒輪步道前進，留意正反方向的輸送帶'),
+    course('maze', 'memory_tiles', '放大鏡線索・記憶迷磚', '🔎', '踩過會閃爍警告的線索磚，記住安全路徑再前進'),
+    course('crescent', 'sky_elevators', '幻影摺頁・升降光廊', '🎭', '搭乘上下移動的摺頁升降台，跳過斷裂的幻影書頁'),
+    course('staircase', 'memory_tiles', '時光翻頁・相簿消失磚', '🖼️', '沿相簿階梯記住安全格，失去支撐的相片磚會向下掉落'),
+    course('stepping-stones', 'bounce_rush', '墨水硯台・筆墨飛躍谷', '🖌️', '在硯台與筆架間連續彈跳，收集散落的墨滴星幣'),
+    course('wave', 'pinball_bumper', '彩字花園・碰碰彈珠花徑', '🌸', '沿彩字花徑閃避彈性花柱，善用反彈抵達下一座字塔'),
+    course('switchback', 'conveyor_factory', '職人街區・屋頂雙向輸送線', '🏘️', '穿越高低錯落的屋頂，判斷雙向輸送帶的推進方向'),
+    course('double-loop', 'sweeper_arena', '武林飛樁・雙環旋槳擂台', '🏮', '在竹樁環道上躲避交錯旋槳，等待安全窗口再跳往下一樁'),
+  ],
+  english: [
+    course('staircase', 'bounce_rush', '字母琴鍵・音符彈跳階梯', '🎹', '沿著字母琴鍵節奏跳躍，踩中彈床飛越音符間隙'),
+    course('orbit', 'conveyor_factory', 'Oi／Oy 唱片・雙軌輸送城', '🎵', '沿唱片軌道前進，切換左右兩側不同方向的輸送帶'),
+    course('wave', 'sky_elevators', 'Ou／Ow 風谷・滑翔升降台', '🌬️', '乘坐風谷升降平台，在高低不同的雲台間掌握跳躍時機'),
+    course('branch', 'pinball_bumper', '彩虹市集・碰碰攤車大街', '🍬', '穿越左右分流的市集攤位，避開會把你彈開的糖果柱'),
+    course('maze', 'memory_tiles', '雞蛋農場・脆殼記憶步道', '🥚', '記住完整蛋殼磚的路線，警告閃爍後要立即離開'),
+    course('switchback', 'conveyor_factory', '早餐餐車・熱力輸送帶小鎮', '🥞', '在餐車與吐司輸送帶之間切換路線，逆向帶要加速通過'),
+    course('fan', 'sweeper_arena', '星際機場・跑道旋翼逃脫', '✈️', '沿分岔跑道前進，觀察旋翼掃過的方向再通過閘門'),
+  ],
+  math: [
+    course('serpentine', 'bounce_rush', '黃金天平・平衡彈射步道', '⚖️', '在左右平衡砝碼平台之間彈跳，保持路線節奏通過天平'),
+    course('double-loop', 'sweeper_arena', '差量峽谷・雙環擺錘路', '➗', '穿越峽谷雙環平台，掌握擺錘交錯的空檔'),
+    course('orbit', 'sky_elevators', '圓周率星環・軌道升降站', '🪐', '沿星環軌道搭乘升降台，依序跳上不同高度的圓周平台'),
+    course('spiral', 'pinball_bumper', '圓周巨輪・彈珠環道工坊', '⭕', '沿巨輪螺旋環道繞行，避開外圈碰碰柱並借力反彈'),
+    course('fan', 'memory_tiles', '扇形披薩・分割記憶磚島', '🍕', '辨認扇形安全區，離開即將崩落的分割磚片'),
+    course('crescent', 'sweeper_arena', '摩天圓弧・旋轉擺臂天際線', '🎡', '沿圓弧外圈前進，避開摩天輪擺臂的掃掠範圍'),
+    course('grid', 'conveyor_factory', '比例魔方・縮放輸送矩陣', '🧊', '沿大小變化的魔方格前進，利用輸送帶切換比例軌道'),
+    course('maze', 'memory_tiles', '格線座標・消失方格迷陣', '📐', '在座標格線中記住安全方格，依序穿越消失磚迷陣'),
+    course('ribbon', 'sky_elevators', '比例尺地圖・縮放浮島橋', '🗺️', '搭乘地圖浮島升降台，跨越比例尺不同的長短橋段'),
+    course('staircase', 'pinball_bumper', '間隔節拍・跳點彈珠橋', '🎼', '按節拍跨越間隔跳點，避開彈珠柱並找準落腳平台'),
+    course('helix', 'bounce_rush', '數形規則・星光螺旋階梯', '✨', '沿規律變化的螺旋階梯連續彈跳，找到下一個落點'),
+    course('branch', 'memory_tiles', '組合分岔・路徑記憶花園', '🌿', '記住正確分支的安全磚，穿越多條岔路抵達合流點'),
+    course('wave', 'conveyor_factory', '和差雙核・雙軌能量輸送廊', '🔋', '在兩條能量軌道間切換，利用方向輸送帶抵達雙核心'),
+  ],
+  social: [
+    course('grid', 'conveyor_factory', '數位電路・資料輸送網', '💻', '沿晶片電路格線前進，切換資料輸送帶避開斷路區'),
+    course('fan', 'sky_elevators', '綠能風車・升降葉片浮島', '🌱', '搭乘風車葉片升降台，在風場浮島間穿梭'),
+    course('helix', 'memory_tiles', 'DNA 生命・雙螺旋記憶塔', '🧬', '沿雙螺旋階梯記住安全磚，避開逐片崩落的基因平台'),
+    course('switchback', 'sweeper_arena', '法治城・公正旋臂大道', '🏛️', '沿法治城回廊前進，避開左右交錯的公正旋臂'),
+    course('orbit', 'pinball_bumper', '民主廣場・投票碰碰環', '🗳️', '繞行議事廣場外環，避開彈性議席柱並收集投票徽章'),
+    course('branch', 'sweeper_arena', '四角辯論・分區策略擂台', '⚔️', '在四個立場分區間轉換，觀察中央旋臂後選擇安全通道'),
+  ],
+  science: [
+    course('stepping-stones', 'bounce_rush', '叢林荷葉・彈跳生態徑', '🌿', '踩上荷葉彈床穿越濕地，沿生態步石前往下一個棲地'),
+    course('wave', 'sky_elevators', '深海泡泡・潛航升降迴廊', '🫧', '搭乘泡泡升降艙穿越深海珊瑚層，抓準高度跳往浮台'),
+    course('zigzag', 'memory_tiles', '冰火極地・雙溫融冰磚', '❄️', '在冰火兩側辨認安全磚，離開融化警示區後快速前進'),
+    course('orbit', 'sweeper_arena', '羅盤港灣・指南針旋臂航道', '🧭', '沿指南針環道行進，避開旋轉磁針並確認安全方向'),
+    course('switchback', 'conveyor_factory', '電磁線圈・磁力輸送實驗廠', '🧲', '沿線圈實驗軌道前進，利用交替磁力輸送帶加速通過'),
+    course('spiral', 'pinball_bumper', '磁浮未來城・吸引彈射陣', '⚡', '穿越磁浮螺旋平台，避開磁力碰碰柱並借力彈射到終點'),
+  ],
+};
+
+const BOSS_WORLD_PROFILES: Record<SubjectId, EggyWorldProfile> = {
+  chinese: { sceneId: 'boss-chinese-ink-dragon', stageName: '文學守護龍・終極試煉', paletteIndex: 0 },
+  english: { sceneId: 'boss-english-treasure-ship', stageName: '英語寶藏艦隊・終極試煉', paletteIndex: 1 },
+  math: { sceneId: 'boss-math-geometry-core', stageName: '幾何核心巨像・終極試煉', paletteIndex: 2 },
+  social: { sceneId: 'boss-social-justice-titan', stageName: '正義天秤巨像・終極試煉', paletteIndex: 3 },
+  science: { sceneId: 'boss-science-magnetic-reactor', stageName: '磁力反應爐・終極試煉', paletteIndex: 4 },
+};
+
+const WORLD_PALETTES: EggyPalette[] = [
+  { skyBg: '#D7ECFF', fogColor: '#EAF5FF', floorMain: '#FFF8EA', floorAlt: '#FF9DB8', trimNeon: '#55C8FF', accent: '#FFD44F', carpet: '#FF7FA5' },
+  { skyBg: '#D7F5F0', fogColor: '#EBFCF8', floorMain: '#FFF8E9', floorAlt: '#48B9A6', trimNeon: '#FFD05B', accent: '#FF8B72', carpet: '#36A997' },
+  { skyBg: '#E9DFFF', fogColor: '#F4EEFF', floorMain: '#FFF8F0', floorAlt: '#9877E8', trimNeon: '#62D8FF', accent: '#FFD15C', carpet: '#8263D8' },
+  { skyBg: '#FFE2D5', fogColor: '#FFF0E9', floorMain: '#FFF8EB', floorAlt: '#F28C65', trimNeon: '#5BC7FF', accent: '#FFD45A', carpet: '#E97858' },
+  { skyBg: '#DDF2C9', fogColor: '#F0F9E6', floorMain: '#FFFBEF', floorAlt: '#70BE78', trimNeon: '#FFE06B', accent: '#F28AB0', carpet: '#59A967' },
+  { skyBg: '#D9E9FF', fogColor: '#EEF4FF', floorMain: '#FFF8EE', floorAlt: '#6296E8', trimNeon: '#FF9FC1', accent: '#FFE06B', carpet: '#4F80D0' },
+  { skyBg: '#FFE6F2', fogColor: '#FFF2F8', floorMain: '#FFF8F1', floorAlt: '#E88AB5', trimNeon: '#72D9FF', accent: '#FFD15A', carpet: '#D873A0' },
+  { skyBg: '#D7F5FF', fogColor: '#ECFBFF', floorMain: '#FFF9E9', floorAlt: '#55B9D8', trimNeon: '#A68BFF', accent: '#FFE16B', carpet: '#3D9DBF' },
+  { skyBg: '#E9F1D8', fogColor: '#F4F8E9', floorMain: '#FFF9EF', floorAlt: '#A2B96B', trimNeon: '#6ACBEA', accent: '#FFB96B', carpet: '#849D50' },
+  { skyBg: '#E2E0FF', fogColor: '#F0EFFF', floorMain: '#FFF8EE', floorAlt: '#8879D8', trimNeon: '#FFB0D0', accent: '#FFE06A', carpet: '#6F62C0' },
+];
+
 const MECHANIC_META: Record<
   EggyMechanicType,
   { label: string; emoji: string; tip: string }
@@ -326,9 +504,9 @@ const MECHANIC_META: Record<
     tip: '小心跳過橫掃旋轉的Ｑ彈大擺錘（按空白鍵跳躍）前往發光台！',
   },
   memory_tiles: {
-    label: '閃耀魔方踩格陣',
+    label: '消失磚記憶挑戰',
     emoji: '🧩',
-    tip: '踩過彩色閃光魔方格子陣，抵達亮起的目標方塊台啟動謎題！',
+    tip: '六角平台會先閃爍警告再下沉消失；觀察安全落點、記住路線並及時跳離！',
   },
   sky_elevators: {
     label: '雲端升降梅花樁',
@@ -374,6 +552,11 @@ export function resolveStageMission(subjectId: SubjectId, unitOrder?: number | n
   return STAGE_MISSIONS[offset % STAGE_MISSIONS.length];
 }
 
+export function canSettleQuiz(has3DLevelGame: boolean, isBoss: boolean, missionDone: boolean, damage: number, questions: number): boolean {
+  if (!has3DLevelGame) return true;
+  return isBoss ? questions > 0 && damage >= questions : missionDone;
+}
+
 /** 判斷目前 3D 場景互動數據是否已達成全場景通關目標 */
 export function isStageMissionDone(mission: StageMission, stats: EggyActionStats): boolean {
   if (mission.stat === 'coins') {
@@ -396,74 +579,120 @@ export function getStageMissionProgressText(mission: StageMission, stats: EggyAc
   return `⚽ ${stats.goals}/${Math.max(1, stats.totalGoals)}・🪙 ${stats.coins}/${stats.totalCoins}`;
 }
 
-/** 依「科目 × 章節順序 × 難度 × 是否魔王關」動態解析蛋仔派對玩法與精緻美術佈景 */
+/** 依教材單元解析真正的專屬路線與對應玩法；難度只改變速度、跳躍與平台容錯。 */
 export function resolveEggyStageConfig(
   subjectId: SubjectId,
   unitOrder = 1,
   difficulty: DifficultyLevel | 'full' | 'boss' | 'mock' = 'full',
   isBoss = false
 ): EggyStageConfig {
-  const stageCounts: Record<SubjectId, number> = { chinese: 6, english: 6, math: 6, social: 5, science: 6 };
-  const stageCount = stageCounts[subjectId];
-  const safeOrder = (((Math.max(1, unitOrder || 1) - 1) % stageCount) + 1);
-  const chapter = CHAPTER_MATRIX[subjectId]?.[safeOrder] || CHAPTER_MATRIX.math[1];
+  const safeIndex = Math.max(0, Math.min(WORLD_PROFILES[subjectId].length - 1, Math.floor(unitOrder || 1) - 1));
+  const chapterOrder = ((safeIndex % 6) + 1);
+  const chapter = CHAPTER_MATRIX[subjectId]?.[chapterOrder] || CHAPTER_MATRIX.math[1];
+  const worldProfile = isBoss || difficulty === 'boss'
+    ? BOSS_WORLD_PROFILES[subjectId]
+    : WORLD_PROFILES[subjectId][safeIndex] || WORLD_PROFILES[subjectId][0];
+  const palette = isBoss || difficulty === 'boss'
+    ? WORLD_PALETTES[worldProfile.paletteIndex] || chapter.palette
+    : chapter.palette;
+  const subjectOffset: Record<SubjectId, number> = { chinese: 0, english: 10, math: 17, social: 30, science: 36 };
+  const courseCode = subjectOffset[subjectId] + safeIndex;
 
   if (isBoss || difficulty === 'boss') {
     const meta = MECHANIC_META.boss_colosseum;
     return {
-      stageName: `${chapter.stageName}・魔王皇冠總決賽`,
+      sceneId: worldProfile.sceneId,
+      stageName: worldProfile.stageName,
       mechanic: 'boss_colosseum',
-      mechanicLabel: meta.label,
+      mechanicLabel: subjectId === 'chinese' ? '墨龍墨火・多重旋槳閃避擂台'
+        : subjectId === 'english' ? '寶藏艦隊・甲板輸送帶競技場'
+          : subjectId === 'math' ? '幾何巨像・三環旋臂競技場'
+            : subjectId === 'social' ? '正義天秤・議事碰碰柱擂台'
+              : '磁力反應爐・磁暴旋臂競技場',
       mechanicEmoji: meta.emoji,
-      gameplayTip: meta.tip,
+      gameplayTip: subjectId === 'chinese' ? '閃避三層交錯旋槳，踩上墨火彈床後穿過墨龍核心區'
+        : subjectId === 'english' ? '在甲板的四向輸送帶上調整方向，抓準旋槳空檔抵達寶藏核心'
+          : subjectId === 'math' ? '觀察三層不同半徑的旋臂節奏，繞行幾何環道並避開彈射柱'
+            : subjectId === 'social' ? '在議事環場中避開多座碰碰柱，利用側向輸送帶切換安全區'
+              : '穿越磁暴旋臂與三向輸送帶，避開環形磁力柱並利用彈床突破外圈',
       layoutStyle: 'circular_turntable',
+      modeVariant: 'boss',
+      courseForm: 'double-loop',
+      courseCode,
       decorTheme: 'bossCrown',
-      palette: {
-        skyBg: '#FFD9E8',
-        fogColor: '#FFEBF3',
-        floorMain: '#FFF7E6',
-        floorAlt: chapter.palette.floorAlt,
-        trimNeon: '#FFD23F',
-        accent: '#FF4F7B',
-        carpet: '#FF5C8A',
-      },
+      palette,
       obstacleSpeed: 1.45,
       platformWidthScale: 1.0,
       bouncePower: 11.2,
-      hasConveyors: true,
+      hasConveyors: subjectId === 'english' || subjectId === 'social' || subjectId === 'science',
       hasSweepers: true,
       hasElevators: false,
       hasBumpers: true,
-      hasMemoryTiles: true,
+      hasMemoryTiles: false,
     };
   }
 
+  const design = COURSE_DESIGNS[subjectId][safeIndex] || COURSE_DESIGNS[subjectId][0];
   const diffKey: DifficultyLevel | 'full' = difficulty === 'mock' ? 'full' : difficulty;
-  const mechanic = chapter.mechanicsByDiff[diffKey] || 'bounce_rush';
-  const layoutStyle = chapter.layoutByDiff[diffKey] || 'candy_race';
-  const meta = MECHANIC_META[mechanic];
-
-  // 難易度明確影響關卡機關速度、平台寬度、彈力強度與複合障礙數量
   const isBasic = diffKey === 'basic';
   const isInter = diffKey === 'intermediate';
   const isChal = diffKey === 'challenge';
+  const mechanicPool: Exclude<EggyMechanicType, 'boss_colosseum'>[] = [
+    'bounce_rush', 'conveyor_factory', 'sweeper_arena', 'memory_tiles', 'sky_elevators', 'pinball_bumper',
+  ];
+  // 每個單元依自己的 courseCode 旋轉六種玩法：基礎／進階／挑戰各用不同主玩法，
+  // 全單元 20 題則使用剩餘三種玩法輪替，避免只是把單一關卡延長成 20 題。
+  const mechanicOffset = (courseCode * 5 + 1) % mechanicPool.length;
+  const pickMechanic = (offset: number) => mechanicPool[(mechanicOffset + offset) % mechanicPool.length];
+  const modeMechanics: Record<DifficultyLevel, EggyMechanicType> = {
+    basic: pickMechanic(0),
+    intermediate: pickMechanic(2),
+    challenge: pickMechanic(4),
+  };
+  const mechanicSequence: EggyMechanicType[] = diffKey === 'full'
+    ? [pickMechanic(1), pickMechanic(3), pickMechanic(5)]
+    : [modeMechanics[diffKey]];
+  const primaryMechanic = mechanicSequence[0];
+  const mechanicMeta = MECHANIC_META[primaryMechanic];
+  const modeLabel = diffKey === 'full'
+    ? '三段混合機關・20 題連戰'
+    : mechanicMeta.label;
+  const modeEmoji = diffKey === 'full' ? '🔀' : mechanicMeta.emoji;
+  const modeTip = diffKey === 'full'
+    ? `20 題分三段輪替：${mechanicSequence.map((item) => MECHANIC_META[item].label).join(' → ')}。每段會切換對應機關與路線節奏，完成整段連戰。`
+    : mechanicMeta.tip;
+  const formPool: EggyCourseForm[] = ['serpentine', 'spiral', 'orbit', 'zigzag', 'switchback', 'ribbon', 'staircase', 'grid', 'maze', 'fan', 'helix', 'crescent', 'branch', 'wave', 'double-loop', 'stepping-stones'];
+  const formOffset = diffKey === 'basic' ? 0 : diffKey === 'intermediate' ? 5 : diffKey === 'challenge' ? 10 : 3;
+  const courseForm = formPool[(courseCode * 3 + formOffset) % formPool.length];
+  // 模式決定整張賽道的場景架構，而不只決定機關；同一單元切換模式時會看到不同舞台。
+  const layoutByMode: Record<Exclude<EggyModeVariant, 'boss'>, EggyLayoutStyle> = {
+    basic: 'candy_race',
+    intermediate: 'island_zigzag',
+    challenge: 'hex_survival',
+    full: 'circular_turntable',
+  };
 
   return {
-    stageName: chapter.stageName,
-    mechanic,
-    mechanicLabel: meta.label,
-    mechanicEmoji: meta.emoji,
-    gameplayTip: meta.tip,
-    layoutStyle,
+    sceneId: worldProfile.sceneId,
+    stageName: worldProfile.stageName,
+    mechanic: primaryMechanic,
+    mechanicSequence,
+    mechanicLabel: `${design.label.split('｜')[0]}｜${modeLabel}`,
+    mechanicEmoji: modeEmoji,
+    gameplayTip: modeTip,
+    layoutStyle: layoutByMode[diffKey],
+    modeVariant: diffKey,
+    courseForm,
+    courseCode,
     decorTheme: chapter.decorTheme,
-    palette: chapter.palette,
-    obstacleSpeed: isBasic ? 0.72 : isInter ? 1.15 : isChal ? 1.65 : 1.2,
-    platformWidthScale: isBasic ? 1.18 : isInter ? 1.0 : isChal ? 0.86 : 1.0,
-    bouncePower: isBasic ? 9.5 : isInter ? 10.6 : isChal ? 11.5 : 10.5,
-    hasConveyors: mechanic === 'conveyor_factory' || (diffKey === 'full'),
-    hasSweepers: mechanic === 'sweeper_arena' || (isChal && mechanic !== 'memory_tiles'),
-    hasElevators: mechanic === 'sky_elevators' || (isInter && layoutStyle === 'island_zigzag'),
-    hasBumpers: mechanic === 'pinball_bumper' || isChal,
-    hasMemoryTiles: mechanic === 'memory_tiles',
+    palette,
+    obstacleSpeed: isBasic ? 0.72 : isInter ? 1.12 : isChal ? 1.55 : 1.0,
+    platformWidthScale: isBasic ? 1.16 : isInter ? 1.0 : isChal ? 0.88 : 1.0,
+    bouncePower: isBasic ? 9.5 : isInter ? 10.4 : isChal ? 11.2 : 10.2,
+    hasConveyors: mechanicSequence.includes('conveyor_factory'),
+    hasSweepers: mechanicSequence.includes('sweeper_arena'),
+    hasElevators: mechanicSequence.includes('sky_elevators'),
+    hasBumpers: mechanicSequence.includes('pinball_bumper'),
+    hasMemoryTiles: mechanicSequence.includes('memory_tiles'),
   };
 }

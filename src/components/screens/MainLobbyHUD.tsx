@@ -18,7 +18,9 @@ export const MainLobbyHUD: React.FC = () => {
   const {
     save,
     achievements,
+    titles,
     dailyTaskTemplates,
+    weeklyTaskTemplates,
     nearbyTarget,
     setModal,
     setScreen,
@@ -29,6 +31,8 @@ export const MainLobbyHUD: React.FC = () => {
   if (!save) return null;
 
   const xpPct = Math.min(100, Math.round((save.profile.xp / Math.max(1, save.profile.xpToNext)) * 100));
+  const equippedTitle = titles.find((title) => title.id === save.equippedTitleId);
+
 
   // 檢查是否有可領取或未完成的每日任務（決定每日任務按鈕紅點驚嘆號）
   const hasDailyAlert = save.dailyTaskState.tasks.some((t) => {
@@ -37,10 +41,14 @@ export const MainLobbyHUD: React.FC = () => {
     const ready = tpl ? t.progress >= tpl.target || noWrong : false;
     return !t.claimed && (ready || t.progress === 0);
   });
+  const hasWeeklyAlert = save.weeklyTaskState.tasks.some((state) => {
+    const template = weeklyTaskTemplates.find((task) => task.id === state.templateId);
+    return Boolean(template && !state.claimed && state.progress >= template.target);
+  });
 
-  // 檢查是否有可領取成就獎勵
+  // 檢查是否有可領取成就獎勵（科目型成就必須帶入 subjectId）。
   const hasClaimableAchievement = achievements.some(
-    (a) => !save.claimedAchievements.includes(a.id) && computeAchievementProgress(save, a.metric) >= a.target
+    (a) => !save.claimedAchievements.includes(a.id) && computeAchievementProgress(save, a.metric, a.subjectId) >= a.target
   );
 
   // 待複習錯題數
@@ -84,65 +92,67 @@ export const MainLobbyHUD: React.FC = () => {
               SoundService.playClick();
               setModal('profile');
             }}
-            className="flex items-center mt-1 md:mt-2 group cursor-pointer text-left"
+            className="relative mt-1 md:mt-2 group flex items-center gap-2 rounded-[26px] border-[3px] bg-gradient-to-br from-[#314779] via-[#1C315E] to-[#17264B] p-1.5 pr-4 text-left shadow-[0_7px_18px_rgba(20,30,70,0.38)] hover:scale-[1.025] transition"
+            style={{
+              borderColor: equippedTitle?.visual?.accentColor || '#F3C66D',
+              boxShadow: `0 0 0 2px rgba(255,255,255,.78), 0 5px 20px ${equippedTitle?.visual?.glowColor || '#F3C66D'}66, 0 8px 18px rgba(20,30,70,.32)`,
+            }}
           >
-            <div className="relative z-10 w-13 h-13 md:w-14 md:h-14 rounded-full bg-gradient-to-b from-[#FFF6D6] to-[#F2C36B] p-1 border-2 border-white shadow-[0_4px_12px_rgba(20,30,70,0.35)] group-hover:scale-105 transition">
-              <div className="w-full h-full rounded-full bg-[#BCE4FF] overflow-hidden flex items-center justify-center">
-                <HeroBeanPortrait bodyColor={save.profile.appearance.bodyColor} className="w-12 h-12" />
-              </div>
-            </div>
-            <div className="navy-pill -ml-4 pl-6 pr-4 py-1.5 rounded-r-full rounded-l-xl min-w-[162px] md:min-w-[186px]">
-              <div className="flex items-center justify-between gap-2">
-                <span className="text-base md:text-lg font-black text-white truncate max-w-[115px]">
-                  {save.profile.name}
+            <span className="relative z-10 w-14 h-14 md:w-[62px] md:h-[62px] shrink-0 rounded-full bg-gradient-to-b from-[#FFF6D6] to-[#F2C36B] p-1 border-2 border-white shadow-[0_4px_12px_rgba(20,30,70,0.35)]">
+              <span className="block w-full h-full rounded-full bg-[#BCE4FF] overflow-hidden">
+                <HeroBeanPortrait bodyColor={save.profile.appearance.bodyColor} className="w-full h-full" />
+              </span>
+            </span>
+            <span className="min-w-[190px] md:min-w-[220px] max-w-[300px] py-0.5">
+              <span className="block text-base md:text-lg font-black leading-tight text-white truncate drop-shadow-sm">{save.profile.name}</span>
+              {equippedTitle ? (
+                <span className="mt-0.5 block max-w-full truncate text-[11px] md:text-xs font-black leading-tight text-[#FFE59A] drop-shadow-[0_1px_2px_rgba(0,0,0,.65)]">
+                  {equippedTitle.emblem} {equippedTitle.name}
                 </span>
-              </div>
-              <div className="flex items-center gap-2 mt-0.5">
-                <span className="text-xs font-black text-[#FFE066]">Lv.{save.profile.level}</span>
-                <div className="flex-1 h-2.5 rounded-full bg-[#152248] border border-white/25 overflow-hidden p-[1px]">
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-[#FF9C1A] via-[#FFD136] to-[#FFF59E] transition-all duration-300"
-                    style={{ width: `${Math.max(8, xpPct)}%` }}
-                  />
-                </div>
-              </div>
-            </div>
+              ) : (
+                <span className="mt-0.5 block text-[10px] font-bold text-slate-200">尚未裝備頭銜</span>
+              )}
+              <span className="mt-1 flex items-center gap-2">
+                <span className="text-xs font-black text-[#FFE066] shrink-0">Lv.{save.profile.level}</span>
+                <span className="flex-1 h-2.5 rounded-full bg-[#101C3C] border border-white/30 overflow-hidden p-[1px]">
+                  <span className="block h-full rounded-full bg-gradient-to-r from-[#FF9C1A] via-[#FFD136] to-[#FFF59E] transition-all duration-300" style={{ width: `${Math.max(8, xpPct)}%` }} />
+                </span>
+              </span>
+            </span>
           </button>
         </div>
 
         {/* 右上角：星星、金幣與設定鈕 */}
-        <div className="flex items-center gap-2.5 md:gap-3.5 mt-1 pointer-events-auto">
-          {/* 星星總數 */}
-          <button
-            onClick={() => {
-              SoundService.playClick();
-              setModal('learningCenter');
-            }}
-            title="點擊查看學習進度中心"
-            className="relative flex items-center cursor-pointer hover:scale-105 transition"
+        <div className="flex items-center gap-2.5 md:gap-3.5 mt-1 pointer-events-auto" aria-label="冒險者資源狀態">
+          {/* 星星狀態卡：與玩家資料膠囊使用相同的立體外框層次 */}
+          <div
+            role="status"
+            aria-label={`星星 ${save.profile.stars}`}
+            className="pointer-events-none flex items-center gap-2.5 rounded-2xl border-2 border-white/90 bg-gradient-to-br from-[#36558D] via-[#263F70] to-[#1C315E] px-3 py-2.5 shadow-[0_5px_14px_rgba(20,30,70,.32)] select-none"
           >
-            <GlossyStarIcon className="relative z-10 w-8 h-8 md:w-9 md:h-9 -mr-3.5" />
-            <div className="navy-pill pl-5 pr-3.5 py-1 rounded-full min-w-[74px] md:min-w-[88px] text-center">
-              <span className="text-sm md:text-lg font-black text-white tracking-wide">{save.profile.stars}</span>
-            </div>
-          </button>
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#FFE9A2] bg-gradient-to-br from-[#FFF9D8] to-[#F5C65E] shadow-inner">
+              <GlossyStarIcon className="w-7 h-7" />
+            </span>
+            <span className="min-w-[42px] text-left leading-tight">
+              <span className="block text-xs md:text-sm font-black text-blue-100">星星</span>
+              <span className="block text-xl md:text-2xl font-black text-white tracking-wide tabular-nums">{save.profile.stars}</span>
+            </span>
+          </div>
 
-          {/* 金幣總數 */}
-          <button
-            onClick={() => {
-              SoundService.playClick();
-              setModal('backpack');
-            }}
-            title="點擊開啟背包與商店換裝"
-            className="relative flex items-center cursor-pointer hover:scale-105 transition"
+          {/* 金幣狀態卡：獨立顯示名稱與數量，視覺上與角色狀態一致 */}
+          <div
+            role="status"
+            aria-label={`金幣 ${save.profile.coins.toLocaleString()}`}
+            className="pointer-events-none flex items-center gap-2.5 rounded-2xl border-2 border-white/90 bg-gradient-to-br from-[#36558D] via-[#263F70] to-[#1C315E] px-3 py-2.5 shadow-[0_5px_14px_rgba(20,30,70,.32)] select-none"
           >
-            <GlossyCoinIcon className="relative z-10 w-8 h-8 md:w-9 md:h-9 -mr-3.5" />
-            <div className="navy-pill pl-5 pr-3.5 py-1 rounded-full min-w-[88px] md:min-w-[106px] text-center">
-              <span className="text-sm md:text-lg font-black text-white tracking-wide">
-                {save.profile.coins.toLocaleString()}
-              </span>
-            </div>
-          </button>
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#FFE9A2] bg-gradient-to-br from-[#FFF9D8] to-[#F5C65E] shadow-inner">
+              <GlossyCoinIcon className="w-7 h-7" />
+            </span>
+            <span className="min-w-[72px] text-left leading-tight">
+              <span className="block text-xs md:text-sm font-black text-blue-100">金幣</span>
+              <span className="block text-xl md:text-2xl font-black text-white tracking-wide tabular-nums">{save.profile.coins.toLocaleString()}</span>
+            </span>
+          </div>
 
           {/* 設定齒輪按鈕 */}
           <button
@@ -168,8 +178,8 @@ export const MainLobbyHUD: React.FC = () => {
           className="cream-pill relative flex items-center gap-3 pl-3.5 pr-5 py-2.5 rounded-full min-w-[162px] md:min-w-[176px] cursor-pointer tracking-wide"
         >
           <MenuPillIcon kind="tasks" className="w-8 h-8 shrink-0" />
-          <span className="text-base md:text-lg font-black text-[#4B2C08]">每日任務</span>
-          {hasDailyAlert && (
+          <span className="text-base md:text-lg font-black text-[#4B2C08]">任務中心</span>
+          {(hasDailyAlert || hasWeeklyAlert) && (
             <span className="absolute -top-1.5 -right-1 w-6 h-6 rounded-full bg-[#FF4557] border-2 border-white text-white text-xs font-black flex items-center justify-center shadow">
               !
             </span>

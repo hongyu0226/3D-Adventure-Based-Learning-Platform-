@@ -6,6 +6,7 @@ import {
   SubjectId,
   SubjectInfo,
   UnitInfo,
+  WeeklyTaskTemplate,
 } from '../types/learniverse';
 import { validateQuestionsPayload, validateSubjectsPayload, validateUnitsPayload } from './JsonValidator';
 
@@ -34,6 +35,7 @@ class ContentLoaderService {
   private rewardsCache: RewardCatalogItem[] | null = null;
   private achievementsCache: AchievementDef[] | null = null;
   private dailyTasksCache: DailyTaskTemplate[] | null = null;
+  private weeklyTasksCache: WeeklyTaskTemplate[] | null = null;
   private levelConfigCache: LevelConfigData | null = null;
   private gameModesCache: GameModeMeta[] | null = null;
 
@@ -132,6 +134,13 @@ class ContentLoaderService {
     if (this.dailyTasksCache) return this.dailyTasksCache;
     const data = await this.fetchJson<DailyTaskTemplate[]>('data/daily-tasks.json');
     this.dailyTasksCache = data;
+    return data;
+  }
+
+  async loadWeeklyTasks(): Promise<WeeklyTaskTemplate[]> {
+    if (this.weeklyTasksCache) return this.weeklyTasksCache;
+    const data = await this.fetchJson<WeeklyTaskTemplate[]>('data/weekly-tasks.json');
+    this.weeklyTasksCache = data;
     return data;
   }
 

@@ -4,10 +4,11 @@ import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { GlossyCoinIcon, GlossyStarIcon, HeroBeanPortrait } from '../ui/MascotIllustrations';
+import { TitleInsignia } from '../ui/TitleInsignia';
 
 // 個人檔案彈窗（顯示角色等級、累積獎盃收藏，並提供快捷前往背包換裝、個人島嶼與切換本機檔案）
 export const ProfileModal: React.FC = () => {
-  const { save, setModal, setScreen, updateProfileName, switchProfileScreen } = useGame();
+  const { save, titles, setModal, setScreen, updateProfileName, switchProfileScreen } = useGame();
   const [editing, setEditing] = useState(false);
   const [draftName, setDraftName] = useState(save?.profile.name || '');
 
@@ -15,6 +16,7 @@ export const ProfileModal: React.FC = () => {
 
   const xpPct = Math.min(100, Math.round((save.profile.xp / Math.max(1, save.profile.xpToNext)) * 100));
   const trophyCount = save.inventoryIds.filter((id) => id.startsWith('trophy_')).length;
+  const equippedTitle = titles.find((title) => title.id === save.equippedTitleId);
 
   return (
     <CartoonModal
@@ -57,6 +59,15 @@ export const ProfileModal: React.FC = () => {
               </div>
             )}
 
+            <button
+              type="button"
+              onClick={() => setModal('achievements')}
+              className="inline-flex max-w-full items-center gap-1 rounded-full border border-violet-200 bg-violet-50 px-3 py-1 text-xs font-black text-violet-800"
+              title="前往成就館收藏與切換頭銜"
+            >
+              {equippedTitle ? <TitleInsignia title={equippedTitle} compact /> : '🏷️ 尚未裝備頭銜'}
+              <span className="opacity-70">・切換</span>
+            </button>
             <div className="flex items-center gap-2">
               <span className="px-2.5 py-0.5 rounded-full bg-[#3A569E] text-white text-xs font-black">
                 Lv.{save.profile.level}

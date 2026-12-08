@@ -16,12 +16,18 @@ import {
   CandyAirship3D,
   ClocktowerBuilding3D,
   CrystalGardenLamp3D,
-  FairyOakTree3D,
-  GrandStarCastle3D,
   ObservatoryDomeBuilding3D,
   SakuraTree3D,
   WaterfallSkyIsland3D,
 } from './FairytaleBuildings3D';
+
+const SUBJECT_BIOMES: Record<SubjectId, { sky: string; fog: string; ground: string; accent: string; secondary: string }> = {
+  chinese: { sky: '#F6C8D8', fog: '#FCE7EF', ground: '#F3D9C2', accent: '#D95A7A', secondary: '#F3B64B' },
+  english: { sky: '#9CD8F7', fog: '#DDF4FF', ground: '#E8DCC5', accent: '#3E8FE8', secondary: '#FFD45C' },
+  math: { sky: '#BFCBFF', fog: '#E9ECFF', ground: '#E9E4FA', accent: '#8D6DE8', secondary: '#FFD45C' },
+  social: { sky: '#BDE8C5', fog: '#E9F8E8', ground: '#E7E0C9', accent: '#48A76D', secondary: '#4D98D9' },
+  science: { sky: '#A8E7ED', fog: '#E2FAFB', ground: '#DCE8F4', accent: '#438DCB', secondary: '#A27AE6' },
+};
 
 // 各科目專屬 3D 主題地標佈景
 const SubjectLandmarks: React.FC<{ subjectId: SubjectId }> = ({ subjectId }) => {
@@ -172,6 +178,143 @@ const SubjectLandmarks: React.FC<{ subjectId: SubjectId }> = ({ subjectId }) => 
           <meshStandardMaterial color="#FF5252" emissive="#FF3333" emissiveIntensity={0.4} />
         </mesh>
       </group>
+    </group>
+  );
+};
+
+/** 五科採用不同地貌語彙與大型環境道具，不再共用同一圈櫻花樹、綠樹與飛空艇。 */
+const SubjectBiomeDecor: React.FC<{ subjectId: SubjectId }> = ({ subjectId }) => {
+  const palette = SUBJECT_BIOMES[subjectId];
+  if (subjectId === 'chinese') {
+    return (
+      <group>
+        <SakuraTree3D position={[-9.3, 0, -2.6]} scale={0.9} />
+        <SakuraTree3D position={[9.3, 0, 3.5]} scale={0.78} />
+        <WaterfallSkyIsland3D position={[-15.5, 5.2, -11.5]} scale={0.86} phase={0.5} withTower />
+        <WaterfallSkyIsland3D position={[15.5, 5.8, -11.5]} scale={0.82} phase={2.2} withTower={false} />
+        {[-5.4, 5.4].map((x) => (
+          <group key={x} position={[x, 0.25, 5.0]} rotation={[0, x < 0 ? 0.2 : -0.2, 0]}>
+            <mesh position={[0, 1.15, 0]} rotation={[0, 0, -0.34]} castShadow>
+              <capsuleGeometry args={[0.18, 2.8, 6, 12]} />
+              <meshStandardMaterial color="#8C4D33" roughness={0.65} />
+            </mesh>
+            <mesh position={[0, 2.75, 0]} rotation={[Math.PI / 2, 0, 0]}>
+              <torusGeometry args={[0.68, 0.07, 8, 24]} />
+              <meshStandardMaterial color={palette.secondary} emissive={palette.secondary} emissiveIntensity={0.25} />
+            </mesh>
+          </group>
+        ))}
+      </group>
+    );
+  }
+  if (subjectId === 'english') {
+    return (
+      <group>
+        <CandyAirship3D position={[10.5, 7.6, -12.5]} scale={0.82} />
+        <WaterfallSkyIsland3D position={[-15.2, 4.4, -12.2]} scale={0.72} phase={1.4} withTower={false} />
+        {[-7.2, -2.4, 2.4, 7.2].map((x, i) => (
+          <group key={x} position={[x, 0, -6.5 - (i % 2) * 1.2]}>
+            <mesh position={[0, 1.05, 0]} castShadow>
+              <boxGeometry args={[1.25, 2.1, 1.05]} />
+              <meshStandardMaterial color={i % 2 ? '#5C9FE8' : '#F3A8C2'} roughness={0.42} />
+            </mesh>
+            <mesh position={[0, 2.2, 0]}>
+              <octahedronGeometry args={[0.48, 0]} />
+              <meshStandardMaterial color={palette.secondary} emissive={palette.secondary} emissiveIntensity={0.34} />
+            </mesh>
+            <mesh position={[0, 0.2, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+              <ringGeometry args={[0.72, 0.9, 24]} />
+              <meshStandardMaterial color={palette.accent} emissive={palette.accent} emissiveIntensity={0.28} />
+            </mesh>
+          </group>
+        ))}
+      </group>
+    );
+  }
+  if (subjectId === 'math') {
+    return (
+      <group>
+        {[-7.5, 7.5].map((x, i) => (
+          <group key={x} position={[x, 0, -5.5]}>
+            <mesh position={[0, 2.0, 0]} castShadow>
+              <octahedronGeometry args={[1.4, 1]} />
+              <meshStandardMaterial color={i ? '#65C9F5' : '#9C7AF0'} metalness={0.18} roughness={0.25} />
+            </mesh>
+            <mesh position={[0, 2.0, 0]} rotation={[0.5, 0, 0.3]}>
+              <torusGeometry args={[2.0, 0.09, 10, 48]} />
+              <meshStandardMaterial color={palette.secondary} emissive={palette.secondary} emissiveIntensity={0.45} />
+            </mesh>
+            <mesh position={[0, 2.0, 0]} rotation={[1.1, 0.4, 0]}>
+              <torusGeometry args={[2.35, 0.065, 10, 48]} />
+              <meshStandardMaterial color={palette.accent} emissive={palette.accent} emissiveIntensity={0.36} />
+            </mesh>
+          </group>
+        ))}
+        {[-5, 0, 5].map((x, i) => (
+          <mesh key={x} position={[x, 0.7 + (i % 2) * 0.45, 6.2]} rotation={[0, 0, i % 2 ? 0.2 : -0.2]}>
+            <boxGeometry args={[1.1, 1.1, 1.1]} />
+            <meshStandardMaterial color={i === 1 ? '#FFD45C' : '#8C7BE8'} roughness={0.32} metalness={0.16} />
+          </mesh>
+        ))}
+      </group>
+    );
+  }
+  if (subjectId === 'social') {
+    return (
+      <group>
+        {[-7.2, 7.2].map((x, i) => (
+          <group key={x} position={[x, 0, -6.3]}>
+            <mesh position={[0, 2.35, 0]} castShadow>
+              <cylinderGeometry args={[0.16, 0.22, 4.7, 12]} />
+              <meshStandardMaterial color="#E8E0C9" />
+            </mesh>
+            <group position={[0, 4.65, 0]}>
+              {[0, 1, 2].map((blade) => (
+                <mesh key={blade} position={[Math.cos(blade * Math.PI * 2 / 3) * 0.68, Math.sin(blade * Math.PI * 2 / 3) * 0.68, 0]} rotation={[0, 0, -blade * Math.PI * 2 / 3]}>
+                  <boxGeometry args={[1.25, 0.22, 0.12]} />
+                  <meshStandardMaterial color={i ? '#69B97B' : '#4D9BD8'} />
+                </mesh>
+              ))}
+              <mesh><sphereGeometry args={[0.3, 16, 16]} /><meshStandardMaterial color={palette.secondary} /></mesh>
+            </group>
+          </group>
+        ))}
+        {[-5.6, 5.6].map((x) => (
+          <group key={x} position={[x, 0, 4.8]}>
+            <mesh position={[0, 1.2, 0]} castShadow>
+              <boxGeometry args={[2.2, 2.4, 1.7]} />
+              <meshStandardMaterial color="#E9E0C9" roughness={0.8} />
+            </mesh>
+            <mesh position={[0, 2.55, 0]}>
+              <coneGeometry args={[1.5, 0.65, 4]} />
+              <meshStandardMaterial color={palette.accent} />
+            </mesh>
+          </group>
+        ))}
+      </group>
+    );
+  }
+  return (
+    <group>
+      {[-7, 7].map((x, i) => (
+        <group key={x} position={[x, 0, -5.8]}>
+          <mesh position={[0, 1.8, 0]} castShadow>
+            <cylinderGeometry args={[0.82, 1.05, 3.6, 18]} />
+            <meshStandardMaterial color="#839BB7" metalness={0.34} roughness={0.35} />
+          </mesh>
+          {[0, 1, 2, 3].map((ring) => (
+            <mesh key={ring} position={[0, 0.55 + ring * 0.82, 0]} rotation={[Math.PI / 2, 0, 0]}>
+              <torusGeometry args={[1.2 + ring * 0.08, 0.095, 10, 32]} />
+              <meshStandardMaterial color={i ? '#A77BEA' : '#52D7E7'} emissive={i ? '#8A5DCE' : '#28B8D5'} emissiveIntensity={0.55} />
+            </mesh>
+          ))}
+        </group>
+      ))}
+      <mesh position={[0, 5.6, -10.5]}>
+        <icosahedronGeometry args={[1.1, 1]} />
+        <meshStandardMaterial color={palette.secondary} emissive={palette.secondary} emissiveIntensity={0.6} metalness={0.22} />
+      </mesh>
+      <Sparkles count={36} scale={[14, 8, 12]} size={3.2} speed={0.45} color={palette.accent} position={[0, 3.4, -7]} />
     </group>
   );
 };
@@ -405,46 +548,137 @@ export const SubjectWorldScene: React.FC<{
       <Canvas fallback={<WebGLFallback sceneName="科目世界" />} gl={{ antialias: false, powerPreference: 'default' }} onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save.settings.graphicsQuality !== 'low'} dpr={save.settings.graphicsQuality === 'high' ? [1, 2] : save.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 3.8, 10.6], fov: 46 }}>
         <GraphicsQualityController quality={save.settings.graphicsQuality} />
         <ResponsivePerspectiveCamera baseFov={46} />
-        <color attach="background" args={['#88CEFF']} />
-        <fog attach="fog" args={['#D6EEFF', 28, 78]} />
+        <color attach="background" args={[SUBJECT_BIOMES[subject.id].sky]} />
+        <fog attach="fog" args={[SUBJECT_BIOMES[subject.id].fog, 28, 78]} />
         <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
         {/* 補足角色在科目場景中的環境填光，避免切場景後標準材質顯得過暗 */}
         <ambientLight intensity={0.55} color="#FFFDF5" />
-        <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
         <directionalLight position={[12, 22, 14]} intensity={1.35} color="#FFF7DC" castShadow />
 
         <Suspense fallback={null}>
-          {/* 科目浮空島地面（搭配參考圖櫻花樹、綠樹、瀑布浮島、飛空艇與蛋仔彈床） */}
-          <mesh position={[0, -0.5, 0]} receiveShadow>
-            <cylinderGeometry args={[12.5, 10, 1.0, 42]} />
-            <meshStandardMaterial color="#FAF0DA" roughness={0.8} />
-          </mesh>
-          <mesh position={[0, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
-            <ringGeometry args={[8.5, 11.8, 42]} />
-            <meshStandardMaterial color={subject.accentColor} />
-          </mesh>
+          {/* 五科使用不同島型／城市地貌，地面輪廓不再全部相同。 */}
+          {subject.id === 'chinese' && (
+            <group>
+              <mesh position={[0, -0.5, 0]} receiveShadow>
+                <cylinderGeometry args={[12.5, 10.8, 1.0, 12]} />
+                <meshStandardMaterial color={SUBJECT_BIOMES.chinese.ground} roughness={0.82} />
+              </mesh>
+              <mesh position={[0, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+                <ringGeometry args={[8.5, 11.7, 48]} />
+                <meshStandardMaterial color="#D77A92" />
+              </mesh>
+            </group>
+          )}
+          {subject.id === 'english' && (
+            <group>
+              <mesh position={[0, -0.55, 0]} receiveShadow>
+                <cylinderGeometry args={[13.2, 11.8, 1.1, 40]} />
+                <meshStandardMaterial color={SUBJECT_BIOMES.english.ground} roughness={0.72} />
+              </mesh>
+              <mesh position={[0, -0.12, 7.6]} rotation={[-0.08, 0, 0]} receiveShadow>
+                <boxGeometry args={[11.5, 0.32, 4.3]} />
+                <meshStandardMaterial color="#B98C5D" roughness={0.7} />
+              </mesh>
+              <mesh position={[0, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+                <ringGeometry args={[8.5, 11.8, 48]} />
+                <meshStandardMaterial color="#5CB8E6" />
+              </mesh>
+            </group>
+          )}
+          {subject.id === 'math' && (
+            <group>
+              <mesh position={[0, -0.5, 0]} receiveShadow>
+                <cylinderGeometry args={[13, 13.8, 1.0, 8]} />
+                <meshStandardMaterial color={SUBJECT_BIOMES.math.ground} roughness={0.48} metalness={0.08} />
+              </mesh>
+              {[8.7, 10.4, 12.0].map((r, i) => (
+                <mesh key={r} position={[0, 0.04 + i * 0.012, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+                  <ringGeometry args={[r, r + 0.12, 8]} />
+                  <meshStandardMaterial color={i === 1 ? '#FFD45C' : '#8D6DE8'} emissive={i === 1 ? '#DFAE2F' : '#6648C5'} emissiveIntensity={0.28} />
+                </mesh>
+              ))}
+            </group>
+          )}
+          {subject.id === 'social' && (
+            <group>
+              <mesh position={[0, -0.5, 0]} receiveShadow>
+                <boxGeometry args={[23.5, 1.0, 22.5]} />
+                <meshStandardMaterial color={SUBJECT_BIOMES.social.ground} roughness={0.86} />
+              </mesh>
+              <mesh position={[0, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+                <ringGeometry args={[8.3, 8.9, 4]} />
+                <meshStandardMaterial color="#65B57A" />
+              </mesh>
+              <mesh position={[0, 0.04, 0]} receiveShadow>
+                <boxGeometry args={[2.2, 0.08, 20]} />
+                <meshStandardMaterial color="#C6B99B" />
+              </mesh>
+              <mesh position={[0, 0.045, 0]} receiveShadow>
+                <boxGeometry args={[22, 0.08, 2.2]} />
+                <meshStandardMaterial color="#C6B99B" />
+              </mesh>
+            </group>
+          )}
+          {subject.id === 'science' && (
+            <group>
+              <mesh position={[0, -0.5, 0]} receiveShadow>
+                <cylinderGeometry args={[12.8, 13.6, 1.0, 6]} />
+                <meshStandardMaterial color={SUBJECT_BIOMES.science.ground} roughness={0.5} metalness={0.12} />
+              </mesh>
+              {[8.1, 9.6, 11.2].map((r, i) => (
+                <mesh key={r} position={[0, 0.04 + i * 0.012, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+                  <ringGeometry args={[r, r + 0.1, 6]} />
+                  <meshStandardMaterial color={i % 2 ? '#A27AE6' : '#49C8DD'} emissive={i % 2 ? '#7C59C0' : '#2CA8BE'} emissiveIntensity={0.28} />
+                </mesh>
+              ))}
+            </group>
+          )}
 
-          {/* 依據各科目特色矗立參考圖夢幻地標大建築！ */}
+          {/* 每科地標建築的輪廓也分開：數學改成幾何觀測塔，社會改成議事廳。 */}
           {subject.id === 'chinese' && <BookAcademyBuilding3D position={[0, 0, -9.8]} scale={0.95} />}
           {subject.id === 'english' && <ClocktowerBuilding3D position={[0, 0, -9.8]} scale={0.98} />}
-          {subject.id === 'math' && <GrandStarCastle3D position={[0, 0, -13.5]} scale={0.62} />}
-          {subject.id === 'social' && <GrandStarCastle3D position={[0, 0, -13.5]} scale={0.6} />}
+          {subject.id === 'math' && <ObservatoryDomeBuilding3D position={[0, 0, -11.2]} scale={0.88} />}
+          {subject.id === 'social' && (
+            <group position={[0, 0, -10.8]}>
+              <mesh position={[0, 1.2, 0]} castShadow>
+                <boxGeometry args={[7.2, 2.5, 4.0]} />
+                <meshStandardMaterial color="#EDE3C9" roughness={0.8} />
+              </mesh>
+              {[-2.5, -0.85, 0.85, 2.5].map((x) => (
+                <mesh key={x} position={[x, 2.15, 1.3]} castShadow>
+                  <cylinderGeometry args={[0.3, 0.38, 2.0, 12]} />
+                  <meshStandardMaterial color="#F8F0DB" />
+                </mesh>
+              ))}
+              <mesh position={[0, 2.55, 0]}>
+                <coneGeometry args={[4.3, 1.1, 4]} />
+                <meshStandardMaterial color="#4B9E70" />
+              </mesh>
+            </group>
+          )}
           {subject.id === 'science' && <ObservatoryDomeBuilding3D position={[0, 0, -9.8]} scale={1.02} />}
 
-          {/* 環繞島嶼的櫻花樹、綠樹、水晶路燈與天空瀑布島 */}
-          <SakuraTree3D position={[-9.5, 0, -2.5]} scale={0.85} />
-          <FairyOakTree3D position={[9.5, 0, -2.5]} scale={0.85} />
-          <SakuraTree3D position={[-8.8, 0, 4.5]} scale={0.78} />
-          <FairyOakTree3D position={[8.8, 0, 4.5]} scale={0.78} />
-          <CrystalGardenLamp3D position={[-4.5, 0, 1.8]} />
-          <CrystalGardenLamp3D position={[4.5, 0, 1.8]} />
-          <EggyBouncePad position={[-5.2, 0.04, 4.4]} color="#FF78B4" />
-          <EggyBouncePad position={[5.2, 0.04, 4.4]} color="#5AD2FF" />
-
-          <WaterfallSkyIsland3D position={[-15.5, 5.2, -11.5]} scale={0.85} phase={0.5} withTower />
-          <WaterfallSkyIsland3D position={[15.5, 5.8, -11.5]} scale={0.85} phase={2.2} withTower={false} />
-          <CandyAirship3D position={[10.5, 7.6, -12.5]} scale={0.75} />
-
+          <SubjectBiomeDecor subjectId={subject.id} />
+          {subject.id === 'chinese' && (
+            <>
+              <CrystalGardenLamp3D position={[-4.5, 0, 1.8]} />
+              <CrystalGardenLamp3D position={[4.5, 0, 1.8]} />
+            </>
+          )}
+          {subject.id === 'english' && (
+            <>
+              <CrystalGardenLamp3D position={[-4.5, 0, 1.8]} />
+              <CrystalGardenLamp3D position={[4.5, 0, 1.8]} />
+            </>
+          )}
+          {subject.id === 'science' && (
+            <>
+              <CrystalGardenLamp3D position={[-4.5, 0, 1.8]} />
+              <CrystalGardenLamp3D position={[4.5, 0, 1.8]} />
+            </>
+          )}
+          <EggyBouncePad position={[-5.2, 0.04, 4.4]} color={SUBJECT_BIOMES[subject.id].accent} />
+          <EggyBouncePad position={[5.2, 0.04, 4.4]} color={SUBJECT_BIOMES[subject.id].secondary} />
           <SubjectLandmarks subjectId={subject.id} />
 
           {/* 科目關卡入口傳送拱門（附地面光圈與走入自動傳送） */}

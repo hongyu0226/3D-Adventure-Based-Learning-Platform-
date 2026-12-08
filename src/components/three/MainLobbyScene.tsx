@@ -9,7 +9,6 @@ import { CharacterAppearance, SubjectId, SubjectInfo } from '../../types/learniv
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { ChibiBeanMascot } from './ChibiBeanMascot';
-import { ResponsivePerspectiveCamera } from './ResponsivePerspectiveCamera';
 import { FloatingWoodenSign3D } from './FloatingWoodenSign3D';
 import { PlazaFloorMesh, FairytaleCastle, SkyWorldBackdrop, PlazaDecorations } from './MainLobbyDecorations';
 
@@ -273,6 +272,8 @@ const PlayerControllerAndCamera: React.FC<{
     const previousTouchAction = dom.style.touchAction;
     // 場景只允許單指旋轉；雙指縮放／捏合不交給鏡頭，避免誤觸造成 360 度亂轉。
     dom.style.touchAction = 'none';
+    const onWheel = (event: WheelEvent) => { event.preventDefault(); };
+    dom.addEventListener('wheel', onWheel, { passive: false });
     const onPointerDown = (e: PointerEvent) => {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
       if (activePointerId !== null) {
@@ -292,6 +293,7 @@ const PlayerControllerAndCamera: React.FC<{
       const dy = e.clientY - lastMouseRef.current.y;
       lastMouseRef.current = { x: e.clientX, y: e.clientY };
       // 提高觸控鏡頭靈敏度，並限制每一影格最大位移，避免突然甩動。
+      e.preventDefault();
       const sensitivity = e.pointerType === 'touch' ? 0.009 : 0.008;
       yawRef.current -= THREE.MathUtils.clamp(dx, -90, 90) * sensitivity;
       pitchRef.current = THREE.MathUtils.clamp(pitchRef.current + THREE.MathUtils.clamp(dy, -70, 70) * 0.006, 0.08, 0.65);
@@ -309,6 +311,7 @@ const PlayerControllerAndCamera: React.FC<{
     return () => {
       dom.style.touchAction = previousTouchAction;
       dom.removeEventListener('pointerdown', onPointerDown);
+      dom.removeEventListener('wheel', onWheel);
       window.removeEventListener('pointermove', onPointerMove);
       window.removeEventListener('pointerup', onPointerUp);
       window.removeEventListener('pointercancel', onPointerCancel);
@@ -394,12 +397,14 @@ const PlayerControllerAndCamera: React.FC<{
     }
 
     // 平滑追蹤攝影機（對齊參考截圖低角度視野，完整展現前景主角、中景五科弧線與背景城堡天際線）
-    const dist = 6.0;
-    const camX = pos.x + Math.sin(yawRef.current) * dist * Math.cos(pitchRef.current);
-    const camZ = pos.z + Math.cos(yawRef.current) * dist * Math.cos(pitchRef.current);
-    const camY = pos.y + 1.2 + Math.sin(pitchRef.current) * dist * 0.65;
-    camera.position.lerp(new THREE.Vector3(camX, camY, camZ), 0.14);
-    camera.lookAt(pos.x, pos.y + 1.65, pos.z - 8.5);
+    // 鏡頭固定半徑環繞玩家：拖曳只改 yaw／pitch，不改變距離、FOV 或目標焦距。
+    const dist = 7.2;
+    const horizontal = dist * Math.cos(pitchRef.current);
+    const camX = pos.x + Math.sin(yawRef.current) * horizontal;
+    const camZ = pos.z + Math.cos(yawRef.current) * horizontal;
+    const camY = pos.y + 1.0 + Math.sin(pitchRef.current) * dist;
+    camera.position.lerp(new THREE.Vector3(camX, camY, camZ), 0.18);
+    camera.lookAt(pos.x, pos.y + 1.35, pos.z);
 
     // 偵測玩家是否靠近五大科目底座、夢幻島嶼傳送門或公告板（直接走近底座或光門自動進入並清除提示）
     let nextTarget: typeof nearbyTarget = null;
@@ -498,7 +503,6 @@ export const MainLobbyScene: React.FC = () => {
         camera={{ position: [0, 3.2, 10.6], fov: 46, near: 0.1, far: 160 }}
       >
         <GraphicsQualityController quality={quality} />
-        <ResponsivePerspectiveCamera baseFov={46} />
         <color attach="background" args={['#81CBFF']} />
         <fog attach="fog" args={['#CBEAFF', 30, 82]} />
 

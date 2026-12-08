@@ -2,8 +2,20 @@
 import {
   AchievementDef as AchType,
   RewardTransaction as TxType,
+  SubjectId,
+  AnswerTotals,
+  AnswerRecord,
 } from '../types/learniverse';
 import { PlayerSaveData } from './LocalDatabase';
+
+export function countAnswer(totals: AnswerTotals, record: AnswerRecord): AnswerTotals {
+  const previous = totals[record.subjectId];
+  return { ...totals, [record.subjectId]: {
+    answered: (previous?.answered ?? 0) + 1,
+    correct: (previous?.correct ?? 0) + Number(record.isCorrectFinal),
+    unaided: (previous?.unaided ?? 0) + Number(record.isCorrectFinal && !record.usedHint),
+  } };
+}
 
 // 計算升級所需經驗值
 export function xpRequiredForLevel(level: number): number {
@@ -114,26 +126,27 @@ export function grantRewards(
 /**
  * 計算各項成就目前進度值
  */
-export function computeAchievementProgress(save: PlayerSaveData, metric: AchType['metric']): number {
+export function computeAchievementProgress(save: PlayerSaveData, metric: AchType['metric'], subjectId?: SubjectId): number {
+  const totals = save.answerTotals ?? {};
+  const subjects = Object.values(totals);
   switch (metric) {
-    case 'questionsAnswered':
-      return save.answerRecords.length;
-    case 'unitsCompleted':
-      return Object.values(save.progress).filter((p) => p.completedDifficulties.length > 0).length;
-    case 'wrongFixed':
-      return Object.values(save.wrongAnswers).filter((w) => w.reviewStatus === 'mastered' || w.understood).length;
-    case 'islandItems':
-      return save.islandLayout.placedItems.length;
-    case 'bossCleared':
-      return Object.values(save.progress).filter((p) => p.bossCleared).length;
+    case 'questionsAnswered': return subjects.reduce((n, s) => n + s.answered, 0);
+    case 'correctAnswers': return subjects.reduce((n, s) => n + s.correct, 0);
+    case 'noHintCorrectAnswers': return subjects.reduce((n, s) => n + s.unaided, 0);
+    case 'subjectCorrectAnswers': return subjectId ? totals[subjectId]?.correct ?? 0 : 0;
+    case 'unitsCompleted': return Object.values(save.progress).filter((p) => p.completedDifficulties.length > 0).length;
+    case 'wrongFixed': return Object.values(save.wrongAnswers).filter((w) => w.reviewStatus === 'mastered' || w.understood).length;
+    case 'islandItems': return save.islandLayout.placedItems.length;
+    case 'bossCleared': return new Set(Object.values(save.progress).filter((p) => p.bossCleared).map((p) => p.subjectId)).size;
+    case 'subjectsBossCleared': return new Set(Object.values(save.progress).filter((p) => p.bossCleared).map((p) => p.subjectId)).size;
+    case 'fiveSubjectAnswered': return subjects.filter(s => s.answered >= 20).length;
     case 'streakDays': {
       const activeDates = new Set(save.activeDates || []);
       const today = new Date();
-      let streak = 0;
-      // 今日尚未活動時，允許沿用昨天結束的連續紀錄；一旦超過一天即歸零。
       const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
       const cursor = new Date(today.getFullYear(), today.getMonth(), today.getDate());
       if (!activeDates.has(todayKey)) cursor.setDate(cursor.getDate() - 1);
+      let streak = 0;
       while (streak < 400) {
         const key = `${cursor.getFullYear()}-${String(cursor.getMonth() + 1).padStart(2, '0')}-${String(cursor.getDate()).padStart(2, '0')}`;
         if (!activeDates.has(key)) break;
@@ -142,7 +155,6 @@ export function computeAchievementProgress(save: PlayerSaveData, metric: AchType
       }
       return streak;
     }
-    default:
-      return 0;
+    default: return 0;
   }
 }

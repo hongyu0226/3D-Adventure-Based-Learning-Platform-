@@ -1,3 +1,4 @@
+import { loadStandaloneTs } from './load-standalone-ts.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -10,7 +11,7 @@ const walkJson = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((
   return entry.isFile() && entry.name.endsWith('.json') ? [full] : [];
 });
 
-const dataFiles = walkJson(path.join(root, 'public/data/subjects')).filter((f) => /questions[\/](unit-\d+)\.json$/.test(f) || /subjects[\/][^\/]+[\/]boss\.json$/.test(f));
+const dataFiles = walkJson(path.join(root, 'public/data/subjects')).filter((f) => /questions[\/](unit-\d+)\.json$/.test(f.split(path.sep).join('/')) || /subjects[\/][^\/]+[\/]boss\.json$/.test(f.split(path.sep).join('/')));
 let questionCount = 0;
 let wrongReasonCount = 0;
 const errors = [];
@@ -56,10 +57,15 @@ assert.match(quiz, /key=\{currentQ\.id\} question=\{currentQ\}/, 'detective pane
 assert.match(quiz, /要暫時離開冒險嗎/);
 assert.match(quiz, /離開不會判定通關/);
 assert.match(quiz, /exitQuizToChapterOrLobby\(\)/);
-assert.match(quiz, /if \(has3DLevelGame && !missionDoneRef\.current\)/, 'mission must be completed before settlement');
+const { canSettleQuiz } = await loadStandaloneTs('../src/data/eggyStageMatrix.ts');
+assert.equal(canSettleQuiz(false, false, false, 0, 6), true);
+assert.equal(canSettleQuiz(true, false, false, 6, 6), false);
+assert.equal(canSettleQuiz(true, false, true, 0, 6), true);
+assert.equal(canSettleQuiz(true, true, true, 5, 6), false);
+assert.equal(canSettleQuiz(true, true, false, 6, 6), true);
 assert.match(quiz, /completeQuizSession\(\{/, 'settlement/reward path should remain separate');
 assert.match(quiz, /flex flex-col overflow-hidden bg-gradient-to-b/, 'quiz layout should use a responsive column container');
-assert.match(quiz, /shrink-0 w-full flex flex-col sm:flex-row/, 'top controls should reflow on narrow screens');
+assert.match(quiz, /flex flex-col sm:flex-row sm:items-center sm:justify-between/, 'top controls should reflow on narrow screens');
 assert.match(quiz, /flex-1 min-h-0 overflow-y-auto/, 'question content should flex below the measured top bar');
 assert.doesNotMatch(quiz, /h-\[calc\(100%-64px\)\]/, 'fixed header subtraction should be removed');
 

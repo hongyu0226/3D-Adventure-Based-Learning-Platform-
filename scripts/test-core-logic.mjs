@@ -1,3 +1,4 @@
+import { loadStandaloneTs } from './load-standalone-ts.mjs';
 // 靜態資源關聯、備份格式檢查與答題判定邏輯自動化測試腳本
 import fs from 'node:fs';
 import path from 'node:path';
@@ -47,20 +48,8 @@ function testStaticDataIntegrity() {
   }
 }
 
-// 測試與 src/services/AnswerEvaluation.ts 完全一致的各題型判定邏輯
-function gradeAnswer(question, submitted) {
-  if (question.type === 'ordering') {
-    const arr = Array.isArray(submitted) ? submitted : [];
-    const exp = question.answer.orderedIds || [];
-    return arr.length === exp.length && arr.every((v, i) => v === exp[i]);
-  }
-  if (question.type === 'fillBlank' || question.type === 'spelling') {
-    const raw = String(submitted || '').trim().toLowerCase();
-    const acceptable = (question.answer.acceptableText || []).map((t) => t.trim().toLowerCase());
-    return acceptable.includes(raw);
-  }
-  return submitted === question.answer.correctOptionId;
-}
+const { evaluateQuestionAnswer } = await loadStandaloneTs('../src/services/AnswerEvaluation.ts');
+const gradeAnswer = (question, submission) => evaluateQuestionAnswer(question, submission).isCorrect;
 
 function testGradingCases() {
   const chU1 = readJson('subjects/chinese/questions/unit-01.json');

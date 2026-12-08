@@ -1,6 +1,5 @@
 import React, { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
-import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { EggyDecorTheme, EggyPalette } from '../../data/eggyStageMatrix';
 
@@ -12,15 +11,9 @@ export const SpinningToyGear: React.FC<{
   speed?: number;
   axis?: 'y' | 'z';
 }> = ({ position, color, radius = 1.6, speed = 0.8, axis = 'z' }) => {
-  const ref = useRef<THREE.Group>(null);
-  useFrame(({ clock }) => {
-    if (!ref.current) return;
-    if (axis === 'y') ref.current.rotation.y = clock.getElapsedTime() * speed;
-    else ref.current.rotation.z = clock.getElapsedTime() * speed;
-  });
-
+  const rotation: [number, number, number] = axis === 'y' ? [0, speed * 0.35, 0] : [0, 0, speed * 0.35];
   return (
-    <group ref={ref} position={position}>
+    <group position={position} rotation={rotation}>
       <mesh rotation={axis === 'y' ? [0, 0, 0] : [Math.PI / 2, 0, 0]} castShadow>
         <cylinderGeometry args={[radius, radius, 0.36, 18]} />
         <meshStandardMaterial color={color} roughness={0.35} />
@@ -52,17 +45,8 @@ export const FloatingPartyBalloon: React.FC<{
   color: string;
   phase?: number;
 }> = ({ position, color, phase = 0 }) => {
-  const ref = useRef<THREE.Group>(null);
-  useFrame(({ clock }) => {
-    if (ref.current) {
-      const t = clock.getElapsedTime() + phase;
-      ref.current.position.y = position[1] + Math.sin(t * 1.6) * 0.35;
-      ref.current.rotation.z = Math.sin(t * 1.1) * 0.06;
-    }
-  });
-
   return (
-    <group ref={ref} position={position}>
+    <group position={position} rotation={[0, phase * 0.08, 0]}>
       <mesh castShadow>
         <sphereGeometry args={[0.92, 18, 18]} />
         <meshStandardMaterial color={color} roughness={0.32} />
@@ -84,21 +68,13 @@ export const CandyBumperPillar: React.FC<{
   position: [number, number, number];
   color?: string;
 }> = ({ position, color = '#FF6FA8' }) => {
-  const ringRef = useRef<THREE.Mesh>(null);
-  useFrame(({ clock }) => {
-    if (ringRef.current) {
-      const s = 1 + Math.sin(clock.getElapsedTime() * 4.5 + position[2]) * 0.06;
-      ringRef.current.scale.set(s, 1, s);
-    }
-  });
-
   return (
     <group position={position}>
       <mesh position={[0, 0.55, 0]} castShadow>
         <cylinderGeometry args={[0.46, 0.54, 1.1, 18]} />
         <meshStandardMaterial color={color} roughness={0.32} />
       </mesh>
-      <mesh ref={ringRef} position={[0, 0.65, 0]} rotation={[Math.PI / 2, 0, 0]}>
+      <mesh position={[0, 0.65, 0]} rotation={[Math.PI / 2, 0, 0]}>
         <torusGeometry args={[0.52, 0.1, 10, 20]} />
         <meshStandardMaterial color="#FFE14D" emissive="#FFA800" emissiveIntensity={0.28} />
       </mesh>
@@ -115,20 +91,14 @@ export const EggyBouncePad: React.FC<{
   position: [number, number, number];
   color?: string;
 }> = ({ position, color = '#FF78B4' }) => {
-  const capRef = useRef<THREE.Mesh>(null);
-  useFrame(({ clock }) => {
-    if (capRef.current) {
-      capRef.current.scale.y = 0.38 + Math.sin(clock.getElapsedTime() * 5) * 0.05;
-    }
-  });
-
+  // 彈跳床保留可辨識的果凍外觀，但固定造型，不以縮放脈動造成地面閃動感。
   return (
     <group position={position}>
       <mesh position={[0, 0.08, 0]} receiveShadow>
         <cylinderGeometry args={[1.05, 1.16, 0.16, 24]} />
         <meshStandardMaterial color="#FFFFFF" roughness={0.35} />
       </mesh>
-      <mesh ref={capRef} position={[0, 0.24, 0]} scale={[1, 0.38, 1]}>
+      <mesh position={[0, 0.24, 0]} scale={[1, 0.38, 1]}>
         <sphereGeometry args={[0.92, 22, 16]} />
         <meshStandardMaterial color={color} emissive={color} emissiveIntensity={0.35} roughness={0.22} />
       </mesh>
@@ -226,29 +196,37 @@ export const EggySweeperBar: React.FC<{
 export const EggyStartLine: React.FC<{
   position: [number, number, number];
   palette: EggyPalette;
-}> = ({ position, palette }) => {
+  size?: [number, number];
+  isArena?: boolean;
+}> = ({ position, palette, size = [7.2, 4.8], isArena = false }) => {
+  const [width, depth] = size;
+  const tileWidth = width / 8;
+  const stripeDepth = Math.min(0.42, depth * 0.09);
   return (
     <group position={position}>
-      {[-2.25, -1.35, -0.45, 0.45, 1.35, 2.25].map((x, ix) =>
-        [-0.4, 0.4].map((z, iz) => (
-          <mesh key={`start_${ix}_${iz}`} position={[x, 0.03, z]} receiveShadow>
-            <boxGeometry args={[0.9, 0.04, 0.8]} />
-            <meshStandardMaterial color={(ix + iz) % 2 === 0 ? '#FFFFFF' : '#324168'} />
-          </mesh>
-        ))
-      )}
-      {([-3.1, 3.1] as const).map((px) => (
-        <group key={`post_${px}`} position={[px, 0, 0]}>
+      {/* 起跑線只保留窄棋盤標記；普通關卡的地板由起點平台本體提供，禁止重複鋪地。 */}
+      {Array.from({ length: 8 }, (_, ix) => (
+        <mesh key={`start_${ix}`} position={[-width / 2 + tileWidth * (ix + 0.5), 0.018, 0]} receiveShadow>
+          <boxGeometry args={[tileWidth + 0.008, 0.035, stripeDepth]} />
+          <meshStandardMaterial color={ix % 2 === 0 ? '#FFFFFF' : '#31416A'} roughness={0.5} />
+        </mesh>
+      ))}
+      {([-1, 1] as const).map((side) => (
+        <group key={`post_${side}`} position={[side * (width / 2 - 0.38), 0, -depth * 0.3]}>
           <mesh position={[0, 0.75, 0]} castShadow>
-            <cylinderGeometry args={[0.16, 0.22, 1.5, 12]} />
-            <meshStandardMaterial color={palette.accent} roughness={0.35} />
+            <cylinderGeometry args={[0.13, 0.18, 1.5, 12]} />
+            <meshStandardMaterial color={palette.accent} roughness={0.38} />
           </mesh>
-          <mesh position={[0, 1.65, 0]}>
-            <sphereGeometry args={[0.32, 14, 14]} />
-            <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.4} />
+          <mesh position={[0, 1.58, 0]} castShadow>
+            <sphereGeometry args={[0.26, 14, 14]} />
+            <meshStandardMaterial color={palette.trimNeon} roughness={0.4} metalness={0.12} />
           </mesh>
         </group>
       ))}
+      {isArena && <mesh position={[0, 0.04, depth * 0.34]} rotation={[-Math.PI / 2, 0, 0]}>
+        <ringGeometry args={[width * 0.28, width * 0.3, 40]} />
+        <meshStandardMaterial color={palette.accent} roughness={0.42} />
+      </mesh>}
     </group>
   );
 };
@@ -287,14 +265,13 @@ export const EggyBoostArch: React.FC<{
 export const EggyFinishArch: React.FC<{
   position: [number, number, number];
   palette: EggyPalette;
-  isBoss?: boolean;
-}> = ({ position, palette, isBoss }) => {
+}> = ({ position, palette }) => {
   return (
     <group position={position}>
       {/* 終點棋盤黑白格子地墊 */}
       {[-1.5, -0.5, 0.5, 1.5].map((x, ix) =>
         [-0.5, 0.5].map((z, iz) => (
-          <mesh key={`${ix}_${iz}`} position={[x, 0.04, z]} receiveShadow>
+          <mesh key={`${ix}_${iz}`} position={[x, 0.12, z]} receiveShadow>
             <boxGeometry args={[1, 0.06, 1]} />
             <meshStandardMaterial color={(ix + iz) % 2 === 0 ? '#FFFFFF' : '#263459'} />
           </mesh>
@@ -322,7 +299,6 @@ export const EggyFinishArch: React.FC<{
         <octahedronGeometry args={[0.55, 0]} />
         <meshStandardMaterial color="#FFE34F" emissive="#FFA600" emissiveIntensity={0.5} />
       </mesh>
-      <Sparkles count={isBoss ? 36 : 22} scale={[6, 4, 2]} size={4.5} color="#FFE96B" position={[0, 3.5, 0]} />
     </group>
   );
 };
@@ -334,22 +310,18 @@ export const EggyThemeScenery: React.FC<{
   spanLength: number;
   isArena?: boolean;
 }> = ({ decorTheme, palette, spanLength, isArena = false }) => {
-  const count = Math.max(3, Math.min(6, Math.round(spanLength / 15)));
-  const sideOffset = isArena ? 15.8 : 7.8;
+  const count = Math.max(2, Math.min(4, Math.round(spanLength / 25)));
+  const sideOffset = isArena ? 16.8 : 10.2;
 
   // 空中旋轉風車葉片元件
   const WindTurbine: React.FC<{ pos: [number, number, number] }> = ({ pos }) => {
-    const bladeRef = useRef<THREE.Group>(null);
-    useFrame(({ clock }) => {
-      if (bladeRef.current) bladeRef.current.rotation.z = clock.getElapsedTime() * 1.4;
-    });
     return (
       <group position={pos}>
         <mesh position={[0, 2.5, 0]} castShadow>
           <cylinderGeometry args={[0.18, 0.32, 5, 12]} />
           <meshStandardMaterial color="#FFFFFF" />
         </mesh>
-        <group ref={bladeRef} position={[0, 4.9, 0.25]}>
+        <group position={[0, 4.9, 0.25]} rotation={[0, 0, 0.22]}>
           {[0, 1, 2].map((i) => (
             <mesh key={i} rotation={[0, 0, (i * Math.PI * 2) / 3]} position={[0, 0, 0]}>
               <boxGeometry args={[0.32, 2.3, 0.08]} />
@@ -363,12 +335,7 @@ export const EggyThemeScenery: React.FC<{
 
   return (
     <group>
-      {/* 高空派對熱氣球點綴（拉高與外移避免遮擋賽道視線） */}
-      <FloatingPartyBalloon position={[-sideOffset - 4.2, 10.6, -6]} color={palette.accent} phase={0} />
-      <FloatingPartyBalloon position={[sideOffset + 4.4, 11.4, -spanLength * 0.5]} color={palette.trimNeon} phase={2} />
-      <FloatingPartyBalloon position={[-sideOffset - 3.6, 10.8, -spanLength + 4]} color="#FF8AB8" phase={4} />
-
-      {/* 依章節主題對稱寬距排列大型立體造景，完全退開主賽道邊界 */}
+      {/* 依章節主題在道路兩側稀疏、對稱地配置大型靜態布景；道路中線與跳躍區保持淨空。 */}
       {Array.from({ length: count }).map((_, i) => {
         const side = i % 2 === 0 ? -1 : 1;
         const z = isArena

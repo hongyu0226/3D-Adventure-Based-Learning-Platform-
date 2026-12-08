@@ -2,11 +2,10 @@ import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { GraphicsQualityController } from './GraphicsQualityController';
 import { WebGLFallback } from './WebGLFallback';
-import { Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { CharacterAppearance, SubjectId } from '../../types/learniverse';
-import { EggyStageConfig } from '../../data/eggyStageMatrix';
-import { createEggyStageLayout, HexTileZone, HexRuntimeState } from './EggyStageLayout';
+import { EggyStageConfig, StageMissionStat } from '../../data/eggyStageMatrix';
+import { createEggyStageLayout, CoursePlatformZone, HexTileZone, HexRuntimeState, getCourseLiftHeight } from './EggyStageLayout';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { ChibiBeanMascot } from './ChibiBeanMascot';
@@ -20,15 +19,9 @@ import {
   EggyFinishArch,
   EggyStartLine,
   EggySweeperBar,
-  EggyThemeScenery,
 } from './EggyDecorProps3D';
-import {
-  CandyAirship3D,
-  GrandStarCastle3D,
-  ObservatoryDomeBuilding3D,
-  WaterfallSkyIsland3D,
-} from './FairytaleBuildings3D';
-import { CityBoulevard3D } from './CityRoadway3D';
+import { EggyWorldCore3D, EggyWorldScenery3D } from './EggyWorldScenery3D';
+import { EggyModeSetDressing3D } from './EggyModeSetDressing3D';
 import {
   BreakableCrate3D,
   CityFloorSwitch3D,
@@ -45,14 +38,13 @@ export interface EggyPartyStage3DProps {
   currentStageIndex: number;
   isModalOpen: boolean;
   isBoss?: boolean;
+  missionStat?: StageMissionStat;
   extraMetric?: number;
+  bossDamageCount?: number;
+  bossAttackSignal?: number;
   onActionStatsChange?: (stats: EggyActionStats) => void;
-  onTriggerStage: (stageIdx: number) => void;
+  onTriggerStage: (stageIdx: number) => boolean | void;
 }
-
-/** 升降雲梯統一高度公式（視覺元件與角色立足物理共用，確保毫秒級精準同步） */
-const getElevatorHeight = (t: number, speed: number, phase: number): number =>
-  0.48 + Math.sin(t * speed + phase) * 0.62;
 
 /** 蜂巢生存戰單片可踩踏六角磚（支援安全警示閃爍與真實掉落重生） */
 const EggyHexTile3D: React.FC<{
@@ -63,13 +55,15 @@ const EggyHexTile3D: React.FC<{
   const matRef = useRef<THREE.MeshStandardMaterial>(null);
   const baseColor = useMemo(() => new THREE.Color(tile.color), [tile.color]);
   const warnColor = useMemo(() => new THREE.Color('#FF9F1C'), []);
+  const baseScale = useMemo(() => new THREE.Vector3(tile.width / 3.2, 1, tile.depth / 3.2), [tile.width, tile.depth]);
 
   useFrame(({ clock }) => {
     if (!groupRef.current || !matRef.current) return;
     const st = stateMapRef.current.get(tile.id);
     if (!st || st.status === 'idle') {
       groupRef.current.position.y = THREE.MathUtils.lerp(groupRef.current.position.y, -0.06, 0.28);
-      groupRef.current.scale.setScalar(THREE.MathUtils.lerp(groupRef.current.scale.x, 1, 0.25));
+      const scale = THREE.MathUtils.lerp(groupRef.current.scale.y, 1, 0.25);
+      groupRef.current.scale.set(baseScale.x * scale, baseScale.y * scale, baseScale.z * scale);
       matRef.current.color.copy(baseColor);
       matRef.current.emissive.set('#000000');
       matRef.current.emissiveIntensity = 0;
@@ -81,13 +75,14 @@ const EggyHexTile3D: React.FC<{
       matRef.current.emissiveIntensity = 0.55 + pulse * 0.45;
     } else {
       groupRef.current.position.y = THREE.MathUtils.lerp(groupRef.current.position.y, -3.2, 0.2);
-      groupRef.current.scale.setScalar(THREE.MathUtils.lerp(groupRef.current.scale.x, 0.15, 0.2));
+      const scale = THREE.MathUtils.lerp(groupRef.current.scale.y, 0.15, 0.2);
+      groupRef.current.scale.set(baseScale.x * scale, baseScale.y * scale, baseScale.z * scale);
       matRef.current.emissiveIntensity = 0;
     }
   });
 
   return (
-    <group ref={groupRef} position={[tile.x, -0.06, tile.z]}>
+    <group ref={groupRef} position={[tile.x, -0.06, tile.z]} rotation={[0, tile.rotation, 0]} scale={[tile.width / 3.2, 1, tile.depth / 3.2]}>
       <mesh receiveShadow>
         <cylinderGeometry args={[1.56, 1.62, 0.26, 6]} />
         <meshStandardMaterial ref={matRef} color={tile.color} roughness={0.42} />
@@ -123,62 +118,214 @@ const CollectibleEggyCoin: React.FC<{
   );
 };
 
-/** 升降浮空雲梯跳台元件（與角色立足物理完全同步） */
-const MovingElevatorTile: React.FC<{
-  x: number;
-  z: number;
-  speed: number;
-  phase: number;
-  color: string;
-  trimColor: string;
-}> = ({ x, z, speed, phase, color, trimColor }) => {
-  const ref = useRef<THREE.Group>(null);
+/** 單元專屬路線平台：依平台形狀、旋轉角度與升降狀態建立不同的可走地形。 */
+const CoursePlatform3D: React.FC<{
+  platform: CoursePlatformZone;
+  palette: EggyStageConfig['palette'];
+}> = ({ platform, palette }) => {
+  const groupRef = useRef<THREE.Group>(null);
   useFrame(({ clock }) => {
-    if (ref.current) {
-      ref.current.position.y = getElevatorHeight(clock.getElapsedTime(), speed, phase) - 0.19;
-    }
+    if (!groupRef.current || !platform.moving) return;
+    const liftHeight = getCourseLiftHeight(clock.getElapsedTime(), platform.moveSpeed, platform.movePhase);
+    groupRef.current.position.y = liftHeight - 0.28;
   });
+
+  const isRect = platform.shape === 'rect' || platform.shape === 'diamond';
+  const radius = Math.min(platform.width, platform.depth) * 0.5;
+  const segments = platform.shape === 'hex' ? 6 : platform.shape === 'octagon' ? 8 : platform.shape === 'triangle' ? 3 : 28;
+  const baseY = platform.moving ? getCourseLiftHeight(0, platform.moveSpeed, platform.movePhase) - 0.28 : platform.y - 0.28;
   return (
-    <group ref={ref} position={[x, 0.29, z]}>
-      <mesh receiveShadow castShadow>
-        <boxGeometry args={[3.2, 0.38, 3.2]} />
-        <meshStandardMaterial color={color} roughness={0.45} />
+    <group ref={groupRef} position={[platform.x, baseY, platform.z]} rotation={[0, platform.rotation, 0]} scale={isRect ? [1, 1, 1] : [platform.width / (radius * 2), 1, platform.depth / (radius * 2)]}>
+      {isRect ? (
+        <>
+          <mesh castShadow receiveShadow>
+            <boxGeometry args={[platform.width, 0.56, platform.depth]} />
+            <meshStandardMaterial color={palette.floorAlt} roughness={0.48} metalness={0.08} />
+          </mesh>
+          <mesh position={[0, 0.295, 0]}>
+            <boxGeometry args={[platform.width * 0.91, 0.08, platform.depth * 0.9]} />
+            <meshStandardMaterial color={platform.kind === 'question' ? palette.accent : palette.floorMain} roughness={0.42} />
+          </mesh>
+      {platform.kind !== 'start' && (
+        <mesh position={[0, 0.355, 0]}>
+          <boxGeometry args={[platform.width * 0.82, 0.035, 0.12]} />
+          <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.3} />
+        </mesh>
+      )}
+        </>
+      ) : (
+        <>
+          <mesh castShadow receiveShadow>
+            <cylinderGeometry args={[radius, radius * 1.07, 0.56, segments]} />
+            <meshStandardMaterial color={palette.floorAlt} roughness={0.48} metalness={0.08} />
+          </mesh>
+          <mesh position={[0, 0.295, 0]}>
+            <cylinderGeometry args={[radius * 0.9, radius * 0.9, 0.08, segments]} />
+            <meshStandardMaterial color={platform.kind === 'question' ? palette.accent : palette.floorMain} roughness={0.42} />
+          </mesh>
+          <mesh position={[0, 0.34, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[radius * 0.83, 0.065, 8, segments * 3]} />
+            <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.36} />
+          </mesh>
+        </>
+      )}
+      {platform.kind === 'question' && (
+        <mesh position={[0, 0.39, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+          <ringGeometry args={[radius * 0.36, radius * 0.43, 28]} />
+          <meshStandardMaterial color={palette.accent} emissive={palette.accent} emissiveIntensity={0.6} side={THREE.DoubleSide} />
+        </mesh>
+      )}
+      {platform.moving && (
+        <mesh position={[0, -0.02, 0]}>
+          <torusGeometry args={[radius * 0.72, 0.055, 8, 28]} />
+          <meshStandardMaterial color={palette.accent} emissive={palette.accent} emissiveIntensity={0.52} />
+        </mesh>
+      )}
+    </group>
+  );
+};
+
+/** 五科魔王本體：答對題目時會受擊震動、閃光；全部命中後倒下退場。 */
+const BossGuardian3D: React.FC<{
+  subjectId: SubjectId;
+  playerAppearance: CharacterAppearance;
+  damageCount: number;
+  totalHealth: number;
+}> = ({ subjectId, playerAppearance, damageCount, totalHealth }) => {
+  const rootRef = useRef<THREE.Group>(null);
+  const hitTimerRef = useRef(0);
+  const previousDamageRef = useRef(damageCount);
+  const defeated = damageCount >= totalHealth;
+  const themedCostume: Record<SubjectId, Partial<CharacterAppearance>> = {
+    chinese: { outfitId: 'outfit_paladin_gold', hatId: 'hat_knight_plume', accessoryId: 'acc_star_shield', backpackId: 'bag_red_cape', shoesId: 'shoes_knight_greaves' },
+    english: { outfitId: 'outfit_pirate_captain', hatId: 'hat_pirate_captain', accessoryId: 'acc_pirate_gear', backpackId: 'bag_treasure_chest', shoesId: 'shoes_gold_boots' },
+    math: { outfitId: 'outfit_archmage_star', hatId: 'hat_archmage_moon', accessoryId: 'acc_magic_wand', backpackId: 'bag_star_cape', shoesId: 'shoes_gold_boots' },
+    social: { outfitId: 'outfit_forest_ranger', hatId: 'hat_forest_hood', accessoryId: 'acc_none', backpackId: 'bag_none', shoesId: 'shoes_brown_loafers' },
+    science: { outfitId: 'outfit_cyber_mech', hatId: 'hat_cyber_visor', accessoryId: 'acc_laser_blade', backpackId: 'bag_mech_wings', shoesId: 'shoes_cyber_boots' },
+  };
+  const bossAppearance: CharacterAppearance = {
+    ...playerAppearance,
+    ...themedCostume[subjectId],
+    expressionId: 'determined',
+  };
+  const theme = {
+    chinese: { accent: '#E65B54', halo: '#FFD77A' },
+    english: { accent: '#3D9FE5', halo: '#FFE08A' },
+    math: { accent: '#9068E8', halo: '#E3C7FF' },
+    social: { accent: '#47AD78', halo: '#D0F3A0' },
+    science: { accent: '#3EC5D9', halo: '#B2F6FF' },
+  }[subjectId];
+
+  useFrame(({ clock }, delta) => {
+    if (!rootRef.current) return;
+    if (damageCount > previousDamageRef.current) hitTimerRef.current = 0.48;
+    previousDamageRef.current = damageCount;
+    hitTimerRef.current = Math.max(0, hitTimerRef.current - delta);
+    const time = clock.getElapsedTime();
+    const recoil = hitTimerRef.current > 0 ? Math.sin(time * 48) * hitTimerRef.current * 0.18 : 0;
+    rootRef.current.position.y = defeated ? 0.03 : Math.sin(time * 1.6) * 0.025;
+    rootRef.current.rotation.y = Math.sin(time * 0.28) * 0.08;
+    rootRef.current.rotation.z = defeated ? -0.72 : recoil;
+    const pulse = hitTimerRef.current > 0 ? 1 + Math.sin(time * 34) * 0.035 : 1;
+    rootRef.current.scale.setScalar((defeated ? 1.18 : 1) * pulse);
+  });
+
+  return (
+    <group ref={rootRef} position={[0, 0.08, -0.6]}>
+      <mesh position={[0, 0.07, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <cylinderGeometry args={[2.0, 2.16, 0.22, 48]} />
+        <meshStandardMaterial color="#27385F" roughness={0.44} metalness={0.22} />
       </mesh>
-      <mesh position={[0, -0.1, 0]}>
-        <boxGeometry args={[3.36, 0.14, 3.36]} />
-        <meshStandardMaterial color={trimColor} emissive={trimColor} emissiveIntensity={0.32} />
+      <mesh position={[0, 0.2, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <torusGeometry args={[1.95, 0.095, 10, 48]} />
+        <meshStandardMaterial color={theme.accent} emissive={theme.accent} emissiveIntensity={0.3} metalness={0.3} />
+      </mesh>
+      <mesh position={[0, 0.28, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <torusGeometry args={[1.56, 0.035, 8, 48]} />
+        <meshStandardMaterial color={theme.halo} emissive={theme.halo} emissiveIntensity={0.18} />
+      </mesh>
+      {/* 魔王直接使用遊戲玩家的 ChibiBean 本體，放大並換上各科主題服裝。 */}
+      <group position={[0, 0.2, 0]} scale={1.62}>
+        <ChibiBeanMascot appearance={bossAppearance} scale={1.12} />
+      </group>
+      <mesh position={[0, 4.0, -0.08]}>
+        <torusGeometry args={[0.76, 0.085, 8, 32]} />
+        <meshStandardMaterial color={theme.halo} emissive={theme.halo} emissiveIntensity={0.3} />
+      </mesh>
+      <mesh position={[0, 4.06, -0.08]}>
+        <octahedronGeometry args={[0.28, 1]} />
+        <meshStandardMaterial color={theme.accent} emissive={theme.accent} emissiveIntensity={0.22} metalness={0.3} />
       </mesh>
     </group>
   );
 };
 
-/** 社會共識柱與自然巨型指南針核心（環形競技場專屬動態中央造景） */
-const ArenaCenterpiece: React.FC<{
-  subjectId: SubjectId;
-  decorTheme: EggyStageConfig['decorTheme'];
-  isBoss?: boolean;
-  extraMetric?: number;
-}> = ({ subjectId, decorTheme, isBoss, extraMetric = 65 }) => {
-  const spinRef = useRef<THREE.Group>(null);
-  useFrame(({ clock }) => {
-    if (spinRef.current) {
-      spinRef.current.rotation.y = clock.getElapsedTime() * 0.75;
+/** 玩家走近魔王後在命中位置播放短暫的近身撞擊光效。 */
+const BossAttackEffect3D: React.FC<{ signal: number; color: string }> = ({ signal, color }) => {
+  const groupRef = useRef<THREE.Group>(null);
+  const activeRef = useRef(false);
+  const elapsedRef = useRef(0);
+  const previousSignalRef = useRef(signal);
+  useEffect(() => {
+    if (signal !== previousSignalRef.current) {
+      previousSignalRef.current = signal;
+      elapsedRef.current = 0;
+      activeRef.current = true;
+      if (groupRef.current) groupRef.current.visible = true;
+    }
+  }, [signal]);
+  useFrame((_, delta) => {
+    if (!groupRef.current || !activeRef.current) return;
+    elapsedRef.current += delta;
+    // 等玩家走到魔王身前才播放命中爆光，不在行走途中提前放出特效。
+    if (elapsedRef.current < 1.42) { groupRef.current.scale.setScalar(0.001); return; }
+    const progress = THREE.MathUtils.clamp((elapsedRef.current - 1.42) / 0.48, 0, 1);
+    const pulse = Math.sin(progress * Math.PI);
+    groupRef.current.scale.setScalar(0.45 + pulse * 1.2);
+    groupRef.current.rotation.y += delta * 2.8;
+    if (progress >= 1) {
+      activeRef.current = false;
+      groupRef.current.visible = false;
     }
   });
+  return <group ref={groupRef} visible={false} position={[0, 1.9, -0.6]}>
+    <mesh><icosahedronGeometry args={[0.62, 1]} /><meshStandardMaterial color={color} emissive={color} emissiveIntensity={1.1} metalness={0.35} roughness={0.2} /></mesh>
+    <mesh rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[0.94, 0.09, 10, 28]} /><meshStandardMaterial color="#FFF4A8" emissive="#FFCF45" emissiveIntensity={0.95} /></mesh>
+    {Array.from({ length: 6 }, (_, index) => <mesh key={index} rotation={[0, index * Math.PI / 3, 0]} position={[Math.cos(index * Math.PI / 3) * 1.05, 0, Math.sin(index * Math.PI / 3) * 1.05]}><octahedronGeometry args={[0.16, 0]} /><meshStandardMaterial color="#FFFFFF" emissive="#FFFFFF" emissiveIntensity={0.55} /></mesh>)}
+  </group>;
+};
+
+/** 社會共識柱與自然巨型指南針核心（環形關卡專屬靜態中央造景） */
+const ArenaCenterpiece: React.FC<{
+  decorTheme: EggyStageConfig['decorTheme'];
+  sceneId: string;
+  palette: EggyStageConfig['palette'];
+  isBoss?: boolean;
+  extraMetric?: number;
+}> = ({ decorTheme, sceneId, palette, isBoss, extraMetric = 65 }) => {
 
   if (isBoss || decorTheme === 'bossCrown') {
+    const bossCore = sceneId.includes('chinese')
+      ? <><mesh><torusGeometry args={[0.82, 0.2, 10, 24]} /><meshStandardMaterial color="#FF8A55" /></mesh><mesh position={[-0.72, 0.85, 0]}><coneGeometry args={[0.28, 1.05, 8]} /><meshStandardMaterial color="#FF8A55" /></mesh><mesh position={[0.72, 0.85, 0]}><coneGeometry args={[0.28, 1.05, 8]} /><meshStandardMaterial color="#FF8A55" /></mesh></>
+      : null;
     return (
       <group position={[0, 0, -0.5]}>
         <mesh position={[0, 0.5, 0]} castShadow>
-          <cylinderGeometry args={[1.6, 1.9, 1.0, 24]} />
-          <meshStandardMaterial color="#FF689B" roughness={0.35} />
+          <cylinderGeometry args={[1.8, 2.05, 1.0, 28]} />
+          <meshStandardMaterial color={sceneId.includes('english') ? '#4D9BFF' : sceneId.includes('math') ? '#8A70E8' : sceneId.includes('social') ? '#4ABF91' : sceneId.includes('science') ? '#42B8D8' : '#FF689B'} roughness={0.35} />
         </mesh>
-        <group ref={spinRef} position={[0, 2.1, 0]}>
-          <mesh>
-            <cylinderGeometry args={[0.85, 0.65, 0.6, 6]} />
-            <meshStandardMaterial color="#FFD53D" metalness={0.5} roughness={0.2} emissive="#FFA800" emissiveIntensity={0.35} />
-          </mesh>
-          <Sparkles count={28} scale={3.6} size={4.5} color="#FFE866" />
+        <group position={[0, 2.1, 0]}>
+          {sceneId.includes('english') ? (
+            <><mesh><boxGeometry args={[1.45, 0.85, 0.9]} /><meshStandardMaterial color="#C98743" /></mesh><mesh position={[0, 0.48, 0]} rotation={[0, 0, -0.12]}><boxGeometry args={[1.55, 0.18, 1.0]} /><meshStandardMaterial color="#FFD45B" /></mesh></>
+          ) : sceneId.includes('math') ? (
+            <><mesh><icosahedronGeometry args={[0.9, 1]} /><meshStandardMaterial color="#FFE05A" metalness={0.4} emissive="#E8A900" emissiveIntensity={0.4} /></mesh><mesh rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[1.25, 0.09, 8, 32]} /><meshStandardMaterial color="#63D8FF" emissive="#63D8FF" emissiveIntensity={0.5} /></mesh></>
+          ) : sceneId.includes('social') ? (
+            <><mesh><cylinderGeometry args={[0.12, 0.12, 1.7, 12]} /><meshStandardMaterial color="#FFD45B" /></mesh><mesh position={[0, 0.82, 0]}><boxGeometry args={[2.2, 0.16, 0.16]} /><meshStandardMaterial color="#FFD45B" /></mesh><mesh position={[-0.78, -0.05, 0]}><torusGeometry args={[0.42, 0.1, 8, 20]} /><meshStandardMaterial color="#62D8A8" /></mesh><mesh position={[0.78, -0.05, 0]}><torusGeometry args={[0.42, 0.1, 8, 20]} /><meshStandardMaterial color="#62D8A8" /></mesh></>
+          ) : sceneId.includes('science') ? (
+            <><mesh><cylinderGeometry args={[0.58, 0.58, 1.0, 18]} /><meshStandardMaterial color="#54D8FF" emissive="#239ACF" emissiveIntensity={0.55} /></mesh>{[-0.48, 0, 0.48].map((y) => <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[0.86, 0.11, 8, 24]} /><meshStandardMaterial color="#C38BFF" emissive="#8A5BDB" emissiveIntensity={0.35} /></mesh>)}</>
+          ) : (
+            <><mesh><cylinderGeometry args={[0.85, 0.65, 0.6, 6]} /><meshStandardMaterial color="#FFD53D" metalness={0.5} roughness={0.2} emissive="#FFA800" emissiveIntensity={0.35} /></mesh>{bossCore}</>
+          )}
         </group>
       </group>
     );
@@ -191,7 +338,7 @@ const ArenaCenterpiece: React.FC<{
           <cylinderGeometry args={[1.8, 1.9, 0.25, 28]} />
           <meshStandardMaterial color="#FFFFFF" />
         </mesh>
-        <group ref={spinRef} position={[0, 0.32, 0]}>
+        <group position={[0, 0.32, 0]}>
           <mesh position={[0, 0, 0.85]} rotation={[Math.PI / 2, 0, 0]}>
             <coneGeometry args={[0.28, 1.5, 12]} />
             <meshStandardMaterial color="#EF4444" />
@@ -205,27 +352,8 @@ const ArenaCenterpiece: React.FC<{
     );
   }
 
-  const towerScale = 0.65 + (extraMetric / 100) * 1.45;
-  return (
-    <group position={[0, 0, -0.5]}>
-      <mesh position={[-0.95, towerScale * 0.65, 0]} castShadow>
-        <cylinderGeometry args={[0.35, 0.42, towerScale * 1.3, 14]} />
-        <meshStandardMaterial color="#4FA8FF" emissive="#2B84E8" emissiveIntensity={0.3} />
-      </mesh>
-      <mesh position={[0, towerScale * 0.9, 0]} castShadow>
-        <cylinderGeometry args={[0.42, 0.52, towerScale * 1.8, 14]} />
-        <meshStandardMaterial
-          color={subjectId === 'math' ? '#FFBE2E' : '#5AC476'}
-          emissive={subjectId === 'math' ? '#E09412' : '#39A858'}
-          emissiveIntensity={0.35}
-        />
-      </mesh>
-      <mesh position={[0.95, towerScale * 0.65, 0]} castShadow>
-        <cylinderGeometry args={[0.35, 0.42, towerScale * 1.3, 14]} />
-        <meshStandardMaterial color="#FF7CA8" emissive="#E84E86" emissiveIntensity={0.3} />
-      </mesh>
-    </group>
-  );
+  // 環形關卡的中央地標也依單元切換，避免所有轉盤場景都出現相同三根柱子。
+  return <EggyWorldCore3D sceneId={sceneId} palette={palette} position={[0, 0, -0.5]} scale={0.78 + (extraMetric / 100) * 0.12} />;
 };
 
 /** 依各科目＋蛋仔玩法動態生成對應造型的關卡交互目標台 */
@@ -350,7 +478,6 @@ const SubjectStageMarker: React.FC<{
         </>
       )}
 
-      {active && <Sparkles count={18} scale={2.8} size={4.2} color="#FFE761" position={[0, 1.8, 0]} />}
 
       <FloatingWoodenSign3D
         position={[0, subjectId === 'math' && !isBoss ? 4.25 : 2.55, 0]}
@@ -375,15 +502,22 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   currentStageIndex,
   isModalOpen,
   isBoss,
+  missionStat,
   extraMetric,
+  bossDamageCount = 0,
+  bossAttackSignal = 0,
   onActionStatsChange,
   onTriggerStage,
 }) => {
-  const isArena = config.layoutStyle === 'circular_turntable';
-  const isZigzag = config.layoutStyle === 'island_zigzag';
-  const isHex = config.layoutStyle === 'hex_survival';
+  const isArena = Boolean(isBoss || config.mechanic === 'boss_colosseum');
+  const arenaSpokeCount = config.sceneId.includes('chinese') ? 8 : config.sceneId.includes('english') ? 5 : config.sceneId.includes('math') ? 10 : config.sceneId.includes('social') ? 4 : 12;
+  const sequenceLength = Math.max(1, config.mechanicSequence?.length || 1);
+  const sequenceSegmentSize = Math.ceil(Math.max(1, totalStages) / sequenceLength);
+  const mechanicSequenceIndex = Math.min(sequenceLength - 1, Math.floor(currentStageIndex / sequenceSegmentSize));
+  const currentStageMechanic = config.mechanicSequence?.[mechanicSequenceIndex] ?? config.mechanic;
+  const isHex = currentStageMechanic === 'memory_tiles';
   // 舞台佈局由純函式產生，避免把座標規則與 3D 畫面控制耦合。
-  const stageLayout = useMemo(() => createEggyStageLayout(config, totalStages, isBoss), [config, totalStages, isBoss]);
+  const stageLayout = useMemo(() => createEggyStageLayout(config, totalStages, isBoss, missionStat), [config, totalStages, isBoss, missionStat]);
 
   const startPos: [number, number, number] = isArena ? [0, 0.1, 11.4] : [0, 0.1, 4.6];
   const playerPos = useRef(new THREE.Vector3(...startPos));
@@ -401,15 +535,19 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   const facing = useRef(Math.PI);
   const keys = useRef<Record<string, boolean>>({});
   const triggeredRef = useRef(-1);
+  const nextStageArmedRef = useRef(true);
   const lastBounceRef = useRef(0);
   const lastBumperRef = useRef(0);
   const turntableRef = useRef<THREE.Group>(null);
   const hexStateMapRef = useRef<Map<string, HexRuntimeState>>(new Map());
+  const elevatorLastHeightRef = useRef<Map<string, number>>(new Map());
 
   const ballPosRef = useRef(new THREE.Vector3(...stageLayout.ballStart));
   const ballVelRef = useRef(new THREE.Vector2(0, 0));
 
   const [moving, setMoving] = useState(false);
+  const [bossPunching, setBossPunching] = useState(false);
+  const bossMotionPhaseRef = useRef<'idle' | 'approach' | 'impact' | 'retreat'>('idle');
   const [shieldActiveUI, setShieldActiveUI] = useState(false);
   const [dashActiveUI, setDashActiveUI] = useState(false);
 
@@ -425,10 +563,85 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
 
   const visualRef = useRef<THREE.Group>(null);
   const mascotSpinRef = useRef<THREE.Group>(null);
+  const lastBossAttackSignalRef = useRef(bossAttackSignal);
+  const bossAttackElapsedRef = useRef(-1);
+  const bossAttackOriginRef = useRef(new THREE.Vector3(...startPos));
+  const bossAttackTargetRef = useRef(new THREE.Vector3(0, 0.1, 2.2));
   const cameraGoalRef = useRef(new THREE.Vector3());
   const cameraLookTargetRef = useRef(new THREE.Vector3());
-  const { camera } = useThree();
+  const { camera, gl } = useThree();
   const { worldInputRef } = useGame();
+  // 相機環繞角度獨立於角色移動，拖曳視角不會改變角色座標或移動方向。
+  const cameraYawRef = useRef(0);
+  const cameraPitchRef = useRef(0.42);
+  const cameraDragRef = useRef<{ pointerId: number; x: number; y: number; moved: boolean } | null>(null);
+
+  const requestStageTrigger = (stageIdx: number) => {
+    if (triggeredRef.current === stageIdx || !nextStageArmedRef.current) return false;
+    const accepted = onTriggerStage(stageIdx);
+    // 父層若明確回傳 false，代表目前不應開啟題目；不消耗觸發鎖，之後仍可重試。
+    if (accepted !== false) triggeredRef.current = stageIdx;
+    return accepted;
+  };
+
+  // 滑鼠／觸控拖曳 3D 畫面即可環視關卡；搖桿與技能按鈕仍保留原本操作。
+  useEffect(() => {
+    const canvas = gl.domElement;
+    const previousTouchAction = canvas.style.touchAction;
+    const previousCursor = canvas.style.cursor;
+    canvas.style.touchAction = 'none';
+    canvas.style.cursor = 'grab';
+
+    const onPointerDown = (event: PointerEvent) => {
+      if (isModalOpen || (event.pointerType === 'mouse' && event.button !== 0)) return;
+      cameraDragRef.current = {
+        pointerId: event.pointerId,
+        x: event.clientX,
+        y: event.clientY,
+        moved: false,
+      };
+      canvas.style.cursor = 'grabbing';
+    };
+
+    const onPointerMove = (event: PointerEvent) => {
+      const drag = cameraDragRef.current;
+      if (!drag || drag.pointerId !== event.pointerId || isModalOpen) return;
+      const dx = event.clientX - drag.x;
+      const dy = event.clientY - drag.y;
+      drag.x = event.clientX;
+      drag.y = event.clientY;
+      if (Math.abs(dx) + Math.abs(dy) > 1) drag.moved = true;
+      if (!drag.moved) return;
+      event.preventDefault();
+      const sensitivity = event.pointerType === 'touch' ? 0.006 : 0.005;
+      cameraYawRef.current -= dx * sensitivity;
+      cameraPitchRef.current = THREE.MathUtils.clamp(
+        cameraPitchRef.current + dy * sensitivity * 0.72,
+        0.16,
+        1.08,
+      );
+    };
+
+    const onPointerUp = (event: PointerEvent) => {
+      if (cameraDragRef.current?.pointerId !== event.pointerId) return;
+      cameraDragRef.current = null;
+      canvas.style.cursor = 'grab';
+    };
+
+    canvas.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('pointermove', onPointerMove, { passive: false });
+    window.addEventListener('pointerup', onPointerUp);
+    window.addEventListener('pointercancel', onPointerUp);
+    return () => {
+      canvas.removeEventListener('pointerdown', onPointerDown);
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerup', onPointerUp);
+      window.removeEventListener('pointercancel', onPointerUp);
+      canvas.style.touchAction = previousTouchAction;
+      canvas.style.cursor = previousCursor;
+      cameraDragRef.current = null;
+    };
+  }, [gl, isModalOpen]);
 
   useEffect(() => {
     playerPos.current.set(...startPos);
@@ -438,6 +651,8 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
     boostTimerRef.current = 0;
     knockVec.current.set(0, 0);
     triggeredRef.current = -1;
+    cameraYawRef.current = 0;
+    cameraPitchRef.current = 0.42;
     hexStateMapRef.current.clear();
     ballPosRef.current.set(...stageLayout.ballStart);
     ballVelRef.current.set(0, 0);
@@ -481,8 +696,8 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       if (k === 'e') {
         const targetPos = stageLayout.spots[currentStageIndex];
         const player = playerPos.current;
-        if (targetPos && Math.hypot(player.x - targetPos[0], player.z - targetPos[2]) < 1.85) {
-          onTriggerStage(currentStageIndex);
+        if (targetPos && Math.hypot(player.x - targetPos[0], player.z - targetPos[2]) < 2.15) {
+          requestStageTrigger(currentStageIndex);
         }
       }
     };
@@ -498,20 +713,103 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
   }, [isModalOpen, worldInputRef, onTriggerStage, currentStageIndex, stageLayout]);
 
   useEffect(() => {
-    if (triggeredRef.current >= currentStageIndex) {
-      triggeredRef.current = currentStageIndex - 1;
+    if (bossAttackSignal !== lastBossAttackSignalRef.current && isBoss) {
+      lastBossAttackSignalRef.current = bossAttackSignal;
+      // 答題視窗關閉後，角色自動衝向魔王、近身命中，再退回原本站位。
+      bossAttackOriginRef.current.copy(playerPos.current);
+      bossAttackTargetRef.current.set(0, 0.1, 2.12);
+      facing.current = Math.PI;
+      dashTimerRef.current = 0;
+      boostTimerRef.current = 0;
+      bossAttackElapsedRef.current = 0;
+      bossMotionPhaseRef.current = 'approach';
+      setBossPunching(false);
+      setMoving(true);
     }
+  }, [bossAttackSignal, isBoss]);
+
+  useEffect(() => {
+    // 每次題目索引變更，都讓新關卡擁有自己的觸發狀態。
+    triggeredRef.current = currentStageIndex - 1;
+    // 下一題必須先離開上一題的平台安全半徑，再靠近新題目台，避免解答後立即連跳。
+    nextStageArmedRef.current = currentStageIndex === 0;
   }, [currentStageIndex]);
+
+  useEffect(() => {
+    hexStateMapRef.current.clear();
+    elevatorLastHeightRef.current.clear();
+  }, [stageLayout]);
 
   useFrame(({ clock }, delta) => {
     const dt = Math.min(0.05, delta);
     const t = clock.getElapsedTime();
     const p = playerPos.current;
+    const autoBossAttackActive = isArena && bossAttackElapsedRef.current >= 0;
+    if (autoBossAttackActive) {
+      bossAttackElapsedRef.current += dt;
+      const elapsed = bossAttackElapsedRef.current;
+      const approachDuration = 1.42;
+      const impactDuration = 0.46;
+      const retreatDuration = 1.16;
+      const totalDuration = approachDuration + impactDuration + retreatDuration;
+      if (elapsed < approachDuration) {
+        // 以平穩步速行走到魔王面前，不做浮空滑行或瞬間衝刺。
+        const progress = THREE.MathUtils.clamp(elapsed / approachDuration, 0, 1);
+        const eased = progress * progress * (3 - 2 * progress);
+        p.lerpVectors(bossAttackOriginRef.current, bossAttackTargetRef.current, eased);
+        p.y = THREE.MathUtils.lerp(bossAttackOriginRef.current.y, bossAttackTargetRef.current.y, eased);
+        if (bossMotionPhaseRef.current !== 'approach') { bossMotionPhaseRef.current = 'approach'; setMoving(true); setBossPunching(false); }
+        facing.current = Math.PI;
+      } else if (elapsed < approachDuration + impactDuration) {
+        p.copy(bossAttackTargetRef.current);
+        if (bossMotionPhaseRef.current !== 'impact') { bossMotionPhaseRef.current = 'impact'; setMoving(false); setBossPunching(true); }
+        facing.current = Math.PI;
+        spinPitchRef.current = Math.sin((elapsed - approachDuration) / impactDuration * Math.PI) * 0.18;
+      } else if (elapsed < totalDuration) {
+        setBossPunching(false);
+        const progress = THREE.MathUtils.clamp((elapsed - approachDuration - impactDuration) / retreatDuration, 0, 1);
+        const eased = progress * progress * (3 - 2 * progress);
+        p.lerpVectors(bossAttackTargetRef.current, bossAttackOriginRef.current, eased);
+        p.y = THREE.MathUtils.lerp(bossAttackTargetRef.current.y, bossAttackOriginRef.current.y, eased);
+        if (bossMotionPhaseRef.current !== 'retreat') { bossMotionPhaseRef.current = 'retreat'; setMoving(true); setBossPunching(false); }
+        facing.current = 0;
+      } else {
+        p.copy(bossAttackOriginRef.current);
+        bossAttackElapsedRef.current = -1;
+        bossMotionPhaseRef.current = 'idle';
+        facing.current = Math.PI;
+        spinPitchRef.current = 0;
+        setBossPunching(false);
+        setMoving(false);
+      }
+    }
+
+    // 升降平台不只會動，角色站在平台上時也會被平台帶動；開啟題目面板時則只同步高度快照。
+    for (const platform of stageLayout.coursePlatforms) {
+      if (!platform.moving) continue;
+      const currentHeight = getCourseLiftHeight(t, platform.moveSpeed, platform.movePhase);
+      const previousHeight = elevatorLastHeightRef.current.get(platform.id);
+      if (!isModalOpen && previousHeight !== undefined) {
+        const dx = p.x - platform.x;
+        const dz = p.z - platform.z;
+        const cos = Math.cos(platform.rotation);
+        const sin = Math.sin(platform.rotation);
+        const localX = dx * cos + dz * sin;
+        const localZ = -dx * sin + dz * cos;
+        const isStandingOnLift = Math.abs(localX) <= platform.width * 0.44
+          && Math.abs(localZ) <= platform.depth * 0.44
+          && Math.abs(p.y - previousHeight) <= 0.24;
+        if (isStandingOnLift) p.y += currentHeight - previousHeight;
+      }
+      elevatorLastHeightRef.current.set(platform.id, currentHeight);
+    }
 
     if (dashCooldownRef.current > 0) dashCooldownRef.current = Math.max(0, dashCooldownRef.current - dt);
     if (shieldCooldownRef.current > 0) shieldCooldownRef.current = Math.max(0, shieldCooldownRef.current - dt);
 
-    if (isModalOpen) {
+    if (autoBossAttackActive) {
+      // 自動攻擊期間鎖住搖桿／鍵盤輸入，讓鏡頭跟隨角色完整呈現衝刺與回位。
+    } else if (isModalOpen) {
       if (moving) setMoving(false);
     } else {
       // 技能 1：蛋仔滾動衝刺（Shift / R / 技能按鈕）
@@ -633,14 +931,9 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
           p.z = Math.cos(ang) * maxArenaR - 0.5;
         }
       } else {
-        const maxHalfX = isHex ? 4.8 : isZigzag ? 4.8 : 3.65 * config.platformWidthScale;
+        const maxHalfX = 5.1 * config.platformWidthScale;
         p.x = THREE.MathUtils.clamp(p.x + vx * dt, -maxHalfX, maxHalfX);
-
-        const minAllowedZ =
-          subjectId === 'math' && !isBoss && currentStageIndex < stageLayout.spots.length
-            ? stageLayout.spots[currentStageIndex][2] + 1.05
-            : stageLayout.minZ;
-        p.z = THREE.MathUtils.clamp(p.z + vz * dt, minAllowedZ, 5.4);
+        p.z = THREE.MathUtils.clamp(p.z + vz * dt, stageLayout.minZ - 0.6, 6.2);
       }
 
       // 互動 1：撞破可摧毀驚喜障礙箱（滾動衝刺／空中踩踏／護盾即可爆破！）
@@ -750,7 +1043,7 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       }
 
       // 蜂巢六角地磚狀態機更新（警告閃爍 0.62 秒 -> 掉落 2.4 秒 -> 重新長回）
-      if (isHex) {
+      if (stageLayout.hexTiles.length > 0) {
         hexStateMapRef.current.forEach((st, id) => {
           st.timer -= dt;
           if (st.status === 'warning' && st.timer <= 0) {
@@ -762,49 +1055,49 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         });
       }
 
-      // 計算當下真實立足高度（支援懸空浮島、同步升降雲梯、以及可掉落蜂巢六角磚）
-      let activeFloorY = 0.08;
-      if (isHex) {
-        let onSupport = p.z >= 2.0 && Math.abs(p.x) <= 4.5;
-        if (p.z <= stageLayout.minZ + 2.7 && Math.abs(p.x) <= 4.5) onSupport = true;
+      // 以實際生成的平台作為唯一立足判定；無平台處會墜落並回到最近的題目檢查點。
+      let activeFloorY = isArena ? 0.08 : -6.0;
+      if (isArena) {
+        const arenaDistance = Math.hypot(p.x, p.z + 0.5);
+        activeFloorY = arenaDistance <= stageLayout.arenaRadius - 0.55 ? 0.08 : -6.0;
+      } else {
+        for (const platform of stageLayout.coursePlatforms) {
+          let platformTop = platform.moving
+            ? getCourseLiftHeight(t, platform.moveSpeed, platform.movePhase)
+            : platform.y;
+          const worldDx = p.x - platform.x;
+          const worldDz = p.z - platform.z;
+          const cos = Math.cos(platform.rotation);
+          const sin = Math.sin(platform.rotation);
+          const localX = worldDx * cos + worldDz * sin;
+          const localZ = -worldDx * sin + worldDz * cos;
+          const halfW = platform.width * 0.5;
+          const halfD = platform.depth * 0.5;
+          let onRect = false;
+          if (platform.shape === 'rect' || platform.shape === 'diamond') {
+            onRect = Math.abs(localX) <= halfW && Math.abs(localZ) <= halfD;
+          } else if (platform.shape === 'round') {
+            onRect = (localX * localX) / (halfW * halfW) + (localZ * localZ) / (halfD * halfD) <= 1;
+          } else {
+            const normalizedRadius = Math.hypot(localX / Math.max(0.1, halfW), localZ / Math.max(0.1, halfD));
+            const sides = platform.shape === 'hex' ? 6 : platform.shape === 'octagon' ? 8 : 3;
+            const sector = (Math.atan2(localZ / Math.max(0.1, halfD), localX / Math.max(0.1, halfW)) + Math.PI * 2) % (Math.PI * 2);
+            const edgeAngle = ((sector + Math.PI / sides) % (Math.PI * 2 / sides)) - Math.PI / sides;
+            onRect = normalizedRadius <= Math.cos(Math.PI / sides) / Math.max(0.2, Math.cos(edgeAngle));
+          }
+          if (!onRect || p.y < platformTop - 0.55) continue;
 
-        for (const tile of stageLayout.hexTiles) {
-          const st = hexStateMapRef.current.get(tile.id);
-          if (st?.status === 'dropped') continue;
-          if (Math.hypot(p.x - tile.x, p.z - tile.z) <= 1.66) {
-            onSupport = true;
-            if (!tile.isCheckpoint && !st && p.y <= 0.24) {
-              hexStateMapRef.current.set(tile.id, { status: 'warning', timer: 0.62 });
+          if (platform.memoryTile) {
+            const state = hexStateMapRef.current.get(platform.id);
+            if (state?.status === 'dropped') continue;
+            activeFloorY = Math.max(activeFloorY, platformTop);
+            if (platform.kind === 'step' && !state && p.y <= platformTop + 0.24) {
+              hexStateMapRef.current.set(platform.id, { status: 'warning', timer: 0.62 });
             }
+          } else {
+            activeFloorY = Math.max(activeFloorY, platformTop);
           }
         }
-        activeFloorY = onSupport && p.y >= -0.35 ? 0.08 : -6.0;
-      } else if (isZigzag) {
-        let floorSupport = -6.0;
-        const onStartDeck = p.z >= 1.9 && Math.abs(p.x) <= 4.6;
-        const onFinishDeck = p.z <= stageLayout.minZ + 2.8 && Math.abs(p.x) <= 4.6;
-        if ((onStartDeck || onFinishDeck) && p.y >= -0.35) {
-          floorSupport = Math.max(floorSupport, 0.08);
-        }
-        for (const sp of stageLayout.spots) {
-          if (Math.hypot(p.x - sp[0], p.z - sp[2]) <= 2.68 && p.y >= -0.35) {
-            floorSupport = Math.max(floorSupport, 0.08);
-          }
-        }
-        for (const cb of stageLayout.cloudBridges) {
-          if (Math.hypot(p.x - cb.x, p.z - cb.z) <= cb.radius + 0.12 && p.y >= -0.35) {
-            floorSupport = Math.max(floorSupport, 0.08);
-          }
-        }
-        for (const elev of stageLayout.elevators) {
-          if (Math.abs(p.x - elev.x) <= 1.75 && Math.abs(p.z - elev.z) <= 1.75) {
-            const elevTop = getElevatorHeight(t, elev.speed, elev.phase);
-            if (p.y >= elevTop - 0.5) {
-              floorSupport = Math.max(floorSupport, elevTop);
-            }
-          }
-        }
-        activeFloorY = floorSupport;
       }
 
       // 支援「二段跳躍＋空中前空翻旋轉」！
@@ -834,7 +1127,7 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
       }
 
       // 懸空跌落安全雲朵救起機制：即時回到最近安全檢查點，好玩又不卡關！
-      if ((isHex || isZigzag) && p.y < -1.85) {
+      if (!isArena && p.y < -1.85) {
         const safeIdx = Math.max(0, currentStageIndex - 1);
         const safePos = currentStageIndex > 0 && stageLayout.spots[safeIdx] ? stageLayout.spots[safeIdx] : startPos;
         p.set(safePos[0], 0.6, safePos[2]);
@@ -853,15 +1146,22 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         }
       });
 
-      // 抵達目前目標關卡台自動展開題目面板
+      // 解答後先離開上一題平台 3.4m 才啟用下一題觸發，避免玩家原地就被帶入下一題。
+      if (currentStageIndex > 0 && !nextStageArmedRef.current) {
+        const previousPos = stageLayout.spots[currentStageIndex - 1];
+        if (previousPos && Math.hypot(p.x - previousPos[0], p.z - previousPos[2]) > 3.4) {
+          nextStageArmedRef.current = true;
+        }
+      }
+
+      // 抵達目前目標關卡台自動展開題目面板（必須先完成離場條件）。
       const targetPos = stageLayout.spots[currentStageIndex];
       if (
-        targetPos &&
-        Math.hypot(p.x - targetPos[0], p.z - targetPos[2]) < 1.85 &&
+        nextStageArmedRef.current && targetPos &&
+        Math.hypot(p.x - targetPos[0], p.z - targetPos[2]) < 2.15 &&
         triggeredRef.current !== currentStageIndex
       ) {
-        triggeredRef.current = currentStageIndex;
-        onTriggerStage(currentStageIndex);
+        requestStageTrigger(currentStageIndex);
       }
     }
 
@@ -875,26 +1175,54 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
 
     // 鏡頭只追蹤玩家本身，不累加前一個鏡頭位置或下一個關卡目標，避免長距離移動時逐步偏航。
     // 使用 delta-based exponential damping，讓追蹤速度不受裝置 FPS 影響；踩格長賽道採較遠視角。
-    const cameraHeight = isHex ? 6.35 : 5.2;
-    const cameraDistance = isHex ? 10.4 : 8.8;
-    cameraGoalRef.current.set(p.x, p.y + cameraHeight, p.z + cameraDistance);
+    const orbitDistance = isHex ? 12.4 : isArena ? 12.0 : 10.8;
+    const yaw = cameraYawRef.current;
+    const pitch = cameraPitchRef.current;
+    const horizontalDistance = orbitDistance * Math.cos(pitch);
     cameraLookTargetRef.current.set(p.x, p.y + 0.82, p.z - (isHex ? 1.35 : 1.1));
+    cameraGoalRef.current.set(
+      cameraLookTargetRef.current.x + Math.sin(yaw) * horizontalDistance,
+      cameraLookTargetRef.current.y + Math.sin(pitch) * orbitDistance,
+      cameraLookTargetRef.current.z + Math.cos(yaw) * horizontalDistance,
+    );
     camera.up.set(0, 1, 0);
     const followAlpha = 1 - Math.exp(-(isHex ? 11 : 9) * dt);
     camera.position.lerp(cameraGoalRef.current, followAlpha);
     camera.lookAt(cameraLookTargetRef.current);
   });
 
-  const { palette } = config;
-  const courseCenterZ = (6.0 + stageLayout.minZ) / 2;
-  const courseLen = 6.0 - stageLayout.minZ + 2.0;
+  const palette = useMemo(() => {
+    const base = config.palette;
+    // 以模式作為整張地圖的主視覺調色，不只更換機關；科目 accent 仍保留辨識度。
+    if (config.modeVariant === 'basic') return {
+      ...base,
+      skyBg: '#F7C9D6', fogColor: '#FFF0F4', floorMain: '#FFF4E9', floorAlt: '#F3B8C7', trimNeon: base.trimNeon,
+      accent: base.accent, carpet: '#F58FAE',
+    };
+    if (config.modeVariant === 'intermediate') return {
+      ...base,
+      skyBg: '#8ED0F3', fogColor: '#E5F7FF', floorMain: '#E8F7FF', floorAlt: '#75BBD2', trimNeon: '#8CE5D2',
+      accent: base.accent, carpet: '#6FA9D5',
+    };
+    if (config.modeVariant === 'challenge') return {
+      ...base,
+      skyBg: '#6B6497', fogColor: '#D6D0F2', floorMain: '#45445F', floorAlt: '#665A83', trimNeon: '#FFD16B',
+      accent: base.accent, carpet: '#35344F',
+    };
+    if (config.modeVariant === 'full') return {
+      ...base,
+      skyBg: '#A7C6EA', fogColor: '#F0F6FF', floorMain: '#F5F4EE', floorAlt: '#344B70', trimNeon: '#FFD76B',
+      accent: '#F27860', carpet: '#263957',
+    };
+    return base;
+  }, [config.palette, config.modeVariant]);
 
   return (
     <>
       {/* 玩家操控的專屬蛋仔本體＋翻滾特效環與泡泡護盾球 */}
       <group ref={visualRef} position={startPos}>
         <group ref={mascotSpinRef}>
-          <ChibiBeanMascot appearance={appearance} scale={0.92} isMoving={moving} />
+          <ChibiBeanMascot appearance={appearance} scale={0.92} isMoving={moving} isAttacking={bossPunching} />
         </group>
         {dashActiveUI && (
           <mesh position={[0, 0.5, 0]} rotation={[Math.PI / 2, 0, 0]}>
@@ -917,180 +1245,72 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
         )}
       </group>
 
-      {/* 下沉整齊排列的城市公園大道、斑馬線、商店、行道樹與巡航巴士背景 */}
-      <CityBoulevard3D minZ={stageLayout.minZ} spanLength={stageLayout.span} isArena={isArena} />
-
-      {/* 遠景天際線：星願大城堡、望遠天文圓頂、高空瀑布浮空島與飛船（全面退開主賽道，清爽不擋視線） */}
-      <GrandStarCastle3D position={[0, -2.35, stageLayout.minZ - 26]} scale={0.95} />
-      <ObservatoryDomeBuilding3D position={[24, -2.0, stageLayout.minZ - 14]} scale={0.84} rotationY={-0.6} />
-      <WaterfallSkyIsland3D position={[-23, 6.4, stageLayout.minZ * 0.45 - 6]} scale={0.85} phase={0.4} withTower />
-      <WaterfallSkyIsland3D position={[23, 7.0, stageLayout.minZ * 0.55 - 8]} scale={0.8} phase={2.1} withTower={false} />
-      <CandyAirship3D position={[-16, 10.6, stageLayout.minZ * 0.42]} scale={0.78} />
-      <EggyThemeScenery
-        decorTheme={config.decorTheme}
+      {/* 單元專屬世界地標：不再在所有關卡重複載入同一組城市大道、城堡、天文台與飛船。 */}
+      <EggyWorldScenery3D
+        sceneId={config.sceneId}
         palette={palette}
+        minZ={stageLayout.minZ}
         spanLength={stageLayout.span}
         isArena={isArena}
       />
+      {!isArena && <EggyModeSetDressing3D mode={config.modeVariant} palette={palette} minZ={stageLayout.minZ} span={stageLayout.span} />}
 
-      {/* ====== 版型 A：蛋仔圓形大轉盤／旋轉擺錘競技場 ====== */}
+      {/* 魔王關保留大型決戰圓盤；一般單元改用各自生成的多段平台路線。 */}
       {isArena && (
         <group>
-          {/* 外圍主圓盤底盤 */}
           <mesh position={[0, -0.35, -0.5]} receiveShadow>
             <cylinderGeometry args={[stageLayout.arenaRadius, stageLayout.arenaRadius + 0.5, 0.7, 56]} />
             <meshStandardMaterial color={palette.floorMain} roughness={0.62} />
           </mesh>
-          {/* 動態旋轉中圈轉盤帶（可視化轉動與真實帶動玩家旋轉同步） */}
           <group ref={turntableRef} position={[0, 0.02, -0.5]}>
             <mesh rotation={[-Math.PI / 2, 0, 0]}>
               <ringGeometry args={[3.2, 8.2, 56]} />
               <meshStandardMaterial color={palette.floorAlt} roughness={0.5} />
             </mesh>
-            {[0, 1, 2, 3, 4, 5].map((spokeIdx) => {
-              const ang = (spokeIdx / 6) * Math.PI * 2;
+            {Array.from({ length: arenaSpokeCount }, (_, spokeIdx) => {
+              const angle = (spokeIdx / arenaSpokeCount) * Math.PI * 2;
               return (
-                <mesh
-                  key={`spoke_${spokeIdx}`}
-                  position={[Math.cos(ang) * 5.7, 0.015, Math.sin(ang) * 5.7]}
-                  rotation={[0, -ang, 0]}
-                >
+                <mesh key={`spoke_${spokeIdx}`} position={[Math.cos(angle) * 5.7, 0.015, Math.sin(angle) * 5.7]} rotation={[0, -angle, 0]}>
                   <boxGeometry args={[4.4, 0.02, 0.42]} />
                   <meshStandardMaterial color="#FFFFFF" emissive="#FFFFFF" emissiveIntensity={0.22} />
                 </mesh>
               );
             })}
           </group>
-          {/* 外圈霓虹發光護邊環 */}
           <mesh position={[0, 0.03, -0.5]} rotation={[-Math.PI / 2, 0, 0]}>
             <ringGeometry args={[stageLayout.arenaRadius - 0.35, stageLayout.arenaRadius, 56]} />
             <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.45} />
           </mesh>
-          <ArenaCenterpiece
-            subjectId={subjectId}
-            decorTheme={config.decorTheme}
-            isBoss={isBoss}
-            extraMetric={extraMetric}
+          {!isBoss && <ArenaCenterpiece decorTheme={config.decorTheme} sceneId={config.sceneId} palette={palette} isBoss={false} extraMetric={extraMetric} />}
+          {isBoss && <><BossGuardian3D subjectId={subjectId} playerAppearance={appearance} damageCount={bossDamageCount} totalHealth={totalStages} /><BossAttackEffect3D signal={bossAttackSignal} color={palette.accent} /></>}
+          <EggyStartLine position={[0, 0.01, 10.1]} palette={palette} size={[10.4, 7.2]} isArena />
+          <EggyFinishArch position={[0, 0, -13.0]} palette={palette} />
+        </group>
+      )}
+
+      {!isArena && (
+        <group>
+          {stageLayout.coursePlatforms.filter((platform) => !platform.memoryTile).map((platform) => <CoursePlatform3D key={platform.id} platform={platform} palette={palette} />)}
+          {stageLayout.hexTiles.map((tile) => <EggyHexTile3D key={tile.id} tile={tile} stateMapRef={hexStateMapRef} />)}
+          <EggyStartLine
+            position={[0, (stageLayout.coursePlatforms[0]?.y ?? 0.08) + 0.055, 4.1]}
+            palette={palette}
+            size={[stageLayout.coursePlatforms[0]?.width || 7.2, stageLayout.coursePlatforms[0]?.depth || 4.8]}
           />
-          <EggyStartLine position={[0, 0.01, 11.4]} palette={palette} />
-          <EggyFinishArch position={[0, 0, -13.0]} palette={palette} isBoss={isBoss} />
-        </group>
-      )}
-
-      {/* ====== 版型 B & E：直線糖果競速 / 齒輪輸送工坊 ====== */}
-      {!isArena && !isZigzag && !isHex && (
-        <group>
-          <mesh position={[0, -0.3, courseCenterZ]} receiveShadow>
-            <boxGeometry args={[7.4 * config.platformWidthScale, 0.6, courseLen]} />
-            <meshStandardMaterial color={palette.floorMain} roughness={0.62} />
-          </mesh>
-          <mesh position={[0, 0.02, courseCenterZ]} receiveShadow>
-            <boxGeometry args={[2.5, 0.04, courseLen - 2.4]} />
-            <meshStandardMaterial color={palette.carpet} roughness={0.7} />
-          </mesh>
-          {/* 霓虹側邊亮條護邊 */}
-          <mesh position={[-3.7 * config.platformWidthScale, 0.05, courseCenterZ]}>
-            <boxGeometry args={[0.28, 0.16, courseLen]} />
-            <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.35} />
-          </mesh>
-          <mesh position={[3.7 * config.platformWidthScale, 0.05, courseCenterZ]}>
-            <boxGeometry args={[0.28, 0.16, courseLen]} />
-            <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.35} />
-          </mesh>
-          <EggyStartLine position={[0, 0.02, 3.6]} palette={palette} />
-          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1.8]} palette={palette} isBoss={isBoss} />
-        </group>
-      )}
-
-      {/* ====== 版型 C：蜂巢六角踩格子生存戰（移除底部假實心地板，真實懸空會警告並掉落！） ====== */}
-      {isHex && (
-        <group>
-          {/* 起點寬敞出發廣場 */}
-          <mesh position={[0, -0.2, 4.0]} receiveShadow>
-            <boxGeometry args={[9.0, 0.42, 4.2]} />
-            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
-          </mesh>
-          <EggyStartLine position={[0, 0.02, 3.6]} palette={palette} />
-
-          {/* 蜂巢可掉落六角磚矩陣 */}
-          {stageLayout.hexTiles.map((tile) => (
-            <EggyHexTile3D key={tile.id} tile={tile} stateMapRef={hexStateMapRef} />
-          ))}
-
-          {/* 終點頒獎安全廣場 */}
-          <mesh position={[0, -0.2, stageLayout.minZ + 1.1]} receiveShadow>
-            <boxGeometry args={[9.0, 0.42, 3.6]} />
-            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
-          </mesh>
-          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1.4]} palette={palette} isBoss={isBoss} />
-        </group>
-      )}
-
-      {/* ====== 版型 D：雲端梅花浮島 / 升降雲梯 / 披薩扇形島（真實懸空浮島跳躍！） ====== */}
-      {isZigzag && (
-        <group>
-          {/* 起點出發雲島廣場 */}
-          <mesh position={[0, -0.2, 4.0]} receiveShadow>
-            <boxGeometry args={[9.2, 0.42, 4.2]} />
-            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
-          </mesh>
-          <EggyStartLine position={[0, 0.02, 3.6]} palette={palette} />
-
-          {stageLayout.cloudBridges.map((cb, idx) => (
-            <mesh key={`cbridge_${idx}`} position={[cb.x, -0.14, cb.z]} receiveShadow>
-              <cylinderGeometry args={[cb.radius, cb.radius + 0.14, 0.36, 24]} />
-              <meshStandardMaterial color="#FFFFFF" roughness={0.45} />
-            </mesh>
-          ))}
-
-          {stageLayout.spots.map((sp, i) => (
-            <group key={`island_${i}`}>
-              {config.decorTheme === 'sectors' ? (
-                <mesh position={[sp[0], -0.14, sp[2]]} rotation={[0, i % 2 === 0 ? -0.4 : 0.4, 0]} receiveShadow>
-                  <cylinderGeometry args={[2.6, 2.6, 0.42, 26, 1, false, 0, Math.PI * 1.1]} />
-                  <meshStandardMaterial color={i % 2 === 0 ? '#FF8B3D' : '#FFD243'} roughness={0.45} />
-                </mesh>
-              ) : (
-                <mesh position={[sp[0], -0.14, sp[2]]} receiveShadow>
-                  <cylinderGeometry args={[2.55, 2.7, 0.4, 26]} />
-                  <meshStandardMaterial color={i % 2 === 0 ? palette.floorMain : palette.floorAlt} roughness={0.5} />
-                </mesh>
-              )}
-            </group>
-          ))}
-
-          {stageLayout.elevators.map((elev, idx) => (
-            <MovingElevatorTile
-              key={`elev_${idx}`}
-              x={elev.x}
-              z={elev.z}
-              speed={elev.speed}
-              phase={elev.phase}
-              color="#FFFFFF"
-              trimColor={palette.trimNeon}
-            />
-          ))}
-
-          {/* 終點頒獎雲端平台 */}
-          <mesh position={[0, -0.2, stageLayout.minZ + 1.2]} receiveShadow>
-            <boxGeometry args={[9.2, 0.42, 3.6]} />
-            <meshStandardMaterial color={palette.floorMain} roughness={0.55} />
-          </mesh>
-          <EggyFinishArch position={[0, 0, stageLayout.minZ + 1.4]} palette={palette} isBoss={isBoss} />
+          <EggyFinishArch position={[0, 0, stageLayout.minZ + 2.8]} palette={palette} />
         </group>
       )}
 
       {/* 可撞破障礙箱、發光踩踏開關、可推巨型星星球與得分門 */}
-      {stageLayout.crateSpots.map((pos, ci) => (
+      {(!isBoss && (missionStat === 'crates' || !missionStat)) && stageLayout.crateSpots.map((pos, ci) => (
         <BreakableCrate3D key={`crate_${ci}`} position={pos} broken={brokenCrates.includes(ci)} />
       ))}
 
-      {stageLayout.switchSpots.map((pos, si) => (
+      {(!isBoss && (missionStat === 'switches' || !missionStat)) && stageLayout.switchSpots.map((pos, si) => (
         <CityFloorSwitch3D key={`switch_${si}`} position={pos} pressed={pressedSwitches.includes(si)} />
       ))}
 
-      <PushableStarBall3D ballPosRef={ballPosRef} ballVelRef={ballVelRef} scored={ballScored} />
-      <GoalRingZone3D position={stageLayout.goalPos} scored={ballScored} />
+      {!isBoss && (missionStat === 'goals' || !missionStat) && <><PushableStarBall3D ballPosRef={ballPosRef} ballVelRef={ballVelRef} scored={ballScored} /><GoalRingZone3D position={stageLayout.goalPos} scored={ballScored} /></>}
 
       {/* 互動機關可視實體：加速能量門、果凍彈床、雙向輸送帶、碰碰柱與旋轉擺錘 */}
       {stageLayout.boostArches.map((arch, i) => (
@@ -1146,7 +1366,7 @@ const EggyStageController: React.FC<EggyPartyStage3DProps> = ({
           isBoss={isBoss}
           solved={idx < currentStageIndex}
           active={idx === currentStageIndex}
-          onTrigger={() => onTriggerStage(idx)}
+          onTrigger={() => requestStageTrigger(idx)}
         />
       ))}
     </>
@@ -1161,8 +1381,8 @@ export const EggyPartyStage3D: React.FC<EggyPartyStage3DProps> = (props) => {
       <Canvas fallback={<WebGLFallback sceneName="冒險關卡" />} gl={{ antialias: false, powerPreference: 'default' }} onCreated={({ gl }) => { gl.shadowMap.type = THREE.PCFShadowMap; }} shadows={save?.settings.graphicsQuality !== 'low'} dpr={save?.settings.graphicsQuality === 'high' ? [1, 2] : save?.settings.graphicsQuality === 'balanced' ? [1, 1.5] : 1} camera={{ position: [0, 4.4, 10], fov: 46 }}>
         <GraphicsQualityController quality={save?.settings.graphicsQuality || 'high'} />
         <ResponsivePerspectiveCamera baseFov={46} />
-        <color attach="background" args={[props.config.palette.skyBg]} />
-        <fog attach="fog" args={[props.config.palette.fogColor, 42, 138]} />
+        <color attach="background" args={[props.config.modeVariant === 'challenge' ? '#6B6497' : props.config.modeVariant === 'intermediate' ? '#8ED0F3' : props.config.modeVariant === 'full' ? '#A7C6EA' : '#F7C9D6']} />
+        <fog attach="fog" args={[props.config.modeVariant === 'challenge' ? '#D6D0F2' : props.config.modeVariant === 'intermediate' ? '#E5F7FF' : props.config.modeVariant === 'full' ? '#F0F6FF' : '#FFF0F4', 42, 138]} />
         <ambientLight intensity={0.55} color="#FFFDF5" />
         <hemisphereLight args={['#FFFBE6', '#A7DF9E', 1.05]} />
         <directionalLight position={[12, 22, 14]} intensity={1.35} color="#FFF7DC" castShadow />
