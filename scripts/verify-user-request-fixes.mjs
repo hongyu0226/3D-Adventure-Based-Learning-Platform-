@@ -65,7 +65,7 @@ assert.equal(canSettleQuiz(true, true, true, 5, 6), false);
 assert.equal(canSettleQuiz(true, true, false, 6, 6), true);
 assert.match(quiz, /completeQuizSession\(\{/, 'settlement/reward path should remain separate');
 assert.match(quiz, /flex flex-col overflow-hidden bg-gradient-to-b/, 'quiz layout should use a responsive column container');
-assert.match(quiz, /flex flex-col sm:flex-row sm:items-center sm:justify-between/, 'top controls should reflow on narrow screens');
+assert.match(quiz, /flex flex-wrap items-center justify-between gap-2/, 'top controls should reflow on narrow screens');
 assert.match(quiz, /flex-1 min-h-0 overflow-y-auto/, 'question content should flex below the measured top bar');
 assert.doesNotMatch(quiz, /h-\[calc\(100%-64px\)\]/, 'fixed header subtraction should be removed');
 

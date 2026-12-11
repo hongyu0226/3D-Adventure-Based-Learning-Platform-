@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { Award, CheckCircle2, Gift, LockKeyhole, ShieldCheck } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { computeAchievementProgress } from '../../services/RewardService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { GlossyCoinIcon, MenuPillIcon } from '../ui/MascotIllustrations';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 import { TitleInsignia } from '../ui/TitleInsignia';
 
 const tabs = [
@@ -51,8 +51,9 @@ export const AchievementsModal: React.FC = () => {
       onClose={() => setModal(null)}
       maxWidthClass="max-w-4xl"
     >
-      <div className="mb-3 rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-xs font-bold leading-relaxed text-sky-900">
-        🏅 永久成就與頭銜不會重置；達成門檻時會自動收藏對應頭銜，金幣與 XP 獎勵可在此領取。每日／每週任務請到任務面板查看。
+      <div className="mb-3 flex items-center gap-2 rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-xs font-bold leading-relaxed text-sky-900">
+        <HandDrawnIcon name="medal" className="w-5 h-5" />
+        <span>永久成就與頭銜不會重置；達成門檻時會自動收藏對應頭銜，金幣與 XP 獎勵可在此領取。</span>
       </div>
       <div className="mb-4 flex flex-wrap gap-2">
         {tabs.map((item) => (
@@ -100,7 +101,7 @@ export const AchievementsModal: React.FC = () => {
                 <div className="space-y-2">
                   <div className="flex items-start gap-2">
                     <div className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl ${claimed ? 'bg-emerald-500 text-white' : ready ? 'bg-amber-400 text-[#4A2805]' : 'bg-[#F5E4C3] text-[#8A5A20]'}`}>
-                      {revealed ? <Award className="h-5 w-5" /> : <LockKeyhole className="h-5 w-5" />}
+                      {revealed ? <HandDrawnIcon name="medal" className="h-6 w-6" /> : <HandDrawnIcon name="lock" className="h-6 w-6" />}
                     </div>
                     <div className="min-w-0 flex-1">
                       <h4 className="text-sm font-black text-[#4B2C08]">{revealed ? ach.title : '？？？ 隱藏成就'}</h4>
@@ -113,11 +114,11 @@ export const AchievementsModal: React.FC = () => {
                 <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
                   <div className="space-y-0.5 text-xs font-black text-[#6E4409]">
                     <div className="inline-flex items-center gap-1"><GlossyCoinIcon className="h-3.5 w-3.5" />+{ach.rewardCoins} 金幣・+{ach.rewardXp} XP</div>
-                    {rewardTitle && <div className="flex flex-wrap items-center gap-1"><span>🏷️ 頭銜：</span><TitleInsignia title={rewardTitle} compact locked={!unlockedTitles.has(rewardTitle.id)} /><span>{unlockedTitles.has(rewardTitle.id) ? '（已自動收藏）' : '（達成後收藏）'}</span></div>}
-                    {rewardItem && <div className="text-purple-700">🎁 附贈：{rewardItem.name}</div>}
+                    {rewardTitle && <div className="flex flex-wrap items-center gap-1"><HandDrawnIcon name="tag" className="h-4 w-4" /><span>頭銜：</span><TitleInsignia title={rewardTitle} compact locked={!unlockedTitles.has(rewardTitle.id)} /><span>{unlockedTitles.has(rewardTitle.id) ? '（已自動收藏）' : '（達成後收藏）'}</span></div>}
+                    {rewardItem && <div className="inline-flex items-center gap-1 text-purple-700"><HandDrawnIcon name="gift" className="h-4 w-4" />附贈：{rewardItem.name}</div>}
                   </div>
-                  {claimed ? <span className="inline-flex items-center gap-1 rounded-full bg-emerald-200 px-3 py-1.5 text-xs font-black text-emerald-900"><CheckCircle2 className="h-3.5 w-3.5" /> 已領取</span> : ready ? (
-                    <button onClick={() => claimAchievementReward(ach.id)} className="gold-cta inline-flex items-center gap-1 rounded-full px-4 py-1.5 text-xs font-black text-[#4A2805]"><Gift className="h-3.5 w-3.5" />領取獎勵</button>
+                  {claimed ? <span className="inline-flex items-center gap-1 rounded-full bg-emerald-200 px-3 py-1.5 text-xs font-black text-emerald-900"><HandDrawnIcon name="check" className="h-4 w-4" /> 已領取</span> : ready ? (
+                    <button onClick={() => claimAchievementReward(ach.id)} className="gold-cta inline-flex items-center gap-1 rounded-full px-4 py-1.5 text-xs font-black text-[#4A2805]"><HandDrawnIcon name="gift" className="h-4 w-4" />領取獎勵</button>
                   ) : <span className="text-xs font-black text-slate-400">{revealed ? '進行中' : '尚未揭曉'}</span>}
                 </div>
               </div>
@@ -125,7 +126,7 @@ export const AchievementsModal: React.FC = () => {
           })}
         </div>
       )}
-      <div className="mt-4 flex items-center gap-2 rounded-xl bg-[#F6F0E5] p-3 text-xs font-bold text-[#765B32]"><ShieldCheck className="h-4 w-4 shrink-0" />頭銜僅供展示，不會增加答題能力或改變關卡難度。稀有度只代表收藏特色。</div>
+      <div className="mt-4 flex items-center gap-2 rounded-xl bg-[#F6F0E5] p-3 text-xs font-bold text-[#765B32]"><HandDrawnIcon name="shield" className="h-5 w-5" />頭銜僅供展示，不會增加答題能力或改變關卡難度。稀有度只代表收藏特色。</div>
     </CartoonModal>
   );
 };

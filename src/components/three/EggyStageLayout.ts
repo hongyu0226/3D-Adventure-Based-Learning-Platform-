@@ -115,7 +115,7 @@ function makePlatform(
     width,
     depth,
     shape: startOrFinish ? 'rect' : platformShape(seed, index, form),
-    rotation: ((seed + index * 23) % 360) * Math.PI / 180,
+    rotation: startOrFinish ? 0 : ((seed + index * 23) % 360) * Math.PI / 180,
     kind,
     moving,
     memoryTile: false,
@@ -156,7 +156,7 @@ function createBossArena(config: EggyStageConfig, totalStages: number): EggyStag
   bossSweeperRings.forEach((radius, index) => {
     sweepers.push({
       pivotX: 0,
-      pivotY: 0.05,
+      pivotY: 0.085,
       pivotZ: -0.5,
       radius,
       speed: config.obstacleSpeed * (index % 2 === 0 ? 1 : -1) * (1 + index * 0.08),
@@ -244,6 +244,10 @@ export function createEggyStageLayout(config: EggyStageConfig, totalStages: numb
 
   const startPlatform = makePlatform(seed, config.courseForm, 0, 0, 4.1, 'start', false, modeWidthScale, config.obstacleSpeed);
   startPlatform.shape = 'rect';
+  if (missionStat === 'goals' || !missionStat) {
+    startPlatform.width = Math.max(startPlatform.width, 8.2);
+    startPlatform.depth = Math.max(startPlatform.depth, 5.2);
+  }
   coursePlatforms.push(startPlatform);
   let platformIndex = 1;
 
@@ -293,7 +297,7 @@ export function createEggyStageLayout(config: EggyStageConfig, totalStages: numb
         conveyors.push({ x, z, halfW: 1.35, halfL: 1.12, dirZ: (stage + (seed % 2)) % 2 === 0 ? -1 : 1 });
       }
       if (mechanic === 'sweeper_arena' && step === mechanicStep) {
-        sweepers.push({ pivotX: x, pivotY: 0.02, pivotZ: z, radius: 1.62 + ((seed + stage) % 3) * 0.18, speed: stageObstacleSpeed * (stage % 2 === 0 ? 1 : -1), phase: phase + stage * 0.76 });
+        sweepers.push({ pivotX: x, pivotY: 0.085, pivotZ: z, radius: 1.62 + ((seed + stage) % 3) * 0.18, speed: stageObstacleSpeed * (stage % 2 === 0 ? 1 : -1), phase: phase + stage * 0.76 });
       }
       if (mechanic === 'pinball_bumper' && step === mechanicStep) {
         const side = stage % 2 === 0 ? 1 : -1;
@@ -304,8 +308,10 @@ export function createEggyStageLayout(config: EggyStageConfig, totalStages: numb
         elevators.push({ x, z, speed: stageObstacleSpeed * 1.12, phase: platform.movePhase });
       }
 
-      if (step === 2 && stage % 3 === 0 && coinSpots.length < 6) coinSpots.push([x, 1.24, z]);
-      if (step === 1 && stage % 3 === 1 && coinSpots.length < 6) coinSpots.push([x, 1.28, z]);
+      if (!platform.moving && !platform.memoryTile) {
+        if (step === 2 && stage % 3 === 0 && coinSpots.length < 6) coinSpots.push([x, platform.y + 1.15, z]);
+        if (step === 1 && stage % 3 === 1 && coinSpots.length < 6) coinSpots.push([x, platform.y + 1.18, z]);
+      }
 
       platformIndex += 1;
     }
@@ -316,31 +322,47 @@ export function createEggyStageLayout(config: EggyStageConfig, totalStages: numb
   const finishX = routeX(config.courseForm, stageCount + 0.38, phase, seed) * 0.78;
   coursePlatforms.push(makePlatform(seed, config.courseForm, platformIndex, finishX, finishZ, 'finish', false, modeWidthScale, config.obstacleSpeed));
 
-  // 任務物件依本關指定任務生成，不再每張地圖都在起點擺箱子、球與開關。
+  const finishPlatform = coursePlatforms[coursePlatforms.length - 1];
+
+  // 任務物件僅放置於固定不消失的實體平台上，並對齊該平台真實高度，避免懸空或穿模
+  const solidPlatforms = coursePlatforms.filter(
+    (platform) => platform.kind !== 'start' && platform.kind !== 'finish' && !platform.moving && !platform.memoryTile
+  );
+  const fallbackSolid = solidPlatforms.length > 0 ? solidPlatforms : [startPlatform, finishPlatform].filter(Boolean);
+
   if (missionStat === 'coins' || missionStat === 'goals' || !missionStat) {
     if (coinSpots.length < 3) {
-      coinSpots.push([0, 1.2, -2.2]);
-      coinSpots.push([finishX, 1.2, finishZ]);
+      const c1 = fallbackSolid[0] || startPlatform;
+      if (c1) coinSpots.push([c1.x, c1.y + 1.15, c1.z]);
+      if (finishPlatform) coinSpots.push([finishPlatform.x, finishPlatform.y + 1.15, finishPlatform.z]);
     }
   } else {
     coinSpots.length = 0;
   }
-  const usablePlatforms = coursePlatforms.filter((platform) => platform.kind !== 'start' && platform.kind !== 'finish');
-  const firstObjectPlatform = usablePlatforms[1] || usablePlatforms[0];
-  const lastObjectPlatform = usablePlatforms[usablePlatforms.length - 1] || usablePlatforms[0];
+
+  const firstObjectPlatform = fallbackSolid[1] || fallbackSolid[0];
+  const lastObjectPlatform = fallbackSolid[fallbackSolid.length - 1] || fallbackSolid[0];
   if (missionStat === 'crates' || !missionStat) {
     crateSpots.push(
-      firstObjectPlatform ? [clamp(firstObjectPlatform.x - 0.55, -2.4, 2.4), firstObjectPlatform.y, firstObjectPlatform.z] : [-1.6, 0.1, -3.8],
-      lastObjectPlatform ? [clamp(lastObjectPlatform.x + 0.55, -2.4, 2.4), lastObjectPlatform.y, lastObjectPlatform.z] : [1.6, 0.1, finishZ + 2],
+      firstObjectPlatform ? [clamp(firstObjectPlatform.x - Math.min(0.55, firstObjectPlatform.width * 0.2), -2.6, 2.6), firstObjectPlatform.y, firstObjectPlatform.z] : [-1.6, 0.1, -3.8],
+      lastObjectPlatform ? [clamp(lastObjectPlatform.x + Math.min(0.55, lastObjectPlatform.width * 0.2), -2.6, 2.6), lastObjectPlatform.y, lastObjectPlatform.z] : [1.6, 0.1, finishZ + 2],
     );
   }
   if (missionStat === 'switches' || !missionStat) {
-    const middleObjectPlatform = usablePlatforms[Math.floor(usablePlatforms.length / 2)] || firstObjectPlatform;
+    const middleObjectPlatform = fallbackSolid[Math.floor(fallbackSolid.length / 2)] || firstObjectPlatform;
     switchSpots.push(
       firstObjectPlatform ? [firstObjectPlatform.x, firstObjectPlatform.y + 0.02, firstObjectPlatform.z] : [-1.4, 0.08, -3.8],
       middleObjectPlatform ? [middleObjectPlatform.x, middleObjectPlatform.y + 0.02, middleObjectPlatform.z] : [1.4, 0.08, finishZ + 2],
     );
   }
+
+  // 星星派對球與發光得分球門同設於寬敞的起點廣場兩側，中間無斷層且一眼可見
+  const safeBallX = startPlatform ? startPlatform.x - 1.95 : -1.95;
+  const safeBallZ = startPlatform ? startPlatform.z - 0.2 : 3.9;
+  const safeBallY = (startPlatform?.y ?? 0.08) + 0.68;
+  const goalPosX = startPlatform ? startPlatform.x + 2.05 : 2.05;
+  const goalPosY = startPlatform?.y ?? 0.08;
+  const goalPosZ = startPlatform ? startPlatform.z - 1.45 : 2.65;
 
   const hexTiles: HexTileZone[] = coursePlatforms.some((platform) => platform.memoryTile)
     ? coursePlatforms.filter((platform) => platform.memoryTile).map((platform, index) => ({
@@ -369,8 +391,8 @@ export function createEggyStageLayout(config: EggyStageConfig, totalStages: numb
     coinSpots: coinSpots.slice(0, 6),
     crateSpots: crateSpots.slice(0, 3),
     switchSpots: switchSpots.slice(0, 3),
-    ballStart: [-2.65, 0.72, 3.55],
-    goalPos: [finishX, 0, finishZ],
+    ballStart: [safeBallX, safeBallY, safeBallZ],
+    goalPos: [goalPosX, goalPosY, goalPosZ],
     minZ: finishZ - 2.8,
     span: Math.abs(finishZ) + 10,
     arenaRadius: 0,

@@ -14,6 +14,7 @@ class SoundEngine {
   private bgmStepTimer: number | null = null;
   private bgmStepIndex = 0;
   private currentTrackId: BgmTrackId = 'lobby';
+  private currentStageSeed = 0;
   private bgmVolume = 0.22;
   private duckMultiplier = 1;
   private duckRestoreTimer: number | null = null;
@@ -122,10 +123,11 @@ class SoundEngine {
     this.applyEffectiveBgmGain(0.2);
   }
 
-  /** 即時切換目前場景或關卡專屬配樂曲風並重設節拍速率 */
-  setBgmTrack(trackId: BgmTrackId) {
-    if (this.currentTrackId === trackId) return;
+  /** 即時切換目前場景或關卡專屬配樂曲風與調性種子，讓每一關都有獨特的聽覺氛圍 */
+  setBgmTrack(trackId: BgmTrackId, stageSeed = 0) {
+    if (this.currentTrackId === trackId && this.currentStageSeed === stageSeed) return;
     this.currentTrackId = trackId;
+    this.currentStageSeed = stageSeed;
     this.bgmStepIndex = 0;
     if (!this.bgmEnabled) return;
     if (this.bgmStepTimer !== null && typeof window !== 'undefined') {
@@ -150,49 +152,124 @@ class SoundEngine {
     }
   }
 
+  /** 合成打擊樂音色（大鼓／軍鼓／鈸聲），讓各關卡與急促魔王戰具備層次分明的節奏感 */
+  private playPercussionHit(ctx: AudioContext, dest: GainNode, now: number, kind: 'kick' | 'snare' | 'hihat', gainPeak: number) {
+    if (kind === 'kick') {
+      const osc = ctx.createOscillator();
+      const g = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(145, now);
+      osc.frequency.exponentialRampToValueAtTime(42, now + 0.09);
+      g.gain.setValueAtTime(gainPeak, now);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + 0.11);
+      osc.connect(g);
+      g.connect(dest);
+      osc.start(now);
+      osc.stop(now + 0.12);
+      return;
+    }
+    const dur = kind === 'snare' ? 0.085 : 0.032;
+    const sampleCount = Math.max(1, Math.floor(ctx.sampleRate * dur));
+    const buffer = ctx.createBuffer(1, sampleCount, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < sampleCount; i += 1) {
+      data[i] = (Math.random() * 2 - 1) * (1 - i / sampleCount);
+    }
+    const noise = ctx.createBufferSource();
+    noise.buffer = buffer;
+    const filter = ctx.createBiquadFilter();
+    filter.type = kind === 'snare' ? 'bandpass' : 'highpass';
+    filter.frequency.setValueAtTime(kind === 'snare' ? 1850 : 6200, now);
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(gainPeak, now);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+    noise.connect(filter);
+    filter.connect(g);
+    g.connect(dest);
+    noise.start(now);
+    noise.stop(now + dur + 0.01);
+  }
+
   private playMelodyStep() {
     if (!this.bgmEnabled || this.isPageHidden || !this.ctx || !this.bgmGain) return;
     if (this.ctx.state !== 'running') return;
     const track = BGM_TRACKS[this.currentTrackId] || BGM_TRACKS.lobby;
     const nowMs = Date.now();
-    if (nowMs - this.lastStepTimestamp < Math.max(110, track.stepMs * 0.45)) return;
+    if (nowMs - this.lastStepTimestamp < Math.max(70, track.stepMs * 0.45)) return;
     this.lastStepTimestamp = nowMs;
+
+    // 依每關卡專屬種子做和諧移調，讓每個關卡都具備獨特音色與調性變化
+    const semitoneOffsets = [0, 2, 4, -2, 5, -3, 7, -1];
+    const semi = this.currentStageSeed > 0 ? semitoneOffsets[this.currentStageSeed % semitoneOffsets.length] : 0;
+    const pitchRatio = Math.pow(2, semi / 12);
 
     const now = this.ctx.currentTime;
     const step = this.bgmStepIndex % track.melody.length;
-    const melodyFreq = track.melody[step];
-    const leadPeak = track.melodyWave === 'sawtooth' ? 0.22 : track.melodyWave === 'square' ? 0.26 : 0.48;
+    const melodyFreq = track.melody[step] * pitchRatio;
+    const leadPeak = track.melodyWave === 'sawtooth' ? 0.24 : track.melodyWave === 'square' ? 0.26 : 0.48;
+    const noteDur = Math.min(0.42, track.stepMs * 0.00125);
 
-    // 依曲風合成對應音色主旋律音符
+    // 依曲風合成對應音色主旋律音符（並依關卡加入清脆高八度泛音點綴）
     if (melodyFreq > 0) {
       const osc = this.ctx.createOscillator();
       const noteGain = this.ctx.createGain();
       osc.type = track.melodyWave;
       osc.frequency.setValueAtTime(melodyFreq, now);
       noteGain.gain.setValueAtTime(0.0001, now);
-      noteGain.gain.linearRampToValueAtTime(leadPeak, now + 0.025);
-      noteGain.gain.exponentialRampToValueAtTime(0.0001, now + Math.min(0.45, track.stepMs * 0.00115));
+      noteGain.gain.linearRampToValueAtTime(leadPeak, now + 0.016);
+      noteGain.gain.exponentialRampToValueAtTime(0.0001, now + noteDur);
       osc.connect(noteGain);
       noteGain.connect(this.bgmGain);
       osc.start(now);
-      osc.stop(now + 0.48);
+      osc.stop(now + noteDur + 0.04);
+
+      if (this.currentTrackId === 'stage_boss' && step % 4 === 0) {
+        // 魔王戰重拍疊加高五度張力泛音
+        const stabOsc = this.ctx.createOscillator();
+        const stabGain = this.ctx.createGain();
+        stabOsc.type = 'square';
+        stabOsc.frequency.setValueAtTime(melodyFreq * 1.5, now);
+        stabGain.gain.setValueAtTime(0.0001, now);
+        stabGain.gain.linearRampToValueAtTime(0.12, now + 0.012);
+        stabGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.14);
+        stabOsc.connect(stabGain);
+        stabGain.connect(this.bgmGain);
+        stabOsc.start(now);
+        stabOsc.stop(now + 0.16);
+      }
     }
 
-    // 依每 3 拍或每 4 拍搭配對應節拍之暖和低音伴奏
-    const bassInterval = this.currentTrackId === 'stage_sky_islands' ? 3 : 4;
+    // 依曲風節拍配置低音推進（魔王關每拍急促十六分音符重擊）
+    const bassInterval = track.bassInterval ?? (this.currentTrackId === 'stage_sky_islands' ? 3 : 4);
     if (step % bassInterval === 0) {
-      const bassFreq = track.bass[Math.floor(step / bassInterval) % track.bass.length];
+      const bassFreq = track.bass[Math.floor(step / bassInterval) % track.bass.length] * pitchRatio;
       const bassOsc = this.ctx.createOscillator();
       const bassGain = this.ctx.createGain();
       bassOsc.type = track.bassWave;
       bassOsc.frequency.setValueAtTime(bassFreq, now);
+      const bassDur = bassInterval === 1 ? 0.12 : 0.72;
       bassGain.gain.setValueAtTime(0.0001, now);
-      bassGain.gain.linearRampToValueAtTime(track.bassWave === 'square' ? 0.16 : 0.36, now + 0.045);
-      bassGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.25);
+      bassGain.gain.linearRampToValueAtTime(track.bassWave === 'sawtooth' ? 0.24 : track.bassWave === 'square' ? 0.16 : 0.34, now + 0.02);
+      bassGain.gain.exponentialRampToValueAtTime(0.0001, now + bassDur);
       bassOsc.connect(bassGain);
       bassGain.connect(this.bgmGain);
       bassOsc.start(now);
-      bassOsc.stop(now + 1.3);
+      bassOsc.stop(now + bassDur + 0.04);
+    }
+
+    // 合成鼓組節拍
+    const perc = track.percussion || 'none';
+    if (perc === 'urgent_boss') {
+      if (step % 2 === 0) this.playPercussionHit(this.ctx, this.bgmGain, now, 'kick', 0.42);
+      if (step % 4 === 2) this.playPercussionHit(this.ctx, this.bgmGain, now, 'snare', 0.26);
+      this.playPercussionHit(this.ctx, this.bgmGain, now, 'hihat', step % 2 === 1 ? 0.15 : 0.08);
+    } else if (perc === 'march') {
+      if (step % 4 === 0) this.playPercussionHit(this.ctx, this.bgmGain, now, 'kick', 0.28);
+      if (step % 4 === 2) this.playPercussionHit(this.ctx, this.bgmGain, now, 'snare', 0.16);
+      if (step % 2 === 1) this.playPercussionHit(this.ctx, this.bgmGain, now, 'hihat', 0.08);
+    } else if (perc === 'light') {
+      if (step % 4 === 0) this.playPercussionHit(this.ctx, this.bgmGain, now, 'kick', 0.18);
+      if (step % 2 === 1) this.playPercussionHit(this.ctx, this.bgmGain, now, 'hihat', 0.05);
     }
 
     this.bgmStepIndex = (this.bgmStepIndex + 1) % track.melody.length;

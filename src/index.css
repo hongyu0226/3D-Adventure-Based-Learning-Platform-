@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
-/* 全域字型與平滑抗鋸齒設定：採用台灣繁中專屬圓體粉圓 (Huninn) 與昭源環方 (Chiron GoRound TC)，拉寬字距與行高提供舒適閱讀感 */
+/* 全域統一清晰圓潤字型：採用具完整 500/700/900 實字重的 Zen Maru Gothic 與 Noto Sans TC，搭配英文數字 Fredoka，杜絕假粗體模糊 */
 @layer base {
   :root {
-    --font-display: 'Fredoka', 'Huninn', 'Chiron GoRound TC', 'PingFang TC', sans-serif;
-    --font-body: 'Huninn', 'Chiron GoRound TC', 'Fredoka', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    --font-display: 'Fredoka', 'Zen Maru Gothic', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    --font-body: 'Noto Sans TC', 'Zen Maru Gothic', 'Fredoka', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
   }
 
   html {
@@ -408,7 +408,7 @@ button,
 .sweetalert-icon-danger { color: #fff; background: linear-gradient(180deg, #ff9b9b, #ed5262); }
 .sweetalert-icon-info { color: #fff; background: linear-gradient(180deg, #83cfff, #438ce8); }
 .sweetalert-title { margin: 0; color: #4b2c08; font-size: 1.45rem; line-height: 1.3; font-weight: 1000; }
-.sweetalert-description { margin: .65rem auto 1.5rem; max-width: 24rem; color: #79582b; font-size: .95rem; line-height: 1.75; font-weight: 700; }
+.sweetalert-description { margin: .65rem auto 1.5rem; max-width: 24rem; color: #79582b; font-size: .95rem; line-height: 1.75; font-weight: 700; white-space: pre-line; }
 .sweetalert-actions { display: flex; justify-content: center; gap: .7rem; flex-wrap: wrap; }
 .sweetalert-actions button { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-width: 8rem; padding: .72rem 1.1rem; border-radius: 999px; font-size: .9rem; font-weight: 900; transition: transform .14s ease, filter .14s ease; }
 .sweetalert-actions button:hover { transform: translateY(-2px); filter: brightness(1.04); }
@@ -433,101 +433,100 @@ button,
 }
 
 /* -------------------------------------------------------------------------- */
-/* 第二張參考圖風格：半透明圓點點陣底盤 ＋ 移動時明顯發亮之圓形滾輪            */
+/* 手繪星辰羅盤風格移動搖桿底盤 ＋ 立體星芒琉璃滾輪                            */
 /* -------------------------------------------------------------------------- */
 .egg-joystick-base {
   position: relative;
-  /* 柔和半透明白圓盤搭配整齊均勻白色圓點陣列（Polka-dot 格網） */
-  background-color: rgba(255, 255, 255, 0.14);
-  background-image:
-    radial-gradient(circle, rgba(255, 255, 255, 0.56) 2.2px, transparent 2.5px),
-    radial-gradient(circle, rgba(255, 255, 255, 0.42) 2.2px, transparent 2.5px);
-  background-size: 18px 18px;
-  background-position: 0 0, 9px 9px;
-  border: 2px solid rgba(255, 255, 255, 0.36);
+  background: radial-gradient(
+    circle at 38% 30%,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(219, 234, 254, 0.16) 62%,
+    rgba(30, 58, 138, 0.22) 100%
+  );
+  border: 2.5px solid rgba(255, 255, 255, 0.68);
   box-shadow:
-    inset 0 0 18px rgba(255, 255, 255, 0.14),
-    0 4px 18px rgba(15, 23, 42, 0.14);
-  backdrop-filter: blur(2.5px);
-  -webkit-backdrop-filter: blur(2.5px);
+    inset 0 2px 10px rgba(255, 255, 255, 0.35),
+    inset 0 -4px 14px rgba(15, 23, 42, 0.2),
+    0 6px 20px rgba(15, 23, 42, 0.22);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
   touch-action: none;
   overflow: hidden;
-  /* 平常未觸碰維持偏透明但看得到的低存在感狀態 */
-  opacity: 0.48;
-  transition: opacity 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+  opacity: 0.78;
+  transition: opacity 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
   cursor: grab;
 }
 .egg-joystick-base:hover {
-  opacity: 0.68;
+  opacity: 0.92;
+  border-color: rgba(255, 248, 210, 0.9);
 }
 .egg-joystick-base.is-active {
-  opacity: 0.88;
+  opacity: 1;
   cursor: grabbing;
-  background-color: rgba(255, 255, 255, 0.22);
-  border-color: rgba(255, 255, 255, 0.72);
+  border-color: #ffe66d;
   box-shadow:
-    inset 0 0 22px rgba(255, 255, 255, 0.26),
-    0 6px 24px rgba(15, 23, 42, 0.22);
+    inset 0 0 22px rgba(255, 243, 176, 0.35),
+    0 0 20px rgba(255, 214, 70, 0.45),
+    0 8px 24px rgba(15, 23, 42, 0.28);
 }
 
-/* 外圈淡淡的內縮圓弧反光 */
 .egg-joystick-base::after {
   content: "";
   position: absolute;
-  inset: 5px;
+  inset: 4px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  border: 1.2px solid rgba(255, 255, 255, 0.36);
   pointer-events: none;
 }
 
-/* 移動滾輪：靜止時柔和半透明；移動拖曳時變得十分明顯、亮白立體！ */
+/* 中心立體琉璃星芒搖桿球 */
 .egg-joystick-knob {
   position: relative;
   z-index: 2;
   background: radial-gradient(
-    circle at 35% 32%,
-    rgba(255, 255, 255, 0.86) 0%,
-    rgba(255, 255, 255, 0.66) 65%,
-    rgba(232, 240, 255, 0.52) 100%
+    circle at 34% 28%,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(219, 234, 254, 0.84) 65%,
+    rgba(147, 197, 253, 0.72) 100%
   );
-  border: 1.5px solid rgba(255, 255, 255, 0.68);
+  border: 2.2px solid rgba(255, 255, 255, 0.92);
   box-shadow:
-    0 2px 10px rgba(15, 23, 42, 0.16),
-    0 0 10px rgba(255, 255, 255, 0.28);
-  opacity: 0.62;
+    inset 0 2px 5px rgba(255, 255, 255, 0.95),
+    0 4px 12px rgba(15, 23, 42, 0.24),
+    0 0 12px rgba(147, 197, 253, 0.45);
+  opacity: 0.92;
   will-change: transform, opacity;
   pointer-events: none;
   transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
 .egg-joystick-knob.is-active {
-  /* 拖曳移動時移除過渡延遲，緊跟指尖／滑鼠並明顯亮白發光 */
   transition: opacity 0.1s ease, box-shadow 0.1s ease, background 0.1s ease;
   opacity: 1;
   background: radial-gradient(
-    circle at 34% 28%,
+    circle at 32% 26%,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.96) 62%,
-    rgba(235, 244, 255, 0.92) 100%
+    #fff7d6 58%,
+    #fde68a 100%
   );
-  border: 2px solid #ffffff;
+  border: 2.5px solid #ffffff;
   box-shadow:
     inset 0 2px 6px rgba(255, 255, 255, 1),
-    0 0 0 4px rgba(255, 255, 255, 0.26),
-    0 0 22px rgba(255, 255, 255, 0.92),
-    0 6px 16px rgba(15, 23, 42, 0.26);
+    0 0 0 4px rgba(255, 230, 109, 0.38),
+    0 0 22px rgba(255, 214, 70, 0.85),
+    0 6px 16px rgba(15, 23, 42, 0.28);
 }
 
 /* -------------------------------------------------------------------------- */
-/* 第一張與新參考圖風格：蛋仔雙環透亮玻璃動作按鈕（明確 1:1 正圓寬高鎖定）     */
+/* 星辰羅盤風格雙環透亮動作按鈕（與左下角移動搖桿風格完全一致）               */
 /* -------------------------------------------------------------------------- */
 .egg-action-wheel {
   position: fixed;
-  right: max(0.75rem, env(safe-area-inset-right));
-  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: max(0.85rem, env(safe-area-inset-right));
+  bottom: max(1.1rem, env(safe-area-inset-bottom));
   z-index: 40;
   display: block;
-  width: 15rem;
-  height: 17rem;
+  width: 13.5rem;
+  height: 14.5rem;
   pointer-events: none;
 }
 
@@ -541,23 +540,19 @@ button,
   min-width: 0;
   min-height: 0;
   aspect-ratio: 1 / 1;
-  /* 通透微亮質感搭配極淡對角速度紋，不加厚重色塊遮擋 3D 場景 */
-  background:
-    repeating-linear-gradient(
-      -45deg,
-      rgba(255, 255, 255, 0.06) 0px,
-      rgba(255, 255, 255, 0.06) 5px,
-      transparent 5px,
-      transparent 10px
-    ),
-    radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04) 68%, rgba(255, 255, 255, 0.09) 100%);
-  border: 1.8px solid rgba(255, 255, 255, 0.72);
+  background: radial-gradient(
+    circle at 38% 30%,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(219, 234, 254, 0.16) 62%,
+    rgba(30, 58, 138, 0.24) 100%
+  );
+  border: 2.4px solid rgba(255, 255, 255, 0.78);
   box-shadow:
-    inset 0 0 12px rgba(255, 255, 255, 0.14),
-    0 4px 14px rgba(15, 23, 42, 0.16),
-    0 0 12px rgba(255, 255, 255, 0.14);
-  backdrop-filter: blur(2.5px);
-  -webkit-backdrop-filter: blur(2.5px);
+    inset 0 2px 10px rgba(255, 255, 255, 0.36),
+    0 6px 18px rgba(15, 23, 42, 0.24),
+    0 0 14px rgba(147, 197, 253, 0.25);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
   touch-action: none;
   user-select: none;
   -webkit-tap-highlight-color: transparent;
@@ -567,101 +562,84 @@ button,
 
 .egg-btn-main {
   position: absolute;
-  width: 6.2rem;
-  height: 6.2rem;
+  width: 6.3rem;
+  height: 6.3rem;
 }
 
 .egg-btn-sat {
   position: absolute;
-  width: 4.55rem;
-  height: 4.55rem;
+  width: 4.85rem;
+  height: 4.85rem;
 }
 
 .egg-btn-lobby {
   position: relative;
-  width: 5.6rem;
-  height: 5.6rem;
+  width: 5.9rem;
+  height: 5.9rem;
 }
 
 .egg-pos-shield {
-  right: 1.25rem;
-  top: 0.35rem;
-}
-
-.egg-pos-interact {
-  left: 2.75rem;
-  top: 3.1rem;
+  right: 1.4rem;
+  top: 0.4rem;
 }
 
 .egg-pos-dash {
-  left: 1.65rem;
-  top: 10.25rem;
+  left: 0.9rem;
+  bottom: 0.6rem;
 }
 
 .egg-pos-jump {
   right: 0;
-  top: 6.4rem;
+  bottom: 0.5rem;
 }
 
 @media (min-width: 640px) {
   .egg-action-wheel {
     right: max(1.5rem, env(safe-area-inset-right));
-    width: 17.8rem;
-    height: 19.8rem;
+    width: 15.8rem;
+    height: 16.8rem;
   }
   .egg-btn-main {
     width: 7.45rem;
     height: 7.45rem;
   }
   .egg-btn-sat {
-    width: 5.45rem;
-    height: 5.45rem;
+    width: 5.65rem;
+    height: 5.65rem;
   }
   .egg-btn-lobby {
-    width: 6.8rem;
-    height: 6.8rem;
+    width: 6.9rem;
+    height: 6.9rem;
   }
   .egg-pos-shield {
-    right: 1.5rem;
-    top: 0.4rem;
-  }
-  .egg-pos-interact {
-    left: 3.25rem;
-    top: 3.65rem;
+    right: 1.65rem;
+    top: 0.5rem;
   }
   .egg-pos-dash {
-    left: 2.2rem;
-    top: 11.75rem;
+    left: 1.1rem;
+    bottom: 0.7rem;
   }
   .egg-pos-jump {
     right: 0;
-    top: 7.5rem;
+    bottom: 0.6rem;
   }
 }
 
 .egg-action-pad-btn:hover {
-  border-color: rgba(255, 255, 255, 0.94);
+  border-color: #ffe66d;
   box-shadow:
-    inset 0 0 18px rgba(255, 255, 255, 0.24),
-    0 6px 18px rgba(15, 23, 42, 0.2),
-    0 0 20px rgba(255, 255, 255, 0.34);
+    inset 0 0 18px rgba(255, 245, 190, 0.32),
+    0 6px 20px rgba(15, 23, 42, 0.24),
+    0 0 22px rgba(255, 214, 70, 0.48);
 }
 .egg-action-pad-btn:active,
 .egg-action-pad-btn.is-triggered {
-  transform: scale(0.9);
-  border-color: #ffffff;
-  background:
-    repeating-linear-gradient(
-      -45deg,
-      rgba(255, 255, 255, 0.16) 0px,
-      rgba(255, 255, 255, 0.16) 5px,
-      transparent 5px,
-      transparent 10px
-    ),
-    radial-gradient(circle at 40% 35%, rgba(255, 255, 255, 0.42), rgba(220, 236, 255, 0.22) 65%, rgba(255, 255, 255, 0.2) 100%);
+  transform: scale(0.91);
+  border-color: #ffe66d;
+  background: radial-gradient(circle at 40% 35%, rgba(255, 248, 210, 0.45), rgba(253, 224, 71, 0.22) 65%, rgba(30, 58, 138, 0.28) 100%);
   box-shadow:
-    inset 0 0 22px rgba(255, 255, 255, 0.45),
-    0 0 24px rgba(255, 255, 255, 0.65);
+    inset 0 0 22px rgba(255, 243, 176, 0.55),
+    0 0 26px rgba(255, 214, 70, 0.78);
 }
 
 .egg-action-pad-btn.is-shield-active {
@@ -784,8 +762,48 @@ button,
   .lesson-formula-focus,
   .lesson-flow-arrow,
   .lesson-result-bar,
-  .lesson-active-step {
+  .lesson-active-step,
+  .title-insignia-sheen,
+  .title-insignia-sparkle {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* 酷炫頭銜徽章動態流光與星芒特效 */
+@keyframes titleSheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-24deg);
+  }
+  42%, 100% {
+    transform: translateX(220%) skewX(-24deg);
+  }
+}
+
+@keyframes titleSparkleTwinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.82) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) rotate(22deg);
+  }
+}
+
+.title-insignia-sheen {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0) 28%,
+    rgba(255, 255, 255, 0.65) 50%,
+    rgba(255, 255, 255, 0) 72%,
+    transparent 100%
+  );
+  width: 65%;
+  animation: titleSheenSweep 3.8s ease-in-out infinite;
+}
+
+.title-insignia-sparkle {
+  animation: titleSparkleTwinkle 2.1s ease-in-out infinite;
 }

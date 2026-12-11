@@ -1,5 +1,6 @@
 import React from 'react';
 import { VisualDiagramSpec } from '../../types/learniverse';
+import { HandDrawnIcon } from './HandDrawnIcons';
 
 // 互動知識視覺圖解元件（提供題目詳解與教學課堂中的圖像輔助）
 export const VisualDiagramCard: React.FC<{ spec?: VisualDiagramSpec; animated?: boolean }> = ({
@@ -146,18 +147,21 @@ export const VisualDiagramCard: React.FC<{ spec?: VisualDiagramSpec; animated?: 
 
       default:
         return (
-          <div className="text-center py-2 text-xs md:text-sm font-bold text-[#5A4223]">
-            💡 {spec.caption}
+          <div className="text-center py-3 px-2 text-sm font-bold text-[#5A4223] leading-relaxed">
+            {spec.caption}
           </div>
         );
     }
   };
 
   return (
-    <div className="rounded-2xl bg-[#FFFDF8] border-2 border-[#E6C78F] p-3 my-2">
-      <div className="text-xs font-black text-[#8B5A1E] mb-1.5 flex items-center justify-between">
-        <span>📐 視覺觀念圖解</span>
-        <span className="text-sm bg-[#FCECC8] px-2 py-0.5 rounded-full">{spec.caption}</span>
+    <div className="rounded-2xl bg-[#FFFDF8] border-2 border-[#E6C78F] p-3.5 shadow-sm">
+      <div className="text-xs sm:text-sm font-black text-[#8B5A1E] mb-2 flex flex-wrap items-center justify-between gap-1.5">
+        <span className="inline-flex items-center gap-1.5">
+          <HandDrawnIcon name="sparkles" className="w-4 h-4" />
+          <span>視覺觀念圖解</span>
+        </span>
+        <span className="text-xs bg-[#FCECC8] px-2.5 py-0.5 rounded-full">{spec.caption}</span>
       </div>
       {renderGraphic()}
     </div>

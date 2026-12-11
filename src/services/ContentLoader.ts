@@ -45,7 +45,7 @@ class ContentLoaderService {
       : `${import.meta.env.BASE_URL}/`;
     const cleanRelativePath = relativePath.replace(/^\/+/, '').replace(/^\.\//, '');
     const cleanPath = `${basePath}${cleanRelativePath}`;
-    const res = await fetch(cleanPath);
+    const res = await fetch(cleanPath, { cache: 'no-cache' });
     if (!res.ok) {
       throw new Error(`無法載入教材資源檔（${cleanPath}，狀態碼 ${res.status}）。`);
     }
@@ -113,9 +113,9 @@ class ContentLoaderService {
     return this.loadQuestionsByPath(`data/subjects/${subjectId}/boss.json`);
   }
 
-  // 載入獎勵與外觀物品目錄
-  async loadRewardsCatalog(): Promise<RewardCatalogItem[]> {
-    if (this.rewardsCache) return this.rewardsCache;
+  // 載入獎勵與外觀物品目錄（支援強制重載以避免熱更新後殘留舊快取）
+  async loadRewardsCatalog(forceReload = false): Promise<RewardCatalogItem[]> {
+    if (this.rewardsCache && !forceReload) return this.rewardsCache;
     const data = await this.fetchJson<RewardCatalogItem[]>('data/rewards.json');
     this.rewardsCache = data;
     return data;

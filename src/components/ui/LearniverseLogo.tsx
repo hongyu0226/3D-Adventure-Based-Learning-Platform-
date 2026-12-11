@@ -8,7 +8,7 @@ export const LearniverseLogo: React.FC<{ size?: 'sm' | 'md' | 'lg'; showTagline?
   const widthClass = size === 'sm' ? 'w-44' : size === 'lg' ? 'w-72 md:w-88' : 'w-52 md:w-64';
 
   return (
-    <div className="flex flex-col items-start select-none pointer-events-none">
+    <div className="flex flex-col items-center select-none pointer-events-none">
       <svg viewBox="0 0 420 112" className={`${widthClass} h-auto overflow-visible drop-shadow-[0_6px_12px_rgba(22,42,96,0.38)]`}>
         <defs>
           {/* 金黃到暖橘的立體糖果漸層 */}
@@ -111,13 +111,13 @@ export const LearniverseLogo: React.FC<{ size?: 'sm' | 'md' | 'lg'; showTagline?
 
       {showTagline && (
         <div
-          className="-mt-1 ml-2 text-sm md:text-base font-black tracking-wide text-white"
+          className="-mt-0.5 mx-auto inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border-2 border-[#FFE68F]/90 bg-gradient-to-r from-[#1A2D64]/90 via-[#243E85]/90 to-[#1A2D64]/90 px-3.5 py-0.5 text-xs md:text-sm font-black tracking-wider text-[#FFF8DC] shadow-[0_4px_12px_rgba(14,25,62,0.42)] backdrop-blur-sm"
           style={{
-            textShadow:
-              '0 2px 0 #26438F, -1.5px -1.5px 0 #26438F, 1.5px -1.5px 0 #26438F, -1.5px 1.5px 0 #26438F, 1.5px 1.5px 0 #26438F, 0 4px 10px rgba(20,38,90,0.45)',
+            textShadow: '0 1.5px 2px rgba(10, 18, 46, 0.9)',
           }}
         >
-          探索知識，成就更大的自己！
+          <span className="text-[#FFD54F]">✦</span>
+          <span>探索知識，成就更大的自己！</span>
         </div>
       )}
     </div>

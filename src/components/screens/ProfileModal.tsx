@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import { Palmtree, Shirt, BarChart3, Users, Edit3, Check } from 'lucide-react';
+import { Edit3 } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { GlossyCoinIcon, GlossyStarIcon, HeroBeanPortrait } from '../ui/MascotIllustrations';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 import { TitleInsignia } from '../ui/TitleInsignia';
 
 // 個人檔案彈窗（顯示角色等級、累積獎盃收藏，並提供快捷前往背包換裝、個人島嶼與切換本機檔案）
@@ -47,7 +48,7 @@ export const ProfileModal: React.FC = () => {
                   }}
                   className="px-3 py-1 rounded-xl bg-emerald-500 text-white text-xs font-black inline-flex items-center gap-1"
                 >
-                  <Check className="w-3.5 h-3.5" /> 儲存
+                  <HandDrawnIcon name="check" className="w-4 h-4" /> 儲存
                 </button>
               </div>
             ) : (
@@ -65,7 +66,7 @@ export const ProfileModal: React.FC = () => {
               className="inline-flex max-w-full items-center gap-1 rounded-full border border-violet-200 bg-violet-50 px-3 py-1 text-xs font-black text-violet-800"
               title="前往成就館收藏與切換頭銜"
             >
-              {equippedTitle ? <TitleInsignia title={equippedTitle} compact /> : '🏷️ 尚未裝備頭銜'}
+              {equippedTitle ? <TitleInsignia title={equippedTitle} compact /> : <span className="inline-flex items-center gap-1"><HandDrawnIcon name="tag" className="w-4 h-4" />尚未裝備頭銜</span>}
               <span className="opacity-70">・切換</span>
             </button>
             <div className="flex items-center gap-2">
@@ -87,7 +88,9 @@ export const ProfileModal: React.FC = () => {
               <span className="inline-flex items-center gap-1">
                 <GlossyCoinIcon className="w-4 h-4" /> {save.profile.coins.toLocaleString()} 金幣
               </span>
-              <span>🏆 {trophyCount}/5 科獎盃</span>
+              <span className="inline-flex items-center gap-1">
+                <HandDrawnIcon name="trophy" className="w-4 h-4" /> {trophyCount}/5 科獎盃
+              </span>
             </div>
           </div>
         </div>
@@ -101,7 +104,7 @@ export const ProfileModal: React.FC = () => {
             }}
             className="cream-pill p-3.5 rounded-2xl flex items-center gap-3 text-left"
           >
-            <Shirt className="w-6 h-6 text-[#FF6B8B]" />
+            <HandDrawnIcon name="shirt" className="w-7 h-7" />
             <div>
               <div className="text-sm font-black text-[#4B2C08]">背包與 3D 換裝</div>
               <div className="text-sm font-bold text-[#8A6530]">更換帽子、眼鏡、背包與購物</div>
@@ -116,7 +119,7 @@ export const ProfileModal: React.FC = () => {
             }}
             className="cream-pill p-3.5 rounded-2xl flex items-center gap-3 text-left"
           >
-            <Palmtree className="w-6 h-6 text-[#2CA0D9]" />
+            <HandDrawnIcon name="island" className="w-7 h-7" />
             <div>
               <div className="text-sm font-black text-[#4B2C08]">前往個人夢幻島嶼</div>
               <div className="text-sm font-bold text-[#8A6530]">佈置小屋、家具與科目獎盃</div>
@@ -130,7 +133,7 @@ export const ProfileModal: React.FC = () => {
             }}
             className="cream-pill p-3.5 rounded-2xl flex items-center gap-3 text-left"
           >
-            <BarChart3 className="w-6 h-6 text-[#FFAC24]" />
+            <HandDrawnIcon name="chart" className="w-7 h-7" />
             <div>
               <div className="text-sm font-black text-[#4B2C08]">學習中心與弱點報告</div>
               <div className="text-sm font-bold text-[#8A6530]">查看各科正確率與模擬測驗</div>
@@ -144,7 +147,7 @@ export const ProfileModal: React.FC = () => {
             }}
             className="cream-pill p-3.5 rounded-2xl flex items-center gap-3 text-left"
           >
-            <Users className="w-6 h-6 text-[#5AC476]" />
+            <HandDrawnIcon name="users" className="w-7 h-7" />
             <div>
               <div className="text-sm font-black text-[#4B2C08]">切換／建立其他檔案</div>
               <div className="text-sm font-bold text-[#8A6530]">多本機角色管理與備份還原</div>

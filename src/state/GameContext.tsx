@@ -264,6 +264,22 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     };
   }, [commitSave]);
 
+  // 每次開啟島嶼家具商店或角色背包時自動重載最新商品清單，避免瀏覽器或熱更新殘留舊快取
+  useEffect(() => {
+    if (modal !== 'islandShop' && modal !== 'backpack') return;
+    let active = true;
+    ContentLoader.loadRewardsCatalog(true)
+      .then((freshRewards) => {
+        if (active) setRewardsCatalog(freshRewards);
+      })
+      .catch(() => {
+        /* 保持既有商品清單 */
+      });
+    return () => {
+      active = false;
+    };
+  }, [modal]);
+
   // 載入靜態教材與恢復上次使用的本機檔案
   const bootstrap = useCallback(async () => {
     setLoadError(null);

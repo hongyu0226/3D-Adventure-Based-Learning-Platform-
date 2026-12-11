@@ -14,6 +14,8 @@ export type BgmTrackId =
   | 'stage_turntable'
   | 'stage_boss';
 
+export type BgmPercussionStyle = 'none' | 'light' | 'march' | 'urgent_boss';
+
 interface BgmTrackSpec {
   stepMs: number;
   melodyWave: OscillatorType;
@@ -21,15 +23,19 @@ interface BgmTrackSpec {
   melody: number[];
   bass: number[];
   harmonies?: number[];
+  percussion?: BgmPercussionStyle;
+  bassInterval?: number;
 }
 
 // 十二首風格鮮明的原創合成背景旋律，涵蓋大廳、五大學科世界與五種蛋仔闖關模式
 export const BGM_TRACKS: Record<BgmTrackId, BgmTrackSpec> = {
   // 主大廳：明亮歡快 C 大調蛋仔派對木琴進行曲
   lobby: {
-    stepMs: 360,
+    stepMs: 310,
     melodyWave: 'triangle',
     bassWave: 'sine',
+    percussion: 'light',
+    bassInterval: 4,
     melody: [
       523.25, 659.25, 783.99, 659.25, 880.0, 783.99, 659.25, 587.33,
       523.25, 587.33, 659.25, 783.99, 659.25, 587.33, 523.25, 0,
@@ -103,11 +109,13 @@ export const BGM_TRACKS: Record<BgmTrackId, BgmTrackSpec> = {
     ],
     bass: [261.63, 311.13, 392.0, 261.63, 293.66, 349.23, 392.0, 261.63],
   },
-  // 關卡模式 1：甜蜜極速競速賽（高能量 D 大調衝刺節拍）
+  // 關卡模式 1：甜蜜極速競速賽（高能量 D 大調衝刺節拍＋輕快鼓點）
   stage_candy_race: {
-    stepMs: 280,
+    stepMs: 225,
     melodyWave: 'triangle',
     bassWave: 'triangle',
+    percussion: 'march',
+    bassInterval: 2,
     melody: [
       587.33, 739.99, 880.0, 1174.66, 987.77, 880.0, 739.99, 880.0,
       587.33, 880.0, 987.77, 1174.66, 1108.73, 987.77, 880.0, 0,
@@ -116,11 +124,13 @@ export const BGM_TRACKS: Record<BgmTrackId, BgmTrackSpec> = {
     ],
     bass: [293.66, 369.99, 440.0, 293.66, 329.63, 392.0, 440.0, 293.66],
   },
-  // 關卡模式 2：齒輪工廠輸送帶（切分律動機械冒險曲）
+  // 關卡模式 2：齒輪工廠輸送帶（切分律動機械冒險曲＋軍鼓律動）
   stage_conveyor: {
-    stepMs: 270,
+    stepMs: 215,
     melodyWave: 'square',
     bassWave: 'triangle',
+    percussion: 'march',
+    bassInterval: 2,
     melody: [
       329.63, 0, 392.0, 493.88, 659.25, 0, 587.33, 493.88,
       329.63, 493.88, 587.33, 659.25, 783.99, 0, 659.25, 0,
@@ -129,11 +139,13 @@ export const BGM_TRACKS: Record<BgmTrackId, BgmTrackSpec> = {
     ],
     bass: [164.81, 196.0, 246.94, 196.0, 220.0, 261.63, 246.94, 164.81],
   },
-  // 關卡模式 3：蜂巢六角踩格子生存戰（動感閃爍倒數生存旋律）
+  // 關卡模式 3：蜂巢六角踩格子生存戰（動感緊張倒數生存旋律）
   stage_hex_survival: {
-    stepMs: 260,
+    stepMs: 195,
     melodyWave: 'triangle',
     bassWave: 'square',
+    percussion: 'march',
+    bassInterval: 2,
     melody: [
       440.0, 523.25, 659.25, 523.25, 698.46, 659.25, 587.33, 523.25,
       440.0, 587.33, 659.25, 783.99, 880.0, 783.99, 659.25, 0,
@@ -144,9 +156,11 @@ export const BGM_TRACKS: Record<BgmTrackId, BgmTrackSpec> = {
   },
   // 關卡模式 4：雲端梅花浮島與夢幻島嶼（優美三拍子空中圓舞曲）
   stage_sky_islands: {
-    stepMs: 390,
+    stepMs: 320,
     melodyWave: 'sine',
     bassWave: 'sine',
+    percussion: 'light',
+    bassInterval: 3,
     melody: [
       523.25, 659.25, 783.99, 1046.5, 783.99, 659.25,
       587.33, 698.46, 880.0, 783.99, 659.25, 523.25,
@@ -157,9 +171,11 @@ export const BGM_TRACKS: Record<BgmTrackId, BgmTrackSpec> = {
   },
   // 關卡模式 5：圓形大轉盤嘉年華舞曲（活潑派對節拍）
   stage_turntable: {
-    stepMs: 300,
+    stepMs: 245,
     melodyWave: 'triangle',
     bassWave: 'sine',
+    percussion: 'light',
+    bassInterval: 2,
     melody: [
       493.88, 659.25, 783.99, 987.77, 880.0, 783.99, 659.25, 783.99,
       493.88, 587.33, 739.99, 987.77, 880.0, 739.99, 587.33, 0,
@@ -168,18 +184,23 @@ export const BGM_TRACKS: Record<BgmTrackId, BgmTrackSpec> = {
     ],
     bass: [246.94, 329.63, 293.66, 369.99, 329.63, 293.66, 246.94, 329.63],
   },
-  // 魔王戰：皇冠激戰英雄進行曲（高張力快速節拍）
+  // 魔王戰：超急促高張力史詩決戰曲（132ms 極速十六分音符重擊＋雙踏大鼓與緊迫和聲）
   stage_boss: {
-    stepMs: 245,
+    stepMs: 132,
     melodyWave: 'sawtooth',
-    bassWave: 'triangle',
+    bassWave: 'sawtooth',
+    percussion: 'urgent_boss',
+    bassInterval: 1,
     melody: [
-      587.33, 587.33, 698.46, 880.0, 783.99, 698.46, 659.25, 587.33,
-      523.25, 587.33, 698.46, 880.0, 1046.5, 880.0, 783.99, 0,
-      698.46, 783.99, 880.0, 1046.5, 1174.66, 1046.5, 880.0, 698.46,
-      880.0, 783.99, 698.46, 659.25, 587.33, 0, 587.33, 0,
+      587.33, 587.33, 698.46, 587.33, 880.0, 830.61, 783.99, 698.46,
+      587.33, 659.25, 698.46, 880.0, 1046.5, 987.77, 880.0, 783.99,
+      698.46, 698.46, 880.0, 698.46, 1174.66, 1046.5, 987.77, 880.0,
+      830.61, 880.0, 783.99, 698.46, 659.25, 587.33, 554.37, 587.33,
     ],
-    bass: [293.66, 293.66, 261.63, 261.63, 349.23, 329.63, 293.66, 220.0],
+    bass: [
+      146.83, 146.83, 293.66, 146.83, 174.61, 174.61, 349.23, 174.61,
+      130.81, 130.81, 261.63, 130.81, 164.81, 164.81, 329.63, 220.0,
+    ],
   },
 };
 

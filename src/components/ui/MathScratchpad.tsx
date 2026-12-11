@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { HandDrawnIcon } from './HandDrawnIcons';
 import { ChevronDown, ChevronUp, Eraser, Maximize2, Minimize2, PenTool, RotateCcw, Trash2 } from 'lucide-react';
 import { SoundService } from '../../services/SoundService';
 
@@ -364,8 +365,9 @@ export const MathScratchpad: React.FC<MathScratchpadProps> = ({ questionId }) =>
           }}
         >
           {!hasInk && (
-            <div className="pointer-events-none absolute inset-0 flex items-center justify-center text-xs md:text-sm font-bold text-[#94A3B8] select-none px-4 text-center tracking-wide">
-              ✏️ 可用滑鼠或手指在此處書寫算式、列直式或畫圖幫助計算
+            <div className="pointer-events-none absolute inset-0 flex items-center justify-center gap-1.5 text-xs md:text-sm font-bold text-[#94A3B8] select-none px-4 text-center tracking-wide">
+              <HandDrawnIcon name="pencil" className="w-4 h-4 shrink-0" />
+              <span>可用滑鼠或手指在此處書寫算式、列直式或畫圖幫助計算</span>
             </div>
           )}
           <canvas

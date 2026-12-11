@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import * as THREE from 'three';
-import type { EggyPalette } from '../../data/eggyStageMatrix';
+import type { EggyDecorTheme, EggyPalette } from '../../data/eggyStageMatrix';
+import { UnderStageAnimations3D } from './UnderStageAnimations3D';
 
 /** 每個單元與五科魔王關都使用不同的地標輪廓組合，不再共用城市／城堡背景。 */
 type ShapeKind = 'box' | 'sphere' | 'cone' | 'cylinder' | 'torus' | 'octahedron' | 'icosahedron' | 'dodecahedron' | 'torusKnot' | 'capsule' | 'tetrahedron' | 'ring';
@@ -87,14 +88,27 @@ export const EggyWorldCore3D: React.FC<{ sceneId: string; palette: EggyPalette; 
   const recipe = useMemo(() => R[sceneId] || R['chinese-fire-companion'], [sceneId]);
   return (
     <group position={position} scale={scale}>
-      <mesh position={[0, 0.24, 0]} receiveShadow>
-        <cylinderGeometry args={[1.6, 1.75, 0.42, 32]} />
-        <meshStandardMaterial color={palette.floorMain} roughness={0.52} />
+      <mesh position={[0, 0.16, 0]} receiveShadow>
+        <cylinderGeometry args={[1.85, 2.08, 0.32, 32]} />
+        <meshStandardMaterial color="#1E293B" roughness={0.4} metalness={0.42} />
       </mesh>
-      <mesh position={[0, 0.47, 0]}>
-        <torusGeometry args={[1.52, 0.09, 8, 32]} />
-        <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.4} />
+      <mesh position={[0, 0.38, 0]} receiveShadow>
+        <cylinderGeometry args={[1.55, 1.7, 0.2, 32]} />
+        <meshStandardMaterial color={palette.floorMain} roughness={0.44} />
       </mesh>
+      <mesh position={[0, 0.5, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <torusGeometry args={[1.56, 0.09, 10, 36]} />
+        <meshStandardMaterial color="#FACC15" emissive="#F59E0B" emissiveIntensity={0.48} metalness={0.6} />
+      </mesh>
+      {[0, 1, 2, 3].map((ci) => {
+        const a = (ci / 4) * Math.PI * 2 + Math.PI / 4;
+        return (
+          <mesh key={`core_gem_${ci}`} position={[Math.cos(a) * 1.78, 0.56, Math.sin(a) * 1.78]}>
+            <octahedronGeometry args={[0.18, 0]} />
+            <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.7} />
+          </mesh>
+        );
+      })}
       {recipe.parts.map((item, index) => <ScenePart key={`${sceneId}-core-${index}`} item={item} palette={palette} />)}
     </group>
   );
@@ -104,13 +118,21 @@ const SceneLandmark: React.FC<{ sceneId: string; palette: EggyPalette; position:
   const recipe = useMemo(() => R[sceneId] || R['chinese-fire-companion'], [sceneId]);
   return (
     <group position={position} rotation={[0, mirrored ? Math.PI : 0, 0]} scale={scale}>
-      <mesh position={[0, 0.24, 0]} receiveShadow>
-        <cylinderGeometry args={[1.55, 1.72, 0.42, 28]} />
-        <meshStandardMaterial color={palette.floorMain} roughness={0.58} />
+      <mesh position={[0, -0.78, 0]} rotation={[Math.PI, 0, 0]}>
+        <coneGeometry args={[2.02, 1.56, 12]} />
+        <meshStandardMaterial color="#64748B" roughness={0.86} />
       </mesh>
-      <mesh position={[0, 0.47, 0]}>
-        <torusGeometry args={[1.48, 0.08, 8, 32]} />
-        <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.38} />
+      <mesh position={[0, 0.18, 0]} receiveShadow>
+        <cylinderGeometry args={[1.85, 2.05, 0.36, 28]} />
+        <meshStandardMaterial color="#1E293B" roughness={0.42} metalness={0.4} />
+      </mesh>
+      <mesh position={[0, 0.4, 0]} receiveShadow>
+        <cylinderGeometry args={[1.55, 1.7, 0.2, 28]} />
+        <meshStandardMaterial color={palette.floorMain} roughness={0.48} />
+      </mesh>
+      <mesh position={[0, 0.52, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <torusGeometry args={[1.52, 0.085, 10, 32]} />
+        <meshStandardMaterial color={palette.trimNeon} emissive={palette.trimNeon} emissiveIntensity={0.55} />
       </mesh>
       {recipe.parts.map((item, index) => <ScenePart key={`${sceneId}-${index}`} item={item} palette={palette} />)}
     </group>
@@ -136,6 +158,12 @@ const WorldBiomeBackdrop: React.FC<{ sceneId: string; palette: EggyPalette; minZ
         const flip = index % 2 === 1;
         return (
           <group key={`${subject}-biome-${index}`} position={[x, 0, z]} rotation={[0, flip ? Math.PI : 0, 0]} scale={isArena ? 0.82 : 0.78}>
+            {!isArena && (
+              <group>
+                <mesh position={[0, 0.04, 0]} receiveShadow><cylinderGeometry args={[2.05, 1.85, 0.24, 14]} /><meshStandardMaterial color={palette.floorMain} roughness={0.62} /></mesh>
+                <mesh position={[0, -0.68, 0]} rotation={[Math.PI, 0, 0]}><coneGeometry args={[1.82, 1.2, 10]} /><meshStandardMaterial color="#73667A" roughness={0.88} /></mesh>
+              </group>
+            )}
             {subject === 'chinese' && (flip ? (
               <group>
                 <mesh position={[0, 1.55, 0]} castShadow><boxGeometry args={[2.4, 3.1, 0.85]} /><meshStandardMaterial color="#8E563D" roughness={0.78} /></mesh>
@@ -144,14 +172,16 @@ const WorldBiomeBackdrop: React.FC<{ sceneId: string; palette: EggyPalette; minZ
               </group>
             ) : (
               <group>
-                {[0, 1, 2].map((level) => <group key={level} position={[0, level * 1.05, 0]}>
-                  <mesh position={[0, 1.25, 0]} castShadow><boxGeometry args={[1.15 - level * 0.18, 0.72, 1.15 - level * 0.18]} /><meshStandardMaterial color={level % 2 ? '#A95763' : '#C87972'} roughness={0.62} /></mesh>
-                  <mesh position={[0, 1.7, 0]}><coneGeometry args={[1.05 - level * 0.16, 0.55, 4]} /><meshStandardMaterial color={palette.accent} /></mesh>
+                <mesh position={[0, 0.24, 0]} castShadow><boxGeometry args={[1.65, 0.42, 1.65]} /><meshStandardMaterial color="#8E563D" roughness={0.72} /></mesh>
+                {[0, 1, 2].map((level) => <group key={level} position={[0, 0.42 + level * 0.96, 0]}>
+                  <mesh position={[0, 0.36, 0]} castShadow><boxGeometry args={[1.25 - level * 0.2, 0.72, 1.25 - level * 0.2]} /><meshStandardMaterial color={level % 2 ? '#A95763' : '#C87972'} roughness={0.62} /></mesh>
+                  <mesh position={[0, 0.82, 0]}><coneGeometry args={[1.08 - level * 0.16, 0.55, 4]} /><meshStandardMaterial color={palette.accent} /></mesh>
                 </group>)}
               </group>
             ))}
             {subject === 'english' && (flip ? (
               <group>
+                <mesh position={[0, 0.35, 0]} castShadow><cylinderGeometry args={[1.45, 1.6, 0.5, 16]} /><meshStandardMaterial color="#E2D3B8" roughness={0.65} /></mesh>
                 <mesh position={[0, 2.5, 0]} castShadow><sphereGeometry args={[1.05, 20, 16]} /><meshStandardMaterial color="#F7D58A" roughness={0.62} /></mesh>
                 <mesh position={[0, 1.05, 0]} castShadow><boxGeometry args={[2.4, 1.0, 1.0]} /><meshStandardMaterial color="#4F9BDB" /></mesh>
                 <mesh position={[1.28, 1.0, 0]} rotation={[0, 0, -Math.PI / 2]}><coneGeometry args={[0.48, 0.85, 12]} /><meshStandardMaterial color={palette.accent} /></mesh>
@@ -172,15 +202,16 @@ const WorldBiomeBackdrop: React.FC<{ sceneId: string; palette: EggyPalette; minZ
               </group>
             ) : (
               <group>
-                {[-0.82, 0, 0.82].map((dx, i) => <mesh key={dx} position={[dx, 1.0 + i * 0.42, 0]} rotation={[0.2 * i, 0, 0.15 * i]}><octahedronGeometry args={[0.78 - i * 0.1, 0]} /><meshStandardMaterial color={i % 2 ? palette.accent : palette.accent} metalness={0.24} roughness={0.28} /></mesh>)}
+                <mesh position={[0, 0.34, 0]} castShadow><boxGeometry args={[2.35, 0.44, 1.1]} /><meshStandardMaterial color="#334155" roughness={0.45} /></mesh>
+                {[-0.82, 0, 0.82].map((dx, i) => <mesh key={dx} position={[dx, 1.2 + i * 0.42, 0]} rotation={[0.2 * i, 0, 0.15 * i]}><octahedronGeometry args={[0.78 - i * 0.1, 0]} /><meshStandardMaterial color={i % 2 ? palette.trimNeon : palette.accent} metalness={0.24} roughness={0.28} /></mesh>)}
               </group>
             ))}
             {subject === 'social' && (flip ? (
               <group>
                 <mesh position={[0, 1.7, 0]} castShadow><cylinderGeometry args={[0.18, 0.28, 3.4, 12]} /><meshStandardMaterial color="#E7E1CE" /></mesh>
                 <group position={[0, 3.15, 0]} rotation={[0, 0, 0.35]}>
-                  <mesh position={[0, 0.85, 0]}><boxGeometry args={[0.18, 1.7, 0.16]} /><meshStandardMaterial color={palette.accent} /></mesh>
-                  <mesh rotation={[0, 0, Math.PI / 2]}><boxGeometry args={[0.18, 1.7, 0.16]} /><meshStandardMaterial color={palette.accent} /></mesh>
+                  <mesh position={[0, 0, 0]}><boxGeometry args={[0.18, 1.7, 0.16]} /><meshStandardMaterial color={palette.accent} /></mesh>
+                  <mesh position={[0, 0, 0]} rotation={[0, 0, Math.PI / 2]}><boxGeometry args={[0.18, 1.7, 0.16]} /><meshStandardMaterial color={palette.accent} /></mesh>
                 </group>
                 <mesh position={[0, 0.18, 0]}><cylinderGeometry args={[0.68, 0.8, 0.34, 12]} /><meshStandardMaterial color="#B9AE91" /></mesh>
               </group>
@@ -245,7 +276,8 @@ const ScenicEdgeProps: React.FC<{ sceneId: string; palette: EggyPalette; minZ: n
           <mesh position={[0, 1.62, 0]} castShadow><icosahedronGeometry args={[0.56, 1]} /><meshStandardMaterial color="#7DD6C4" roughness={0.4} /></mesh>
           <mesh position={[0, 2.22, 0]}><sphereGeometry args={[0.14, 10, 10]} /><meshStandardMaterial color={palette.accent} /></mesh>
         </>}
-        <mesh position={[side * -0.48, 0.45, 0.35]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[0.06, 0.06, 0.74, 8]} /><meshStandardMaterial color={palette.trimNeon} /></mesh>
+        <mesh position={[side * -0.45, 0.38, 0.35]}><cylinderGeometry args={[0.07, 0.09, 0.44, 8]} /><meshStandardMaterial color={palette.trimNeon} /></mesh>
+        <mesh position={[side * -0.45, 0.66, 0.35]}><octahedronGeometry args={[0.12, 0]} /><meshStandardMaterial color="#FEF08A" emissive="#F59E0B" emissiveIntensity={0.65} /></mesh>
       </group>;
     }))}
   </group>;
@@ -349,20 +381,72 @@ const ScenicHorizon: React.FC<{ palette: EggyPalette; minZ: number; spanLength: 
   );
 };
 
+/** 魔王關外圍浮空象牙白金水晶方尖碑群（避開後方 +Z 鏡頭視角走廊，確保入場視野 100% 暢通） */
+const BossArenaSkyBackdrop: React.FC<{ palette: EggyPalette }> = ({ palette }) => (
+  <group position={[0, 0, -0.5]}>
+    {[-155, -115, -65, -25, 22, 158].map((deg, idx) => {
+      const angle = (deg * Math.PI) / 180;
+      const radius = 27.5;
+      const x = Math.cos(angle) * radius;
+      const z = Math.sin(angle) * radius;
+      const y = 3.2 + (idx % 2) * 1.4;
+      return (
+        <group key={`boss_monolith_${idx}`} position={[x, y, z]} rotation={[0, -angle, 0]}>
+          <mesh castShadow>
+            <cylinderGeometry args={[0.75, 1.15, 5.2, 6]} />
+            <meshStandardMaterial color="#F5F3FF" roughness={0.32} metalness={0.18} />
+          </mesh>
+          <mesh position={[0, 3.1, 0]}>
+            <coneGeometry args={[0.85, 1.5, 6]} />
+            <meshStandardMaterial color="#F59E0B" metalness={0.68} roughness={0.22} />
+          </mesh>
+          <mesh position={[0, -3.1, 0]} rotation={[Math.PI, 0, 0]}>
+            <coneGeometry args={[1.15, 1.4, 6]} />
+            <meshStandardMaterial color="#7C6CE8" roughness={0.4} />
+          </mesh>
+          <mesh position={[0, 0.6, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[1.55, 0.1, 10, 28]} />
+            <meshStandardMaterial color={palette.trimNeon} emissive={palette.accent} emissiveIntensity={0.68} />
+          </mesh>
+          <mesh position={[0, 4.45, 0]}>
+            <octahedronGeometry args={[0.58, 0]} />
+            <meshStandardMaterial color="#FEF08A" emissive={palette.accent} emissiveIntensity={0.85} />
+          </mesh>
+        </group>
+      );
+    })}
+  </group>
+);
+
 export const EggyWorldScenery3D: React.FC<{
   sceneId: string;
+  decorTheme?: EggyDecorTheme;
   palette: EggyPalette;
   minZ: number;
   spanLength: number;
   isArena?: boolean;
-}> = ({ sceneId, palette, minZ, spanLength, isArena = false }) => (
+  isBoss?: boolean;
+  arenaRadius?: number;
+  lowQuality?: boolean;
+}> = ({ sceneId, decorTheme, palette, minZ, spanLength, isArena = false, isBoss = false, arenaRadius = 13.5, lowQuality = false }) => (
   <group>
     <SkyGradientDome palette={palette} spanLength={spanLength} />
     <ScenicWorldGround palette={palette} minZ={minZ} spanLength={spanLength} />
+    <UnderStageAnimations3D
+      sceneId={sceneId}
+      decorTheme={decorTheme}
+      minZ={minZ}
+      spanLength={spanLength}
+      isArena={isArena}
+      isBoss={isBoss}
+      arenaRadius={arenaRadius}
+      lowQuality={lowQuality}
+    />
     <ScenicHorizon palette={palette} minZ={minZ} spanLength={spanLength} />
     <WorldBiomeBackdrop sceneId={sceneId} palette={palette} minZ={minZ} spanLength={spanLength} isArena={isArena} />
-    {/* 一般關卡交由模式主題布景負責道路兩側，避免兩套裝飾重疊；魔王競技場保留科目側景。 */}
+    {/* 一般關卡交由模式主題布景負責道路兩側，避免兩套裝飾重疊；魔王競技場保留科目側景與浮空黑曜方尖碑。 */}
     {isArena && <ScenicEdgeProps sceneId={sceneId} palette={palette} minZ={minZ} spanLength={spanLength} isArena={isArena} />}
+    {isArena && <BossArenaSkyBackdrop palette={palette} />}
     {!isArena && <SceneLandmark sceneId={sceneId} palette={palette} position={[0, -0.34, minZ - 16]} scale={0.92} />}
   </group>
 );

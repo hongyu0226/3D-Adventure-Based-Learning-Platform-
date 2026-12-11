@@ -244,7 +244,11 @@ class LocalDatabaseService {
         await this.writePrimary(snapshot);
         this.clearFallback(save.profile.id);
       } catch {
-        localStorage.setItem(`learniverse_fallback_${save.profile.id}`, JSON.stringify(snapshot));
+        try {
+          localStorage.setItem(`learniverse_fallback_${save.profile.id}`, JSON.stringify(snapshot));
+        } catch {
+          // 忽略無痕模式或本機儲存配額不足例外，避免中斷作答流程
+        }
       }
       this.syncProfileSummaryToLocalStorage(save);
     });

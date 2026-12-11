@@ -77,7 +77,13 @@ export function parseAndValidateBackup(rawJsonText: string): {
 
   let parsedJson: unknown;
   try {
-    parsedJson = JSON.parse(rawJsonText);
+    // 解析時直接剔除原型鏈污染危險鍵（__proto__ / constructor / prototype）
+    parsedJson = JSON.parse(rawJsonText, (key, value) => {
+      if (key === '__proto__' || key === 'constructor' || key === 'prototype') {
+        return undefined;
+      }
+      return value;
+    });
   } catch {
     return { ok: false, errorMessage: '檔案內容不是合法的 JSON 格式，請確認您選擇的檔案正確無誤。' };
   }

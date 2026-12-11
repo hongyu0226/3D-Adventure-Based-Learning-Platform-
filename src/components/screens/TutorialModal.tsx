@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { Gamepad2, BookOpen, Sparkles } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { HeroBeanPortrait } from '../ui/MascotIllustrations';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 
 // 新手冒險教學導覽彈窗（介紹 3D 操作與「兩次作答＋提示＋完整教學」學習機制）
 export const TutorialModal: React.FC = () => {
@@ -13,17 +13,17 @@ export const TutorialModal: React.FC = () => {
   const steps = [
     {
       title: '自由探索 3D 知識學園廣場！',
-      icon: <Gamepad2 className="w-8 h-8 text-[#479BFF]" />,
-      body: '你可以使用鍵盤 WASD（或方向鍵）移動、按空白鍵 (Space) 跳躍、拖曳滑鼠旋轉視角；手機與平板可使用左下角虛擬搖桿移動、右下角圓形按鈕跳躍！走到各科目發光底座前按 E 或直接點擊木牌即可進入學習世界。',
+      icon: <HandDrawnIcon name="gamepad" className="w-10 h-10" />,
+      body: '拖曳畫面可以 360° 旋轉視角，使用左下角星辰羅盤搖桿移動、右下角按鈕跳躍與施展技能！走到各科目神殿底座或直接點擊招牌即可進入學習世界。',
     },
     {
       title: '五大科目 × 五種專屬遊戲冒險',
-      icon: <Sparkles className="w-8 h-8 text-[#FFBE2E]" />,
+      icon: <HandDrawnIcon name="sparkles" className="w-10 h-10" />,
       body: '國語化身推理偵探、英文聽音尋寶逃脫、數學挑戰 3D 空中跑酷、社會打出五大知識策略卡、自然親手安全模擬科學實驗！全部 42 個單元共有 840 道六年級精選題目等你來挑戰！',
     },
     {
       title: '不怕答錯！暖心兩次作答與詳解系統',
-      icon: <BookOpen className="w-8 h-8 text-[#FF6B8B]" />,
+      icon: <HandDrawnIcon name="book" className="w-10 h-10" />,
       body: '第一次答錯時不會直接公布答案，而是給你方向提示讓你再想一次！第二次若仍未答對，就會開啟「完整教學＋圖解＋相似確認題」確保你真正學會，且不會卡關被鎖住！',
     },
   ];

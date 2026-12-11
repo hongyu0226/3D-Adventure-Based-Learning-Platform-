@@ -52,6 +52,22 @@ export function getOutfitSleeveColor(
       return '#4ADE80';
     case 'outfit_chef_double':
       return '#FFFFFF';
+    case 'outfit_dragon_emperor':
+      return '#B91C1C';
+    case 'outfit_mermaid_aurora':
+      return '#38BDF8';
+    case 'outfit_steampunk_coat':
+      return '#78350F';
+    case 'outfit_vampire_coat':
+      return '#1E1B2E';
+    case 'outfit_butterfly_fairy':
+      return '#6EE7B7';
+    case 'outfit_kitsune_kimono':
+      return '#FFE4EC';
+    case 'outfit_unicorn_robe':
+      return '#F3E8FF';
+    case 'outfit_pharaoh_robe':
+      return '#FEF3C7';
     default:
       return bodyColor;
   }
@@ -86,6 +102,22 @@ export function getShoePalette(shoesId: string): {
       return { main: '#334155', sole: '#22D3EE', accent: '#38BDF8', sock: '#E2E8F0', stripe: '#06B6D4' };
     case 'shoes_dino_claw':
       return { main: '#4ADE80', sole: '#16A34A', accent: '#FEF08A', sock: '#FFFFFF', stripe: '#F97316' };
+    case 'shoes_dragon_boots':
+      return { main: '#991B1B', sole: '#F59E0B', accent: '#FDE047', sock: '#FEF3C7', stripe: '#D97706' };
+    case 'shoes_mermaid_pearl':
+      return { main: '#38BDF8', sole: '#E0F2FE', accent: '#F472B6', sock: '#FFFFFF', stripe: '#22D3EE' };
+    case 'shoes_steampunk_boots':
+      return { main: '#5C3317', sole: '#29180B', accent: '#D97706', sock: '#FDE68A', stripe: '#B45309' };
+    case 'shoes_vampire_boots':
+      return { main: '#18181B', sole: '#991B1B', accent: '#EF4444', sock: '#E2E8F0', stripe: '#DC2626' };
+    case 'shoes_petal_fairy':
+      return { main: '#6EE7B7', sole: '#FFFDF7', accent: '#F472B6', sock: '#FFFFFF', stripe: '#10B981' };
+    case 'shoes_geta_sakura':
+      return { main: '#F472B6', sole: '#92400E', accent: '#FDE047', sock: '#FFFFFF', stripe: '#EC4899' };
+    case 'shoes_cloud_boots':
+      return { main: '#E9D5FF', sole: '#FFFFFF', accent: '#67E8F9', sock: '#FFF7FB', stripe: '#C084FC' };
+    case 'shoes_pharaoh_sandals':
+      return { main: '#F59E0B', sole: '#78350F', accent: '#22D3EE', sock: '#FEF3C7', stripe: '#D97706' };
     default:
       return { main: '#F9F5F7', sole: '#E8DFE4', accent: '#FFFFFF', sock: '#F8FAFC', stripe: '#223659' };
   }

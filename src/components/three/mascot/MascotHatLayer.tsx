@@ -344,21 +344,51 @@ export const MascotHatLayer: React.FC<{ hatId: string }> = ({ hatId }) => {
     case 'hat_space_helmet':
       return (
         <group position={[0, 1.06, 0.02]}>
-          {/* 太空衣領金屬圓環 */}
-          <mesh position={[0, -0.34, 0]} rotation={[Math.PI / 2, 0, 0]}>
-            <torusGeometry args={[0.56, 0.065, 12, 28]} />
-            <meshStandardMaterial color="#4080E0" roughness={0.3} metalness={0.3} />
+          {/* 開放式白色太空頭盔後殼與頭頂護罩（完全不遮擋可愛五官！） */}
+          <mesh position={[0, 0.06, -0.04]} rotation={[-0.25, 0, 0]} castShadow>
+            <sphereGeometry args={[0.68, 28, 20, 0, Math.PI * 2, 0, Math.PI * 0.56]} />
+            <meshStandardMaterial color="#F8FAFC" roughness={0.26} metalness={0.14} />
           </mesh>
-          {/* 全景透明泡泡玻璃罩 */}
-          <mesh position={[0, 0.04, 0]}>
-            <sphereGeometry args={[0.74, 28, 24]} />
+          {/* 頭盔前緣亮藍描邊框 */}
+          <mesh position={[0, 0.25, 0.24]} rotation={[0.45, 0, 0]}>
+            <torusGeometry args={[0.58, 0.042, 10, 28, Math.PI]} />
+            <meshStandardMaterial color="#3B82F6" roughness={0.25} metalness={0.35} />
+          </mesh>
+          {/* 上掀式晶藍星際護目鏡（翻開於額頭上方，酷炫又不擋臉） */}
+          <mesh position={[0, 0.44, 0.36]} rotation={[-0.45, 0, 0]} scale={[1.15, 0.48, 0.65]}>
+            <sphereGeometry args={[0.38, 20, 14, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
             <meshStandardMaterial
-              color="#D8F3FF"
+              color="#38BDF8"
+              emissive="#0EA5E9"
+              emissiveIntensity={0.45}
               transparent
-              opacity={0.28}
-              roughness={0.05}
-              metalness={0.15}
+              opacity={0.78}
+              roughness={0.1}
+              metalness={0.3}
+              depthWrite={false}
             />
+          </mesh>
+          {/* 兩側星際通訊耳罩與發光指示燈 */}
+          {([-1, 1] as const).map((dir) => (
+            <group key={dir} position={[dir * 0.66, 0.02, -0.02]}>
+              <mesh rotation={[0, 0, Math.PI / 2]} castShadow>
+                <cylinderGeometry args={[0.17, 0.17, 0.12, 16]} />
+                <meshStandardMaterial color="#2563EB" roughness={0.3} metalness={0.35} />
+              </mesh>
+              <mesh position={[dir * 0.07, 0, 0]}>
+                <sphereGeometry args={[0.055, 10, 10]} />
+                <meshStandardMaterial color="#FDE047" emissive="#F59E0B" emissiveIntensity={0.8} />
+              </mesh>
+            </group>
+          ))}
+          {/* 頭頂星際接收天線 */}
+          <mesh position={[0.24, 0.72, -0.06]} rotation={[0, 0, -0.2]}>
+            <cylinderGeometry args={[0.022, 0.028, 0.32, 8]} />
+            <meshStandardMaterial color="#94A3B8" metalness={0.65} />
+          </mesh>
+          <mesh position={[0.28, 0.9, -0.06]}>
+            <sphereGeometry args={[0.065, 12, 12]} />
+            <meshStandardMaterial color="#38BDF8" emissive="#0EA5E9" emissiveIntensity={0.95} />
           </mesh>
         </group>
       );
@@ -662,6 +692,215 @@ export const MascotHatLayer: React.FC<{ hatId: string }> = ({ hatId }) => {
                   <meshStandardMaterial color="#FFFFFF" roughness={0.5} />
                 </mesh>
               ))}
+            </group>
+          );
+
+        case 'hat_dragon_horns':
+          // 星辰神龍戰甲：赤金雙龍角＋中央熾炎龍冠額飾
+          return (
+            <group position={[0, 1.24, 0.02]}>
+              <mesh rotation={[Math.PI / 2, 0, 0]} castShadow>
+                <torusGeometry args={[0.5, 0.055, 10, 28]} />
+                <meshStandardMaterial color="#F59E0B" metalness={0.65} roughness={0.22} />
+              </mesh>
+              {([-1, 1] as const).map((dir) => (
+                <group key={dir} position={[dir * 0.38, 0.18, -0.02]} rotation={[0.15, 0, -dir * 0.52]}>
+                  <mesh castShadow>
+                    <coneGeometry args={[0.1, 0.46, 10]} />
+                    <meshStandardMaterial color="#FBBF24" metalness={0.58} roughness={0.25} />
+                  </mesh>
+                  <mesh position={[dir * 0.06, 0.16, 0]} rotation={[0, 0, -dir * 0.6]}>
+                    <coneGeometry args={[0.045, 0.18, 8]} />
+                    <meshStandardMaterial color="#FEF08A" metalness={0.5} roughness={0.25} />
+                  </mesh>
+                </group>
+              ))}
+              <mesh position={[0, 0.14, 0.48]}>
+                <octahedronGeometry args={[0.1, 0]} />
+                <meshStandardMaterial color="#EF4444" emissive="#DC2626" emissiveIntensity={0.65} roughness={0.18} />
+              </mesh>
+            </group>
+          );
+
+        case 'hat_mermaid_crown':
+          // 極光人魚公主：海藍珍珠珊瑚小王冠
+          return (
+            <group position={[0, 1.32, 0.04]}>
+              <mesh rotation={[Math.PI / 2, 0, 0]} castShadow>
+                <torusGeometry args={[0.38, 0.04, 10, 24]} />
+                <meshStandardMaterial color="#67E8F9" metalness={0.45} roughness={0.2} />
+              </mesh>
+              {[-0.22, 0, 0.22].map((x, idx) => (
+                <group key={idx} position={[x, idx === 1 ? 0.17 : 0.11, 0.24 - Math.abs(x) * 0.5]}>
+                  <mesh castShadow>
+                    <coneGeometry args={[0.06, idx === 1 ? 0.28 : 0.2, 8]} />
+                    <meshStandardMaterial color={idx === 1 ? '#F472B6' : '#38BDF8'} emissive={idx === 1 ? '#EC4899' : '#0284C7'} emissiveIntensity={0.35} />
+                  </mesh>
+                  <mesh position={[0, idx === 1 ? 0.16 : 0.11, 0]}>
+                    <sphereGeometry args={[0.042, 10, 10]} />
+                    <meshStandardMaterial color="#FFFDF9" roughness={0.18} />
+                  </mesh>
+                </group>
+              ))}
+            </group>
+          );
+
+        case 'hat_steampunk_tophat':
+          // 蒸汽龐克發明家：棕皮黃銅高禮帽＋雙鏡片護目鏡與小齒輪
+          return (
+            <group position={[0, 1.24, 0.02]}>
+              <mesh position={[0, 0, 0]} castShadow>
+                <cylinderGeometry args={[0.64, 0.64, 0.06, 24]} />
+                <meshStandardMaterial color="#5C3317" roughness={0.55} />
+              </mesh>
+              <mesh position={[0, 0.26, 0]} castShadow>
+                <cylinderGeometry args={[0.45, 0.42, 0.48, 22]} />
+                <meshStandardMaterial color="#78350F" roughness={0.5} />
+              </mesh>
+              <mesh position={[0, 0.1, 0]} rotation={[Math.PI / 2, 0, 0]}>
+                <torusGeometry args={[0.43, 0.04, 8, 24]} />
+                <meshStandardMaterial color="#D97706" metalness={0.65} roughness={0.25} />
+              </mesh>
+              {/* 前額雙鏡片黃銅護目鏡 */}
+              {([-0.14, 0.14] as const).map((x, idx) => (
+                <group key={idx} position={[x, 0.14, 0.42]}>
+                  <mesh rotation={[Math.PI / 2, 0, 0]}>
+                    <cylinderGeometry args={[0.1, 0.1, 0.07, 16]} />
+                    <meshStandardMaterial color="#F59E0B" metalness={0.7} roughness={0.22} />
+                  </mesh>
+                  <mesh position={[0, 0, 0.032]} rotation={[Math.PI / 2, 0, 0]}>
+                    <cylinderGeometry args={[0.072, 0.072, 0.02, 14]} />
+                    <meshStandardMaterial color="#38BDF8" emissive="#0EA5E9" emissiveIntensity={0.45} />
+                  </mesh>
+                </group>
+              ))}
+            </group>
+          );
+
+        case 'hat_vampire_crown':
+          // 幻月吸血鬼伯爵：暗紫蝙蝠翼高冠禮帽＋血月紅寶石
+          return (
+            <group position={[0, 1.28, 0.02]}>
+              <mesh castShadow>
+                <cylinderGeometry args={[0.56, 0.56, 0.05, 22]} />
+                <meshStandardMaterial color="#1E1B2E" roughness={0.45} />
+              </mesh>
+              <mesh position={[0, 0.18, 0]} castShadow>
+                <cylinderGeometry args={[0.38, 0.34, 0.34, 20]} />
+                <meshStandardMaterial color="#2E1065" roughness={0.42} />
+              </mesh>
+              <mesh position={[0, 0.08, 0]} rotation={[Math.PI / 2, 0, 0]}>
+                <torusGeometry args={[0.36, 0.035, 8, 22]} />
+                <meshStandardMaterial color="#DC2626" roughness={0.35} />
+              </mesh>
+              {/* 雙側立體小蝙蝠翼飾 */}
+              {([-1, 1] as const).map((dir) => (
+                <mesh key={dir} position={[dir * 0.46, 0.18, 0.06]} rotation={[0.1, 0, -dir * 0.45]} castShadow>
+                  <boxGeometry args={[0.24, 0.16, 0.04]} />
+                  <meshStandardMaterial color="#18181B" roughness={0.45} />
+                </mesh>
+              ))}
+              <mesh position={[0, 0.14, 0.38]}>
+                <octahedronGeometry args={[0.075, 0]} />
+                <meshStandardMaterial color="#EF4444" emissive="#B91C1C" emissiveIntensity={0.6} />
+              </mesh>
+            </group>
+          );
+
+        case 'hat_butterfly_crown':
+          // 幻蝶花仙子：粉綠精靈花環＋金色卷曲蝶觸角
+          return (
+            <group position={[0, 1.32, 0.04]}>
+              <mesh rotation={[Math.PI / 2, 0, 0]}>
+                <torusGeometry args={[0.42, 0.055, 10, 28]} />
+                <meshStandardMaterial color="#34D399" roughness={0.35} />
+              </mesh>
+              {[0, 1, 2, 3, 4, 5].map((idx) => {
+                const a = (idx / 6) * Math.PI * 2;
+                return (
+                  <mesh key={idx} position={[Math.cos(a) * 0.42, 0.04, Math.sin(a) * 0.42]}>
+                    <sphereGeometry args={[0.075, 10, 10]} />
+                    <meshStandardMaterial color={idx % 2 === 0 ? '#F472B6' : '#FDE047'} roughness={0.3} />
+                  </mesh>
+                );
+              })}
+              {([-1, 1] as const).map((dir) => (
+                <group key={dir} position={[dir * 0.16, 0.18, 0.12]} rotation={[0.25, 0, -dir * 0.3]}>
+                  <mesh>
+                    <cylinderGeometry args={[0.018, 0.018, 0.34, 8]} />
+                    <meshStandardMaterial color="#FACC15" metalness={0.65} />
+                  </mesh>
+                  <mesh position={[0, 0.2, 0]}>
+                    <sphereGeometry args={[0.052, 10, 10]} />
+                    <meshStandardMaterial color="#F472B6" emissive="#EC4899" emissiveIntensity={0.65} />
+                  </mesh>
+                </group>
+              ))}
+            </group>
+          );
+
+        case 'hat_kitsune_ears':
+          // 櫻花狐仙：雙立體白粉狐狸耳＋額頭櫻花金飾
+          return (
+            <group position={[0, 1.32, 0.04]}>
+              {([-1, 1] as const).map((dir) => (
+                <group key={dir} position={[dir * 0.34, 0.14, 0]} rotation={[0.08, 0, -dir * 0.28]}>
+                  <mesh castShadow>
+                    <coneGeometry args={[0.17, 0.44, 6]} />
+                    <meshStandardMaterial color="#FFFDF7" roughness={0.35} />
+                  </mesh>
+                  <mesh position={[0, -0.02, 0.06]}>
+                    <coneGeometry args={[0.1, 0.28, 6]} />
+                    <meshStandardMaterial color="#F9A8D4" roughness={0.4} />
+                  </mesh>
+                </group>
+              ))}
+              <mesh position={[0, 0.06, 0.36]}>
+                <octahedronGeometry args={[0.085, 0]} />
+                <meshStandardMaterial color="#F43F5E" emissive="#FB7185" emissiveIntensity={0.55} />
+              </mesh>
+            </group>
+          );
+
+        case 'hat_unicorn_horn':
+          // 獨角獸星夢：螺旋黃金獨角＋粉紫雙耳＋雲朵小冠
+          return (
+            <group position={[0, 1.32, 0.08]}>
+              <mesh position={[0, 0.28, 0.1]} rotation={[0.25, 0, 0]} castShadow>
+                <coneGeometry args={[0.095, 0.56, 12]} />
+                <meshStandardMaterial color="#FDE047" emissive="#F59E0B" emissiveIntensity={0.45} metalness={0.6} roughness={0.2} />
+              </mesh>
+              {([-1, 1] as const).map((dir) => (
+                <mesh key={dir} position={[dir * 0.32, 0.12, -0.04]} rotation={[0.1, 0, -dir * 0.32]} castShadow>
+                  <coneGeometry args={[0.13, 0.32, 8]} />
+                  <meshStandardMaterial color="#E9D5FF" roughness={0.35} />
+                </mesh>
+              ))}
+              {[-0.14, 0, 0.14].map((x, idx) => (
+                <mesh key={idx} position={[x, 0.02, 0.24]}>
+                  <sphereGeometry args={[0.07, 10, 10]} />
+                  <meshStandardMaterial color={idx === 1 ? '#67E8F9' : '#F472B6'} />
+                </mesh>
+              ))}
+            </group>
+          );
+
+        case 'hat_pharaoh_nemes':
+          // 黃金法老王：金藍條紋法老頭巾＋聖蛇金冠
+          return (
+            <group position={[0, 1.25, 0]}>
+              <mesh position={[0, 0.12, -0.04]} castShadow>
+                <cylinderGeometry args={[0.52, 0.62, 0.38, 16]} />
+                <meshStandardMaterial color="#FACC15" metalness={0.6} roughness={0.25} />
+              </mesh>
+              <mesh position={[0, 0.14, -0.04]} rotation={[Math.PI / 2, 0, 0]}>
+                <torusGeometry args={[0.54, 0.045, 8, 24]} />
+                <meshStandardMaterial color="#0284C7" roughness={0.3} />
+              </mesh>
+              <mesh position={[0, 0.22, 0.44]}>
+                <octahedronGeometry args={[0.11, 0]} />
+                <meshStandardMaterial color="#22D3EE" emissive="#06B6D4" emissiveIntensity={0.8} />
+              </mesh>
             </group>
           );
 

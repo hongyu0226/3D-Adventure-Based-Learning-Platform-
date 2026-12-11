@@ -1,10 +1,10 @@
-import React, { useState } from 'react';
-import { Calendar, Flame, AlertTriangle, Play, CheckCircle2, ShieldAlert } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
 import { SubjectId } from '../../types/learniverse';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { WizardMascotBannerIllustration } from '../ui/MascotIllustrations';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 
 // 學習中心與期末考衝刺排程（SRS 第 6、7 章：學習分析、弱點診斷、考前五階段、跨單元模擬考）
 export const LearningCenterModal: React.FC = () => {
@@ -21,8 +21,27 @@ export const LearningCenterModal: React.FC = () => {
   } = useGame();
 
   const [mockFilter, setMockFilter] = useState<SubjectId | 'all'>('all');
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!dropdownOpen) return;
+    const handleOutsideClick = (event: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setDropdownOpen(false);
+      }
+    };
+    window.addEventListener('mousedown', handleOutsideClick);
+    return () => window.removeEventListener('mousedown', handleOutsideClick);
+  }, [dropdownOpen]);
 
   if (!save || !subjectSummaries || !examCountdown || !levelConfig) return null;
+
+  const mockOptions: Array<{ value: SubjectId | 'all'; label: string; dotColor?: string }> = [
+    { value: 'all', label: '五科綜合模擬考' },
+    ...subjects.map((s) => ({ value: s.id, label: `${s.name}全單元特訓`, dotColor: s.themeColor })),
+  ];
+  const activeOption = mockOptions.find((o) => o.value === mockFilter) || mockOptions[0];
 
   const totalAnswered = save.answerRecords.length;
   const totalFirstCorrect = save.answerRecords.filter((r) => r.isCorrectFirstTry).length;
@@ -49,7 +68,7 @@ export const LearningCenterModal: React.FC = () => {
               </div>
               <div>
                 <div className="text-xs font-black text-amber-200 inline-flex items-center gap-1">
-                  <Calendar className="w-3.5 h-3.5" />
+                  <HandDrawnIcon name="calendar" className="w-4 h-4" />
                   目前推薦複習階段
                 </div>
                 <h3 className="text-lg md:text-xl font-black">{examCountdown.currentStage.name}</h3>
@@ -80,9 +99,8 @@ export const LearningCenterModal: React.FC = () => {
               return (
                 <div
                   key={st.stage}
-                  className={`rounded-xl px-2.5 py-2 text-sm font-black border ${
-                    active ? 'bg-amber-300 text-[#4A2805] border-white shadow' : 'bg-white/10 text-blue-100 border-white/20'
-                  }`}
+                  className={`rounded-xl px-2.5 py-2 text-sm font-black border ${active ? 'bg-amber-300 text-[#4A2805] border-white shadow' : 'bg-white/10 text-blue-100 border-white/20'
+                    }`}
                 >
                   {st.name}
                 </div>
@@ -95,7 +113,7 @@ export const LearningCenterModal: React.FC = () => {
         <div className="rounded-3xl bg-[#FFFDF6] border-2 border-[#E5C17B] p-4 flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="flex items-center gap-2 text-base font-black text-[#4B2C08]">
-              <Flame className="w-5 h-5 text-orange-500" />
+              <HandDrawnIcon name="flame" className="w-5 h-5" />
               <span>跨單元期末模擬考（自動優先抽入你的弱點知識點！）</span>
             </div>
             <p className="text-xs font-bold text-[#7E5A28] mt-0.5">
@@ -103,18 +121,74 @@ export const LearningCenterModal: React.FC = () => {
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <select
-              value={mockFilter}
-              onChange={(e) => setMockFilter(e.target.value as SubjectId | 'all')}
-              className="px-3 py-2 rounded-full bg-white border-2 border-[#DDB674] text-xs font-black text-[#4B2C08]"
-            >
-              <option value="all">五科綜合模擬考</option>
-              {subjects.map((s) => (
-                <option key={s.id} value={s.id}>
-                  {s.name}全單元特訓
-                </option>
-              ))}
-            </select>
+            {/* 奶油金客製美化下拉選單（取代系統原生灰底 select） */}
+            <div ref={dropdownRef} className="relative">
+              <button
+                type="button"
+                onClick={() => {
+                  SoundService.playClick();
+                  setDropdownOpen((prev) => !prev);
+                }}
+                aria-haspopup="listbox"
+                aria-expanded={dropdownOpen}
+                className="cream-pill inline-flex min-w-[172px] items-center justify-between gap-2.5 rounded-full px-4 py-2 text-xs md:text-sm font-black text-[#4B2C08] cursor-pointer"
+              >
+                <span className="inline-flex items-center gap-2">
+                  {activeOption.dotColor ? (
+                    <span className="h-2.5 w-2.5 rounded-full shrink-0 border border-white shadow-sm" style={{ backgroundColor: activeOption.dotColor }} />
+                  ) : (
+                    <HandDrawnIcon name="sparkles" className="w-4 h-4" />
+                  )}
+                  <span className="whitespace-nowrap">{activeOption.label}</span>
+                </span>
+                <svg
+                  viewBox="0 0 20 20"
+                  className={`h-4 w-4 shrink-0 text-[#8A5A20] transition-transform duration-150 ${dropdownOpen ? 'rotate-180' : ''}`}
+                  aria-hidden="true"
+                >
+                  <path d="M5 7.5L10 12.5L15 7.5" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </button>
+
+              {dropdownOpen && (
+                <div
+                  role="listbox"
+                  className="absolute right-0 mt-2 z-50 w-52 overflow-hidden rounded-2xl border-2 border-[#E2BC7D] bg-[#FFFDF8] p-1.5 shadow-[0_12px_28px_rgba(38,26,8,0.22)]"
+                >
+                  {mockOptions.map((opt) => {
+                    const selected = opt.value === mockFilter;
+                    return (
+                      <button
+                        key={opt.value}
+                        type="button"
+                        role="option"
+                        aria-selected={selected}
+                        onClick={() => {
+                          SoundService.playClick();
+                          setMockFilter(opt.value);
+                          setDropdownOpen(false);
+                        }}
+                        className={`flex w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-xs md:text-sm font-black transition cursor-pointer ${
+                          selected
+                            ? 'bg-gradient-to-r from-[#FFF0B8] to-[#FFE38A] text-[#4A2805]'
+                            : 'text-[#6B4A1E] hover:bg-[#FFF6E0]'
+                        }`}
+                      >
+                        <span className="inline-flex items-center gap-2">
+                          {opt.dotColor ? (
+                            <span className="h-2.5 w-2.5 rounded-full shrink-0" style={{ backgroundColor: opt.dotColor }} />
+                          ) : (
+                            <HandDrawnIcon name="sparkles" className="w-4 h-4" />
+                          )}
+                          <span className="whitespace-nowrap">{opt.label}</span>
+                        </span>
+                        {selected && <HandDrawnIcon name="check" className="w-4 h-4" />}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
             <button
               onClick={() => {
                 SoundService.playFanfare();
@@ -122,7 +196,7 @@ export const LearningCenterModal: React.FC = () => {
               }}
               className="gold-cta inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-xs md:text-sm font-black text-[#4A2805]"
             >
-              <Play className="w-4 h-4 fill-current" />
+              <HandDrawnIcon name="play" className="w-4 h-4" />
               立即模擬測驗 (10 題)
             </button>
           </div>
@@ -131,7 +205,10 @@ export const LearningCenterModal: React.FC = () => {
         {/* 五科進度與正確率總覽 */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="rounded-3xl bg-white border-2 border-[#E4BE7E] p-4 space-y-3">
-            <h4 className="text-sm font-black text-[#4B2C08]">📊 五大科目掌握度概覽</h4>
+            <h4 className="text-sm font-black text-[#4B2C08] flex items-center gap-1.5">
+              <HandDrawnIcon name="chart" className="w-5 h-5" />
+              五大科目掌握度概覽
+            </h4>
             <div className="space-y-2.5">
               {subjects.map((sub) => {
                 const sum = subjectSummaries[sub.id];
@@ -162,12 +239,12 @@ export const LearningCenterModal: React.FC = () => {
           {/* 個人弱點知識點分析 */}
           <div className="rounded-3xl bg-white border-2 border-[#E4BE7E] p-4 space-y-3">
             <h4 className="text-sm font-black text-[#4B2C08] flex items-center gap-1.5">
-              <AlertTriangle className="w-4 h-4 text-rose-500" />
+              <HandDrawnIcon name="alert" className="w-5 h-5" />
               系統弱點診斷與加強建議
             </h4>
             {weakPoints.length === 0 ? (
               <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-4 text-center space-y-1">
-                <CheckCircle2 className="w-8 h-8 text-emerald-500 mx-auto" />
+                <HandDrawnIcon name="check" className="w-9 h-9 mx-auto" />
                 <div className="text-sm font-black text-emerald-800">目前沒有明顯紅燈弱點！</div>
                 <p className="text-xs font-bold text-emerald-700">
                   繼續挑戰更多進階與挑戰題，系統會持續追蹤你的每一個知識點表現！
@@ -202,14 +279,6 @@ export const LearningCenterModal: React.FC = () => {
               </div>
             )}
           </div>
-        </div>
-
-        {/* 教材題庫審核狀態透明聲明（依 SRS 4.7 & 10.5） */}
-        <div className="rounded-2xl bg-slate-50 border border-slate-200 px-4 py-2.5 flex items-start gap-2 text-sm font-bold text-slate-600">
-          <ShieldAlert className="w-4 h-4 text-slate-500 shrink-0 mt-0.5" />
-          <span>
-            教材與正確性紀錄說明：數學題庫均已通過程式公式與單位精度自動驗算（Verified）；國語、英文、社會、自然題目皆標有教材單元與知識點來源，部分課文詞句於正式發布前須依實際學校紙本課本人工複核確認（Pending）。
-          </span>
         </div>
       </div>
     </CartoonModal>

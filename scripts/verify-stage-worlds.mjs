@@ -16,6 +16,8 @@ const achievementUi = read('src/components/screens/AchievementsModal.tsx');
 const localDb = read('src/services/LocalDatabase.ts');
 const profileSetup = read('src/components/screens/ProfileSetupScreen.tsx');
 const mainHud = read('src/components/screens/MainLobbyHUD.tsx');
+const playerStatusCard = read('src/components/ui/PlayerStatusCard.tsx');
+const resourceBadges = read('src/components/ui/ResourceBadges.tsx');
 const gameContext = read('src/state/GameContext.tsx');
 const titleCatalog = read('src/data/titleCatalog.ts');
 const titleInsignia = read('src/components/ui/TitleInsignia.tsx');
@@ -99,21 +101,21 @@ if (!layoutSource.includes('strideByMode') || !layoutSource.includes('widthByMod
 if (!layoutSource.includes("config.modeVariant === 'intermediate' ? ['hex', 'octagon', 'round', 'hex']") || !layoutSource.includes("config.modeVariant === 'challenge' ? ['diamond', 'triangle', 'hex', 'diamond']")) errors.push('進階與挑戰模式的平台外型未明確區分');
 
 const mascot = read('src/components/three/ChibiBeanMascot.tsx');
-if (!mascot.includes('attackStartedAtRef') || !mascot.includes('punchStrength') || !mascot.includes('rightArmRef.current.rotation.x = 0.08 - punchStrength * 2.0')) errors.push('玩家角色缺少實際揮拳伸展動作');
-if (!stage.includes('isAttacking={bossPunching}') || !stage.includes('approachDuration = 1.42') || !stage.includes('impactDuration = 0.46') || !stage.includes("bossMotionPhaseRef.current = 'impact'") || !stage.includes("bossMotionPhaseRef.current = 'retreat'")) errors.push('魔王近身攻擊缺少步行／揮拳演出');
+if (!mascot.includes('attackStartedAtRef') || !mascot.includes('slashSweep') || !mascot.includes('rightArmRef.current.rotation.x = -windup * 2.55 + slashSweep * 0.85')) errors.push('玩家角色缺少實際揮劍伸展動作');
+if (!stage.includes('isAttacking={bossPunching}') || !stage.includes('approachDuration = 1.15') || !stage.includes('impactDuration = 0.92') || !stage.includes("bossMotionPhaseRef.current = 'impact'") || !stage.includes("bossMotionPhaseRef.current = 'retreat'") || !stage.includes('onBossAttackComplete?.()')) errors.push('魔王近身攻擊缺少衝鋒／揮劍演出');
 if (!stage.includes('bossAttackElapsedRef') || !stage.includes('bossAttackOriginRef.current.copy(playerPos.current)') || !stage.includes('bossAttackTargetRef.current.set(0, 0.1, 2.12)') || !stage.includes('p.lerpVectors(bossAttackOriginRef.current, bossAttackTargetRef.current')) errors.push('魔王戰沒有讓玩家角色自動移動至魔王前方攻擊');
 if (!quiz.includes('queueBossDamage(currentQ.id)') || !quiz.includes('setStagePanelOpen(false)') || !quiz.includes('setBossAttackSignal((signal) => signal + 1)') || !quiz.includes('setBossDamageCount((count) => Math.min(totalCount, count + 1))')) errors.push('魔王攻擊流程未做到先關閉答題視窗、演出後才扣血');
 if (!quiz.includes('stageIntroOpen &&') || !quiz.includes('開始冒險！') || !quiz.includes('stageMission.title')) errors.push('關卡入場說明視窗或頂端任務資訊沒有連接');
-if (!quiz.includes('bossAttackTimeoutRef.current = window.setTimeout') || !quiz.includes('}, 3120);')) errors.push('魔王扣血時機未等待完整攻擊演出');
+if (!quiz.includes('onBossAttackComplete={finishBossAttackStrike}') || !quiz.includes('bossAttackTimeoutRef.current = window.setTimeout')) errors.push('魔王扣血時機未等待完整攻擊演出回呼');
 if (!stage.includes('BossGuardian3D') || !stage.includes('BossAttackEffect3D') || !stage.includes('bossAttackSignal')) errors.push('魔王角色或攻擊特效缺少舞台連接');
 
-if (!profileSetup.includes('triggerBackupDownload(save)') || !profileSetup.includes('匯出備份') || !profileSetup.includes('max-w-[460px]')) errors.push('冒險者檔案缺少單角色匯出備份或卡片縮窄');
-if (!mainHud.includes('borderColor: equippedTitle?.visual?.accentColor') || !mainHud.includes('equippedTitle.name') || !mainHud.includes('星星') || !mainHud.includes('金幣')) errors.push('大廳玩家整體外框／頭銜或星星金幣狀態卡未完成');
+if (!profileSetup.includes('triggerBackupDownload(save)') || !profileSetup.includes('備份') || !profileSetup.includes('grid-cols-1 lg:grid-cols-2')) errors.push('冒險者檔案缺少單角色匯出備份或雙欄排版');
+if (!mainHud.includes('<PlayerStatusCard') || !mainHud.includes('<ResourceBadges') || !playerStatusCard.includes('equippedTitle') || !playerStatusCard.includes('TitleInsignia') || !resourceBadges.includes('stars') || !resourceBadges.includes('coins')) errors.push('大廳玩家整體外框／頭銜或星星金幣狀態卡未完成');
 if (!profileSetup.includes('p.equippedTitleId') || !profileSetup.includes('TitleInsignia')) errors.push('選擇冒險者檔案未顯示裝備頭銜');
 if (!localDb.includes('equippedTitleId: save.equippedTitleId || null') || !localDb.includes('equippedTitleId?: string | null')) errors.push('本機玩家檔案摘要未保存裝備頭銜');
 const titleRows = [...titleCatalog.matchAll(/\{ id: 'title_[^']+'[\s\S]*?emblem: '[^']+' \}/g)];
-const visualRows = [...titleCatalog.matchAll(/title_[a-z_]+: \{ accentColor: '#[0-9A-Fa-f]{6}', glowColor: '#[0-9A-Fa-f]{6}', frameStyle: '(?:medallion|shield|hex|diamond|rounded)' \}/g)];
-if (titleRows.length !== 21 || visualRows.length !== 21 || !titleInsignia.includes('title.visual.glowColor') || !titleInsignia.includes('title.visual.frameStyle')) errors.push(`頭銜視覺識別未完整設定：${titleRows.length} 款頭銜／${visualRows.length} 組外框光效`);
+const visualRows = [...titleCatalog.matchAll(/title_[a-z_]+: \{ accentColor: '#[0-9A-Fa-f]{6}', secondaryColor: '#[0-9A-Fa-f]{6}', glowColor: '#[0-9A-Fa-f]{6}', frameStyle: '(?:medallion|shield|hex|diamond|rounded|crown|wings)' \}/g)];
+if (titleRows.length !== 28 || visualRows.length !== 28 || !titleInsignia.includes('title.visual.glowColor') || !titleInsignia.includes('title.visual.frameStyle')) errors.push(`頭銜視覺識別未完整設定：${titleRows.length} 款頭銜／${visualRows.length} 組外框光效`);
 if (!achievementUi.includes('TitleInsignia') || !achievementUi.includes('不限稀有度')) errors.push('頭銜館未呈現每款頭銜專屬外框與光效');
 if (!gameContext.includes('equipTitle') || !gameContext.includes('unlockedTitleIds')) errors.push('頭銜收藏或裝備功能未連接');
 if (achievements.length < 20) errors.push('永久／階段成就數量不足');
@@ -124,4 +126,4 @@ if (errors.length) {
   errors.forEach((error) => console.error(`- ${error}`));
   process.exit(1);
 }
-console.log('Verification passed: 5 科世界、42 個單元地標、47 組場景輪廓；四種模式各有 42 條不同路線與模式專屬布景；21 款頭銜各有徽章／外框／光效；玩家檔案頭銜摘要與魔王自動突進攻擊流程通過。');
+console.log('Verification passed: 5 科世界、42 個單元地標、47 組場景輪廓；四種模式各有 42 條不同路線與模式專屬布景；28 款頭銜各有雙色漸層／雕花外框／光效；玩家檔案頭銜摘要與魔王自動突進揮劍攻擊流程通過。');

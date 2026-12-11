@@ -1,6 +1,6 @@
 import React from 'react';
-import { Shield, Lightbulb, BarChart2, Zap, BookOpen } from 'lucide-react';
 import { QuestionItem } from '../../types/learniverse';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 
 // 社會專屬玩法「知識技能競技場」：公民資源指標＋SRS 規定的五大功能策略卡牌
 export const StrategyArenaPanel: React.FC<{
@@ -23,53 +23,57 @@ export const StrategyArenaPanel: React.FC<{
       name: '提示卡',
       desc: '顯示情境線索',
       color: 'from-amber-400 to-amber-500',
-      icon: <Lightbulb className="w-4 h-4" />,
+      icon: <HandDrawnIcon name="help" className="w-4 h-4" />,
     },
     {
       id: 'analyze',
       name: '分析卡',
       desc: '排除 1 個錯誤選項',
       color: 'from-sky-400 to-blue-500',
-      icon: <BarChart2 className="w-4 h-4" />,
+      icon: <HandDrawnIcon name="chart" className="w-4 h-4" />,
     },
     {
       id: 'action',
       name: '行動卡',
       desc: '準備執行方案 (+共識)',
       color: 'from-emerald-400 to-green-500',
-      icon: <Zap className="w-4 h-4" />,
+      icon: <HandDrawnIcon name="bolt" className="w-4 h-4" />,
     },
     {
       id: 'shield',
       name: '防護卡',
       desc: '錯一次可免費再思考',
       color: 'from-indigo-400 to-purple-500',
-      icon: <Shield className="w-4 h-4" />,
+      icon: <HandDrawnIcon name="shield" className="w-4 h-4" />,
     },
     {
       id: 'knowledge',
       name: '知識卡',
       desc: '聚焦本題核心觀念',
       color: 'from-pink-400 to-rose-500',
-      icon: <BookOpen className="w-4 h-4" />,
+      icon: <HandDrawnIcon name="book" className="w-4 h-4" />,
     },
   ];
 
   return (
     <div className="rounded-2xl bg-gradient-to-r from-[#EAF9EE] to-[#D8F3E0] border-2 border-[#7BD694] p-3 sm:p-4 mb-3 min-w-0">
       <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-        <div className="min-w-0 break-words text-sm font-black text-[#1B5E31]">
-          🏛️ 知識技能競技場・公民決策推演
+        <div className="min-w-0 break-words text-sm font-black text-[#1B5E31] inline-flex items-center gap-1.5">
+          <HandDrawnIcon name="temple" className="w-5 h-5 shrink-0" />
+          <span>知識技能競技場・公民決策推演</span>
         </div>
         <div className="flex flex-wrap gap-1.5 sm:gap-2 text-xs sm:text-sm font-black">
-          <span className="px-2.5 py-0.5 rounded-full bg-white border border-emerald-300 text-emerald-800">
-            ⚡ 知識能量 {arenaResources.energy}
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white border border-emerald-300 text-emerald-800">
+            <HandDrawnIcon name="bolt" className="w-4 h-4 shrink-0" />
+            <span>知識能量 {arenaResources.energy}</span>
           </span>
-          <span className="px-2.5 py-0.5 rounded-full bg-white border border-sky-300 text-sky-800">
-            🤝 社會共識 {arenaResources.consensus}%
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white border border-sky-300 text-sky-800">
+            <HandDrawnIcon name="handshake" className="w-4 h-4 shrink-0" />
+            <span>社會共識 {arenaResources.consensus}%</span>
           </span>
-          <span className="px-2.5 py-0.5 rounded-full bg-white border border-amber-300 text-amber-800">
-            ⚖️ 秩序永續 {arenaResources.order}%
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white border border-amber-300 text-amber-800">
+            <HandDrawnIcon name="scale" className="w-4 h-4 shrink-0" />
+            <span>秩序永續 {arenaResources.order}%</span>
           </span>
         </div>
       </div>
@@ -100,8 +104,9 @@ export const StrategyArenaPanel: React.FC<{
       </div>
 
       {shieldActive && (
-        <div className="mt-2 text-sm font-black text-purple-700 bg-purple-100 rounded-xl px-3 py-1">
-          🛡️ 防護卡已啟動！本題第一次選擇失誤將協助你冷靜重新思考！
+        <div className="mt-2 text-sm font-black text-purple-700 bg-purple-100 rounded-xl px-3 py-1.5 inline-flex items-center gap-1.5 w-full">
+          <HandDrawnIcon name="shield" className="w-4 h-4 shrink-0" />
+          <span>防護卡已啟動！本題第一次選擇失誤將協助你冷靜重新思考！</span>
         </div>
       )}
     </div>

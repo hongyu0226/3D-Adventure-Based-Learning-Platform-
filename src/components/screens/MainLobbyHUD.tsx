@@ -1,16 +1,15 @@
 import React from 'react';
-import { ChevronRight, Settings } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { computeAchievementProgress } from '../../services/RewardService';
 import { LearniverseLogo } from '../ui/LearniverseLogo';
 import {
-  GlossyCoinIcon,
-  GlossyStarIcon,
-  HeroBeanPortrait,
   MenuPillIcon,
   WizardMascotBannerIllustration,
 } from '../ui/MascotIllustrations';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
+import { PlayerStatusCard } from '../ui/PlayerStatusCard';
+import { ResourceBadges } from '../ui/ResourceBadges';
 import { VirtualJoystick } from '../ui/VirtualJoystick';
 
 // 完美還原參考圖排版、配色與視覺層次的 3D 主大廳 HUD 疊層
@@ -78,81 +77,33 @@ export const MainLobbyHUD: React.FC = () => {
                 SoundService.playClick();
                 setModal('learningCenter');
               }}
-              className="pointer-events-auto promo-card relative flex items-center gap-2.5 pr-4 pl-2.5 py-2 rounded-2xl text-left cursor-pointer group max-w-[260px]"
+              className="pointer-events-auto promo-card relative flex w-fit shrink-0 items-center gap-2.5 pr-4 pl-2.5 py-2 rounded-2xl text-left cursor-pointer group"
             >
-              <WizardMascotBannerIllustration className="w-12 h-12 shrink-0 drop-shadow-md group-hover:scale-105 transition" />
-              <span className="text-sm md:text-base font-black text-[#1E3B78] leading-relaxed tracking-wide">期末衝刺！<br />一起複習吧！</span>
-              <ChevronRight className="w-4 h-4 text-[#5A86E8] stroke-[3]" />
+              <WizardMascotBannerIllustration className="w-11 h-11 md:w-12 md:h-12 shrink-0 drop-shadow-md group-hover:scale-105 transition" />
+              <span className="whitespace-nowrap font-black tracking-wide text-[#1E3B78] text-lg md:text-xl leading-none">
+                期末衝刺！
+              </span>
+              <HandDrawnIcon name="chevronRight" className="w-5 h-5 shrink-0" />
             </button>
           </div>
 
-          {/* 玩家頭像等級與經驗條（點擊開啟個人檔案與換裝入口） */}
-          <button
+          {/* 玩家頭像等級與經驗條：外框雕花、頭像光環與內嵌頭銜造型皆隨目前裝備頭銜搭配 */}
+          <PlayerStatusCard
+            name={save.profile.name}
+            level={save.profile.level}
+            xpPct={xpPct}
+            bodyColor={save.profile.appearance.bodyColor}
+            equippedTitle={equippedTitle}
             onClick={() => {
               SoundService.playClick();
               setModal('profile');
             }}
-            className="relative mt-1 md:mt-2 group flex items-center gap-2 rounded-[26px] border-[3px] bg-gradient-to-br from-[#314779] via-[#1C315E] to-[#17264B] p-1.5 pr-4 text-left shadow-[0_7px_18px_rgba(20,30,70,0.38)] hover:scale-[1.025] transition"
-            style={{
-              borderColor: equippedTitle?.visual?.accentColor || '#F3C66D',
-              boxShadow: `0 0 0 2px rgba(255,255,255,.78), 0 5px 20px ${equippedTitle?.visual?.glowColor || '#F3C66D'}66, 0 8px 18px rgba(20,30,70,.32)`,
-            }}
-          >
-            <span className="relative z-10 w-14 h-14 md:w-[62px] md:h-[62px] shrink-0 rounded-full bg-gradient-to-b from-[#FFF6D6] to-[#F2C36B] p-1 border-2 border-white shadow-[0_4px_12px_rgba(20,30,70,0.35)]">
-              <span className="block w-full h-full rounded-full bg-[#BCE4FF] overflow-hidden">
-                <HeroBeanPortrait bodyColor={save.profile.appearance.bodyColor} className="w-full h-full" />
-              </span>
-            </span>
-            <span className="min-w-[190px] md:min-w-[220px] max-w-[300px] py-0.5">
-              <span className="block text-base md:text-lg font-black leading-tight text-white truncate drop-shadow-sm">{save.profile.name}</span>
-              {equippedTitle ? (
-                <span className="mt-0.5 block max-w-full truncate text-[11px] md:text-xs font-black leading-tight text-[#FFE59A] drop-shadow-[0_1px_2px_rgba(0,0,0,.65)]">
-                  {equippedTitle.emblem} {equippedTitle.name}
-                </span>
-              ) : (
-                <span className="mt-0.5 block text-[10px] font-bold text-slate-200">尚未裝備頭銜</span>
-              )}
-              <span className="mt-1 flex items-center gap-2">
-                <span className="text-xs font-black text-[#FFE066] shrink-0">Lv.{save.profile.level}</span>
-                <span className="flex-1 h-2.5 rounded-full bg-[#101C3C] border border-white/30 overflow-hidden p-[1px]">
-                  <span className="block h-full rounded-full bg-gradient-to-r from-[#FF9C1A] via-[#FFD136] to-[#FFF59E] transition-all duration-300" style={{ width: `${Math.max(8, xpPct)}%` }} />
-                </span>
-              </span>
-            </span>
-          </button>
+          />
         </div>
 
-        {/* 右上角：星星、金幣與設定鈕 */}
-        <div className="flex items-center gap-2.5 md:gap-3.5 mt-1 pointer-events-auto" aria-label="冒險者資源狀態">
-          {/* 星星狀態卡：與玩家資料膠囊使用相同的立體外框層次 */}
-          <div
-            role="status"
-            aria-label={`星星 ${save.profile.stars}`}
-            className="pointer-events-none flex items-center gap-2.5 rounded-2xl border-2 border-white/90 bg-gradient-to-br from-[#36558D] via-[#263F70] to-[#1C315E] px-3 py-2.5 shadow-[0_5px_14px_rgba(20,30,70,.32)] select-none"
-          >
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#FFE9A2] bg-gradient-to-br from-[#FFF9D8] to-[#F5C65E] shadow-inner">
-              <GlossyStarIcon className="w-7 h-7" />
-            </span>
-            <span className="min-w-[42px] text-left leading-tight">
-              <span className="block text-xs md:text-sm font-black text-blue-100">星星</span>
-              <span className="block text-xl md:text-2xl font-black text-white tracking-wide tabular-nums">{save.profile.stars}</span>
-            </span>
-          </div>
-
-          {/* 金幣狀態卡：獨立顯示名稱與數量，視覺上與角色狀態一致 */}
-          <div
-            role="status"
-            aria-label={`金幣 ${save.profile.coins.toLocaleString()}`}
-            className="pointer-events-none flex items-center gap-2.5 rounded-2xl border-2 border-white/90 bg-gradient-to-br from-[#36558D] via-[#263F70] to-[#1C315E] px-3 py-2.5 shadow-[0_5px_14px_rgba(20,30,70,.32)] select-none"
-          >
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#FFE9A2] bg-gradient-to-br from-[#FFF9D8] to-[#F5C65E] shadow-inner">
-              <GlossyCoinIcon className="w-7 h-7" />
-            </span>
-            <span className="min-w-[72px] text-left leading-tight">
-              <span className="block text-xs md:text-sm font-black text-blue-100">金幣</span>
-              <span className="block text-xl md:text-2xl font-black text-white tracking-wide tabular-nums">{save.profile.coins.toLocaleString()}</span>
-            </span>
-          </div>
+        {/* 右上角：全場景統一的星耀寶石風格星星／金幣資源膠囊與設定鈕 */}
+        <div className="flex items-center gap-2.5 md:gap-3 mt-1 pointer-events-auto">
+          <ResourceBadges stars={save.profile.stars} coins={save.profile.coins} size="md" />
 
           {/* 設定齒輪按鈕 */}
           <button
@@ -163,7 +114,7 @@ export const MainLobbyHUD: React.FC = () => {
             aria-label="系統設定與備份"
             className="periwinkle-btn w-10 h-10 md:w-11 md:h-11 rounded-full flex items-center justify-center text-white cursor-pointer"
           >
-            <Settings className="w-5 h-5 md:w-6 md:h-6" />
+            <HandDrawnIcon name="settings" className="w-6 h-6 md:w-7 md:h-7" />
           </button>
         </div>
       </div>

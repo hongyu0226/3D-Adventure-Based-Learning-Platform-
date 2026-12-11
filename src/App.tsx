@@ -1,10 +1,11 @@
 import React, { Suspense, lazy, useEffect } from 'react';
-import { ArrowLeft, Map } from 'lucide-react';
 import { GameProvider, useGame } from './state/GameContext';
 import { BgmTrackId, SoundService } from './services/SoundService';
 import { resolveEggyStageConfig } from './data/eggyStageMatrix';
 import { LoadingScreen } from './components/screens/LoadingScreen';
 import { VirtualJoystick } from './components/ui/VirtualJoystick';
+import { HandDrawnIcon } from './components/ui/HandDrawnIcons';
+import { SubjectBadgeIcon } from './components/ui/MascotIllustrations';
 import { SweetAlertProvider } from './components/ui/SweetAlert';
 
 
@@ -25,6 +26,7 @@ const LearningCenterModal = lazy(() => import('./components/screens/LearningCent
 const DailyTasksModal = lazy(() => import('./components/screens/DailyTasksModal').then((m) => ({ default: m.DailyTasksModal })));
 const AchievementsModal = lazy(() => import('./components/screens/AchievementsModal').then((m) => ({ default: m.AchievementsModal })));
 const BackpackModal = lazy(() => import('./components/screens/BackpackModal').then((m) => ({ default: m.BackpackModal })));
+const IslandShopModal = lazy(() => import('./components/screens/IslandShopModal').then((m) => ({ default: m.IslandShopModal })));
 const IslandCustomizationScreen = lazy(() => import('./components/screens/IslandCustomizationScreen').then((m) => ({ default: m.IslandCustomizationScreen })));
 const ProfileModal = lazy(() => import('./components/screens/ProfileModal').then((m) => ({ default: m.ProfileModal })));
 const SettingsModal = lazy(() => import('./components/screens/SettingsModal').then((m) => ({ default: m.SettingsModal })));
@@ -141,13 +143,18 @@ const AppContent: React.FC = () => {
   // 依據目前所在大廳、科目世界與蛋仔關卡模式，自動切換對應主題背景配樂
   useEffect(() => {
     let track: BgmTrackId = 'lobby';
+    let stageSeed = 0;
     if (screen === 'subjectWorld' || screen === 'chapterMap') {
       track = selectedSubjectId;
     } else if (screen === 'islandCustomization') {
       track = 'stage_sky_islands';
     } else if (screen === 'quizMode' && activeQuiz) {
+      const subjectIndex = ['chinese', 'english', 'math', 'social', 'science'].indexOf(activeQuiz.subjectId);
+      const diffIndex = activeQuiz.difficulty === 'basic' ? 0 : activeQuiz.difficulty === 'intermediate' ? 1 : 2;
+      stageSeed = (activeQuiz.unit?.order || 1) + Math.max(0, subjectIndex) * 3 + diffIndex * 2;
       if (activeQuiz.isBoss) {
         track = 'stage_boss';
+        stageSeed = Math.max(0, subjectIndex);
       } else if (activeQuiz.isMockExam) {
         track = 'stage_turntable';
       } else {
@@ -167,7 +174,7 @@ const AppContent: React.FC = () => {
         track = layoutTrackMap[stageCfg.layoutStyle] || 'stage_candy_race';
       }
     }
-    SoundService.setBgmTrack(track);
+    SoundService.setBgmTrack(track, stageSeed);
   }, [screen, selectedSubjectId, activeQuiz]);
 
   const currentSubject = subjects.find((s) => s.id === selectedSubjectId);
@@ -175,85 +182,110 @@ const AppContent: React.FC = () => {
   return (
     <div className="relative w-full h-full overflow-hidden">
       <Suspense fallback={<LoadingScreen />}>
-      {/* 主要場景路由 */}
-      {screen === 'loading' && <LoadingScreen />}
-      {screen === 'profileSetup' && <ProfileSetupScreen />}
-      {screen === 'characterCreation' && <CharacterCreationScreen />}
+        {/* 主要場景路由 */}
+        {screen === 'loading' && <LoadingScreen />}
+        {screen === 'profileSetup' && <ProfileSetupScreen />}
+        {screen === 'characterCreation' && <CharacterCreationScreen />}
 
-      {screen === 'lobby' && (
-        <SceneErrorBoundary onFallbackToHub={() => openChapterMap('math')}>
-          <MainLobbyScene />
-          <MainLobbyHUD />
-        </SceneErrorBoundary>
-      )}
+        {screen === 'lobby' && (
+          <SceneErrorBoundary onFallbackToHub={() => openChapterMap('math')}>
+            <MainLobbyScene />
+            <MainLobbyHUD />
+          </SceneErrorBoundary>
+        )}
 
-      {screen === 'subjectWorld' && currentSubject && (
-        <SceneErrorBoundary onFallbackToHub={() => openChapterMap(currentSubject.id)}>
-          <SubjectWorldScene
-            subject={currentSubject}
-            onEnterChapterMap={() => openChapterMap(currentSubject.id)}
-          />
-          {/* 科目世界頂部操作條 */}
-          <div className="fixed top-4 left-4 right-4 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
-            <button
-              onClick={() => {
-                SoundService.playClick();
-                setScreen('lobby');
-              }}
-              className="pointer-events-auto cream-pill inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs md:text-sm font-black text-[#4B2C08]"
-            >
-              <ArrowLeft className="w-4 h-4" />
-              返回 3D 主大廳
-            </button>
+        {screen === 'subjectWorld' && currentSubject && (
+          <SceneErrorBoundary onFallbackToHub={() => openChapterMap(currentSubject.id)}>
+            <SubjectWorldScene
+              subject={currentSubject}
+              onEnterChapterMap={() => openChapterMap(currentSubject.id)}
+            />
+            {/* 科目世界頂部操作條（五科專屬雕花主題橫幅，已移除冗餘「打開章節地圖」按鈕） */}
+            <div className="fixed top-4 left-4 right-4 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+              <button
+                onClick={() => {
+                  SoundService.playClick();
+                  setScreen('lobby');
+                }}
+                className="pointer-events-auto inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border-[2.5px] border-transparent px-4 py-2 text-xs md:text-sm font-black text-white shadow-[0_6px_18px_rgba(16,28,68,0.36)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0.5 cursor-pointer"
+                style={{
+                  backgroundImage:
+                    'linear-gradient(135deg, #27448A 0%, #1B3068 62%, #152554 100%), linear-gradient(135deg, #BAE6FD 0%, #FFE680 55%, #7DD3FC 100%)',
+                  backgroundOrigin: 'border-box',
+                  backgroundClip: 'padding-box, border-box',
+                }}
+              >
+                <HandDrawnIcon name="home" className="w-4 h-4" />
+                <span>回主大廳</span>
+              </button>
 
-            <div className="pointer-events-auto navy-pill px-4 py-1.5 rounded-full text-center">
-              <div className="text-sm font-black text-white">{currentSubject.worldName}</div>
-              <div className="text-sm font-bold text-[#FFE074]">{currentSubject.gameModeName}</div>
+              {/* 五科專屬皇家學園主題橫幅徽章 */}
+              <div
+                className="pointer-events-auto relative inline-flex items-center gap-2.5 rounded-full border-[2.5px] border-transparent py-1.5 pl-2 pr-5 shadow-[0_8px_22px_rgba(16,28,68,0.38)] select-none"
+                style={{
+                  backgroundImage: `linear-gradient(135deg, rgba(24, 38, 78, 0.94) 0%, rgba(18, 30, 62, 0.96) 58%, ${currentSubject.themeColor}CC 100%), linear-gradient(135deg, #FFF4B8 0%, ${currentSubject.accentColor} 50%, #FFFFFF 100%)`,
+                  backgroundOrigin: 'border-box',
+                  backgroundClip: 'padding-box, border-box',
+                }}
+              >
+                <span
+                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-[#FFF8D6] shadow-inner"
+                  style={{ backgroundColor: `${currentSubject.accentColor}44` }}
+                >
+                  <SubjectBadgeIcon subjectId={currentSubject.id} className="w-7 h-7 drop-shadow-sm" />
+                </span>
+                <span className="flex flex-col text-left leading-tight">
+                  <span className="whitespace-nowrap text-sm md:text-base font-black text-white tracking-wide drop-shadow-[0_1px_2px_rgba(0,0,0,0.65)]">
+                    {currentSubject.worldName}
+                  </span>
+                  <span className="mt-0.5 inline-flex items-center gap-1 whitespace-nowrap text-[11px] md:text-xs font-black text-[#FFE680]">
+                    <span>✦</span>
+                    <span>{currentSubject.gameModeName}</span>
+                  </span>
+                </span>
+              </div>
+
+              {/* 右側留空平衡（桌機視覺置中） */}
+              <div className="hidden md:block w-[132px]" aria-hidden="true" />
             </div>
+            <VirtualJoystick onInteract={() => openChapterMap(currentSubject.id)} />
+          </SceneErrorBoundary>
+        )}
 
-            <button
-              onClick={() => openChapterMap(currentSubject.id)}
-              className="pointer-events-auto gold-cta inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-xs md:text-sm font-black text-[#4A2805]"
-            >
-              <Map className="w-4 h-4" />
-              打開章節地圖
-            </button>
-          </div>
-          <VirtualJoystick onInteract={() => openChapterMap(currentSubject.id)} />
-        </SceneErrorBoundary>
-      )}
+        {screen === 'chapterMap' && <ChapterMapScreen />}
+        {screen === 'quizMode' && (
+          <SceneErrorBoundary onFallbackToHub={() => openChapterMap(activeQuiz?.subjectId || selectedSubjectId)}>
+            <QuizExperienceScreen />
+          </SceneErrorBoundary>
+        )}
+        {screen === 'islandCustomization' && (
+          <SceneErrorBoundary onFallbackToHub={() => setScreen('lobby')}>
+            <IslandCustomizationScreen />
+          </SceneErrorBoundary>
+        )}
 
-      {screen === 'chapterMap' && <ChapterMapScreen />}
-      {screen === 'quizMode' && (
-        <SceneErrorBoundary onFallbackToHub={() => openChapterMap(activeQuiz?.subjectId || selectedSubjectId)}>
-          <QuizExperienceScreen />
-        </SceneErrorBoundary>
-      )}
-      {screen === 'islandCustomization' && (
-        <SceneErrorBoundary onFallbackToHub={() => setScreen('lobby')}>
-          <IslandCustomizationScreen />
-        </SceneErrorBoundary>
-      )}
+        {/* 次要功能與學習系統彈窗：使用獨立 Suspense，避免載入彈窗時卸載底層關卡畫面導致重彈入場說明 */}
+        <Suspense fallback={null}>
+          {modal === 'tutorial' && <TutorialModal />}
+          {modal === 'subjectHub' && <SubjectHubModal />}
+          {modal === 'levelIntro' && <LevelIntroModal />}
+          {modal === 'wrongAnswerBook' && <WrongAnswerBookModal />}
+          {modal === 'learningCenter' && <LearningCenterModal />}
+          {modal === 'dailyTasks' && <DailyTasksModal />}
+          {modal === 'achievements' && <AchievementsModal />}
+          {modal === 'backpack' && <BackpackModal />}
+          {modal === 'islandShop' && <IslandShopModal />}
+          {modal === 'profile' && <ProfileModal />}
+          {modal === 'settings' && <SettingsModal />}
 
-      {/* 次要功能與學習系統彈窗 */}
-      {modal === 'tutorial' && <TutorialModal />}
-      {modal === 'subjectHub' && <SubjectHubModal />}
-      {modal === 'levelIntro' && <LevelIntroModal />}
-      {modal === 'wrongAnswerBook' && <WrongAnswerBookModal />}
-      {modal === 'learningCenter' && <LearningCenterModal />}
-      {modal === 'dailyTasks' && <DailyTasksModal />}
-      {modal === 'achievements' && <AchievementsModal />}
-      {modal === 'backpack' && <BackpackModal />}
-      {modal === 'profile' && <ProfileModal />}
-      {modal === 'settings' && <SettingsModal />}
-
-      {/* 互動解題步驟動畫小課堂（可由任何題目解析或答對畫面開啟） */}
-      {videoLessonQuestion && (
-        <VideoLessonModal
-          question={videoLessonQuestion}
-          onClose={() => setVideoLessonQuestion(null)}
-        />
-      )}
+          {/* 互動解題步驟動畫小課堂（可由任何題目解析或答對畫面開啟） */}
+          {videoLessonQuestion && (
+            <VideoLessonModal
+              question={videoLessonQuestion}
+              onClose={() => setVideoLessonQuestion(null)}
+            />
+          )}
+        </Suspense>
       </Suspense>
     </div>
   );

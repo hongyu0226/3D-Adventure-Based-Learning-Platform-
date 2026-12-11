@@ -501,7 +501,7 @@ const MECHANIC_META: Record<
   sweeper_arena: {
     label: '旋轉擺錘生存擂台',
     emoji: '🎡',
-    tip: '小心跳過橫掃旋轉的Ｑ彈大擺錘（按空白鍵跳躍）前往發光台！',
+    tip: '小心跳過橫掃旋轉的Ｑ彈大擺錘前往發光台！',
   },
   memory_tiles: {
     label: '消失磚記憶挑戰',
@@ -538,9 +538,9 @@ export interface StageMission {
 /** 蛋仔派對四種全場景通關指定任務（必須完成場景內生成的全部指定數量） */
 export const STAGE_MISSIONS: StageMission[] = [
   { stat: 'coins', emoji: '🪙', title: '收集場景全部金幣', howTo: '沿著整條 3D 賽道奔跑與跳躍，把場上的旋轉金幣全部收齊！' },
-  { stat: 'crates', emoji: '📦', title: '撞破場景全部驚喜箱', howTo: '用滾動衝刺（Shift）或二段跳踩踏，把場上木箱全部撞破！' },
+  { stat: 'crates', emoji: '📦', title: '撞破場景全部驚喜箱', howTo: '用滾動衝刺或二段跳踩踏，把場上木箱全部撞破！' },
   { stat: 'switches', emoji: '🔘', title: '踩亮場景全部機關開關', howTo: '探索整個 3D 關卡，把散落各處的粉紅開關全部踩成綠燈！' },
-  { stat: 'goals', emoji: '⚽', title: '星星射門＋收齊全金幣', howTo: '踢推星星球進球門得分 1 次，並把沿途全部金幣收齊！' },
+  { stat: 'goals', emoji: '⚽', title: '星星射門＋收齊全金幣', howTo: '在起點廣場把星星球踢進右側發光得分球門 1 次，並把沿途全部金幣收齊再答完所有題目即可通關！' },
 ];
 
 /** 依科目與單元順序取得本關指定必解的 3D 動作任務 */
@@ -576,7 +576,7 @@ export function getStageMissionProgressText(mission: StageMission, stats: EggyAc
   if (mission.stat === 'coins') return `${stats.coins} / ${stats.totalCoins} 枚`;
   if (mission.stat === 'crates') return `${stats.crates} / ${stats.totalCrates} 個`;
   if (mission.stat === 'switches') return `${stats.switches} / ${stats.totalSwitches} 個`;
-  return `⚽ ${stats.goals}/${Math.max(1, stats.totalGoals)}・🪙 ${stats.coins}/${stats.totalCoins}`;
+  return `射門 ${stats.goals}/${Math.max(1, stats.totalGoals)}・金幣 ${stats.coins}/${stats.totalCoins}`;
 }
 
 /** 依教材單元解析真正的專屬路線與對應玩法；難度只改變速度、跳躍與平台容錯。 */

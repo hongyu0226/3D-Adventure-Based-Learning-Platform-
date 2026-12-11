@@ -1,9 +1,9 @@
 import React, { useRef, useState } from 'react';
-import { Calendar, Download, Monitor, Settings, ShieldCheck, Upload, Volume2 } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { parseAndValidateBackupFile, triggerBackupDownload } from '../../services/BackupService';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 
 // 系統設定、畫質調整、考試日期與 JSON 本機資料備份匯出/匯入畫面（SRS 6 #23 & 9.5）
 export const SettingsModal: React.FC = () => {
@@ -26,7 +26,7 @@ export const SettingsModal: React.FC = () => {
     }
     SoundService.playFanfare();
     await importRestoredSave(res.data);
-    setStatusMsg({ ok: true, text: '✅ 備份檔案驗證通過並成功還原！目前設定視窗會保持開啟。' });
+    setStatusMsg({ ok: true, text: '備份檔案驗證通過並成功還原！目前設定視窗會保持開啟。' });
     if (fileRef.current) fileRef.current.value = '';
   };
 
@@ -34,7 +34,7 @@ export const SettingsModal: React.FC = () => {
     <CartoonModal
       title="遊戲設定與學習資料備份"
       subtitle="所有進度皆安全儲存在本機瀏覽器，建議定期匯出 JSON 備份檔"
-      icon={<Settings className="w-8 h-8 text-[#5D7CE2]" />}
+      icon={<HandDrawnIcon name="settings" className="w-9 h-9" />}
       onClose={() => setModal(null)}
       maxWidthClass="max-w-2xl"
     >
@@ -42,7 +42,7 @@ export const SettingsModal: React.FC = () => {
         {/* 考試目標日期 */}
         <div className="rounded-2xl bg-white border-2 border-[#E4BE7E] p-4 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
-            <Calendar className="w-5 h-5 text-[#E08E16]" />
+            <HandDrawnIcon name="calendar" className="w-6 h-6" />
             <div>
               <div className="text-sm font-black text-[#4B2C08]">期末考目標日期（排程計算基準）</div>
               <div className="text-xs font-bold text-[#8A6530]">預設為 2027 年 1 月中旬，可依學校實際考期微調</div>
@@ -59,7 +59,7 @@ export const SettingsModal: React.FC = () => {
         {/* 3D 效能畫質預設（支援低階裝置降特效順暢遊玩，SRS 10.2 & 13.11） */}
         <div className="rounded-2xl bg-white border-2 border-[#E4BE7E] p-4 space-y-2.5">
           <div className="flex items-center gap-2 text-sm font-black text-[#4B2C08]">
-            <Monitor className="w-5 h-5 text-[#479BFF]" />
+            <HandDrawnIcon name="monitor" className="w-6 h-6" />
             <span>3D 場景效能與畫質模式</span>
           </div>
           <div className="grid grid-cols-3 gap-2">
@@ -91,7 +91,7 @@ export const SettingsModal: React.FC = () => {
         <div className="rounded-2xl bg-white border-2 border-[#E4BE7E] p-4 space-y-3">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 text-sm font-black text-[#4B2C08]">
-              <Volume2 className="w-5 h-5 text-[#5AC476]" />
+              <HandDrawnIcon name="volume" className="w-5 h-5" />
               <span>遊戲互動音效</span>
             </div>
             <button
@@ -152,7 +152,7 @@ export const SettingsModal: React.FC = () => {
         {/* 本機 JSON 匯出／匯入備份區（SRS 6 & 9.5） */}
         <div className="rounded-2xl bg-[#FFF6DC] border-2 border-[#E3B867] p-4 space-y-2.5">
           <div className="flex items-center gap-2 text-sm font-black text-[#4B2C08]">
-            <ShieldCheck className="w-5 h-5 text-[#D9880C]" />
+            <HandDrawnIcon name="shield" className="w-5 h-5" />
             <span>本機進度 JSON 備份與還原</span>
           </div>
           <p className="text-sm font-bold text-[#7D5E33] leading-relaxed">
@@ -163,11 +163,11 @@ export const SettingsModal: React.FC = () => {
               onClick={() => {
                 SoundService.playCoin();
                 triggerBackupDownload(save);
-                setStatusMsg({ ok: true, text: '✅ 已匯出下載最新 JSON 備份檔！' });
+                setStatusMsg({ ok: true, text: '已匯出下載最新 JSON 備份檔！' });
               }}
               className="gold-cta inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-black text-[#4A2805]"
             >
-              <Download className="w-4 h-4" />
+              <HandDrawnIcon name="download" className="w-4 h-4" />
               匯出我的進度備份 (.json)
             </button>
             <input ref={fileRef} type="file" accept=".json,application/json" className="hidden" onChange={handleImport} />
@@ -175,17 +175,18 @@ export const SettingsModal: React.FC = () => {
               onClick={() => fileRef.current?.click()}
               className="cream-pill inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-black text-[#5C3408]"
             >
-              <Upload className="w-4 h-4" />
+              <HandDrawnIcon name="upload" className="w-4 h-4" />
               匯入備份檔還原
             </button>
           </div>
           {statusMsg && (
             <div
-              className={`p-2 rounded-xl text-xs font-black ${
+              className={`p-2 rounded-xl text-xs font-black flex items-center gap-1.5 ${
                 statusMsg.ok ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'
               }`}
             >
-              {statusMsg.text}
+              <HandDrawnIcon name={statusMsg.ok ? 'check' : 'alert'} className="w-4 h-4 shrink-0" />
+              <span>{statusMsg.text}</span>
             </div>
           )}
         </div>

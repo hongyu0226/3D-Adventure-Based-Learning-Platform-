@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { CheckCircle2, Gift } from 'lucide-react';
 import { useGame } from '../../state/GameContext';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { GlossyCoinIcon, GlossyStarIcon, MenuPillIcon } from '../ui/MascotIllustrations';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 
 export const DailyTasksModal: React.FC = () => {
   const { save, dailyTaskTemplates, weeklyTaskTemplates, setModal, claimDailyTaskReward, claimWeeklyTaskReward } = useGame();
@@ -16,11 +16,12 @@ export const DailyTasksModal: React.FC = () => {
   return (
     <CartoonModal title="每日與每週任務中心" subtitle={`${isDaily ? '每日任務' : '每週挑戰'}・${dateText}`} icon={<MenuPillIcon kind="tasks" className="w-10 h-10" />} onClose={() => setModal(null)} maxWidthClass="max-w-3xl">
       <div className="mb-4 flex gap-2">
-        <button onClick={() => setTab('daily')} className={`flex-1 rounded-full border-2 px-4 py-2.5 text-sm font-black ${isDaily ? 'border-[#34569D] bg-[#34569D] text-white' : 'border-[#E3BE7B] bg-white text-[#684A20]'}`}>🌅 每日任務</button>
-        <button onClick={() => setTab('weekly')} className={`flex-1 rounded-full border-2 px-4 py-2.5 text-sm font-black ${!isDaily ? 'border-[#34569D] bg-[#34569D] text-white' : 'border-[#E3BE7B] bg-white text-[#684A20]'}`}>🗓️ 每週挑戰</button>
+        <button onClick={() => setTab('daily')} className={`flex-1 inline-flex items-center justify-center gap-1.5 rounded-full border-2 px-4 py-2.5 text-sm font-black ${isDaily ? 'border-[#34569D] bg-[#34569D] text-white' : 'border-[#E3BE7B] bg-white text-[#684A20]'}`}><HandDrawnIcon name="sun" className="w-5 h-5" />每日任務</button>
+        <button onClick={() => setTab('weekly')} className={`flex-1 inline-flex items-center justify-center gap-1.5 rounded-full border-2 px-4 py-2.5 text-sm font-black ${!isDaily ? 'border-[#34569D] bg-[#34569D] text-white' : 'border-[#E3BE7B] bg-white text-[#684A20]'}`}><HandDrawnIcon name="calendar" className="w-5 h-5" />每週挑戰</button>
       </div>
-      <div className="mb-3 rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-xs font-bold leading-relaxed text-sky-900">
-        {isDaily ? '🌅 每日任務依本機日期於隔日刷新；未領取的當日獎勵會隨刷新失效。' : '🗓️ 每週挑戰於每週一刷新；通過單元以不同單元計算，永久成就與已收藏頭銜不受任務刷新影響。'}
+      <div className="mb-3 flex items-center gap-2 rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-xs font-bold leading-relaxed text-sky-900">
+        <HandDrawnIcon name={isDaily ? 'sun' : 'calendar'} className="w-5 h-5" />
+        <span>{isDaily ? '每日任務依本機日期於隔日刷新；未領取的當日獎勵會隨刷新失效。' : '每週挑戰於每週一刷新；通過單元以不同單元計算，永久成就與已收藏頭銜不受任務刷新影響。'}</span>
       </div>
       <div className="space-y-3">
         {templates.map((tpl) => {
@@ -37,11 +38,11 @@ export const DailyTasksModal: React.FC = () => {
                 <div className="flex items-center gap-3 pt-0.5 text-xs font-black text-[#6E4409]">
                   <span className="inline-flex items-center gap-1"><GlossyCoinIcon className="h-4 w-4" />+{tpl.rewardCoins}</span>
                   {'rewardStars' in tpl && <span className="inline-flex items-center gap-1"><GlossyStarIcon className="h-4 w-4" />+{tpl.rewardStars}</span>}
-                  <span>✨ +{tpl.rewardXp} XP</span>
+                  <span className="inline-flex items-center gap-1"><HandDrawnIcon name="sparkles" className="h-4 w-4" />+{tpl.rewardXp} XP</span>
                 </div>
               </div>
-              {state.claimed ? <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-4 py-2 text-xs font-black text-emerald-700"><CheckCircle2 className="h-4 w-4" />已領取</span> : ready ? (
-                <button onClick={() => isDaily ? claimDailyTaskReward(tpl.id) : claimWeeklyTaskReward(tpl.id)} className="gold-cta inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-black text-[#4A2805]"><Gift className="h-4 w-4" />領取獎勵</button>
+              {state.claimed ? <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-4 py-2 text-xs font-black text-emerald-700"><HandDrawnIcon name="check" className="h-4 w-4" />已領取</span> : ready ? (
+                <button onClick={() => isDaily ? claimDailyTaskReward(tpl.id) : claimWeeklyTaskReward(tpl.id)} className="gold-cta inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-black text-[#4A2805]"><HandDrawnIcon name="gift" className="h-4 w-4" />領取獎勵</button>
               ) : <span className="rounded-full bg-slate-100 px-4 py-2 text-xs font-black text-slate-500">進行中</span>}
             </div>
           );

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { AlertCircle, Compass, Cpu, FlaskConical, ShieldAlert } from 'lucide-react';
+import { Compass, Cpu } from 'lucide-react';
 import { QuestionItem } from '../../types/learniverse';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 
 // 自然專屬玩法「科學實驗逃脫」：包含安全提醒與遵守真實科學因果的互動式實驗裝置台
 export const ScienceEscapePanel: React.FC<{
@@ -24,16 +25,17 @@ export const ScienceEscapePanel: React.FC<{
       {/* 安全提醒橫幅（SRS 13.2.5） */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-sm font-black text-[#4B2F99]">
-          <FlaskConical className="w-5 h-5 text-[#7C52E8]" />
+          <HandDrawnIcon name="flask" className="w-5 h-5 shrink-0" />
           <span>科學實驗逃脫・觀察模擬實驗台</span>
         </div>
-        <span className="px-2.5 py-0.5 rounded-full bg-white border border-purple-300 text-xs font-black text-purple-800">
-          🔓 已解鎖機關數：{unlockedApparatusCount}
+        <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white border border-purple-300 text-xs font-black text-purple-800">
+          <HandDrawnIcon name="key" className="w-3.5 h-3.5 shrink-0" />
+          <span>已解鎖機關數：{unlockedApparatusCount}</span>
         </span>
       </div>
 
       <div className="flex flex-wrap items-start gap-2 rounded-xl bg-amber-50 border border-amber-300 px-3 py-1.5 text-xs sm:text-sm font-bold text-amber-900">
-        <ShieldAlert className="w-4 h-4 text-amber-600 shrink-0" />
+        <HandDrawnIcon name="alert" className="w-4 h-4 shrink-0 mt-0.5" />
         <span className="min-w-0 flex-1 break-words">
           實驗安全守則：{isCompass || isElectro ? '通電測試完請立刻斷電避免電線短路發燙；' : '觀察小動物請勿拍打驚嚇或傷害生命；'}請依實際因果現象推理機關！
         </span>
@@ -124,18 +126,19 @@ export const ScienceEscapePanel: React.FC<{
             <button
               type="button"
               onClick={() => setBatteryDir((d) => (d === 'off' ? 'forward' : 'off'))}
-              className={`px-2.5 py-1 rounded-lg text-sm font-black ${
+              className={`px-2.5 py-1 rounded-lg text-sm font-black inline-flex items-center gap-1 cursor-pointer ${
                 batteryDir === 'off' ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'
               }`}
             >
-              {batteryDir === 'off' ? '⚡ 接通測試' : '🔌 斷電消磁'}
+              <HandDrawnIcon name={batteryDir === 'off' ? 'bolt' : 'shield'} className="w-4 h-4" />
+              <span>{batteryDir === 'off' ? '接通測試' : '斷電消磁'}</span>
             </button>
           </div>
         </div>
       ) : (
         <div className="rounded-xl bg-white p-3 border border-purple-200 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2 min-w-0 flex-1 text-xs font-bold text-[#473380] break-words">
-            <AlertCircle className="w-5 h-5 text-purple-600 shrink-0" />
+            <HandDrawnIcon name="eye" className="w-5 h-5 shrink-0" />
             <div className="min-w-0 break-words">
               <span className="font-black">生物生態觀察鏡（{animalEnv === 'water' ? '水域環境' : '陸地環境'}）：</span>
               {animalEnv === 'water'

@@ -48,6 +48,7 @@ export type OverlayModal =
   | 'dailyTasks'
   | 'achievements'
   | 'backpack'
+  | 'islandShop'
   | 'profile'
   | 'settings'
   | 'videoLesson';
@@ -342,13 +343,15 @@ export interface AchievementDef {
 }
 
 export type TitleRarity = 'common' | 'rare' | 'epic' | 'legendary';
-export type TitleFrameStyle = 'medallion' | 'shield' | 'hex' | 'diamond' | 'rounded';
+export type TitleFrameStyle = 'medallion' | 'shield' | 'hex' | 'diamond' | 'rounded' | 'wings' | 'crown';
 export interface TitleVisualStyle {
   /** 每款頭銜自己的徽章主色。 */
   accentColor: string;
   /** 每款頭銜自己的光效顏色。 */
   glowColor: string;
-  /** 頭銜專屬外框輪廓。 */
+  /** 頭銜外框副色（用於雙色金屬漸層與裝飾寶石）。 */
+  secondaryColor?: string;
+  /** 頭銜專屬外框輪廓與裝飾結構。 */
   frameStyle: TitleFrameStyle;
 }
 export interface TitleDefinition {

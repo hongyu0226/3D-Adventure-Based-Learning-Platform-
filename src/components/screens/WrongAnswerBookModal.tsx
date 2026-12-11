@@ -6,6 +6,7 @@ import { QuestionRepository } from '../../services/QuestionRepository';
 import { evaluateQuestionAnswer, formatCorrectAnswerText } from '../../services/AnswerEvaluation';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
+import { HandDrawnIcon } from '../ui/HandDrawnIcons';
 import { MenuPillIcon } from '../ui/MascotIllustrations';
 import { VisualDiagramCard } from '../ui/Diagrams';
 import { MathScratchpad } from '../ui/MathScratchpad';
@@ -149,8 +150,24 @@ export const WrongAnswerBookModal: React.FC = () => {
                 }`}
               >
                 <div className="text-sm font-black">{practiceFeedback.msg}</div>
-                <div className="text-xs font-bold text-[#4B2C08]">
-                  📖 解析：{loadedQ.explanation.steps.join(' ／ ')}
+                <div className="space-y-1.5">
+                  <div className="text-xs font-black text-[#7D5016] inline-flex items-center gap-1.5">
+                    <HandDrawnIcon name="book" className="w-4 h-4 shrink-0" />
+                    <span>正確解題步驟</span>
+                  </div>
+                  <ol className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm font-bold text-[#4B2C08] leading-relaxed">
+                    {loadedQ.explanation.steps.map((st, idx) => (
+                      <li
+                        key={idx}
+                        className="flex items-start gap-2 rounded-xl bg-white/90 border border-[#E7C98E] px-2.5 py-2"
+                      >
+                        <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#FBBF24] to-[#F59E0B] text-[11px] font-black text-[#4A2805] mt-0.5">
+                          {idx + 1}
+                        </span>
+                        <span className="min-w-0 flex-1 break-words">{st}</span>
+                      </li>
+                    ))}
+                  </ol>
                 </div>
                 <VisualDiagramCard spec={loadedQ.explanation.visualDiagram} />
               </div>

@@ -9,53 +9,86 @@ export const MascotOutfitLayer: React.FC<{
 
   if (!effectiveId || effectiveId === 'outfit_none') return null;
 
+  // 全面升級重繪兩件式基礎剪裁：絲緞光澤、立體領口滾邊、雕金腰帶扣與雙層下擺，讓所有兩件式造型全面升級
   const renderTwoPiece = (topColor: string, bottomColor: string, beltColor?: string) => (
     <>
       <mesh position={[0, 0.9, 0]} scale={[1.06, 1.0, 0.96]} castShadow>
-        <sphereGeometry args={[0.642, 28, 18, 0, Math.PI * 2, Math.PI * 0.64, Math.PI * 0.14]} />
-        <meshStandardMaterial color={topColor} roughness={0.55} />
+        <sphereGeometry args={[0.646, 32, 20, 0, Math.PI * 2, Math.PI * 0.635, Math.PI * 0.145]} />
+        <meshStandardMaterial color={topColor} roughness={0.36} metalness={0.08} />
       </mesh>
       <mesh position={[0, 0.9, 0]} scale={[1.06, 1.0, 0.96]} castShadow>
-        <sphereGeometry args={[0.638, 28, 18, 0, Math.PI * 2, Math.PI * 0.77, Math.PI * 0.21]} />
-        <meshStandardMaterial color={bottomColor} roughness={0.58} />
+        <sphereGeometry args={[0.64, 32, 20, 0, Math.PI * 2, Math.PI * 0.77, Math.PI * 0.215]} />
+        <meshStandardMaterial color={bottomColor} roughness={0.42} metalness={0.05} />
       </mesh>
       {beltColor && (
-        <mesh position={[0, 0.51, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1.06, 0.96, 1]}>
-          <torusGeometry args={[0.53, 0.036, 10, 28]} />
-          <meshStandardMaterial color={beltColor} roughness={0.38} />
-        </mesh>
+        <group>
+          <mesh position={[0, 0.51, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1.06, 0.96, 1]}>
+            <torusGeometry args={[0.535, 0.04, 12, 32]} />
+            <meshStandardMaterial color={beltColor} roughness={0.3} metalness={0.28} />
+          </mesh>
+          {/* 前方雕金立體腰帶扣環 */}
+          <mesh position={[0, 0.51, 0.535]}>
+            <boxGeometry args={[0.14, 0.1, 0.055]} />
+            <meshStandardMaterial color="#FACC15" metalness={0.72} roughness={0.2} />
+          </mesh>
+          <mesh position={[0, 0.51, 0.568]}>
+            <octahedronGeometry args={[0.036, 0]} />
+            <meshStandardMaterial color="#FFFFFF" emissive="#FEF08A" emissiveIntensity={0.45} />
+          </mesh>
+        </group>
       )}
     </>
   );
 
+  // 全面升級重繪連身裙／禮服基礎剪裁：絲緞光澤、腰際鍛帶與寶石結、雙層波浪裙襬與珍珠蕾絲滾邊
   const renderDress = (topColor: string, skirtColor: string, trimColor?: string) => (
     <>
       <mesh position={[0, 0.9, 0]} scale={[1.06, 1.0, 0.96]} castShadow>
-        <sphereGeometry args={[0.642, 28, 18, 0, Math.PI * 2, Math.PI * 0.64, Math.PI * 0.15]} />
-        <meshStandardMaterial color={topColor} roughness={0.52} />
+        <sphereGeometry args={[0.646, 32, 20, 0, Math.PI * 2, Math.PI * 0.635, Math.PI * 0.155]} />
+        <meshStandardMaterial color={topColor} roughness={0.35} metalness={0.08} />
       </mesh>
-      <mesh position={[0, 0.45, 0]} scale={[1.05, 1, 0.96]} castShadow>
-        <cylinderGeometry args={[0.52, 0.69, 0.34, 28]} />
-        <meshStandardMaterial color={skirtColor} roughness={0.55} />
+      {/* 腰際立體絲帶與中央星鑽扣 */}
+      <mesh position={[0, 0.61, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1.05, 0.96, 1]}>
+        <torusGeometry args={[0.545, 0.032, 10, 32]} />
+        <meshStandardMaterial color={trimColor || '#FDE68A'} roughness={0.28} metalness={0.25} />
+      </mesh>
+      <mesh position={[0, 0.61, 0.545]}>
+        <octahedronGeometry args={[0.048, 0]} />
+        <meshStandardMaterial color="#FFFDF5" emissive={trimColor || '#FDE047'} emissiveIntensity={0.45} />
+      </mesh>
+      {/* 澎澎立體主裙襬 */}
+      <mesh position={[0, 0.45, 0]} scale={[1.06, 1, 0.97]} castShadow>
+        <cylinderGeometry args={[0.525, 0.71, 0.35, 32]} />
+        <meshStandardMaterial color={skirtColor} roughness={0.38} metalness={0.06} />
+      </mesh>
+      {/* 內層蕾絲襯裙與外層滾邊 */}
+      <mesh position={[0, 0.275, 0]} scale={[1.07, 1, 0.98]}>
+        <cylinderGeometry args={[0.68, 0.73, 0.055, 28]} />
+        <meshStandardMaterial color="#FFFDF7" roughness={0.42} />
       </mesh>
       {trimColor && (
-        <mesh position={[0, 0.29, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1.05, 0.96, 1]}>
-          <torusGeometry args={[0.68, 0.028, 10, 28]} />
-          <meshStandardMaterial color={trimColor} roughness={0.4} />
+        <mesh position={[0, 0.3, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1.06, 0.97, 1]}>
+          <torusGeometry args={[0.695, 0.032, 12, 32]} />
+          <meshStandardMaterial color={trimColor} roughness={0.28} metalness={0.3} />
         </mesh>
       )}
     </>
   );
 
+  // 升級重繪立體圓角娃娃領與領結
   const renderWhiteCollar = (color = '#FFFFFF') => (
-    <group position={[0, 0.66, 0.12]}>
-      <mesh position={[-0.14, 0, 0.43]} rotation={[0.45, 0, -0.35]}>
-        <boxGeometry args={[0.18, 0.075, 0.05]} />
-        <meshStandardMaterial color={color} roughness={0.4} />
+    <group position={[0, 0.67, 0.12]}>
+      <mesh position={[-0.15, 0, 0.43]} rotation={[0.42, 0, -0.35]} scale={[1.1, 0.65, 0.7]}>
+        <sphereGeometry args={[0.11, 14, 12]} />
+        <meshStandardMaterial color={color} roughness={0.32} />
       </mesh>
-      <mesh position={[0.14, 0, 0.43]} rotation={[0.45, 0, 0.35]}>
-        <boxGeometry args={[0.18, 0.075, 0.05]} />
-        <meshStandardMaterial color={color} roughness={0.4} />
+      <mesh position={[0.15, 0, 0.43]} rotation={[0.42, 0, 0.35]} scale={[1.1, 0.65, 0.7]}>
+        <sphereGeometry args={[0.11, 14, 12]} />
+        <meshStandardMaterial color={color} roughness={0.32} />
+      </mesh>
+      <mesh position={[0, -0.02, 0.47]}>
+        <sphereGeometry args={[0.045, 10, 10]} />
+        <meshStandardMaterial color="#FACC15" metalness={0.5} roughness={0.25} />
       </mesh>
     </group>
   );
@@ -389,6 +422,155 @@ export const MascotOutfitLayer: React.FC<{
               </mesh>
             </group>
           ))}
+        </group>
+      );
+
+    case 'outfit_dragon_emperor':
+      return (
+        <group>
+          {renderTwoPiece('#991B1B', '#7F1D1D', '#F59E0B')}
+          {/* 鎏金龍鱗胸甲與赤炎龍玉核心 */}
+          <mesh position={[0, 0.59, 0.57]} castShadow>
+            <boxGeometry args={[0.38, 0.22, 0.08]} />
+            <meshStandardMaterial color="#D97706" metalness={0.62} roughness={0.25} />
+          </mesh>
+          <mesh position={[0, 0.6, 0.62]}>
+            <octahedronGeometry args={[0.085, 0]} />
+            <meshStandardMaterial color="#FDE047" emissive="#F59E0B" emissiveIntensity={0.6} roughness={0.18} />
+          </mesh>
+          {/* 雙側金甲肩飾 */}
+          {([-1, 1] as const).map((dir) => (
+            <mesh key={dir} position={[dir * 0.48, 0.72, 0.04]} rotation={[0, 0, -dir * 0.4]} castShadow>
+              <coneGeometry args={[0.13, 0.22, 6]} />
+              <meshStandardMaterial color="#FBBF24" metalness={0.65} roughness={0.22} />
+            </mesh>
+          ))}
+        </group>
+      );
+
+    case 'outfit_mermaid_aurora':
+      return (
+        <group>
+          {renderDress('#38BDF8', '#A855F7', '#F472B6')}
+          {/* 夢幻貝殼胸飾與珍珠項鍊 */}
+          {[-0.16, -0.08, 0, 0.08, 0.16].map((x, idx) => (
+            <mesh key={idx} position={[x, 0.71 - Math.abs(x) * 0.18, 0.57]}>
+              <sphereGeometry args={[0.032, 10, 10]} />
+              <meshStandardMaterial color="#FFF7FB" emissive="#FBCFE8" emissiveIntensity={0.25} roughness={0.2} />
+            </mesh>
+          ))}
+          <mesh position={[0, 0.56, 0.59]}>
+            <octahedronGeometry args={[0.075, 0]} />
+            <meshStandardMaterial color="#67E8F9" emissive="#22D3EE" emissiveIntensity={0.5} roughness={0.15} />
+          </mesh>
+        </group>
+      );
+
+    case 'outfit_steampunk_coat':
+      return (
+        <group>
+          {renderTwoPiece('#78350F', '#451A03', '#D97706')}
+          {/* 黃銅斜背皮革帶與發光蒸汽壓力錶 */}
+          <mesh position={[0, 0.58, 0.57]} rotation={[0, 0, -0.45]}>
+            <boxGeometry args={[0.52, 0.075, 0.05]} />
+            <meshStandardMaterial color="#B45309" roughness={0.48} />
+          </mesh>
+          <mesh position={[0.14, 0.62, 0.6]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.085, 0.085, 0.04, 16]} />
+            <meshStandardMaterial color="#F59E0B" metalness={0.65} roughness={0.25} />
+          </mesh>
+          <mesh position={[0.14, 0.62, 0.625]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.058, 0.058, 0.02, 14]} />
+            <meshStandardMaterial color="#E0F2FE" emissive="#38BDF8" emissiveIntensity={0.35} />
+          </mesh>
+        </group>
+      );
+
+    case 'outfit_vampire_coat':
+      return (
+        <group>
+          {renderTwoPiece('#1E1B2E', '#0F0D1A', '#DC2626')}
+          {/* 血紅蕾絲領巾與紅寶石領針 */}
+          <mesh position={[0, 0.63, 0.57]}>
+            <coneGeometry args={[0.12, 0.24, 6]} />
+            <meshStandardMaterial color="#FFF1F2" roughness={0.45} />
+          </mesh>
+          <mesh position={[0, 0.68, 0.61]}>
+            <octahedronGeometry args={[0.06, 0]} />
+            <meshStandardMaterial color="#EF4444" emissive="#DC2626" emissiveIntensity={0.55} roughness={0.18} />
+          </mesh>
+          {[-0.12, 0.12].map((x, idx) => (
+            <mesh key={idx} position={[x, 0.52, 0.58]}>
+              <sphereGeometry args={[0.028, 8, 8]} />
+              <meshStandardMaterial color="#FBBF24" metalness={0.6} roughness={0.25} />
+            </mesh>
+          ))}
+        </group>
+      );
+
+    case 'outfit_butterfly_fairy':
+      return (
+        <group>
+          {renderDress('#6EE7B7', '#F9A8D4', '#FDE047')}
+          {/* 胸前露珠花瓣精靈胸針 */}
+          <mesh position={[0, 0.64, 0.59]}>
+            <octahedronGeometry args={[0.075, 0]} />
+            <meshStandardMaterial color="#34D399" emissive="#10B981" emissiveIntensity={0.65} />
+          </mesh>
+          {[-0.1, 0.1].map((x, idx) => (
+            <mesh key={idx} position={[x, 0.64, 0.57]} rotation={[0, 0, idx === 0 ? 0.5 : -0.5]}>
+              <sphereGeometry args={[0.048, 10, 10]} />
+              <meshStandardMaterial color="#F472B6" roughness={0.3} />
+            </mesh>
+          ))}
+        </group>
+      );
+
+    case 'outfit_kitsune_kimono':
+      return (
+        <group>
+          {renderDress('#FFF1F5', '#F472B6', '#FACC15')}
+          {/* 櫻花和服紅金腰帶結與金鈴鐺 */}
+          <mesh position={[0, 0.52, 0.57]}>
+            <boxGeometry args={[0.42, 0.14, 0.06]} />
+            <meshStandardMaterial color="#E11D48" roughness={0.4} />
+          </mesh>
+          <mesh position={[0, 0.52, 0.61]}>
+            <sphereGeometry args={[0.055, 12, 12]} />
+            <meshStandardMaterial color="#FACC15" emissive="#F59E0B" emissiveIntensity={0.35} metalness={0.65} />
+          </mesh>
+        </group>
+      );
+
+    case 'outfit_unicorn_robe':
+      return (
+        <group>
+          {renderDress('#F3E8FF', '#C084FC', '#67E8F9')}
+          {/* 胸前彩虹星雲晶鑽徽章 */}
+          <mesh position={[0, 0.62, 0.59]}>
+            <octahedronGeometry args={[0.08, 0]} />
+            <meshStandardMaterial color="#FDE047" emissive="#F59E0B" emissiveIntensity={0.65} />
+          </mesh>
+          <mesh position={[0, 0.62, 0.57]} rotation={[0, 0, Math.PI / 4]}>
+            <torusGeometry args={[0.12, 0.022, 8, 18]} />
+            <meshStandardMaterial color="#F472B6" emissive="#EC4899" emissiveIntensity={0.45} />
+          </mesh>
+        </group>
+      );
+
+    case 'outfit_pharaoh_robe':
+      return (
+        <group>
+          {renderDress('#FFFBEB', '#F59E0B', '#06B6D4')}
+          {/* 埃及法老黃金藍松石寬領飾 */}
+          <mesh position={[0, 0.72, 0.55]} rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[0.28, 0.048, 8, 22, Math.PI]} />
+            <meshStandardMaterial color="#FACC15" metalness={0.75} roughness={0.2} />
+          </mesh>
+          <mesh position={[0, 0.64, 0.58]}>
+            <octahedronGeometry args={[0.075, 0]} />
+            <meshStandardMaterial color="#22D3EE" emissive="#06B6D4" emissiveIntensity={0.6} />
+          </mesh>
         </group>
       );
 

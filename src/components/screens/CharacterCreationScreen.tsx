@@ -2,12 +2,12 @@ import React, { Suspense, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import { WebGLFallback } from '../three/WebGLFallback';
-import { ArrowLeft, Check } from 'lucide-react';
 import { CharacterAppearance } from '../../types/learniverse';
 import { useGame } from '../../state/GameContext';
 import { SoundService } from '../../services/SoundService';
 import { ChibiBeanMascot } from '../three/ChibiBeanMascot';
-import { EVERYDAY_COSTUME_PRESETS, EXPRESSION_OPTIONS } from '../../data/costumePresets';
+import { HandDrawnExpressionIcon, HandDrawnIcon } from '../ui/HandDrawnIcons';
+import { EVERYDAY_COSTUME_PRESETS, EXPRESSION_OPTIONS, FANTASY_COSTUME_PRESETS } from '../../data/costumePresets';
 
 const BODY_COLORS = [
   { id: '#FFD043', label: '金黃小星星（經典款）' },
@@ -59,10 +59,10 @@ export const CharacterCreationScreen: React.FC = () => {
   };
 
   return (
-    <div className="fixed inset-0 bg-gradient-to-b from-[#55B3FA] via-[#9CD8FF] to-[#E6F7FF] flex items-center justify-center p-4 overflow-y-auto">
-      <div className="w-full max-w-5xl modal-card rounded-[32px] overflow-hidden grid grid-cols-1 md:grid-cols-2">
-        {/* 左半邊：即時 3D 角色旋轉展示舞台 */}
-        <div className="relative h-80 md:h-[540px] bg-gradient-to-b from-[#69BFFF] to-[#BCE7FF]">
+    <div className="fixed inset-0 bg-gradient-to-b from-[#55B3FA] via-[#9CD8FF] to-[#E6F7FF] flex items-start md:items-center justify-center p-3 sm:p-4 overflow-y-auto custom-scroll">
+      <div className="w-full max-w-5xl modal-card rounded-[26px] md:rounded-[32px] overflow-hidden grid grid-cols-1 md:grid-cols-2 my-1 md:my-0 shrink-0">
+        {/* 左半邊：即時 3D 角色旋轉展示舞台（手機直式自動精簡高度，避免把底部按鈕推到畫面外） */}
+        <div className="relative h-60 sm:h-72 md:h-[540px] bg-gradient-to-b from-[#69BFFF] to-[#BCE7FF]">
           <Canvas fallback={<WebGLFallback sceneName="角色創建預覽" />} gl={{ antialias: false, powerPreference: 'default' }} shadows camera={{ position: [0, 1.35, 4.7], fov: 38 }}>
             <ambientLight intensity={0.68} />
             <hemisphereLight args={['#FFFFFF', '#FFE8BD', 1.05]} />
@@ -77,26 +77,27 @@ export const CharacterCreationScreen: React.FC = () => {
               <OrbitControls target={[0, 0.85, 0]} enableZoom={false} enablePan={false} maxPolarAngle={Math.PI * 0.56} />
             </Suspense>
           </Canvas>
-          <div className="absolute bottom-3 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full bg-white/90 text-sm font-black text-[#26438F] shadow">
-            👆 拖曳可以 360° 轉動預覽造型
+          <div className="absolute bottom-3 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 whitespace-nowrap px-4 py-1.5 rounded-full bg-white/95 border border-sky-200 text-sm font-black text-[#26438F] shadow">
+            <HandDrawnIcon name="rotate" className="w-4 h-4" />
+            拖曳可以 360° 轉動預覽造型
           </div>
           {localProfiles.length > 0 && (
             <button
               onClick={() => setScreen('profileSetup')}
               className="absolute top-4 left-4 cream-pill inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-sm font-black text-[#5C3408]"
             >
-              <ArrowLeft className="w-4 h-4" />
+              <HandDrawnIcon name="arrowLeft" className="w-4 h-4" />
               返回檔案清單
             </button>
           )}
         </div>
 
-        {/* 右半邊：外觀自訂表單 */}
-        <form onSubmit={handleSubmit} className="p-5 md:p-7 flex flex-col justify-between gap-4 max-h-[90vh] overflow-y-auto custom-scroll">
+        {/* 右半邊：外觀自訂表單（手機跟隨外層完整捲動，桌機於卡片內捲動） */}
+        <form onSubmit={handleSubmit} className="p-4 sm:p-5 md:p-7 flex flex-col justify-between gap-4 md:max-h-[90vh] md:overflow-y-auto custom-scroll">
           <div className="space-y-4">
             <div>
               <h2 className="text-2xl font-black text-[#4B2C08]">打造你的冒險夥伴</h2>
-              <p className="text-sm font-bold text-[#8A5A20]">後續還能到「造型背包」切換 12 款奇幻套裝與各種配件喔！</p>
+              <p className="text-sm font-bold text-[#8A5A20]">後續還能到「造型背包」切換 {FANTASY_COSTUME_PRESETS.length} 款奇幻套裝與各種配件喔！</p>
             </div>
 
             <div>
@@ -174,7 +175,7 @@ export const CharacterCreationScreen: React.FC = () => {
                         : 'bg-white border-[#EAD0A0]'
                     }`}
                   >
-                    <div className="text-xl leading-none">{exp.faceText}</div>
+                    <HandDrawnExpressionIcon expressionId={exp.id} className="w-8 h-8 mx-auto" />
                     <div className="text-[11px] font-black text-[#5C3408] mt-1 truncate">{exp.name}</div>
                   </button>
                 ))}
@@ -187,7 +188,7 @@ export const CharacterCreationScreen: React.FC = () => {
             disabled={creating}
             className="gold-cta w-full py-3.5 rounded-full text-lg font-black text-[#4A2805] inline-flex items-center justify-center gap-2"
           >
-            <Check className="w-5 h-5 stroke-[3]" />
+            <HandDrawnIcon name="check" className="w-6 h-6" />
             {creating ? '準備世界傳送中…' : '完成建立，進入 3D 大廳！'}
           </button>
         </form>
