@@ -1,18 +1,96 @@
 from __future__ import annotations
-import json, re, glob, os, collections
+import collections
+import json
+import re
+from fractions import Fraction
+from pathlib import Path
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+ROOT = Path(__file__).resolve().parents[1]
 SUBJECTS = ['chinese', 'english', 'math', 'social', 'science']
 
-NUMBER_RE = re.compile(r'\d+(?:\.\d+)?(?:\s*(?:平方公分|平方公尺|公分|公尺|公里|公克|公斤|元|顆|個|根|度|°|倍|圈|人|盒|分鐘|秒|公升|毫升))?')
-EN_WORD_RE = re.compile(r"[A-Za-z]+(?:[-'][A-Za-z]+)?")
+UNITS_PAT = (
+    r'(?:平方公分|平方公尺|立方公分|毫米|公分|公尺|公里|公克|公斤|公升|毫升|'
+    r'小時|分鐘|秒|元|顆|萬人|本|件|歲|位|種|份|層|套|頂|盆|台|個|根|張|盒|袋|箱|桶|條|段|格|盞|支|棵|朵|人|圈|倍|度|°|%)'
+)
+
+# 由左至右單次擷取完整數學條件（優先保留座標、比例尺／比、分數倍率、千分位數值與帶單位數值，避免拆碎）
+MATH_TOKEN_RE = re.compile(
+    r'\(\s*-?\d+(?:\.\d+)?\s*[,，]\s*-?\d+(?:\.\d+)?\s*\)'
+    r'|\d[\d,]*(?:\.\d+)?\s*[:：]\s*\d[\d,]*(?:\.\d+)?(?:\s*' + UNITS_PAT + r')?'
+    r'|(?:NT\$)?\d+\s*/\s*\d+(?:\s*' + UNITS_PAT + r')?'
+    r'|(?:NT\$)?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:\s*' + UNITS_PAT + r')?'
+)
+
+# 判斷是否為真正的數學算式步驟（排除一般文字中的連字號，必須有運算關係或數字減法）
+REAL_FORMULA_RE = re.compile(
+    r'[=＝÷×＋+]'
+    r'|(?:\d|[長寬高和差數徑角量])\s*[－\-]\s*(?:\d|[長寬高和差數徑角量])'
+)
+
+GENERIC_HINT_RE = re.compile(r'^先抓住「.+?」的關鍵條件，再逐一比對選項。?$')
 
 
-def clean(s, limit=160):
+def clean(s, limit=800):
     s = re.sub(r'\s+', ' ', str(s or '')).strip()
-    if len(s) > limit:
+    if limit and len(s) > limit:
         return s[:limit].rstrip('，、；：,. ') + '…'
     return s
+
+
+def strip_boilerplate_prefix(step: str) -> str:
+    s = clean(step)
+    s = re.sub(r'^依據題幹條件判斷[：:]\s*', '', s)
+    return s.strip()
+
+
+def extract_meaningful_steps(q) -> list[str]:
+    ex = q.get('explanation') or {}
+    raw_steps = [clean(st) for st in (ex.get('steps') or []) if clean(st)]
+    meaningful = []
+    for st in raw_steps:
+        if st.startswith('先辨認題目考查的重點'):
+            continue
+        if re.match(r'^因此(?:應選擇|選擇|答案為|答案是|選)', st):
+            continue
+        cleaned = strip_boilerplate_prefix(st)
+        if cleaned and cleaned not in meaningful:
+            meaningful.append(cleaned)
+    if not meaningful:
+        why = clean(ex.get('whyCorrect') or ex.get('summary'))
+        if why:
+            meaningful.append(why)
+    return meaningful
+
+
+def extract_math_values(q) -> list[str]:
+    """只從題幹（與題目附帶段落）由左至右擷取已知數值，不拆碎分數／比例尺／千分位，也不混入答案劇透。"""
+    values = []
+    for source in [q.get('question', ''), q.get('readingPassage', '')]:
+        text = str(source or '')
+        for m in MATH_TOKEN_RE.finditer(text):
+            tok = re.sub(r'\s+', ' ', m.group(0)).strip()
+            if tok and tok not in values:
+                values.append(tok)
+    return values
+
+
+def extract_math_formula(steps: list[str]) -> str:
+    calc_steps = []
+    for st in steps:
+        s = strip_boilerplate_prefix(st)
+        if REAL_FORMULA_RE.search(s):
+            s_trimmed = s.rstrip('。 ')
+            if s_trimmed and s_trimmed not in calc_steps:
+                calc_steps.append(s_trimmed)
+    if not calc_steps:
+        return ''
+    if len(calc_steps) == 1:
+        return calc_steps[0]
+    circled = ['①', '②', '③', '④', '⑤']
+    return ' → '.join(
+        f"{circled[idx] if idx < len(circled) else f'({idx + 1})'} {item}"
+        for idx, item in enumerate(calc_steps[:4])
+    )
 
 
 def answer_text(q):
@@ -26,16 +104,16 @@ def answer_text(q):
     cid = ans.get('correctOptionId')
     for o in options:
         if o.get('id') == cid:
-            return f"{cid}｜{o.get('text','')}"
+            return f"{cid}｜{o.get('text', '')}"
     return str(cid or '')
 
 
 def option_review(q):
-    if q.get('type') in ['ordering', 'spelling']:
+    if q.get('type') not in ['singleChoice', 'trueFalse', 'listening']:
         return []
     ex = q.get('explanation') or {}
     wrong = ex.get('wrongOptionsReason') or {}
-    why = clean(ex.get('whyCorrect', ''), 240)
+    why = clean(ex.get('whyCorrect', ''))
     out = []
     for o in q.get('options') or []:
         oid = o.get('id')
@@ -43,354 +121,286 @@ def option_review(q):
         if correct:
             reason = why or '此選項符合題目條件。'
         else:
-            reason = clean(wrong.get(oid, ''), 220)
-        out.append({'id': str(oid), 'text': clean(o.get('text', ''), 130), 'correct': correct, 'reason': reason})
+            reason = clean(wrong.get(oid, ''))
+        out.append({'id': str(oid), 'text': clean(o.get('text', '')), 'correct': correct, 'reason': reason})
     return out
 
 
-def get_reason(q):
-    ex = q.get('explanation') or {}
-    steps = ex.get('steps') or []
-    # Prefer a concrete calculation, relation, or causal statement over a generic "identify the topic" line.
-    ranked = []
-    for st in steps:
-        st = clean(st, 220)
-        if not st:
-            continue
-        score = 0
-        if re.search(r'[0-9０-９]', st): score += 3
-        if re.search(r'[=＝÷×＋+－\-→]', st): score += 3
-        if any(k in st for k in ['因為', '所以', '表示', '代表', '連接', '影響', '需要', '必須', '才能', '形成', '發音', '意指', '說明']): score += 2
-        if st.startswith(('先辨認題目考查', '依據題幹條件判斷', '因此應選擇', '因此選擇', '因此答案')): score -= 2
-        ranked.append((score, st))
-    ranked.sort(key=lambda x: x[0], reverse=True)
-    for score, st in ranked:
-        if score >= 2:
-            return st
-    return clean(ex.get('whyCorrect') or ex.get('summary') or (steps[0] if steps else ''), 240)
+# Each editorial cue is a literal excerpt of this question's explanation.
+# The optional third column lists the words (or spellings) to demonstrate.
+def read_cues():
+    result = {}
+    for line in (ROOT / 'scripts/animation-evidence.tsv').read_text().splitlines():
+        qid, terms, *examples = line.split('\t')
+        if qid in result:
+            raise ValueError(f'Duplicate evidence for {qid}')
+        result[qid] = (terms.split('|'), examples[0].split() if examples else [])
+    return result
 
 
-def classify(q):
-    s = q.get('subjectId')
-    kp = q.get('knowledgePointName', '')
-    core_text = ' '.join([kp, q.get('question', ''), q.get('readingPassage', '')])
-    text = ' '.join([core_text, ' '.join(q.get('explanation', {}).get('steps', []))])
-    if s == 'math':
-        if any(k in text for k in ['圓周', '扇形', '弧長', '半徑', '直徑', '圓心角', '圓周率']): return 'math-geometry'
-        if any(k in text for k in ['比例尺', '放大', '縮小', '倍率', '對應邊', '比例一致']): return 'math-scale'
-        if any(k in text for k in ['兩量', '和差', '較大數', '較小數', '基準量', '比較量', '倍數差']): return 'math-comparison'
-        if any(k in text for k in ['間隔', '標柱', '植樹', '燈', '座位', '直線兩端', '封閉路線']): return 'math-interval'
-        if any(k in text for k in ['規律', '數列', '數形', '相鄰項', '循環', '第幾項']): return 'math-pattern'
-        if any(k in text for k in ['組合', '選擇', '搭配', '路線', '排列', '配對']): return 'math-combination'
-        return 'math-equation'
-    if s == 'english':
-        kp_lower = kp.lower()
-        unit = q.get('unitId', '')
-        explicit_phonics = bool(re.search(r'(?i)\b(oi|oy|ou|ow)\b', kp)) or bool(re.search(r'/\s*(?:aɪ|aʊ|ɔɪ|iː|i)\s*/', text))
-        explicit_phonics = explicit_phonics or any(k in kp for k in ['字尾 -y', '發音', '辨音', '音節'])
-        explicit_phonics = explicit_phonics or (unit in ['english-unit-01', 'english-unit-02', 'english-unit-03'] and any(k in kp for k in ['拼字位置', '拼字分類', '拼讀', '例字', '字尾規則']))
-        explicit_phonics = explicit_phonics or (unit == 'english-unit-07' and ('發音' in kp or bool(re.search(r'(?i)/(?:aɪ|aʊ|ɔɪ|i)/', text))))
-        if explicit_phonics: return 'english-phonics'
-        if q.get('type') == 'listening' or any(k.lower() in text.lower() for k in ['how many', 'how much', 'would like', 'breakfast', 'price', 'eggs', 'menu', 'dialogue', 'meal table']): return 'english-dialogue'
-        if any(k in text for k in ['拼字', '字母', '單字', '字彙', '字義', '早餐字彙', '食物字彙', '健康飲食']): return 'english-word'
-        return 'english-sentence'
-    if s == 'chinese':
-        if any(k in text for k in ['筆記', '圖表', '架構', '整理', '比較表', '圖像化']): return 'chinese-organizer'
-        if any(k in text for k in ['順序', '事件', '情節', '故事結構', '敘事', '起因', '轉折', '發展']): return 'chinese-timeline'
-        if any(k in text for k in ['比較', '相同', '不同', '文體', '小說類型', '古典', '文言', '跨文本']): return 'chinese-compare'
-        return 'chinese-evidence'
-    if s == 'social':
-        # Use the question and knowledge-point wording first. Generic explanation words
-        # such as「理由／證據」must not turn every civic judgement into a debate lesson.
-        if any(k in core_text for k in ['四角辯論', '辯論會', '反方', '正方', '辯論', '聆聽回應']): return 'social-debate'
-        if any(k in core_text for k in ['能源', '風力', '再生能源', '減碳', '節能', '環境影響']): return 'social-energy'
-        if any(k in core_text for k in ['科技', '資訊', '生物', '網路', '隱私', '資料', '智慧', 'AI', '倫理', '資訊判讀']): return 'social-technology'
-        if any(k in core_text for k in ['規範', '民主', '投票', '多數', '少數', '權利', '權益', '法律', '平等']): return 'social-civic'
-        return 'social-judgement'
-    if s == 'science':
-        if any(k in core_text for k in ['磁', '指北針', '電流', '線圈', '電磁']): return 'science-magnetism'
-        if any(k in core_text for k in ['呼吸', '鰓', '氣管', '皮膚呼吸', '二氧化碳', '氧氣', '氣體交換', '肺呼吸', '肺部呼吸', '肺部']): return 'science-breathing'
-        if any(k in core_text for k in ['肌肉', '關節', '運動構造', '運動方式', '移動', '飛行', '滑翔', '彎曲手肘', '拉動骨骼']): return 'science-movement'
-        if '骨骼' in core_text: return 'science-skeleton'
-        return 'science-animal-life'
-    return 'general-concept'
-
-
-def scene_title(kind, kp):
-    custom = {
-      'math-geometry':'把圓形與扇形拆成可計算的部分',
-      'math-scale':'用對應邊與倍率看出縮放關係',
-      'math-comparison':'用線段和倍數關係比較兩個量',
-      'math-interval':'把「點」和「間隔」分開計數',
-      'math-pattern':'沿著變化規律推到指定位置',
-      'math-combination':'用分支圖把可能選法列完整',
-      'math-equation':'把題目條件轉成算式並驗算',
-      'english-phonics':'把字母組合與實際發音連起來',
-      'english-dialogue':'從問句與聽到的內容抓出關鍵資訊',
-      'english-word':'把英文拼字、字義與選項配對',
-      'english-sentence':'把句型中的關鍵位置排清楚',
-      'chinese-organizer':'把零散訊息整理成清楚的架構',
-      'chinese-timeline':'把事件、原因與結果串成脈絡',
-      'chinese-compare':'把文本線索放在同一個比較架構',
-      'chinese-evidence':'從題目線索找到支持答案的依據',
-      'social-debate':'讓立場、理由與證據形成完整論證',
-      'social-energy':'沿著能源來源追蹤使用與環境影響',
-      'social-technology':'比較科技用途、風險與應有規範',
-      'social-civic':'從公共情境判斷權利、規範與合宜行動',
-      'social-judgement':'用題目中的條件檢查公共決策',
-      'science-magnetism':'沿著電流與磁場追蹤磁性變化',
-      'science-breathing':'追蹤氣體進入、交換與排出的過程',
-      'science-movement':'看骨骼、關節與肌肉如何合作',
-      'science-skeleton':'看骨骼如何支撐身體並保護重要器官',
-      'science-animal-life':'連結動物構造、行為與生活功能',
-    }
-    return custom.get(kind, f'理解「{kp}」的關鍵關係')
-
-
-def build_plan(q):
-    kind = classify(q)
-    subject = q.get('subjectId')
-    kp = clean(q.get('knowledgePointName') or '本題概念', 60)
-    question = clean(q.get('question'), 170)
-    passage = clean(q.get('readingPassage'), 150)
-    ex = q.get('explanation') or {}
-    why = clean(ex.get('whyCorrect') or ex.get('summary'), 240)
-    context_text = ' '.join([kp, q.get('question', ''), why, ' '.join(ex.get('steps', []))])
-    summary = clean(ex.get('summary') or why, 180)
-    reason = get_reason(q)
-    ans = answer_text(q)
-    options = option_review(q)
-    steps = [clean(x, 220) for x in (ex.get('steps') or []) if clean(x, 220)]
-
-    # Exact numerical facts and worked expressions are sourced only from the question and its explanation.
-    numbers = []
-    for source in [q.get('question', ''), *steps, ex.get('whyCorrect', '')]:
-        for m in NUMBER_RE.findall(str(source or '')):
-            m = m.strip()
-            if m and m not in numbers:
-                numbers.append(m)
-    numbers = numbers[:5]
-    formulas = [st for st in steps if re.search(r'[=＝÷×＋+－\-]', st)]
-    formula = clean(formulas[-1] if formulas else '', 180)
-
-    # English phonics focus is selected from the actual example word / correct option,
-    # avoiding incidental letter pairs inside ordinary words such as 'would' or 'sound'.
-    pattern = ''
-    target_word = ''
-    phonics_patterns = []
-    phonics_sounds = []
-    if subject == 'english' and kind == 'english-phonics':
-        correct_id = (q.get('answer') or {}).get('correctOptionId')
-        correct_text = next((str(o.get('text', '')) for o in (q.get('options') or []) if o.get('id') == correct_id), '')
-        unit = q.get('unitId', '')
-        if unit == 'english-unit-01':
-            preferred_patterns = ['y']
-        elif unit == 'english-unit-02':
-            preferred_patterns = ['oi', 'oy']
-        elif unit == 'english-unit-03':
-            preferred_patterns = ['ou', 'ow']
-        else:
-            preferred_patterns = []
-            kp_patterns = re.findall(r'(?i)\b(oi|oy|ou|ow)\b', kp)
-            if kp_patterns: preferred_patterns.extend([x.lower() for x in kp_patterns])
-            if '字尾 -y' in kp or '字尾 y' in q.get('question', '') or re.search(r'(?i)(final|ends? with)\s*-?y\b', q.get('question', '')): preferred_patterns.append('y')
-            if not preferred_patterns:
-                question_text = q.get('question', '')
-                if '/aɪ/' in question_text and re.search(r'(?i)(final|ends? with)\s*-?y\b|字尾', question_text):
-                    preferred_patterns.append('y')
-                elif '/ɔɪ/' in question_text:
-                    preferred_patterns.extend(['oi', 'oy'])
-                elif '/aʊ/' in question_text:
-                    preferred_patterns.extend(['ou', 'ow'])
-            if not preferred_patterns:
-                # Review or boss phonics questions may identify the grapheme in the selected answer.
-                answer_tokens = EN_WORD_RE.findall(correct_text)
-                for token in answer_tokens:
-                    low = token.lower()
-                    detected = next((pat for pat in ['oi', 'oy', 'ou', 'ow'] if pat in low), 'y' if low.endswith('y') else '')
-                    if detected:
-                        preferred_patterns.append(detected)
-                        break
-        explicit_word = re.search(r'(?i)(?:單字|word)\s+([A-Za-z]+)', q.get('question', ''))
-        candidate_sources = ([explicit_word.group(1)] if explicit_word else []) + [correct_text, q.get('question', ''), *steps, ex.get('whyCorrect', ''), q.get('readingPassage', '')]
-        candidate_words = []
-        for source in candidate_sources:
-            for word in EN_WORD_RE.findall(str(source or '')):
-                w = word.strip()
-                low = w.lower()
-                if len(w) < 3 or low in {'which','word','sound','letter','usually','different','other','contains','choose','group','only','they','what','does','this','that','with','from','have','both','than','your','need','asks','same','has','the','and','for','all','into'}:
-                    continue
-                if w not in candidate_words: candidate_words.append(w)
-        candidates = []
-        for w in candidate_words:
-            low = w.lower()
-            matched = []
-            if 'y' in preferred_patterns and low.endswith('y'):
-                matched.append('y')
-            for pat in ['oi', 'oy', 'ou', 'ow']:
-                if pat in preferred_patterns and pat in low:
-                    matched.append(pat)
-            if matched:
-                candidates.append((w, matched))
-        if candidates:
-            target_word, matched = candidates[0]
-            pattern = matched[0]
-        else:
-            pattern = preferred_patterns[0] if preferred_patterns else ''
-        if unit == 'english-unit-01':
-            phonics_patterns = ['y']
-        else:
-            observed = [m.lower() for m in re.findall(r'(?i)\b(oi|oy|ou|ow)\b', context_text)]
-            phonics_patterns = list(dict.fromkeys(observed or ([pattern] if pattern else [])))
-        allowed_sounds = {'aɪ', 'aʊ', 'ɔɪ', 'i', 'iː'}
-        phonics_sounds = list(dict.fromkeys(sound for sound in re.findall(r'/([^/]{1,8})/', context_text) if sound.lower() in allowed_sounds))
-
+def classify(q, phonics):
+    subject = q['subjectId']
+    unit = int(q['unitId'].rsplit('-', 1)[1])
+    kp = q['knowledgePointName']
     if subject == 'math':
-        s1_title, s2_title, s3_title = '先放入題目給的條件', '讓數量關係或圖形關係顯示出來', '計算後回頭檢查答案'
-        fact_cards = []
-        if numbers:
-            fact_cards = [{'label': '題目數值', 'text': '、'.join(numbers[:4]), 'tone': 'blue'}]
-        else:
-            fact_cards = [{'label': '題目條件', 'text': question, 'tone': 'blue'}]
-        if q.get('type') == 'ordering':
-            fact_cards.append({'label': '要求', 'text': '按照題目條件排出正確順序', 'tone': 'gold'})
-        else:
-            fact_cards.append({'label': '求解焦點', 'text': kp, 'tone': 'gold'})
-        relation_text = formula or reason or summary
-        stage2_cards = [
-            {'label': '關係／公式', 'text': relation_text, 'tone': 'purple'},
-            {'label': '解題焦點', 'text': kp, 'tone': 'blue'}
-        ]
-        final_cards = [
-            {'label': '答案', 'text': ans or '請依題目條件作答', 'tone': 'green'},
-            {'label': '驗算依據', 'text': why or summary, 'tone': 'gold'}
-        ]
-    elif subject == 'english':
-        if kind == 'english-phonics':
-            s1_title, s2_title, s3_title = '先鎖定要聽辨的字母或字尾', '把字母組合放回例字中觀察', '用發音規則核對選項'
-            fact_cards = [{'label': '字母線索', 'text': pattern or kp, 'tone': 'blue'}, {'label': '題目任務', 'text': question, 'tone': 'gold'}]
-            stage2_cards = [{'label': '例字', 'text': target_word or '看題目中的例字', 'tone': 'purple'}, {'label': '發音／規則', 'text': reason or why, 'tone': 'blue'}]
-        elif kind == 'english-dialogue':
-            s1_title, s2_title, s3_title = '先確認問句要找哪種資訊', '從對話中抓出數量、價格或偏好', '把聽到的內容和選項逐項核對'
-            fact_cards = [{'label': '問句焦點', 'text': question, 'tone': 'blue'}]
-            if q.get('audioText'):
-                fact_cards.append({'label': '聽力原文／語音文字', 'text': clean(q['audioText'], 170), 'tone': 'gold'})
-            stage2_cards = [{'label': '關鍵資訊', 'text': reason or why, 'tone': 'purple'}, {'label': '要核對', 'text': '數量、單位、價格或回答是否一致', 'tone': 'blue'}]
-        elif kind == 'english-word':
-            s1_title, s2_title, s3_title = '看清題目要找的單字或意思', '把拼字與字義配成一組', '用正確配對檢查干擾選項'
-            fact_cards = [{'label': '語意任務', 'text': question, 'tone': 'blue'}]
-            stage2_cards = [{'label': '字義依據', 'text': reason or why, 'tone': 'purple'}, {'label': '字母／拼字焦點', 'text': kp, 'tone': 'gold'}]
-        else:
-            s1_title, s2_title, s3_title = '先找問句中的主詞與關鍵詞', '把句型位置和語意連起來', '用完整句意核對答案'
-            fact_cards = [{'label': '題目句型', 'text': question, 'tone': 'blue'}, {'label': '學習焦點', 'text': kp, 'tone': 'gold'}]
-            stage2_cards = [{'label': '句型依據', 'text': reason or why, 'tone': 'purple'}]
-        final_cards = [{'label': '正確答案', 'text': ans or why, 'tone': 'green'}, {'label': '判斷依據', 'text': why, 'tone': 'gold'}]
-    elif subject == 'chinese':
-        if kind == 'chinese-organizer':
-            s1_title, s2_title, s3_title = '先確認要整理哪些訊息', '把重點依關係分組或排序', '檢查整理後是否回應題目'
-        elif kind == 'chinese-timeline':
-            s1_title, s2_title, s3_title = '找出事件與人物所在情境', '把原因、轉折和結果串起來', '用事件脈絡驗證人物或情節判斷'
-        elif kind == 'chinese-compare':
-            s1_title, s2_title, s3_title = '確認比較的文本或對象', '把相同與不同的依據放在一起', '只選符合文本證據的比較結論'
-        else:
-            s1_title, s2_title, s3_title = '先看清題目要求推論什麼', '回到題目或文本找支持線索', '確認答案能被線索支持'
-        fact_cards = [{'label': '閱讀任務', 'text': question, 'tone': 'blue'}]
-        if passage:
-            fact_cards.append({'label': '提供的文本', 'text': passage, 'tone': 'gold'})
-        else:
-            fact_cards.append({'label': '本題焦點', 'text': kp, 'tone': 'gold'})
-        stage2_cards = [{'label': '線索／文本依據', 'text': reason or why, 'tone': 'purple'}, {'label': '判斷方向', 'text': summary, 'tone': 'blue'}]
-        final_cards = [{'label': '推論結論', 'text': ans or why, 'tone': 'green'}, {'label': '證據檢查', 'text': why, 'tone': 'gold'}]
-    elif subject == 'social':
-        if kind == 'social-debate':
-            s1_title, s2_title, s3_title = '先辨認議題與各方立場', '連結主張、理由、證據與回應', '檢查結論是否兼顧理性討論'
-        elif kind == 'social-energy':
-            s1_title, s2_title, s3_title = '先辨認能源來源與使用情境', '追蹤優點、限制及環境影響', '用條件判斷最合理的選擇'
-        elif kind == 'social-technology':
-            s1_title, s2_title, s3_title = '先看科技用在哪個生活情境', '同時檢查效益、風險與規範', '選擇兼顧使用與權益的做法'
-        elif kind == 'social-civic':
-            s1_title, s2_title, s3_title = '先看清公共情境中的衝突', '套用規範、權利與民主原則', '檢查做法是否尊重相關人的權益'
-        else:
-            s1_title, s2_title, s3_title = '先拆出情境中的關鍵問題', '用課堂概念比較不同做法', '回到情境確認選擇的理由'
-        fact_cards = [{'label': '情境', 'text': question, 'tone': 'blue'}, {'label': '概念焦點', 'text': kp, 'tone': 'gold'}]
-        stage2_cards = [{'label': '判斷原則', 'text': reason or why, 'tone': 'purple'}, {'label': '應注意', 'text': summary, 'tone': 'blue'}]
-        final_cards = [{'label': '合理做法／結論', 'text': ans or why, 'tone': 'green'}, {'label': '理由', 'text': why, 'tone': 'gold'}]
-    elif subject == 'science':
-        if kind == 'science-magnetism':
-            s1_title, s2_title, s3_title = '先標出磁鐵、導線或指北針', '追蹤電流方向與磁性如何改變', '用觀察結果確認磁作用'
-        elif kind == 'science-breathing':
-            s1_title, s2_title, s3_title = '先找出動物或實驗中的呼吸構造', '追蹤氣體進出或交換的線索', '用構造功能解釋觀察結果'
-        elif kind == 'science-movement':
-            s1_title, s2_title, s3_title = '先找出參與動作的身體構造', '看骨骼、關節與肌肉如何分工', '用構造功能解釋動作'
-        elif kind == 'science-skeleton':
-            s1_title, s2_title, s3_title = '先辨認骨骼在身體的位置', '連結支撐身體與保護器官的功能', '用骨骼功能核對題目情境'
-        else:
-            s1_title, s2_title, s3_title = '先觀察動物特徵或生活情境', '連結構造、行為與實際功能', '用科學線索核對推論'
-        fact_cards = [{'label': '觀察對象／情境', 'text': question, 'tone': 'blue'}, {'label': '構造或概念', 'text': kp, 'tone': 'gold'}]
-        stage2_cards = [{'label': '作用／實驗依據', 'text': reason or why, 'tone': 'purple'}, {'label': '觀察重點', 'text': summary, 'tone': 'blue'}]
-        final_cards = [{'label': '科學結論', 'text': ans or why, 'tone': 'green'}, {'label': '證據', 'text': why, 'tone': 'gold'}]
-    else:
-        s1_title, s2_title, s3_title = '先讀懂題目條件', '連結關鍵概念', '用理由核對答案'
-        fact_cards = [{'label': '題目', 'text': question, 'tone': 'blue'}]
-        stage2_cards = [{'label': '概念依據', 'text': reason or why, 'tone': 'purple'}]
-        final_cards = [{'label': '答案', 'text': ans or why, 'tone': 'green'}]
+        return 'math-' + {
+            1: 'comparison', 2: 'comparison', 3: 'geometry', 4: 'geometry', 5: 'geometry',
+            6: 'geometry', 7: 'scale', 8: 'scale', 9: 'map', 10: 'interval',
+            11: 'pattern', 12: 'combination', 13: 'comparison',
+        }.get(unit, 'equation')
+    if subject == 'science':
+        if unit == 1 and '骨骼功能' in kp:
+            return 'science-skeleton'
+        return 'science-' + {1: 'movement', 2: 'breathing', 3: 'animal-life',
+                             4: 'magnetism', 5: 'magnetism', 6: 'magnetism'}.get(unit, 'observation')
+    if subject == 'social':
+        return 'social-' + {1: 'technology', 2: 'energy', 3: 'technology',
+                            4: 'civic', 5: 'civic', 6: 'debate'}.get(unit, 'judgement')
+    if subject == 'english':
+        if phonics:
+            return 'english-phonics'
+        if q['type'] == 'listening':
+            return 'english-listening'
+        if q['type'] == 'ordering':
+            return 'english-sentence'
+        if q['type'] == 'spelling':
+            return 'english-spelling'
+        if re.search('對話|問答|禮貌回答', kp) or re.search(r'\b[Aa]:|\b(repl(?:y|ies)|conversation)\b', q['question']):
+            return 'english-dialogue'
+        if re.search('句型|名詞|語序|文法|問句|單複數|縮寫|數量回答', kp):
+            return 'english-sentence'
+        if re.search('字彙|字義|拼字|例字', kp) or re.search(r'(?i)which word|什麼意思|什麼單字', q['question']):
+            return 'english-word'
+        return 'english-reading'
+    if re.search('圖像|筆記|整理|架構', kp):
+        return 'chinese-organizer'
+    if re.search('轉折|事件順序|表演順序|情節發展|事件起因', kp):
+        return 'chinese-timeline'
+    if '比較' in kp:
+        return 'chinese-compare'
+    return 'chinese-evidence'
 
-    def clean_cards(cards):
-        out=[]
-        seen_text=set()
-        for c in cards:
-            t=clean(c.get('text',''), 210)
-            # Avoid drawing the same explanation twice under two different labels.
-            if t and t not in seen_text:
-                out.append({'label': c['label'], 'text': t, 'tone': c.get('tone','blue')})
-                seen_text.add(t)
-        return out[:3]
 
-    conclusion = clean(f'核對答案：{ans}。{why or summary}', 240)
+PHONICS_GROUPS = {
+    ('y', 'aɪ'): 'sky shy cry spy fly try',
+    ('y', 'i'): 'baby happy funny sunny jelly kitty',
+    ('oi', 'ɔɪ'): 'coin noise point oil',
+    ('oy', 'ɔɪ'): 'toy boy joy',
+    ('ou', 'aʊ'): 'house mouse cloud shout',
+    ('ow', 'aʊ'): 'cow brown down owl',
+}
+WORD_SOUNDS = {word: pair for pair, words in PHONICS_GROUPS.items() for word in words.split()}
+
+
+def phonics_examples(q, words):
+    text = ' '.join([q['question'], q.get('audioText', ''), answer_text(q), q['hint'],
+                     q['explanation']['whyCorrect'], *q['explanation']['steps']])
+    examples = []
+    for word in words:
+        if not re.search(r'(?<![a-z])' + re.escape(word) + r'(?![a-z])', text, re.I):
+            raise ValueError(f"{q['id']}: example {word} absent from question materials")
+        # A rule question can discuss spellings without naming an example word.
+        if word in ('oi', 'oy'):
+            continue
+        pattern, sound = WORD_SOUNDS[word.lower()]
+        examples.append(dict(word=word, pattern=pattern, sound=sound))
+    return examples
+
+
+def route_graphic(prompt):
+    closed = bool(re.search('整圈|圓形|環形', prompt))
+    shape = 'square' if '正方形' in prompt else 'circle' if closed else 'line'
+    omit_start = bool(re.search('起點不設|起點和終點都不|只在距起點', prompt))
+    omit_end = '起點和終點都不' in prompt
+    # Distances preserve an uneven run and its shared boundary.
+    sections = re.findall(r'(?:前|後)\s*(\d+)\s*公尺每隔\s*(\d+)\s*公尺', prompt)
+    if not sections:
+        length = re.search(r'(\d+)\s*公尺', re.sub(r'每隔\s*\d+\s*公尺', '', prompt))
+        spacing = re.search(r'每隔\s*(\d+)\s*公尺', prompt)
+        if length and spacing:
+            sections = [(length[1], spacing[1])]
+    distances = [0]
+    for length, spacing in sections:
+        length, spacing = int(length), int(spacing)
+        if not spacing or length % spacing:
+            return None
+        start = distances[-1]
+        distances.extend(start + d for d in range(spacing, length + 1, spacing))
+    if not sections:
+        known = re.search(r'(\d+)\s*(個間隔|個花盆|個路標|支燈|根路燈柱)', prompt)
+        if not known:
+            return None
+        intervals = int(known[1]) - int(not closed and known[2] != '個間隔')
+        distances = list(range(intervals + 1))
+    return dict(kind='route', shape=shape, distances=distances, unit='公尺' if sections else '',
+                startMarked=not omit_start, endMarked=not omit_end)
+
+
+def math_graphic(q, kind):
+    prompt = q['question']
+    if kind == 'math-interval':
+        return route_graphic(prompt)
+    if kind == 'math-combination':
+        groups = re.findall(r'(\d+)\s*[件種條頂]\s*(上衣|褲子|帽子|圍巾|飲料|主食|鞋子|長褲|外套)', prompt)
+        routes = re.findall(r'([A-C甲乙丙]地?\s*到\s*[A-C甲乙丙]地?)\s*有\s*(\d+)\s*條路', prompt)
+        if routes:
+            groups = [(n, label) for label, n in routes]
+        if '副隊長' in prompt:
+            people = int(re.search(r'(\d+)\s*位同學', prompt)[1])
+            groups = [(people, '隊長'), (people - 1, '副隊長')]
+        if groups:
+            return dict(kind='choices', groups=[dict(label=label, count=int(n)) for n,label in groups])
+        if re.search('握手|兩兩比賽|雙球|旗子', prompt):
+            count = re.search(r'(\d+)\s*(位同學|支球隊|種)', prompt)
+            label = '同學' if '握手' in prompt else '球隊' if '比賽' in prompt else '口味' if '雙球' in prompt else '顏色'
+            if count:
+                return dict(kind='pairs', count=int(count[1]), label=label)
+    if kind == 'math-map':
+        ratios = re.findall(r'1\s*[:：]\s*[\d,]+', prompt)
+        # Retain the two units on opposite sides of the scale.
+        if ratios:
+            return dict(kind='map', scales=[dict(label=r, denominator=int(re.split('[:：]', r)[1].replace(',', ''))) for r in ratios])
+    if kind == 'math-pattern':
+        sequence = re.search(r'(?:數列|依序是|位置依序為)\s*((?:\d+|[紅藍綠黃])(?:、(?:\d+|[紅藍綠黃]))+)', prompt)
+        if sequence:
+            return dict(kind='sequence', terms=sequence[1].split('、'))
+    if kind == 'math-geometry':
+        if re.search('扇形|弧長|半圓|四分之一圓|圓心角|外弧', prompt):
+            angles = [int(n) for n in re.findall(r'(\d+)\s*°', prompt)]
+            if not angles:
+                if '半圓' in prompt:
+                    angles = [180]
+                elif '四分之一' in prompt:
+                    angles = [90]
+                else:
+                    angles = [int(n) for n in re.findall(r'(\d+)\s*°', answer_text(q))]
+            if '新的圓心角' in prompt:
+                angles.extend(int(n) for n in re.findall(r'(\d+)\s*°', answer_text(q)))
+            if angles and all(0 < n < 360 for n in angles):
+                radius = re.search(r'半徑\s*([\d.]+\s*公[尺分])', prompt)
+                boundary = bool(re.search('周長|周界|外圍|兩條半徑', re.sub('(?:整圓|圓的圓|圓)周長', '', prompt)))
+                return dict(kind='sectors', angles=angles, radius=radius[1] if radius else '', perimeter=boundary)
+        else:
+            measures = re.findall(r'(直徑|半徑)(?:[為是長約]|\s)*([\d.]+)\s*(公分|公尺|毫米)', prompt)
+            if measures:
+                return dict(kind='circles', measures=[dict(label=m, value=float(v), unit=u) for m,v,u in measures])
+    if kind == 'math-comparison':
+        ratio = re.search(r'(\d+(?:/\d+|\.\d+)?)\s*倍', prompt)
+        if ratio:
+            return dict(kind='bars', rows=[
+                dict(label='基準量', value=1, display='1 倍'),
+                dict(label='比較量', value=float(Fraction(ratio[1])), display=ratio[1] + ' 倍')])
+        parts = re.search(r'人數比為\s*(\d+)：(\d+)', prompt)
+        if parts:
+            return dict(kind='bars', rows=[dict(label=label, value=int(n), display=n+' 份')
+                        for label,n in zip(['甲班', '乙班'], parts.groups())])
+    if kind == 'math-scale':
+        factor = re.search(r'(\d+/\d+|\d+(?:\.\d+)?)\s*倍|縮小(?:成原來的|為)?\s*(\d+/\d+)', prompt)
+        if factor:
+            scale = float(Fraction(factor[1] or factor[2]))
+            coords = re.search(r'\((\d+),(\d+)\)', prompt) or re.search(r'向右\s*(\d+)\s*格、向上\s*(\d+)\s*格', prompt)
+            if coords and '原點' in prompt:
+                return dict(kind='coordinates', x=int(coords[1]), y=int(coords[2]), factor=scale)
+            dimensions = re.search(r'長\s*([\d.]+)\s*(公分|格)?[，、]寬\s*([\d.]+)\s*(公分|格)', prompt)
+            square = re.search(r'正方形原邊長\s*([\d.]+)\s*(公分|格)', prompt)
+            if dimensions or square:
+                width = float(dimensions[1] if dimensions else square[1])
+                height = float(dimensions[3]) if dimensions else width
+                return dict(kind='rectangles', width=width, height=height, unit=dimensions[4] if dimensions else square[2], factor=scale)
+            two_sides = re.search(r'兩邊長\s*([\d.]+)\s*(公分|格)與\s*([\d.]+)\s*(公分|格)', prompt)
+            if two_sides and two_sides[2] == two_sides[4]:
+                rows = []
+                for label, value in [('第一邊', float(two_sides[1])), ('第二邊', float(two_sides[3]))]:
+                    for prefix, v in [('原圖', value), ('新圖', value * scale)]:
+                        rows.append(dict(label=prefix + label, value=v, display=f'{v:g} {two_sides[2]}'))
+                return dict(kind='bars', rows=rows)
+            side = re.search(r'(?:原長|邊長)\s*([\d.]+)\s*(公分|格)', prompt)
+            if side and not re.search('周長|面積|求.*倍率|角度', prompt):
+                value, unit = float(side[1]), side[2]
+                return dict(kind='bars', rows=[dict(label=label, value=v, display=f'{v:g} {unit}')
+                            for label,v in [('原邊', value), ('對應邊', value*scale)]])
+        lengths = re.search(r'原圖(?:一邊)?長\s*([\d.]+)\s*公分，(?:放大圖|縮圖)(?:對應邊)?長\s*([\d.]+)\s*公分', prompt)
+        if lengths:
+            return dict(kind='bars', rows=[dict(label=label, value=float(v), display=v+' 公分')
+                        for label,v in zip(['原圖', '縮放後'], lengths.groups())])
+    return None
+
+
+def build_plan(q, cues, repeated_hints):
+    subject, kp = q['subjectId'], q['knowledgePointName']
+    ex = q['explanation']
+    why = clean(ex['whyCorrect'])
+    focus, words = cues.get(q['id'], ([], []))
+    offset = 0
+    for term in focus:
+        index = why.find(term, offset)
+        if index < 0:
+            raise ValueError(f"{q['id']}: outdated highlight {term}")
+        offset = index + len(term)
+    kind = classify(q, words)
+    ans = answer_text(q)
+    steps = [s for s in extract_meaningful_steps(q) if not re.match(
+        r'^(?:題目考查|題目重點是|先找出題目要處理的閱讀任務|因此(?:應選|正確答案))', s)]
+    steps = [re.sub(r'^依照線索與文本內容判斷：', '', s) for s in steps]
+    # Keep authored steps in order. Short fact questions use their actual evidence sentence.
+    steps = list(dict.fromkeys(steps)) or [why]
+    hint = clean(q['hint'])
+    prompt = clean(q['question'])
+    opening = hint if hint not in repeated_hints and not GENERIC_HINT_RE.match(hint) else prompt
+    sources = [dict(label='題目', text=prompt, tone='blue')]
+    if q.get('readingPassage'):
+        sources.append(dict(label='閱讀材料', text=q['readingPassage'], tone='gold'))
+    if q['type'] == 'listening':
+        sources.append(dict(label='聽力原文', text=q['audioText'], tone='gold'))
+
+    title = '逐步列式' if subject == 'math' else '找出推理依據'
+    if words:
+        title = '比對字母與讀音'
+    if q['type'] == 'ordering':
+        title = '排出正確順序'
+    if q['type'] == 'spelling':
+        title = '依序拼出單字'
+    if subject == 'math' and not extract_math_formula(ex['steps']):
+        title = '觀察數量關係'
+    if q['subjectId'] == 'english' and words:
+        steps = [st for st in steps if st not in ('聽辨單字中的字母組合。', '確認題目指定的字尾或字母組合及其發音。')] or [why]
     stages = [
-      {'title': s1_title, 'narration': clean(question, 180), 'nodes': clean_cards(fact_cards)},
-      {'title': s2_title, 'narration': clean(reason or why, 220), 'nodes': clean_cards(stage2_cards)},
-      {'title': s3_title, 'narration': conclusion, 'nodes': clean_cards(final_cards)},
+        dict(title='讀題與線索', narration=opening, nodes=sources),
+        dict(title=f'{kp} · {title}', narration=why, nodes=[
+            dict(label=f'推理 {i + 1}' if len(steps) > 1 else kp, text=step, tone='purple')
+            for i,step in enumerate(steps)]),
+        dict(title='核對答案', narration=ans, nodes=[dict(label='正確答案', text=ans, tone='green')]),
     ]
-    plan = {
-      'scene': kind,
-      'title': scene_title(kind, kp),
-      'concept': kp,
-      'stages': stages,
-      'answerText': clean(ans, 220),
-      'formula': formula if subject == 'math' else '',
-      'mathValues': numbers if subject == 'math' else [],
-      'phonicsPattern': pattern if subject == 'english' else '',
-      'phonicsPatterns': phonics_patterns if subject == 'english' else [],
-      'phonicsWord': target_word if subject == 'english' else '',
-      'phonicsSound': phonics_sounds[0] if len(phonics_sounds) == 1 else '',
-      'phonicsSounds': phonics_sounds if subject == 'english' else [],
-      'audioText': str(q.get('audioText', '') or ''),
-      'optionReview': option_review(q),
-    }
+    plan = dict(scene=kind, title=prompt, concept=kp, stages=stages, answerText=ans,
+                audioText=q.get('audioText', ''), optionReview=option_review(q))
+    if subject == 'math':
+        # Reveal both sides of an equality and each successive inference in context.
+        focus = [part.strip() for part in re.split(r'[，；。＝=：]', why) if part.strip()]
+    if focus:
+        plan['focusTerms'] = focus
+    if words:
+        examples = phonics_examples(q, words)
+        plan['phonicsExamples'] = examples
+        plan['phonicsPatterns'] = list(dict.fromkeys(e['pattern'] for e in examples)) or words
+    if subject == 'math':
+        plan['mathValues'] = extract_math_values(q)
+        plan['formula'] = extract_math_formula(ex['steps'])
+        graphic = math_graphic(q, kind)
+        if graphic:
+            plan['graphic'] = graphic
     return plan
 
 
-counts = collections.Counter()
-updated = 0
-for subject in SUBJECTS:
-    base = os.path.join(ROOT, 'public', 'data', 'subjects', subject)
-    files = sorted(glob.glob(os.path.join(base, 'questions', 'unit-*.json')))
-    boss = os.path.join(base, 'boss.json')
-    if os.path.exists(boss): files.append(boss)
-    for file in files:
-        with open(file, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-        changed = False
-        for q in data:
-            plan = build_plan(q)
-            q['learningAnimation'] = plan
-            counts[plan['scene']] += 1
-            updated += 1
-            changed = True
-        if changed:
-            with open(file, 'w', encoding='utf-8') as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
-                f.write('\n')
-
-print(json.dumps({'updatedQuestions': updated, 'sceneCounts': dict(counts)}, ensure_ascii=False, indent=2))
+if __name__ == '__main__':
+    base = ROOT / 'public/data/subjects'
+    files = sorted(base.glob('*/questions/unit-*.json')) + sorted(base.glob('*/boss.json'))
+    banks = {file: json.loads(file.read_text()) for file in files}
+    questions = [q for bank in banks.values() for q in bank]
+    cues = read_cues()
+    counts = collections.Counter(q['hint'] for q in questions)
+    repeated_hints = {hint for hint, count in counts.items() if count > 1}
+    for q in questions:
+        q['learningAnimation'] = build_plan(q, cues, repeated_hints)
+    for file, bank in banks.items():
+        file.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + '\n')
+    print(f'Updated animation plans for {len(questions)} questions.')

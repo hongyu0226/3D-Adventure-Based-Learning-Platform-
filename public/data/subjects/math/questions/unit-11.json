@@ -70,72 +70,44 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 3、6、9、12，下一個數是多少？",
       "concept": "相鄰項差",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 3、6、9、12，下一個數是多少？",
+          "title": "讀題與線索",
+          "narration": "先檢查每相鄰兩個數之間增加了多少，再照相同規律往下推算。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "3、6、9、12",
+              "label": "題目",
+              "text": "數列 3、6、9、12，下一個數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "相鄰項差",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "依據題幹條件判斷：相鄰兩項都增加 3，12＋3＝15。",
+          "title": "相鄰項差 · 逐步列式",
+          "narration": "相鄰兩項都增加 3，12＋3＝15。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "依據題幹條件判斷：相鄰兩項都增加 3，12＋3＝15。",
+              "label": "相鄰項差",
+              "text": "相鄰兩項都增加 3，12＋3＝15。",
               "tone": "purple"
-            },
-            {
-              "label": "解題焦點",
-              "text": "相鄰項差",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜15。相鄰兩項都增加 3，12＋3＝15。",
+          "title": "核對答案",
+          "narration": "A｜15",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜15",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "相鄰兩項都增加 3，12＋3＝15。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜15",
-      "formula": "依據題幹條件判斷：相鄰兩項都增加 3，12＋3＝15。",
-      "mathValues": [
-        "3",
-        "6",
-        "9",
-        "12",
-        "15"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -162,7 +134,28 @@
           "correct": false,
           "reason": "18 是把 12 乘以 1.5，改用了倍率思考；這組數列是固定加 3，不是按比例放大。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "相鄰兩項都增加 3",
+        "12＋3",
+        "15"
+      ],
+      "mathValues": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "formula": "相鄰兩項都增加 3，12＋3＝15",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "3",
+          "6",
+          "9",
+          "12"
+        ]
+      }
     }
   },
   {
@@ -235,72 +228,49 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 1、4、9、16，下一個數是多少？",
       "concept": "相鄰項差",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 1、4、9、16，下一個數是多少？",
+          "title": "讀題與線索",
+          "narration": "觀察每一項是否為連續整數的平方。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "1、4、9、16",
+              "label": "題目",
+              "text": "數列 1、4、9、16，下一個數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "相鄰項差",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "下一項：5²＝25。",
+          "title": "相鄰項差 · 逐步列式",
+          "narration": "這是平方數數列：1²、2²、3²、4²，下一項5²＝25。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "下一項：5²＝25。",
+              "label": "推理 1",
+              "text": "辨認平方數：1²、2²、3²、4²。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "相鄰項差",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "下一項：5²＝25。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：D｜25。這是平方數數列：1²、2²、3²、4²，下一項5²＝25。",
+          "title": "核對答案",
+          "narration": "D｜25",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "D｜25",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "這是平方數數列：1²、2²、3²、4²，下一項5²＝25。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜25",
-      "formula": "下一項：5²＝25。",
-      "mathValues": [
-        "1",
-        "4",
-        "9",
-        "16",
-        "2"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -327,7 +297,29 @@
           "correct": true,
           "reason": "這是平方數數列：1²、2²、3²、4²，下一項5²＝25。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "這是平方數數列",
+        "1²、2²、3²、4²",
+        "下一項5²",
+        "25"
+      ],
+      "mathValues": [
+        "1",
+        "4",
+        "9",
+        "16"
+      ],
+      "formula": "下一項：5²＝25",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "1",
+          "4",
+          "9",
+          "16"
+        ]
+      }
     }
   },
   {
@@ -401,72 +393,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 2、6、18、54，每一項都是前一項的 3 倍，下一個數是多少？",
       "concept": "相鄰項差",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 2、6、18、54，每一項都是前一項的 3 倍，下一個數是多少？",
+          "title": "讀題與線索",
+          "narration": "檢查相鄰兩項的倍數關係。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "2、6、18、54",
+              "label": "題目",
+              "text": "數列 2、6、18、54，每一項都是前一項的 3 倍，下一個數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "相鄰項差",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "2×3＝6。",
+          "title": "相鄰項差 · 逐步列式",
+          "narration": "規律是每一項乘以 3，因此 54×3＝162。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "下一項：54×3＝162。",
+              "label": "推理 1",
+              "text": "2×3＝6。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "相鄰項差",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "6×3＝18；18×3＝54。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "下一項：54×3＝162。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜162。規律是每一項乘以 3，因此 54×3＝162。",
+          "title": "核對答案",
+          "narration": "A｜162",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜162",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "規律是每一項乘以 3，因此 54×3＝162。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜162",
-      "formula": "下一項：54×3＝162。",
-      "mathValues": [
-        "2",
-        "6",
-        "18",
-        "54",
-        "3 倍"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -493,7 +467,29 @@
           "correct": false,
           "reason": "216 等於 54×4，把倍率多算成四倍；依題目規律只能乘 3。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "規律是每一項乘以 3",
+        "因此 54×3",
+        "162"
+      ],
+      "mathValues": [
+        "2",
+        "6",
+        "18",
+        "54",
+        "3 倍"
+      ],
+      "formula": "① 2×3＝6 → ② 6×3＝18；18×3＝54 → ③ 下一項：54×3＝162",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "2",
+          "6",
+          "18",
+          "54"
+        ]
+      }
     }
   },
   {
@@ -567,72 +563,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 5、8、6、9、7、10，依序採用「加3、減2」交替，下一個數是多少？",
       "concept": "相鄰項差",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 5、8、6、9、7、10，依序採用「加3、減2」交替，下一個數是多少？",
+          "title": "讀題與線索",
+          "narration": "觀察相鄰變化是否交替出現，而非每次固定相同。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "5、8、6、9",
+              "label": "題目",
+              "text": "數列 5、8、6、9、7、10，依序採用「加3、減2」交替，下一個數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "相鄰項差",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "5→8：加3。",
+          "title": "相鄰項差 · 逐步列式",
+          "narration": "規律是加3、減2交替；10之後應減2，得到8。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "7→10：加3，下一步減2：10－2＝8。",
+              "label": "推理 1",
+              "text": "5→8：加3。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "相鄰項差",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "8→6：減2；6→9：加3；9→7：減2。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "7→10：加3，下一步減2：10－2＝8。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：B｜8。規律是加3、減2交替；10之後應減2，得到8。",
+          "title": "核對答案",
+          "narration": "B｜8",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "B｜8",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "規律是加3、減2交替；10之後應減2，得到8。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜8",
-      "formula": "7→10：加3，下一步減2：10－2＝8。",
-      "mathValues": [
-        "5",
-        "8",
-        "6",
-        "9",
-        "7"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -659,7 +637,34 @@
           "correct": false,
           "reason": "5 把數列重新從第一項開始，忽略了前面已按「+3、−2」交替走到 10；下一步應由 10 減 2。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "規律是加3、減2交替",
+        "10之後應減2",
+        "得到8"
+      ],
+      "mathValues": [
+        "5",
+        "8",
+        "6",
+        "9",
+        "7",
+        "10",
+        "3",
+        "2"
+      ],
+      "formula": "7→10：加3，下一步減2：10－2＝8",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "5",
+          "8",
+          "6",
+          "9",
+          "7",
+          "10"
+        ]
+      }
     }
   },
   {
@@ -733,72 +738,44 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 4、9、14、19，第 5 項是多少？",
       "concept": "等差數列",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 4、9、14、19，第 5 項是多少？",
+          "title": "讀題與線索",
+          "narration": "算出相鄰兩項固定的公差，從第 4 項再往後加一次公差。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "4、9、14、19",
+              "label": "題目",
+              "text": "數列 4、9、14、19，第 5 項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "等差數列",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "依據題幹條件判斷：公差為 5，第五項＝19＋5＝24。",
+          "title": "等差數列 · 逐步列式",
+          "narration": "公差為 5，第五項＝19＋5＝24。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "依據題幹條件判斷：公差為 5，第五項＝19＋5＝24。",
+              "label": "等差數列",
+              "text": "公差為 5，第五項＝19＋5＝24。",
               "tone": "purple"
-            },
-            {
-              "label": "解題焦點",
-              "text": "等差數列",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：C｜24。公差為 5，第五項＝19＋5＝24。",
+          "title": "核對答案",
+          "narration": "C｜24",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "C｜24",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "公差為 5，第五項＝19＋5＝24。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜24",
-      "formula": "依據題幹條件判斷：公差為 5，第五項＝19＋5＝24。",
-      "mathValues": [
-        "4",
-        "9",
-        "14",
-        "19",
-        "5"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -825,7 +802,30 @@
           "correct": false,
           "reason": "23 是 19 再加 4，少加了 1；公差已由前面各項確認為 5。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "公差為 5",
+        "第五項",
+        "19＋5",
+        "24"
+      ],
+      "mathValues": [
+        "4",
+        "9",
+        "14",
+        "19",
+        "5"
+      ],
+      "formula": "公差為 5，第五項＝19＋5＝24",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "4",
+          "9",
+          "14",
+          "19"
+        ]
+      }
     }
   },
   {
@@ -898,72 +898,49 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 2、4、8、16，每一項乘以 2，下一項是多少？",
       "concept": "等差數列",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 2、4、8、16，每一項乘以 2，下一項是多少？",
+          "title": "讀題與線索",
+          "narration": "這是固定倍數的規律，不是固定加數。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "2、4、8、16",
+              "label": "題目",
+              "text": "數列 2、4、8、16，每一項乘以 2，下一項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "等差數列",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
+          "title": "等差數列 · 逐步列式",
           "narration": "16×2＝32。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "16×2＝32。",
+              "label": "推理 1",
+              "text": "規則為乘以2。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "等差數列",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "16×2＝32。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：D｜32。16×2＝32。",
+          "title": "核對答案",
+          "narration": "D｜32",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "D｜32",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "16×2＝32。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜32",
-      "formula": "16×2＝32。",
-      "mathValues": [
-        "2",
-        "4",
-        "8",
-        "16",
-        "32"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -990,7 +967,27 @@
           "correct": true,
           "reason": "16×2＝32。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "16×2",
+        "32"
+      ],
+      "mathValues": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "formula": "16×2＝32",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ]
+      }
     }
   },
   {
@@ -1064,72 +1061,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 2、6、12、20、30，相鄰兩項的差依序增加 2，下一個數是多少？",
       "concept": "倍數規律",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 2、6、12、20、30，相鄰兩項的差依序增加 2，下一個數是多少？",
+          "title": "讀題與線索",
+          "narration": "先看相鄰兩項的差，差本身也有規律。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "2、6、12、20",
+              "label": "題目",
+              "text": "數列 2、6、12、20、30，相鄰兩項的差依序增加 2，下一個數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "倍數規律",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "30＋12＝42。",
+          "title": "倍數規律 · 逐步列式",
+          "narration": "相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "30＋12＝42。",
+              "label": "推理 1",
+              "text": "計算相鄰差：4、6、8、10。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "倍數規律",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "差每次增加2，下一個差為12。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "30＋12＝42。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜42。相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。",
+          "title": "核對答案",
+          "narration": "A｜42",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜42",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "相鄰差為 4、6、8、10，下一個差是 12；30＋12＝42。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜42",
-      "formula": "30＋12＝42。",
-      "mathValues": [
-        "2",
-        "6",
-        "12",
-        "20",
-        "30"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1156,7 +1135,31 @@
           "correct": false,
           "reason": "44 代表增加 14，將差值多增加了 2；依 4、6、8、10 的規律，下一個差是 12。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "相鄰差為 4、6、8、10",
+        "下一個差是 12",
+        "30＋12",
+        "42"
+      ],
+      "mathValues": [
+        "2",
+        "6",
+        "12",
+        "20",
+        "30"
+      ],
+      "formula": "30＋12＝42",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "2",
+          "6",
+          "12",
+          "20",
+          "30"
+        ]
+      }
     }
   },
   {
@@ -1230,72 +1233,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 4、7、12、19，相鄰差依序為 3、5、7，下一項是多少？",
       "concept": "倍數規律",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 4、7、12、19，相鄰差依序為 3、5、7，下一項是多少？",
+          "title": "讀題與線索",
+          "narration": "先觀察相鄰差的規律，再求下一項。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "4、7、12、19",
+              "label": "題目",
+              "text": "數列 4、7、12、19，相鄰差依序為 3、5、7，下一項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "倍數規律",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "19＋9＝28。",
+          "title": "倍數規律 · 逐步列式",
+          "narration": "下一個差為9；19＋9＝28。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "19＋9＝28。",
+              "label": "推理 1",
+              "text": "相鄰差：3、5、7。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "倍數規律",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "差每次增加2，下一差為9。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "19＋9＝28。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：B｜28。下一個差為9；19＋9＝28。",
+          "title": "核對答案",
+          "narration": "B｜28",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "B｜28",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "下一個差為9；19＋9＝28。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜28",
-      "formula": "19＋9＝28。",
-      "mathValues": [
-        "4",
-        "7",
-        "12",
-        "19",
-        "3"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1322,7 +1307,30 @@
           "correct": false,
           "reason": "30 是 19 加 11，把下一個差值多估了 2；依序差為 3、5、7，下一個應是 9。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "下一個差為9",
+        "19＋9",
+        "28"
+      ],
+      "mathValues": [
+        "4",
+        "7",
+        "12",
+        "19",
+        "3",
+        "5"
+      ],
+      "formula": "19＋9＝28",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "4",
+          "7",
+          "12",
+          "19"
+        ]
+      }
     }
   },
   {
@@ -1396,70 +1404,44 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "圖案依序是紅、藍、綠、紅、藍、綠，下一個顏色是？",
       "concept": "循環規律",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "圖案依序是紅、藍、綠、紅、藍、綠，下一個顏色是？",
+          "title": "讀題與線索",
+          "narration": "找出顏色循環的一組週期長度，再接著寫出第 7 個。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "3 個、7 個、1 個",
+              "label": "題目",
+              "text": "圖案依序是紅、藍、綠、紅、藍、綠，下一個顏色是？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "循環規律",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
+          "title": "循環規律 · 觀察數量關係",
           "narration": "每 3 個為一循環，第 7 個與第 1 個同為紅色。",
           "nodes": [
             {
-              "label": "關係／公式",
+              "label": "循環規律",
               "text": "每 3 個為一循環，第 7 個與第 1 個同為紅色。",
               "tone": "purple"
-            },
-            {
-              "label": "解題焦點",
-              "text": "循環規律",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：C｜紅色。每 3 個為一循環，第 7 個與第 1 個同為紅色。",
+          "title": "核對答案",
+          "narration": "C｜紅色",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "C｜紅色",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "每 3 個為一循環，第 7 個與第 1 個同為紅色。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜紅色",
-      "formula": "",
-      "mathValues": [
-        "3 個",
-        "7 個",
-        "1 個"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1486,7 +1468,24 @@
           "correct": false,
           "reason": "綠色是循環中的第三個位置，表示把上一輪最後一格又重複一次；三色用完後應回到紅色。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "每 3 個為一循環",
+        "第 7 個與第 1 個同為紅色"
+      ],
+      "mathValues": [],
+      "formula": "",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "紅",
+          "藍",
+          "綠",
+          "紅",
+          "藍",
+          "綠"
+        ]
+      }
     }
   },
   {
@@ -1560,72 +1559,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "圖案每 4 個位置依序為紅、藍、綠、黃，請問第 11 個位置是什麼顏色？",
       "concept": "循環規律",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "圖案每 4 個位置依序為紅、藍、綠、黃，請問第 11 個位置是什麼顏色？",
+          "title": "讀題與線索",
+          "narration": "用位置除以循環長度，依餘數判斷。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "4 個、11 個、4個、11",
+              "label": "題目",
+              "text": "圖案每 4 個位置依序為紅、藍、綠、黃，請問第 11 個位置是什麼顏色？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "循環規律",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "11÷4＝2餘3。",
+          "title": "循環規律 · 逐步列式",
+          "narration": "11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。",
           "nodes": [
             {
-              "label": "關係／公式",
+              "label": "推理 1",
+              "text": "每4個一循環。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 2",
               "text": "11÷4＝2餘3。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "循環規律",
-              "tone": "blue"
+              "label": "推理 3",
+              "text": "第3個顏色是綠色。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：D｜綠色。11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。",
+          "title": "核對答案",
+          "narration": "D｜綠色",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "D｜綠色",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜綠色",
-      "formula": "11÷4＝2餘3。",
-      "mathValues": [
-        "4 個",
-        "11 個",
-        "4個",
-        "11",
-        "4"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1652,7 +1633,26 @@
           "correct": true,
           "reason": "11÷4餘3，因此第11個位置對應循環中的第3個顏色：綠色。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "11÷4餘3",
+        "因此第11個位置對應循環中的第3個顏色",
+        "綠色"
+      ],
+      "mathValues": [
+        "4 個",
+        "11 個"
+      ],
+      "formula": "11÷4＝2餘3",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "紅",
+          "藍",
+          "綠",
+          "黃"
+        ]
+      }
     }
   },
   {
@@ -1725,73 +1725,45 @@
       "verifiedBy": "依使用者明確提供的翰林第五至第八單元範圍自編；計算題另經程式及人工抽查"
     },
     "learningAnimation": {
-      "scene": "math-combination",
-      "title": "用分支圖把可能選法列完整",
+      "scene": "math-pattern",
+      "title": "正方形排成一列，每個新正方形與前一個共用一條邊。排 4 個需幾根小棒？",
       "concept": "圖形數量",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "正方形排成一列，每個新正方形與前一個共用一條邊。排 4 個需幾根小棒？",
+          "title": "讀題與線索",
+          "narration": "第 1 個正方形需要 4 根小棒，之後每多連接 1 個只需增加 3 根小棒。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "4 個、4 根、3 個、3 根",
+              "label": "題目",
+              "text": "正方形排成一列，每個新正方形與前一個共用一條邊。排 4 個需幾根小棒？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "圖形數量",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "依據題幹條件判斷：第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
+          "title": "圖形數量 · 逐步列式",
+          "narration": "第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "依據題幹條件判斷：第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
+              "label": "圖形數量",
+              "text": "第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
               "tone": "purple"
-            },
-            {
-              "label": "解題焦點",
-              "text": "圖形數量",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：C｜13 根。第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
+          "title": "核對答案",
+          "narration": "C｜13 根",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "C｜13 根",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜13 根",
-      "formula": "依據題幹條件判斷：第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13。",
-      "mathValues": [
-        "4 個",
-        "4 根",
-        "3 個",
-        "3 根",
-        "4"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1818,7 +1790,18 @@
           "correct": false,
           "reason": "16 根把四個正方形都各算 4 根，沒有扣除相連時共用的邊；從第二個開始，每個只需再增加 3 根。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "第一個用 4 根",
+        "再增加 3 個",
+        "每個加 3 根",
+        "4＋3×3",
+        "13"
+      ],
+      "mathValues": [
+        "4 個"
+      ],
+      "formula": "第一個用 4 根；再增加 3 個，每個加 3 根：4＋3×3＝13"
     }
   },
   {
@@ -1891,73 +1874,55 @@
       "verifiedBy": "依使用者明確提供的翰林第五至第八單元範圍自編；計算題另經程式及人工抽查"
     },
     "learningAnimation": {
-      "scene": "math-equation",
-      "title": "把題目條件轉成算式並驗算",
+      "scene": "math-pattern",
+      "title": "用小棒排成一列的 5 個相連正方形，每個新正方形共用一條邊，需要幾根小棒？",
       "concept": "圖形數量",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "用小棒排成一列的 5 個相連正方形，每個新正方形共用一條邊，需要幾根小棒？",
+          "title": "讀題與線索",
+          "narration": "相連正方形每增加一個，只需新增3根小棒。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "5 個、4 根、4個、3根",
+              "label": "題目",
+              "text": "用小棒排成一列的 5 個相連正方形，每個新正方形共用一條邊，需要幾根小棒？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "圖形數量",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "再增加4個，每個多3根：4×3＝12根。",
+          "title": "圖形數量 · 逐步列式",
+          "narration": "第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "總數：4＋12＝16根。",
+              "label": "推理 1",
+              "text": "第一個正方形：4 根。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "圖形數量",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "再增加4個，每個多3根：4×3＝12根。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "總數：4＋12＝16根。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：B｜16 根。第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。",
+          "title": "核對答案",
+          "narration": "B｜16 根",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "B｜16 根",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "第一個正方形4根，後面4個各增加3根：4＋4×3＝16根。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜16 根",
-      "formula": "總數：4＋12＝16根。",
-      "mathValues": [
-        "5 個",
-        "4 根",
-        "4個",
-        "3根",
-        "4"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1984,7 +1949,17 @@
           "correct": false,
           "reason": "25 根相當於每個正方形算 5 根，連共用邊也當成各自獨立；題目排列成一列時，每增加一個只增加 3 根。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "第一個正方形4根",
+        "後面4個各增加3根",
+        "4＋4×3",
+        "16根"
+      ],
+      "mathValues": [
+        "5 個"
+      ],
+      "formula": "① 再增加4個，每個多3根：4×3＝12根 → ② 總數：4＋12＝16根"
     }
   },
   {
@@ -2058,72 +2033,44 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 5、8、11、14，依序每次加 3，第 10 項是多少？",
       "concept": "指定項次",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 5、8、11、14，依序每次加 3，第 10 項是多少？",
+          "title": "讀題與線索",
+          "narration": "從第 1 項走到第 10 項，中間總共會經過 9 次「加 3」。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "5、8、11、14",
+              "label": "題目",
+              "text": "數列 5、8、11、14，依序每次加 3，第 10 項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "指定項次",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "依據題幹條件判斷：第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
+          "title": "指定項次 · 逐步列式",
+          "narration": "第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "依據題幹條件判斷：第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
+              "label": "指定項次",
+              "text": "第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
               "tone": "purple"
-            },
-            {
-              "label": "解題焦點",
-              "text": "指定項次",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：D｜32。第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
+          "title": "核對答案",
+          "narration": "D｜32",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "D｜32",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜32",
-      "formula": "依據題幹條件判斷：第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。",
-      "mathValues": [
-        "5",
-        "8",
-        "11",
-        "14",
-        "3"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -2150,7 +2097,31 @@
           "correct": true,
           "reason": "第 10 項＝首項 5＋9 個公差×3＝5＋27＝32。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "第 10 項",
+        "首項 5＋9 個公差×3",
+        "5＋27",
+        "32"
+      ],
+      "mathValues": [
+        "5",
+        "8",
+        "11",
+        "14",
+        "3",
+        "10"
+      ],
+      "formula": "第 10 項＝首項 5＋9 個公差×3＝5＋27＝32",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "5",
+          "8",
+          "11",
+          "14"
+        ]
+      }
     }
   },
   {
@@ -2224,72 +2195,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "一個等差數列第 10 項是 29，公差是 3，首項是多少？",
       "concept": "指定項次",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "一個等差數列第 10 項是 29，公差是 3，首項是多少？",
+          "title": "讀題與線索",
+          "narration": "先倒推扣除9個公差。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "10、29、3、9個",
+              "label": "題目",
+              "text": "一個等差數列第 10 項是 29，公差是 3，首項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "指定項次",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "9×3＝27。",
+          "title": "指定項次 · 逐步列式",
+          "narration": "第10項＝首項＋9×公差，所以首項＝29－9×3＝2。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "首項：29－27＝2。",
+              "label": "推理 1",
+              "text": "第10項與首項相隔9個公差。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "指定項次",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "9×3＝27。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "首項：29－27＝2。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：D｜2。第10項＝首項＋9×公差，所以首項＝29－9×3＝2。",
+          "title": "核對答案",
+          "narration": "D｜2",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "D｜2",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "第10項＝首項＋9×公差，所以首項＝29－9×3＝2。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜2",
-      "formula": "首項：29－27＝2。",
-      "mathValues": [
-        "10",
-        "29",
-        "3",
-        "9個",
-        "9"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -2316,7 +2269,20 @@
           "correct": true,
           "reason": "第10項＝首項＋9×公差，所以首項＝29－9×3＝2。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "第10項",
+        "首項＋9×公差",
+        "所以首項",
+        "29－9×3",
+        "2"
+      ],
+      "mathValues": [
+        "10",
+        "29",
+        "3"
+      ],
+      "formula": "① 9×3＝27 → ② 首項：29－27＝2"
     }
   },
   {
@@ -2390,72 +2356,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 2、5、10、17，每一項分別是正整數平方再加 1，下一個數是多少？",
       "concept": "規律辨識",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 2、5、10、17，每一項分別是正整數平方再加 1，下一個數是多少？",
+          "title": "讀題與線索",
+          "narration": "把每項數字先減 1（變成 1, 4, 9, 16），看看這串新數是什麼規律。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "2、5、10、17",
+              "label": "題目",
+              "text": "數列 2、5、10、17，每一項分別是正整數平方再加 1，下一個數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "規律辨識",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "2＝1²＋1。",
+          "title": "規律辨識 · 逐步列式",
+          "narration": "數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "下一項＝5²＋1＝26。",
+              "label": "推理 1",
+              "text": "2＝1²＋1。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "規律辨識",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "5＝2²＋1，10＝3²＋1，17＝4²＋1。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "下一項＝5²＋1＝26。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜26。數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。",
+          "title": "核對答案",
+          "narration": "A｜26",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜26",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "數列對應 1²＋1、2²＋1、3²＋1、4²＋1，下一項為 5²＋1＝26。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜26",
-      "formula": "下一項＝5²＋1＝26。",
-      "mathValues": [
-        "2",
-        "5",
-        "10",
-        "17",
-        "1"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -2482,7 +2430,29 @@
           "correct": false,
           "reason": "28 沒有對應 5²＋1 的計算，可能把平方項或加 1 的條件混在一起；應依序代入下一個正整數 5。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "數列對應 1²＋1、2²＋1、3²＋1、4²＋1",
+        "下一項為 5²＋1",
+        "26"
+      ],
+      "mathValues": [
+        "2",
+        "5",
+        "10",
+        "17",
+        "1"
+      ],
+      "formula": "① 2＝1²＋1 → ② 5＝2²＋1，10＝3²＋1，17＝4²＋1 → ③ 下一項＝5²＋1＝26",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "2",
+          "5",
+          "10",
+          "17"
+        ]
+      }
     }
   },
   {
@@ -2555,72 +2525,49 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 1、8、27、64，依序是正整數的立方數，下一個數是多少？",
       "concept": "規律辨識",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 1、8、27、64，依序是正整數的立方數，下一個數是多少？",
+          "title": "讀題與線索",
+          "narration": "這次每一項是連續整數的三次方。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "1、8、27、64",
+              "label": "題目",
+              "text": "數列 1、8、27、64，依序是正整數的立方數，下一個數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "規律辨識",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "下一項：5³＝125。",
+          "title": "規律辨識 · 逐步列式",
+          "narration": "各項為1³、2³、3³、4³，下一項為5³＝125。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "下一項：5³＝125。",
+              "label": "推理 1",
+              "text": "辨認立方數：1³、2³、3³、4³。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "規律辨識",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "下一項：5³＝125。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：B｜125。各項為1³、2³、3³、4³，下一項為5³＝125。",
+          "title": "核對答案",
+          "narration": "B｜125",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "B｜125",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "各項為1³、2³、3³、4³，下一項為5³＝125。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜125",
-      "formula": "下一項：5³＝125。",
-      "mathValues": [
-        "1",
-        "8",
-        "27",
-        "64",
-        "2"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -2647,7 +2594,28 @@
           "correct": false,
           "reason": "216 是 6³，跳過了應接續的 5³；下一項只往後一個整數。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "各項為1³、2³、3³、4³",
+        "下一項為5³",
+        "125"
+      ],
+      "mathValues": [
+        "1",
+        "8",
+        "27",
+        "64"
+      ],
+      "formula": "下一項：5³＝125",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "1",
+          "8",
+          "27",
+          "64"
+        ]
+      }
     }
   },
   {
@@ -2721,72 +2689,44 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 2、5、11、23，每次乘 2 再加 1，下一項是多少？",
       "concept": "多步驟規律",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 2、5、11、23，每次乘 2 再加 1，下一項是多少？",
+          "title": "讀題與線索",
+          "narration": "題目已經直接提示規律規則，用最後一項乘以 2 再加 1 即可。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "2、5、11、23",
+              "label": "題目",
+              "text": "數列 2、5、11、23，每次乘 2 再加 1，下一項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "多步驟規律",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "依據題幹條件判斷：23×2＋1＝47。",
+          "title": "多步驟規律 · 逐步列式",
+          "narration": "23×2＋1＝47。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "依據題幹條件判斷：23×2＋1＝47。",
+              "label": "多步驟規律",
+              "text": "23×2＋1＝47。",
               "tone": "purple"
-            },
-            {
-              "label": "解題焦點",
-              "text": "多步驟規律",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：D｜47。23×2＋1＝47。",
+          "title": "核對答案",
+          "narration": "D｜47",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "D｜47",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "23×2＋1＝47。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜47",
-      "formula": "依據題幹條件判斷：23×2＋1＝47。",
-      "mathValues": [
-        "2",
-        "5",
-        "11",
-        "23",
-        "1"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -2813,7 +2753,28 @@
           "correct": true,
           "reason": "23×2＋1＝47。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "23×2＋1",
+        "47"
+      ],
+      "mathValues": [
+        "2",
+        "5",
+        "11",
+        "23",
+        "1"
+      ],
+      "formula": "23×2＋1＝47",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "2",
+          "5",
+          "11",
+          "23"
+        ]
+      }
     }
   },
   {
@@ -2887,72 +2848,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 1、2、3、5、8、13，每一項由前兩項相加得到，下一項是多少？",
       "concept": "多步驟規律",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 1、2、3、5、8、13，每一項由前兩項相加得到，下一項是多少？",
+          "title": "讀題與線索",
+          "narration": "把最後兩個數相加，檢查是否符合前面的規律。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "1、2、3、5",
+              "label": "題目",
+              "text": "數列 1、2、3、5、8、13，每一項由前兩項相加得到，下一項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "多步驟規律",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "8＋13＝21。",
+          "title": "多步驟規律 · 逐步列式",
+          "narration": "這是前兩項相加的規律：8＋13＝21。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "8＋13＝21。",
+              "label": "推理 1",
+              "text": "確認規則：每一項等於前兩項的和。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "多步驟規律",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "最後兩項是8和13。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "8＋13＝21。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：D｜21。這是前兩項相加的規律：8＋13＝21。",
+          "title": "核對答案",
+          "narration": "D｜21",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "D｜21",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "這是前兩項相加的規律：8＋13＝21。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜21",
-      "formula": "8＋13＝21。",
-      "mathValues": [
-        "1",
-        "2",
-        "3",
-        "5",
-        "8"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -2979,7 +2922,32 @@
           "correct": true,
           "reason": "這是前兩項相加的規律：8＋13＝21。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "這是前兩項相加的規律",
+        "8＋13",
+        "21"
+      ],
+      "mathValues": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "8",
+        "13"
+      ],
+      "formula": "8＋13＝21",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "8",
+          "13"
+        ]
+      }
     }
   },
   {
@@ -3053,72 +3021,44 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "數列 1、2、4、7、11，依序增加 1、2、3、4，下一項是多少？",
       "concept": "規律推理",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "數列 1、2、4、7、11，依序增加 1、2、3、4，下一項是多少？",
+          "title": "讀題與線索",
+          "narration": "把前面給的增量規則接續下去：增加量剛好看過 1、2、3、4，下一個該加多少？",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "1、2、4、7",
+              "label": "題目",
+              "text": "數列 1、2、4、7、11，依序增加 1、2、3、4，下一項是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "規律推理",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "依據題幹條件判斷：增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
+          "title": "規律推理 · 逐步列式",
+          "narration": "增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "依據題幹條件判斷：增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
+              "label": "規律推理",
+              "text": "增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
               "tone": "purple"
-            },
-            {
-              "label": "解題焦點",
-              "text": "規律推理",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：C｜16。增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
+          "title": "核對答案",
+          "narration": "C｜16",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "C｜16",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜16",
-      "formula": "依據題幹條件判斷：增加量依序 1、2、3、4、下一個增加 5；11＋5＝16。",
-      "mathValues": [
-        "1",
-        "2",
-        "4",
-        "7",
-        "11"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -3145,7 +3085,31 @@
           "correct": false,
           "reason": "18 是從 11 加 7，超過下一個應用的增加量；下一步只需加 5。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "增加量依序 1、2、3、4、下一個增加 5",
+        "11＋5",
+        "16"
+      ],
+      "mathValues": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "11",
+        "3"
+      ],
+      "formula": "增加量依序 1、2、3、4、下一個增加 5；11＋5＝16",
+      "graphic": {
+        "kind": "sequence",
+        "terms": [
+          "1",
+          "2",
+          "4",
+          "7",
+          "11"
+        ]
+      }
     }
   },
   {
@@ -3219,72 +3183,54 @@
     },
     "learningAnimation": {
       "scene": "math-pattern",
-      "title": "沿著變化規律推到指定位置",
+      "title": "三角形點陣每層依序增加 1、2、3、4、5 個點；前五層共有 15 個點，前六層共有幾個點？",
       "concept": "規律推理",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "三角形點陣每層依序增加 1、2、3、4、5 個點；前五層共有 15 個點，前六層共有幾個點？",
+          "title": "讀題與線索",
+          "narration": "前六層的總數就是前五層再加上第六層的6個點。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "1、2、3、4",
+              "label": "題目",
+              "text": "三角形點陣每層依序增加 1、2、3、4、5 個點；前五層共有 15 個點，前六層共有幾個點？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "規律推理",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "15＋6＝21個。",
+          "title": "規律推理 · 逐步列式",
+          "narration": "第六層新增6個點，15＋6＝21個。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "15＋6＝21個。",
+              "label": "推理 1",
+              "text": "前五層共有15個點。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "規律推理",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "第六層新增6個點。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "15＋6＝21個。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：B｜21 個。第六層新增6個點，15＋6＝21個。",
+          "title": "核對答案",
+          "narration": "B｜21 個",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "B｜21 個",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "第六層新增6個點，15＋6＝21個。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜21 個",
-      "formula": "15＋6＝21個。",
-      "mathValues": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5 個"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -3311,7 +3257,21 @@
           "correct": false,
           "reason": "24 代表第六層增加 9 個點，多算了 3 個；依每層增加 1、2、3、4、5，下一層只增加 6。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "第六層新增6個點",
+        "15＋6",
+        "21個"
+      ],
+      "mathValues": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5 個",
+        "15 個"
+      ],
+      "formula": "15＋6＝21個"
     }
   }
 ]

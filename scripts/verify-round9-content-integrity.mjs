@@ -20,8 +20,29 @@ const oldPatterns = [
   '這題考查動物運動構造', '這題考查動物呼吸構造', '這題考查磁極、地球磁場',
   '這題考查電磁鐵的構造', '這題考查電流磁效應', '這題考查動物與人類生活',
   '此選項的數值與正確答案相差', '不符合正確的計數策略', '在和差換算時誤把',
-  '句型／回答與題目情境不一致', '本題正確音是'
+  '句型／回答與題目情境不一致', '本題正確音是',
+  '本題要掌握的是：', '人物／時間／地點／數量', '字尾／目標字母組合', '加總或找零結果',
+  '未同時考慮動物的生活需求與照護', '與題目設定的條件沒有直接對應', '這個選項把「',
+  '不能用另一項相關資訊取代題目指定的內容', '文本線索是「',
+  '依比例縮放／比例尺關係計算應為', '與題目所求的量不符。依題目已知條件完成運算',
+  '依據圓周率性質與本題條件推算結果應為', '忽略了「兩端都設', '依本題數學條件推算（',
+  '沒有依題目規定的選取條件計數', '小數點或 0 的個數多寫／漏寫所致',
+  '錯誤選項「', '不是本題所問的「', '翅膀／尾鰭／腳蹼／後肢',
+  '是其他動物的呼吸構造或不同器官', '「「', '」」', '。；', '。。'
 ];
+
+function commonTrailingSuffix(list) {
+  if (list.length < 2) return '';
+  const first = list[0];
+  let out = '';
+  const limit = Math.min(...list.map((s) => s.length));
+  for (let i = 1; i <= limit; i++) {
+    const ch = first[first.length - i];
+    if (list.every((s) => s[s.length - i] === ch)) out = ch + out;
+    else break;
+  }
+  return out;
+}
 
 for (const subject of subjects) {
   const base = path.join(root, 'public', 'data', 'subjects', subject);
@@ -72,6 +93,20 @@ for (const subject of subjects) {
         wrongReasonsComplete = JSON.stringify(expectedWrongIds) === JSON.stringify(actualWrongIds)
           && expectedWrongIds.every((id) => typeof wrongReasons[id] === 'string' && wrongReasons[id].trim().length > 0);
         if (!wrongReasonsComplete) problems.push('錯誤選項解析未逐項對應');
+        else {
+          const optTextById = Object.fromEntries(options.map((o) => [o.id, String(o.text ?? '').trim()]));
+          const skeletons = expectedWrongIds.map((id) => {
+            const txt = optTextById[id];
+            return txt ? wrongReasons[id].replaceAll(txt, '{OPT}') : wrongReasons[id];
+          });
+          if (new Set(skeletons).size !== skeletons.length) {
+            problems.push('同題錯誤選項共用相同套版骨架');
+          }
+          const sharedSuffix = commonTrailingSuffix(expectedWrongIds.map((id) => wrongReasons[id].trim()));
+          if (sharedSuffix.length >= 16) {
+            problems.push(`同題錯誤選項共用重複結尾（${sharedSuffix.length}字）`);
+          }
+        }
         wrongReasonCount += Object.keys(wrongReasons).length;
       } else if (q.type === 'ordering') {
         const ordered = q.answer?.orderedIds;

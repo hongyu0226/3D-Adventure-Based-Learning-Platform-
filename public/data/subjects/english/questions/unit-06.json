@@ -40,9 +40,9 @@
       ],
       "whyCorrect": "breakfast 是早餐，通常指早上吃的一餐。",
       "wrongOptionsReason": {
-        "A": "選項 dinner 的字義是dinner 是「晚餐」，不是題目所問的「早餐」；應選能對應該中文意思的單字。",
-        "C": "選項 dessert 的字義是dessert 是「甜點」，不是題目所問的「早餐」；應選能對應該中文意思的單字。",
-        "D": "選項 lunch 的字義是lunch 是「午餐」，不是題目所問的「早餐」；應選能對應該中文意思的單字。"
+        "A": "dinner 指傍晚或晚上吃的「晚餐」，不是早上的「早餐」breakfast。",
+        "C": "dessert 指餐後享用的「甜點」，不是三餐中的「早餐」。",
+        "D": "lunch 指中午吃的「午餐」，與「早餐」的用餐時段不同。"
       },
       "similarQuestion": {
         "prompt": "Which English word means「午餐」?",
@@ -69,69 +69,52 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-word",
+      "title": "Which word means「早餐」？",
       "concept": "早餐字彙",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which word means「早餐」？",
+          "title": "讀題與線索",
+          "narration": "排除晚餐、午餐和點心，挑出一日當中早上吃的那一餐。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which word means「早餐」？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "早餐字彙 · 找出推理依據",
           "narration": "breakfast 是早餐，通常指早上吃的一餐。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "早餐字彙",
               "text": "breakfast 是早餐，通常指早上吃的一餐。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：B｜breakfast。breakfast 是早餐，通常指早上吃的一餐。",
+          "title": "核對答案",
+          "narration": "B｜breakfast",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜breakfast",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "breakfast 是早餐，通常指早上吃的一餐。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜breakfast",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
           "id": "A",
           "text": "dinner",
           "correct": false,
-          "reason": "選項 dinner 的字義是dinner 是「晚餐」，不是題目所問的「早餐」；應選能對應該中文意思的單字。"
+          "reason": "dinner 指傍晚或晚上吃的「晚餐」，不是早上的「早餐」breakfast。"
         },
         {
           "id": "B",
@@ -143,14 +126,19 @@
           "id": "C",
           "text": "dessert",
           "correct": false,
-          "reason": "選項 dessert 的字義是dessert 是「甜點」，不是題目所問的「早餐」；應選能對應該中文意思的單字。"
+          "reason": "dessert 指餐後享用的「甜點」，不是三餐中的「早餐」。"
         },
         {
           "id": "D",
           "text": "lunch",
           "correct": false,
-          "reason": "選項 lunch 的字義是lunch 是「午餐」，不是題目所問的「早餐」；應選能對應該中文意思的單字。"
+          "reason": "lunch 指中午吃的「午餐」，與「早餐」的用餐時段不同。"
         }
+      ],
+      "focusTerms": [
+        "breakfast",
+        "早餐",
+        "早上吃的一餐"
       ]
     }
   },
@@ -224,62 +212,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-word",
+      "title": "Which food is commonly eaten for breakfast?",
       "concept": "早餐字彙",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which food is commonly eaten for breakfast?",
+          "title": "讀題與線索",
+          "narration": "四個單字裡只有一項是「可以吃進肚子的食物（烤麵包片）」，其餘是文具與交通工具。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which food is commonly eaten for breakfast?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "早餐字彙 · 找出推理依據",
           "narration": "toast 是吐司，常見於早餐餐點。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "早餐字彙",
               "text": "toast 是吐司，常見於早餐餐點。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：B｜toast。toast 是吐司，常見於早餐餐點。",
+          "title": "核對答案",
+          "narration": "B｜toast",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜toast",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "toast 是吐司，常見於早餐餐點。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜toast",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -306,6 +277,10 @@
           "correct": false,
           "reason": "motorcycle 是「機車」，是交通工具，不是早餐食物。"
         }
+      ],
+      "focusTerms": [
+        "toast",
+        "吐司"
       ]
     }
   },
@@ -350,9 +325,9 @@
       ],
       "whyCorrect": "juice 是果汁，orange juice 是柳橙汁。",
       "wrongOptionsReason": {
-        "A": "cheese 是「起司」，不是「果汁」；juice 才是果汁，cheese 是固體乳製品。",
-        "B": "chicken 是「雞肉／雞」，不是飲品果汁；juice 指液態果汁。",
-        "D": "選項 rice 的字義是rice 是「米飯」，不是題目所問的「果汁」；應選能對應該中文意思的單字。"
+        "A": "cheese 的意思是「起司、乳酪」，屬於固體乳製品，不是「果汁」juice。",
+        "B": "chicken 的意思是「雞肉、雞」，不是飲品「果汁」。",
+        "D": "rice 的意思是「米飯」，屬於主食而非「果汁」juice。"
       },
       "similarQuestion": {
         "prompt": "What is the English word for「蛋餅／鬆餅以外的三明治」——「三明治」？",
@@ -380,74 +355,57 @@
     },
     "learningAnimation": {
       "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "title": "Which word means「果汁」？",
       "concept": "早餐字彙",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "Which word means「果汁」？",
+          "title": "讀題與線索",
+          "narration": "起司、雞肉、米飯之中，哪一個字代表用水果榨出來的飲料？",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "Which word means「果汁」？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "早餐字彙 · 找出推理依據",
           "narration": "juice 是果汁，orange juice 是柳橙汁。",
           "nodes": [
             {
-              "label": "字義依據",
+              "label": "早餐字彙",
               "text": "juice 是果汁，orange juice 是柳橙汁。",
               "tone": "purple"
-            },
-            {
-              "label": "字母／拼字焦點",
-              "text": "早餐字彙",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：C｜juice。juice 是果汁，orange juice 是柳橙汁。",
+          "title": "核對答案",
+          "narration": "C｜juice",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜juice",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "juice 是果汁，orange juice 是柳橙汁。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜juice",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
           "id": "A",
           "text": "cheese",
           "correct": false,
-          "reason": "cheese 是「起司」，不是「果汁」；juice 才是果汁，cheese 是固體乳製品。"
+          "reason": "cheese 的意思是「起司、乳酪」，屬於固體乳製品，不是「果汁」juice。"
         },
         {
           "id": "B",
           "text": "chicken",
           "correct": false,
-          "reason": "chicken 是「雞肉／雞」，不是飲品果汁；juice 指液態果汁。"
+          "reason": "chicken 的意思是「雞肉、雞」，不是飲品「果汁」。"
         },
         {
           "id": "C",
@@ -459,8 +417,12 @@
           "id": "D",
           "text": "rice",
           "correct": false,
-          "reason": "選項 rice 的字義是rice 是「米飯」，不是題目所問的「果汁」；應選能對應該中文意思的單字。"
+          "reason": "rice 的意思是「米飯」，屬於主食而非「果汁」juice。"
         }
+      ],
+      "focusTerms": [
+        "juice 是果汁",
+        "orange juice 是柳橙汁"
       ]
     }
   },
@@ -536,61 +498,44 @@
     "audioText": "milk, bread, egg, apple",
     "learningAnimation": {
       "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "title": "Which item is a drink?",
       "concept": "早餐字彙",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "Which item is a drink?",
+          "title": "讀題與線索",
+          "narration": "題目問哪一項是可以「喝的飲品（drink）」。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "Which item is a drink?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "早餐字彙 · 找出推理依據",
           "narration": "milk 是飲品；bread、egg、apple 是食物。",
           "nodes": [
             {
-              "label": "字義依據",
+              "label": "早餐字彙",
               "text": "milk 是飲品；bread、egg、apple 是食物。",
               "tone": "purple"
-            },
-            {
-              "label": "字母／拼字焦點",
-              "text": "早餐字彙",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：A｜milk。milk 是飲品；bread、egg、apple 是食物。",
+          "title": "核對答案",
+          "narration": "A｜milk",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜milk",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "milk 是飲品；bread、egg、apple 是食物。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜milk",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "milk, bread, egg, apple",
       "optionReview": [
         {
@@ -617,6 +562,10 @@
           "correct": false,
           "reason": "apple 是水果「蘋果」，不是飲料；milk 是飲品。"
         }
+      ],
+      "focusTerms": [
+        "milk 是飲品",
+        "bread、egg、apple 是食物"
       ]
     }
   },
@@ -661,9 +610,9 @@
       ],
       "whyCorrect": "What would you like for breakfast? 是詢問早餐想吃什麼的禮貌句型。",
       "wrongOptionsReason": {
-        "B": "選項「Where do you breakfast?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "C": "選項「How many breakfast are you?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "D": "選項「How old is your breakfast?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+        "B": "Where 是詢問地點，且 breakfast 是名詞不能直接當一般動詞用，整句文法不成立。",
+        "C": "How many breakfast are you? 語意變成「你是幾個早餐」，既不合文法也無法詢問餐點偏好。",
+        "D": "How old 用來詢問年齡，拿來問「你的早餐幾歲」在語意上完全不合理。"
       },
       "similarQuestion": {
         "prompt": "Which question politely asks someone what they want to eat in the evening?",
@@ -691,62 +640,45 @@
     },
     "audioText": "Which question asks politely about breakfast preference?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-sentence",
+      "title": "Which question asks politely about breakfast preference?",
       "concept": "Would like 句型",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which question asks politely about breakfast preference?",
+          "title": "讀題與線索",
+          "narration": "回想詢問他人三餐想點什麼的禮貌標準問句結構：「What would you like for + 三餐？」",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which question asks politely about breakfast preference?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "Would like 句型 · 找出推理依據",
           "narration": "What would you like for breakfast? 是詢問早餐想吃什麼的禮貌句型。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "Would like 句型",
               "text": "What would you like for breakfast? 是詢問早餐想吃什麼的禮貌句型。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜What would you like for breakfast?。What would you like for breakfast? 是詢問早餐想吃什麼的禮貌句型。",
+          "title": "核對答案",
+          "narration": "A｜What would you like for breakfast?",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜What would you like for breakfast?",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "What would you like for breakfast? 是詢問早餐想吃什麼的禮貌句型。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜What would you like for breakfast?",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Which question asks politely about breakfast preference?",
       "optionReview": [
         {
@@ -759,20 +691,24 @@
           "id": "B",
           "text": "Where do you breakfast?",
           "correct": false,
-          "reason": "選項「Where do you breakfast?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "Where 是詢問地點，且 breakfast 是名詞不能直接當一般動詞用，整句文法不成立。"
         },
         {
           "id": "C",
           "text": "How many breakfast are you?",
           "correct": false,
-          "reason": "選項「How many breakfast are you?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "How many breakfast are you? 語意變成「你是幾個早餐」，既不合文法也無法詢問餐點偏好。"
         },
         {
           "id": "D",
           "text": "How old is your breakfast?",
           "correct": false,
-          "reason": "選項「How old is your breakfast?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "How old 用來詢問年齡，拿來問「你的早餐幾歲」在語意上完全不合理。"
         }
+      ],
+      "focusTerms": [
+        "What would you like for breakfast?",
+        "詢問早餐想吃什麼"
       ]
     }
   },
@@ -817,9 +753,9 @@
       ],
       "whyCorrect": "I would like＋食物＋please，能禮貌表達想要的餐點。",
       "wrongOptionsReason": {
-        "A": "選項「I would likes toast.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "B": "選項「I like to breakfast toasting.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "C": "選項「I am toast, please.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+        "A": "助動詞 would 後面必須接原形動詞 like，不能加 s 寫成 would likes。",
+        "B": "breakfast 是名詞不能放在不定詞 to 後當動詞，後面再接 toasting 也造成句構混亂。",
+        "C": "I am toast 的意思是「我是吐司」，把 be 動詞誤當成點餐動詞，應說 I would like toast。"
       },
       "similarQuestion": {
         "prompt": "A: “What would you like for lunch?” Which polite response works best?",
@@ -847,86 +783,64 @@
     },
     "audioText": "What would you like for breakfast?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-sentence",
+      "title": "Which answer is correct for “What would you like for breakfast?”",
       "concept": "Would like 句型",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which answer is correct for “What would you like for breakfast?”",
+          "title": "讀題與線索",
+          "narration": "用 would like 回答點餐時，助動詞 would 後接動詞原形 like（不能加 s），最後加上 please。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which answer is correct for “What would you like for breakfast?”",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "What would you like for breakfast?",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "Would like 句型 · 找出推理依據",
           "narration": "I would like＋食物＋please，能禮貌表達想要的餐點。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "Would like 句型",
               "text": "I would like＋食物＋please，能禮貌表達想要的餐點。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：D｜I would like toast, please.。I would like＋食物＋please，能禮貌表達想要的餐點。",
+          "title": "核對答案",
+          "narration": "D｜I would like toast, please.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜I would like toast, please.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "I would like＋食物＋please，能禮貌表達想要的餐點。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜I would like toast, please.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "What would you like for breakfast?",
       "optionReview": [
         {
           "id": "A",
           "text": "I would likes toast.",
           "correct": false,
-          "reason": "選項「I would likes toast.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "助動詞 would 後面必須接原形動詞 like，不能加 s 寫成 would likes。"
         },
         {
           "id": "B",
           "text": "I like to breakfast toasting.",
           "correct": false,
-          "reason": "選項「I like to breakfast toasting.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "breakfast 是名詞不能放在不定詞 to 後當動詞，後面再接 toasting 也造成句構混亂。"
         },
         {
           "id": "C",
           "text": "I am toast, please.",
           "correct": false,
-          "reason": "選項「I am toast, please.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "I am toast 的意思是「我是吐司」，把 be 動詞誤當成點餐動詞，應說 I would like toast。"
         },
         {
           "id": "D",
@@ -934,6 +848,10 @@
           "correct": true,
           "reason": "I would like＋食物＋please，能禮貌表達想要的餐點。"
         }
+      ],
+      "focusTerms": [
+        "I would like＋食物＋please",
+        "禮貌表達想要的餐點"
       ]
     }
   },
@@ -978,9 +896,9 @@
       ],
       "whyCorrect": "I’d 是 I would 的縮寫，因此 I’d like = I would like。",
       "wrongOptionsReason": {
-        "A": "選項「I likes」不是 I would like 的縮寫；I would 的縮寫是 I’d，因此完整句型應為「Id like」。",
-        "C": "選項「Im like」不是 I would like 的縮寫；I would 的縮寫是 I’d，因此完整句型應為「Id like」。",
-        "D": "選項「Ill like」不是 I would like 的縮寫；I would 的縮寫是 I’d，因此完整句型應為「Id like」。"
+        "A": "I likes 既沒有縮寫撇號，主詞 I 也不能搭配第三人稱單數動詞 likes。",
+        "C": "I’m 是 I am 的縮寫，I’m like 並不等於 I would like（應縮寫為 I’d like）。",
+        "D": "I’ll 是 I will 的縮寫，代表未來助動詞 will，不是 I would 的縮寫 I’d。"
       },
       "similarQuestion": {
         "prompt": "What does the contraction “We’d like” stand for?",
@@ -1008,74 +926,52 @@
     },
     "audioText": "What is the contraction of I would like?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-sentence",
+      "title": "What is the contraction of “I would like”?",
       "concept": "縮寫辨識",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "What is the contraction of “I would like”?",
+          "title": "讀題與線索",
+          "narration": "「I would」合起來念時常會把 woul 省略縮寫，在 I 右上角加一撇寫成哪兩個字母？",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "What is the contraction of “I would like”?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "What is the contraction of I would like?",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "縮寫辨識 · 找出推理依據",
           "narration": "I’d 是 I would 的縮寫，因此 I’d like = I would like。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "縮寫辨識",
               "text": "I’d 是 I would 的縮寫，因此 I’d like = I would like。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：B｜I’d like。I’d 是 I would 的縮寫，因此 I’d like = I would like。",
+          "title": "核對答案",
+          "narration": "B｜I’d like",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜I’d like",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "I’d 是 I would 的縮寫，因此 I’d like = I would like。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜I’d like",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "What is the contraction of I would like?",
       "optionReview": [
         {
           "id": "A",
           "text": "I likes",
           "correct": false,
-          "reason": "選項「I likes」不是 I would like 的縮寫；I would 的縮寫是 I’d，因此完整句型應為「Id like」。"
+          "reason": "I likes 既沒有縮寫撇號，主詞 I 也不能搭配第三人稱單數動詞 likes。"
         },
         {
           "id": "B",
@@ -1087,14 +983,18 @@
           "id": "C",
           "text": "I’m like",
           "correct": false,
-          "reason": "選項「Im like」不是 I would like 的縮寫；I would 的縮寫是 I’d，因此完整句型應為「Id like」。"
+          "reason": "I’m 是 I am 的縮寫，I’m like 並不等於 I would like（應縮寫為 I’d like）。"
         },
         {
           "id": "D",
           "text": "I’ll like",
           "correct": false,
-          "reason": "選項「Ill like」不是 I would like 的縮寫；I would 的縮寫是 I’d，因此完整句型應為「Id like」。"
+          "reason": "I’ll 是 I will 的縮寫，代表未來助動詞 will，不是 I would 的縮寫 I’d。"
         }
+      ],
+      "focusTerms": [
+        "I’d 是 I would 的縮寫",
+        "I’d like = I would like"
       ]
     }
   },
@@ -1139,9 +1039,9 @@
       ],
       "whyCorrect": "Yes, please. 是接受邀請時常用的禮貌回答。",
       "wrongOptionsReason": {
-        "B": "選項「Please, no.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "C": "選項「No, I am not.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "D": "選項「Yes, I do milk.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+        "B": "題目要求「肯定接受（positive）」的禮貌回答，Please, no. 帶有拒絕語意且語序不自然。",
+        "C": "No, I am not. 既是否定回答，又誤用 am 回應 Would you like 開頭的邀請句。",
+        "D": "Yes, I do milk. 把名詞 milk 誤當動詞且用錯助動詞 do；接受餐點直接說 Yes, please. 最自然。"
       },
       "similarQuestion": {
         "prompt": "Someone offers you warm soup: “Would you like some soup?” How do you accept politely?",
@@ -1169,62 +1069,45 @@
     },
     "audioText": "Would you like some milk?",
     "learningAnimation": {
-      "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "scene": "english-dialogue",
+      "title": "If someone asks “Would you like some milk?”, which is a polite positive answer?",
       "concept": "禮貌回答",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "If someone asks “Would you like some milk?”, which is a polite positive answer?",
+          "title": "讀題與線索",
+          "narration": "接受別人熱情提供牛奶時，最親切有禮的簡短肯定答句會搭配哪兩個字？",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "If someone asks “Would you like some milk?”, which is a polite positive answer?",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "禮貌回答",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "禮貌回答 · 找出推理依據",
           "narration": "Yes, please. 是接受邀請時常用的禮貌回答。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "禮貌回答",
               "text": "Yes, please. 是接受邀請時常用的禮貌回答。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：A｜Yes, please.。Yes, please. 是接受邀請時常用的禮貌回答。",
+          "title": "核對答案",
+          "narration": "A｜Yes, please.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜Yes, please.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "Yes, please. 是接受邀請時常用的禮貌回答。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜Yes, please.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Would you like some milk?",
       "optionReview": [
         {
@@ -1237,20 +1120,24 @@
           "id": "B",
           "text": "Please, no.",
           "correct": false,
-          "reason": "選項「Please, no.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "題目要求「肯定接受（positive）」的禮貌回答，Please, no. 帶有拒絕語意且語序不自然。"
         },
         {
           "id": "C",
           "text": "No, I am not.",
           "correct": false,
-          "reason": "選項「No, I am not.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "No, I am not. 既是否定回答，又誤用 am 回應 Would you like 開頭的邀請句。"
         },
         {
           "id": "D",
           "text": "Yes, I do milk.",
           "correct": false,
-          "reason": "選項「Yes, I do milk.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "Yes, I do milk. 把名詞 milk 誤當動詞且用錯助動詞 do；接受餐點直接說 Yes, please. 最自然。"
         }
+      ],
+      "focusTerms": [
+        "Yes, please.",
+        "接受邀請"
       ]
     }
   },
@@ -1295,9 +1182,9 @@
       ],
       "whyCorrect": "No, thank you. 是婉拒時常用的禮貌表達。",
       "wrongOptionsReason": {
-        "A": "選項「No, please.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "C": "選項「Not like.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "D": "選項「I am no tea.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+        "A": "英文習慣用 Yes, please. 表達接受，婉拒時應搭配感謝說 No, thank you.，不說 No, please.。",
+        "C": "Not like. 缺少主詞與助動詞，既不完整也不禮貌，無法作為合宜的婉拒回應。",
+        "D": "I am no tea. 字面變成「我不是茶」，句意荒謬，無法表達「我不想喝茶」。"
       },
       "similarQuestion": {
         "prompt": "You are already full, and someone offers cake. How do you decline politely?",
@@ -1325,69 +1212,52 @@
     },
     "audioText": "Would you like some tea?",
     "learningAnimation": {
-      "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "scene": "english-dialogue",
+      "title": "If you do not want tea, which answer is polite?",
       "concept": "禮貌回答",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "If you do not want tea, which answer is polite?",
+          "title": "讀題與線索",
+          "narration": "禮貌婉拒別人提供的茶飲時，用否定詞開頭再加上表達感謝的詞語。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "If you do not want tea, which answer is polite?",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "禮貌回答",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "禮貌回答 · 找出推理依據",
           "narration": "No, thank you. 是婉拒時常用的禮貌表達。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "禮貌回答",
               "text": "No, thank you. 是婉拒時常用的禮貌表達。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：B｜No, thank you.。No, thank you. 是婉拒時常用的禮貌表達。",
+          "title": "核對答案",
+          "narration": "B｜No, thank you.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜No, thank you.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "No, thank you. 是婉拒時常用的禮貌表達。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜No, thank you.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Would you like some tea?",
       "optionReview": [
         {
           "id": "A",
           "text": "No, please.",
           "correct": false,
-          "reason": "選項「No, please.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "英文習慣用 Yes, please. 表達接受，婉拒時應搭配感謝說 No, thank you.，不說 No, please.。"
         },
         {
           "id": "B",
@@ -1399,14 +1269,18 @@
           "id": "C",
           "text": "Not like.",
           "correct": false,
-          "reason": "選項「Not like.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "Not like. 缺少主詞與助動詞，既不完整也不禮貌，無法作為合宜的婉拒回應。"
         },
         {
           "id": "D",
           "text": "I am no tea.",
           "correct": false,
-          "reason": "選項「I am no tea.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "I am no tea. 字面變成「我不是茶」，句意荒謬，無法表達「我不想喝茶」。"
         }
+      ],
+      "focusTerms": [
+        "No, thank you.",
+        "婉拒"
       ]
     }
   },
@@ -1449,11 +1323,11 @@
         "Would you like…? 是禮貌詢問意願的句型。",
         "egg 前有 an，表示一顆蛋，因此正確問句是 Would you like an egg?"
       ],
-      "whyCorrect": "B 使用 Would you like…? 詢問對方是否想要一顆蛋，符合題目要求。",
+      "whyCorrect": "問句使用 Would you like…? 詢問對方是否想要一顆蛋，符合題目要求。",
       "wrongOptionsReason": {
-        "A": "選項「I would like an egg.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "C": "選項「I am like an egg.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "D": "選項「How many egg do you need?」在 How many 後使用單數可數名詞；數量大於一時應使用複數形式，例如 eggs 或 apples。"
+        "A": "I would like an egg. 是陳述「自己想要一顆蛋」，不是詢問對方是否想要的疑問句。",
+        "C": "I am like an egg. 意思是「我像一顆蛋」，既非疑問句也完全偏離提供餐點的情境。",
+        "D": "How many 後面應接複數名詞 eggs，且這句在問需要幾顆，沒有使用題目指定的 would like。"
       },
       "similarQuestion": {
         "prompt": "Which question politely asks your friend if they want some milk?",
@@ -1481,93 +1355,85 @@
     },
     "audioText": "Which sentence politely uses would like to ask for one egg?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-sentence",
+      "title": "Which question politely uses “would like” to ask someone if they want one egg?",
       "concept": "句型應用",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which question politely uses “would like” to ask someone if they want one egg?",
+          "title": "讀題與線索",
+          "narration": "問別人「想不想要」時，句子要以 Would you like…? 開頭。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which question politely uses “would like” to ask someone if they want one egg?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "Which sentence politely uses would like to ask for one egg?",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
-          "narration": "egg 前有 an，表示一顆蛋，因此正確問句是 Would you like an egg?",
+          "title": "句型應用 · 找出推理依據",
+          "narration": "問句使用 Would you like…? 詢問對方是否想要一顆蛋，符合題目要求。",
           "nodes": [
             {
-              "label": "關鍵資訊",
-              "text": "egg 前有 an，表示一顆蛋，因此正確問句是 Would you like an egg?",
+              "label": "推理 1",
+              "text": "先判斷句子的功能：題目要「詢問對方」，不是表達自己想要。",
               "tone": "purple"
             },
             {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "Would you like…? 是禮貌詢問意願的句型。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "egg 前有 an，表示一顆蛋，因此正確問句是 Would you like an egg?",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：B｜Would you like an egg?。B 使用 Would you like…? 詢問對方是否想要一顆蛋，符合題目要求。",
+          "title": "核對答案",
+          "narration": "B｜Would you like an egg?",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜Would you like an egg?",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "B 使用 Would you like…? 詢問對方是否想要一顆蛋，符合題目要求。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜Would you like an egg?",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Which sentence politely uses would like to ask for one egg?",
       "optionReview": [
         {
           "id": "A",
           "text": "I would like an egg.",
           "correct": false,
-          "reason": "選項「I would like an egg.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "I would like an egg. 是陳述「自己想要一顆蛋」，不是詢問對方是否想要的疑問句。"
         },
         {
           "id": "B",
           "text": "Would you like an egg?",
           "correct": true,
-          "reason": "B 使用 Would you like…? 詢問對方是否想要一顆蛋，符合題目要求。"
+          "reason": "問句使用 Would you like…? 詢問對方是否想要一顆蛋，符合題目要求。"
         },
         {
           "id": "C",
           "text": "I am like an egg.",
           "correct": false,
-          "reason": "選項「I am like an egg.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "I am like an egg. 意思是「我像一顆蛋」，既非疑問句也完全偏離提供餐點的情境。"
         },
         {
           "id": "D",
           "text": "How many egg do you need?",
           "correct": false,
-          "reason": "選項「How many egg do you need?」在 How many 後使用單數可數名詞；數量大於一時應使用複數形式，例如 eggs 或 apples。"
+          "reason": "How many 後面應接複數名詞 eggs，且這句在問需要幾顆，沒有使用題目指定的 would like。"
         }
+      ],
+      "focusTerms": [
+        "Would you like…?",
+        "詢問對方是否想要一顆蛋"
       ]
     }
   },
@@ -1641,62 +1507,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "Which sentence means「我早餐想吃麵包和喝牛奶」？",
       "concept": "早餐表達",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which sentence means「我早餐想吃麵包和喝牛奶」？",
+          "title": "讀題與線索",
+          "narration": "注意「麵包和牛奶」作餐點品項時皆維持不可數原形，且最後接「for + 早餐」表示目的餐別。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which sentence means「我早餐想吃麵包和喝牛奶」？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "早餐表達 · 找出推理依據",
           "narration": "I’d like bread and milk for breakfast，語序自然且意思正確。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "早餐表達",
               "text": "I’d like bread and milk for breakfast，語序自然且意思正確。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：D｜I’d like bread and milk for breakfast.。I’d like bread and milk for breakfast，語序自然且意思正確。",
+          "title": "核對答案",
+          "narration": "D｜I’d like bread and milk for breakfast.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜I’d like bread and milk for breakfast.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "I’d like bread and milk for breakfast，語序自然且意思正確。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜I’d like bread and milk for breakfast.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1723,6 +1572,9 @@
           "correct": true,
           "reason": "I’d like bread and milk for breakfast，語序自然且意思正確。"
         }
+      ],
+      "focusTerms": [
+        "I’d like bread and milk for breakfast"
       ]
     }
   },
@@ -1767,9 +1619,9 @@
       ],
       "whyCorrect": "問題在問早餐想吃什麼，因此用食物名稱回答最合適。",
       "wrongOptionsReason": {
-        "B": "選項「I am twelve years old.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "C": "選項「The school is big.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "D": "選項「It is seven oclock.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+        "B": "I am twelve years old. 是在回答年齡，對應的問句是 How old are you?，答非所問。",
+        "C": "The school is big. 是在描述學校很大，與早餐想吃什麼毫無關聯。",
+        "D": "It is seven o’clock. 是在報時（現在七點），應回答 What time is it? 而非早餐內容。"
       },
       "similarQuestion": {
         "prompt": "Waiter: “What would you like for lunch?” Guest: “___”",
@@ -1798,66 +1650,44 @@
     "audioText": "What would you like for breakfast?",
     "learningAnimation": {
       "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "title": "A: “What would you like for breakfast?” B: “___” Which reply fits best?",
       "concept": "對話情境",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "A: “What would you like for breakfast?” B: “___” Which reply fits best?",
+          "title": "讀題與線索",
+          "narration": "對方在問「你早餐想吃什麼」，挑選有具體回答出早餐食物的句子。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "A: “What would you like for breakfast?” B: “___” Which reply fits best?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "What would you like for breakfast?",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "對話情境 · 找出推理依據",
           "narration": "問題在問早餐想吃什麼，因此用食物名稱回答最合適。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "對話情境",
               "text": "問題在問早餐想吃什麼，因此用食物名稱回答最合適。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜I’d like an egg sandwich.。問題在問早餐想吃什麼，因此用食物名稱回答最合適。",
+          "title": "核對答案",
+          "narration": "A｜I’d like an egg sandwich.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜I’d like an egg sandwich.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "問題在問早餐想吃什麼，因此用食物名稱回答最合適。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜I’d like an egg sandwich.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "What would you like for breakfast?",
       "optionReview": [
         {
@@ -1870,20 +1700,24 @@
           "id": "B",
           "text": "I am twelve years old.",
           "correct": false,
-          "reason": "選項「I am twelve years old.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "I am twelve years old. 是在回答年齡，對應的問句是 How old are you?，答非所問。"
         },
         {
           "id": "C",
           "text": "The school is big.",
           "correct": false,
-          "reason": "選項「The school is big.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "The school is big. 是在描述學校很大，與早餐想吃什麼毫無關聯。"
         },
         {
           "id": "D",
           "text": "It is seven o’clock.",
           "correct": false,
-          "reason": "選項「It is seven oclock.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "It is seven o’clock. 是在報時（現在七點），應回答 What time is it? 而非早餐內容。"
         }
+      ],
+      "focusTerms": [
+        "早餐想吃什麼",
+        "食物名稱"
       ]
     }
   },
@@ -1959,61 +1793,44 @@
     "audioText": "Which phrase is correct for one egg?",
     "learningAnimation": {
       "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "title": "Which phrase is correct for one egg?",
       "concept": "名詞搭配",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "Which phrase is correct for one egg?",
+          "title": "讀題與線索",
+          "narration": "不可數液體（milk）不能用 a；複數（eggs/breads）也不能加冠詞，只看單數可數母音開頭名詞。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "Which phrase is correct for one egg?",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "名詞搭配",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "名詞搭配 · 找出推理依據",
           "narration": "egg 是可數單數名詞，以母音音素開頭，前面用 an。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "名詞搭配",
               "text": "egg 是可數單數名詞，以母音音素開頭，前面用 an。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：A｜an egg。egg 是可數單數名詞，以母音音素開頭，前面用 an。",
+          "title": "核對答案",
+          "narration": "A｜an egg",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜an egg",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "egg 是可數單數名詞，以母音音素開頭，前面用 an。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜an egg",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Which phrase is correct for one egg?",
       "optionReview": [
         {
@@ -2040,6 +1857,11 @@
           "correct": false,
           "reason": "bread 是固體麵包，不是飲料；milk 是可飲用的牛奶。"
         }
+      ],
+      "focusTerms": [
+        "可數單數名詞",
+        "母音音素開頭",
+        "用 an"
       ]
     }
   },
@@ -2084,9 +1906,9 @@
       ],
       "whyCorrect": "Yes, please. 表示禮貌接受對方提供的果汁。",
       "wrongOptionsReason": {
-        "B": "選項「B 問果汁價格」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "C": "選項「B 拒絕果汁」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "D": "選項「B 不知道果汁是什麼」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+        "B": "詢問價格會說 How much is it?；回答 Yes, please. 是直接接受對方提供的柳橙汁。",
+        "C": "若是拒絕果汁應回答 No, thank you.，說 Yes, please. 代表樂意接受。",
+        "D": "Yes, please. 是明確且有禮貌地答應要喝，並非聽不懂或不知道果汁是什麼。"
       },
       "similarQuestion": {
         "prompt": "Waiter: “Would you like some water?” Boy: “No, thank you.” What does the boy mean?",
@@ -2114,62 +1936,45 @@
     },
     "audioText": "Would you like some orange juice? Yes, please.",
     "learningAnimation": {
-      "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "scene": "english-dialogue",
+      "title": "A: “Would you like some orange juice?” B: “Yes, please.” What does B mean?",
       "concept": "對話理解",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "A: “Would you like some orange juice?” B: “Yes, please.” What does B mean?",
+          "title": "讀題與線索",
+          "narration": "當別人問「想不想喝點柳橙汁」而你回答 “Yes, please.” 時，是同意喝還是拒絕？",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "A: “Would you like some orange juice?” B: “Yes, please.” What does B mean?",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "對話理解",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "對話理解 · 找出推理依據",
           "narration": "Yes, please. 表示禮貌接受對方提供的果汁。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "對話理解",
               "text": "Yes, please. 表示禮貌接受對方提供的果汁。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：A｜B 接受果汁。Yes, please. 表示禮貌接受對方提供的果汁。",
+          "title": "核對答案",
+          "narration": "A｜B 接受果汁",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜B 接受果汁",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "Yes, please. 表示禮貌接受對方提供的果汁。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜B 接受果汁",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Would you like some orange juice? Yes, please.",
       "optionReview": [
         {
@@ -2182,20 +1987,24 @@
           "id": "B",
           "text": "B 問果汁價格",
           "correct": false,
-          "reason": "選項「B 問果汁價格」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "詢問價格會說 How much is it?；回答 Yes, please. 是直接接受對方提供的柳橙汁。"
         },
         {
           "id": "C",
           "text": "B 拒絕果汁",
           "correct": false,
-          "reason": "選項「B 拒絕果汁」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "若是拒絕果汁應回答 No, thank you.，說 Yes, please. 代表樂意接受。"
         },
         {
           "id": "D",
           "text": "B 不知道果汁是什麼",
           "correct": false,
-          "reason": "選項「B 不知道果汁是什麼」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "Yes, please. 是明確且有禮貌地答應要喝，並非聽不懂或不知道果汁是什麼。"
         }
+      ],
+      "focusTerms": [
+        "Yes, please.",
+        "禮貌接受"
       ]
     }
   },
@@ -2239,9 +2048,9 @@
       ],
       "whyCorrect": "用 What would you like for + 餐別（breakfast/lunch/dinner）最自然且有禮貌。",
       "wrongOptionsReason": {
-        "A": "選項「Lunch! Hurry!」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "B": "選項「Give me your lunch now.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "D": "選項「How many lunch are you?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+        "A": "Lunch! Hurry! 只是急促催促「午餐！快點！」，語氣命令且完全沒有詢問朋友想吃什麼。",
+        "B": "Give me your lunch now. 意思是「現在把你的午餐給我」，屬於無禮索討而非詢問餐點意願。",
+        "D": "How many lunch are you? 文法與語意皆不通，詢問午餐想吃什麼應用 What would you like for lunch?。"
       },
       "similarQuestion": {
         "prompt": "Which sentence is the most polite way to ask what your classmate wants for dinner?",
@@ -2269,75 +2078,63 @@
     },
     "audioText": "It is noon. Which expression politely asks your friend what they want for lunch?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "It is noon. Which expression politely asks your friend what they want for lunch?",
       "concept": "語用比較",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "It is noon. Which expression politely asks your friend what they want for lunch?",
+          "title": "讀題與線索",
+          "narration": "課本用「What would you like for + 三餐名詞？」來禮貌詢問別人想吃哪一餐。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "It is noon. Which expression politely asks your friend what they want for lunch?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "語用比較 · 找出推理依據",
           "narration": "用 What would you like for + 餐別（breakfast/lunch/dinner）最自然且有禮貌。",
           "nodes": [
             {
-              "label": "關鍵資訊",
-              "text": "用 What would you like for + 餐別（breakfast/lunch/dinner）最自然且有禮貌。",
+              "label": "推理 1",
+              "text": "中午吃的餐點是 lunch，介系詞搭配 for（for lunch）。",
               "tone": "purple"
             },
             {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "用 would like 構成禮貌問句：What would you like for lunch?。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：C｜What would you like for lunch?。用 What would you like for + 餐別（breakfast/lunch/dinner）最自然且有禮貌。",
+          "title": "核對答案",
+          "narration": "C｜What would you like for lunch?",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜What would you like for lunch?",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "用 What would you like for + 餐別（breakfast/lunch/dinner）最自然且有禮貌。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜What would you like for lunch?",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "It is noon. Which expression politely asks your friend what they want for lunch?",
       "optionReview": [
         {
           "id": "A",
           "text": "Lunch! Hurry!",
           "correct": false,
-          "reason": "選項「Lunch! Hurry!」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "Lunch! Hurry! 只是急促催促「午餐！快點！」，語氣命令且完全沒有詢問朋友想吃什麼。"
         },
         {
           "id": "B",
           "text": "Give me your lunch now.",
           "correct": false,
-          "reason": "選項「Give me your lunch now.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "Give me your lunch now. 意思是「現在把你的午餐給我」，屬於無禮索討而非詢問餐點意願。"
         },
         {
           "id": "C",
@@ -2349,8 +2146,12 @@
           "id": "D",
           "text": "How many lunch are you?",
           "correct": false,
-          "reason": "選項「How many lunch are you?」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "How many lunch are you? 文法與語意皆不通，詢問午餐想吃什麼應用 What would you like for lunch?。"
         }
+      ],
+      "focusTerms": [
+        "What would you like for",
+        "餐別"
       ]
     }
   },
@@ -2426,66 +2227,44 @@
     "audioText": "What would you like? I’d like toast, please. Thank you.",
     "learningAnimation": {
       "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "title": "Choose the correct order of a breakfast conversation.",
       "concept": "綜合對話",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Choose the correct order of a breakfast conversation.",
+          "title": "讀題與線索",
+          "narration": "想像真實早餐店點餐流程：店員先禮貌詢問需求→顧客點出想要的餐點→最後互道謝謝。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Choose the correct order of a breakfast conversation.",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "What would you like? I’d like toast, please. Thank you.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合對話 · 找出推理依據",
           "narration": "先詢問需求，再由顧客點餐，最後以禮貌語句回應，符合一般對話流程。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "綜合對話",
               "text": "先詢問需求，再由顧客點餐，最後以禮貌語句回應，符合一般對話流程。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：C｜Ask what the customer would like → customer orders → say thank you。先詢問需求，再由顧客點餐，最後以禮貌語句回應，符合一般對話流程。",
+          "title": "核對答案",
+          "narration": "C｜Ask what the customer would like → customer orders → say thank you",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜Ask what the customer would like → customer orders → say thank you",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "先詢問需求，再由顧客點餐，最後以禮貌語句回應，符合一般對話流程。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜Ask what the customer would like → customer orders → say thank you",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "What would you like? I’d like toast, please. Thank you.",
       "optionReview": [
         {
@@ -2512,6 +2291,11 @@
           "correct": false,
           "reason": "先道別再問顧客想要什麼，對話順序顛倒；應先詢問需求、讓顧客點餐，最後致謝或道別。"
         }
+      ],
+      "focusTerms": [
+        "詢問需求",
+        "顧客點餐",
+        "禮貌語句回應"
       ]
     }
   },
@@ -2586,62 +2370,45 @@
     },
     "audioText": "You want pancakes but not coffee. Which response is best?",
     "learningAnimation": {
-      "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "scene": "english-reading",
+      "title": "You want pancakes but not coffee. Which response is best?",
       "concept": "綜合應用",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "You want pancakes but not coffee. Which response is best?",
+          "title": "讀題與線索",
+          "narration": "注意前半段表達想要鬆餅（would like 後接原形、pancakes 複數），後半段用 but 禮貌拒絕咖啡。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "You want pancakes but not coffee. Which response is best?",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "綜合應用",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "綜合應用 · 找出推理依據",
           "narration": "I’d like pancakes 表達想吃的餐點；no coffee, please 表達婉拒飲品。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "綜合應用",
               "text": "I’d like pancakes 表達想吃的餐點；no coffee, please 表達婉拒飲品。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：B｜I’d like pancakes, but no coffee, please.。I’d like pancakes 表達想吃的餐點；no coffee, please 表達婉拒飲品。",
+          "title": "核對答案",
+          "narration": "B｜I’d like pancakes, but no coffee, please.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜I’d like pancakes, but no coffee, please.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "I’d like pancakes 表達想吃的餐點；no coffee, please 表達婉拒飲品。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜I’d like pancakes, but no coffee, please.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "You want pancakes but not coffee. Which response is best?",
       "optionReview": [
         {
@@ -2668,6 +2435,10 @@
           "correct": false,
           "reason": "would 後面要接動詞原形 like，不可加 -s；而且題目要求拒絕咖啡，不能說 I would likes coffee。"
         }
+      ],
+      "focusTerms": [
+        "I’d like pancakes",
+        "no coffee, please"
       ]
     }
   },
@@ -2712,9 +2483,9 @@
       ],
       "whyCorrect": "B 先禮貌拒絕牛奶，再清楚表示想要 water。",
       "wrongOptionsReason": {
-        "B": "選項「coffee」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "C": "選項「orange juice」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "D": "選項「milk」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+        "B": "對話中完全沒有提到 coffee（咖啡），B 明確說的是 I’d like water.。",
+        "C": "對話裡並未出現 orange juice（柳橙汁），B 拒絕牛奶後改點的是水。",
+        "D": "A 雖然詢問要不要 milk，但 B 已回答 No, thank you. 婉拒了牛奶。"
       },
       "similarQuestion": {
         "prompt": "Mom: “Would you like some rice?” Leo: “No, thank you. I’d like bread.” What will Leo eat?",
@@ -2742,62 +2513,45 @@
     },
     "audioText": "Would you like some milk? No, thank you. I’d like water.",
     "learningAnimation": {
-      "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "scene": "english-dialogue",
+      "title": "A: “Would you like some milk?” B: “No, thank you. I’d like water.” What does B want?",
       "concept": "綜合推論",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "A: “Would you like some milk?” B: “No, thank you. I’d like water.” What does B want?",
+          "title": "讀題與線索",
+          "narration": "看懂對話裡的轉折：B 先用 “No, thank you.” 婉拒前面的選項，接著補上他真正想要的飲品。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "A: “Would you like some milk?” B: “No, thank you. I’d like water.” What does B want?",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "綜合推論",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "綜合推論 · 找出推理依據",
           "narration": "B 先禮貌拒絕牛奶，再清楚表示想要 water。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "綜合推論",
               "text": "B 先禮貌拒絕牛奶，再清楚表示想要 water。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：A｜water。B 先禮貌拒絕牛奶，再清楚表示想要 water。",
+          "title": "核對答案",
+          "narration": "A｜water",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜water",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "B 先禮貌拒絕牛奶，再清楚表示想要 water。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜water",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Would you like some milk? No, thank you. I’d like water.",
       "optionReview": [
         {
@@ -2810,20 +2564,24 @@
           "id": "B",
           "text": "coffee",
           "correct": false,
-          "reason": "選項「coffee」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "對話中完全沒有提到 coffee（咖啡），B 明確說的是 I’d like water.。"
         },
         {
           "id": "C",
           "text": "orange juice",
           "correct": false,
-          "reason": "選項「orange juice」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "對話裡並未出現 orange juice（柳橙汁），B 拒絕牛奶後改點的是水。"
         },
         {
           "id": "D",
           "text": "milk",
           "correct": false,
-          "reason": "選項「milk」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "A 雖然詢問要不要 milk，但 B 已回答 No, thank you. 婉拒了牛奶。"
         }
+      ],
+      "focusTerms": [
+        "禮貌拒絕牛奶",
+        "想要 water"
       ]
     }
   },
@@ -2898,67 +2656,45 @@
     },
     "audioText": "You are ordering breakfast for two people. One wants toast; the other wants eggs.",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "You are ordering breakfast for two people. One wants toast; the other wants eggs. Which sentence reports both choices?",
       "concept": "綜合應用",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "You are ordering breakfast for two people. One wants toast; the other wants eggs. Which sentence reports both choices?",
+          "title": "讀題與線索",
+          "narration": "注意「One ... and the other ...」皆搭原型助動詞結構 would like，不能在 like 後面多加 s 或隨便用 is/are。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "You are ordering breakfast for two people. One wants toast; the other wants eggs. Which sentence reports both choices?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "You are ordering breakfast for two people. One wants toast; the other wants eggs.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合應用 · 找出推理依據",
           "narration": "句子以 one…and the other…分別表達兩人的選擇，並正確使用 would like。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "綜合應用",
               "text": "句子以 one…and the other…分別表達兩人的選擇，並正確使用 would like。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：D｜One would like toast, and the other would like eggs.。句子以 one…and the other…分別表達兩人的選擇，並正確使用 would like。",
+          "title": "核對答案",
+          "narration": "D｜One would like toast, and the other would like eggs.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜One would like toast, and the other would like eggs.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "句子以 one…and the other…分別表達兩人的選擇，並正確使用 would like。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜One would like toast, and the other would like eggs.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "You are ordering breakfast for two people. One wants toast; the other wants eggs.",
       "optionReview": [
         {
@@ -2985,6 +2721,11 @@
           "correct": true,
           "reason": "句子以 one…and the other…分別表達兩人的選擇，並正確使用 would like。"
         }
+      ],
+      "focusTerms": [
+        "one…and the other…",
+        "兩人的選擇",
+        "would like"
       ]
     }
   },
@@ -3029,9 +2770,9 @@
       ],
       "whyCorrect": "客人點完餐後，服務者可接著詢問飲品需求，對話自然連貫。",
       "wrongOptionsReason": {
-        "B": "選項「Where do you like?」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "C": "選項「No, I am breakfast.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "D": "選項「How old is cereal?」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+        "B": "Where do you like? 用疑問詞 Where 問地點且缺少受詞，不符合點完麥片後的後續招呼。",
+        "C": "No, I am breakfast. 語意變成「不，我是早餐」，在點餐對話中完全不合邏輯。",
+        "D": "How old is cereal? 變成在問「麥片幾歲」，不符合店員確認餐點或詢問飲料的情境。"
       },
       "similarQuestion": {
         "prompt": "Waiter: “What would you like for breakfast?” Mia: “I’d like pancakes, please.” Waiter: “___”",
@@ -3060,66 +2801,44 @@
     "audioText": "What would you like for breakfast? I would like cereal.",
     "learningAnimation": {
       "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "title": "Which response best completes the dialogue? A: “What would you like for breakfast?” B: “I’d like cereal.” A: “___”",
       "concept": "綜合對話",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which response best completes the dialogue? A: “What would you like for breakfast?” B: “I’d like cereal.” A: “___”",
+          "title": "讀題與線索",
+          "narration": "客人剛點完主餐穀片（cereal），店員順著服務流程接著該貼心問什麼？",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which response best completes the dialogue? A: “What would you like for breakfast?” B: “I’d like cereal.” A: “___”",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "What would you like for breakfast? I would like cereal.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合對話 · 找出推理依據",
           "narration": "客人點完餐後，服務者可接著詢問飲品需求，對話自然連貫。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "綜合對話",
               "text": "客人點完餐後，服務者可接著詢問飲品需求，對話自然連貫。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜Sure. Anything to drink?。客人點完餐後，服務者可接著詢問飲品需求，對話自然連貫。",
+          "title": "核對答案",
+          "narration": "A｜Sure. Anything to drink?",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜Sure. Anything to drink?",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "客人點完餐後，服務者可接著詢問飲品需求，對話自然連貫。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜Sure. Anything to drink?",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "What would you like for breakfast? I would like cereal.",
       "optionReview": [
         {
@@ -3132,20 +2851,24 @@
           "id": "B",
           "text": "Where do you like?",
           "correct": false,
-          "reason": "選項「Where do you like?」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "Where do you like? 用疑問詞 Where 問地點且缺少受詞，不符合點完麥片後的後續招呼。"
         },
         {
           "id": "C",
           "text": "No, I am breakfast.",
           "correct": false,
-          "reason": "選項「No, I am breakfast.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "No, I am breakfast. 語意變成「不，我是早餐」，在點餐對話中完全不合邏輯。"
         },
         {
           "id": "D",
           "text": "How old is cereal?",
           "correct": false,
-          "reason": "選項「How old is cereal?」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "How old is cereal? 變成在問「麥片幾歲」，不符合店員確認餐點或詢問飲料的情境。"
         }
+      ],
+      "focusTerms": [
+        "點完餐後",
+        "詢問飲品需求"
       ]
     }
   }

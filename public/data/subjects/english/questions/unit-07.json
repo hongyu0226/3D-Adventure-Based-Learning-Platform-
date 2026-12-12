@@ -40,9 +40,9 @@
       ],
       "whyCorrect": "sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：happy 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。",
-        "C": "選項中的單字發音為：jelly 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。",
-        "D": "選項中的單字發音為：baby 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+        "A": "happy 是雙音節字，字尾 y 發 /i/ 音，不是單音節字 sky 的 /aɪ/。",
+        "C": "jelly 有兩個音節，字尾 y 讀作 /i/，不符合題目要求的 /aɪ/ 音。",
+        "D": "baby 為雙音節名詞，字尾 y 發 /i/ 音而非 /aɪ/。"
       },
       "similarQuestion": {
         "prompt": "Which word has a final -y that makes the /i/ sound like “happy”?",
@@ -71,78 +71,51 @@
     "audioText": "happy, sky, jelly, baby",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "Which word has the final y sound /aɪ/?",
       "concept": "發音複習",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "Which word has the final y sound /aɪ/?",
+          "title": "讀題與線索",
+          "narration": "在四個 -y 結尾的單字中，找出唯一「只有一個音節」且字尾念成雙母音的那個字。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "y",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "Which word has the final y sound /aɪ/?",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "發音複習 · 比對字母與讀音",
           "narration": "sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "sky",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "發音複習",
               "text": "sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜sky。sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
+          "title": "核對答案",
+          "narration": "B｜sky",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜sky",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "sky 是單音節字，字尾 y 發 /aɪ/；其他字常發 /i/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜sky",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "y",
-      "phonicsPatterns": [
-        "y"
-      ],
-      "phonicsWord": "sky",
-      "phonicsSound": "",
-      "phonicsSounds": [
-        "aɪ",
-        "i"
-      ],
       "audioText": "happy, sky, jelly, baby",
       "optionReview": [
         {
           "id": "A",
           "text": "happy",
           "correct": false,
-          "reason": "選項中的單字發音為：happy 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+          "reason": "happy 是雙音節字，字尾 y 發 /i/ 音，不是單音節字 sky 的 /aɪ/。"
         },
         {
           "id": "B",
@@ -154,14 +127,28 @@
           "id": "C",
           "text": "jelly",
           "correct": false,
-          "reason": "選項中的單字發音為：jelly 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+          "reason": "jelly 有兩個音節，字尾 y 讀作 /i/，不符合題目要求的 /aɪ/ 音。"
         },
         {
           "id": "D",
           "text": "baby",
           "correct": false,
-          "reason": "選項中的單字發音為：baby 的目標發音為 /i/。題目要求的是 /aɪ/，因此這組不符合。"
+          "reason": "baby 為雙音節名詞，字尾 y 發 /i/ 音而非 /aɪ/。"
         }
+      ],
+      "focusTerms": [
+        "sky 是單音節字",
+        "字尾 y 發 /aɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "sky",
+          "pattern": "y",
+          "sound": "aɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "y"
       ]
     }
   },
@@ -206,9 +193,9 @@
       ],
       "whyCorrect": "coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：happy 的目標發音為 /i/。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "B": "選項中的單字發音為：cloud 的目標發音為 /aʊ/（ou）。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "C": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）。題目要求的是 /ɔɪ/，因此這組不符合。"
+        "A": "happy 不含 oi，其字尾 y 發 /i/ 音。",
+        "B": "cloud 含有的是 ou 而非 oi，發音為 /aʊ/。",
+        "C": "cow 含有的是 ow，發音為 /aʊ/，不是含 oi 發 /ɔɪ/ 的單字。"
       },
       "similarQuestion": {
         "prompt": "Which word contains the /ɔɪ/ sound spelled with “oy”?",
@@ -237,90 +224,63 @@
     "audioText": "happy, cloud, cow, coin",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "Which word contains oi /ɔɪ/?",
       "concept": "發音複習",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "Which word contains oi /ɔɪ/?",
+          "title": "讀題與線索",
+          "narration": "直接檢查單字字形與字義中含字母組合 o-i 的那一個選項。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "Which word contains oi /ɔɪ/?",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "發音複習 · 比對字母與讀音",
           "narration": "coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "coin",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "發音複習",
               "text": "coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜coin。coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
+          "title": "核對答案",
+          "narration": "D｜coin",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜coin",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜coin",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi",
-        "oy"
-      ],
-      "phonicsWord": "coin",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "happy, cloud, cow, coin",
       "optionReview": [
         {
           "id": "A",
           "text": "happy",
           "correct": false,
-          "reason": "選項中的單字發音為：happy 的目標發音為 /i/。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "happy 不含 oi，其字尾 y 發 /i/ 音。"
         },
         {
           "id": "B",
           "text": "cloud",
           "correct": false,
-          "reason": "選項中的單字發音為：cloud 的目標發音為 /aʊ/（ou）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "cloud 含有的是 ou 而非 oi，發音為 /aʊ/。"
         },
         {
           "id": "C",
           "text": "cow",
           "correct": false,
-          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "cow 含有的是 ow，發音為 /aʊ/，不是含 oi 發 /ɔɪ/ 的單字。"
         },
         {
           "id": "D",
@@ -328,6 +288,21 @@
           "correct": true,
           "reason": "coin 的 oi 與 boy 的 oy 都發 /ɔɪ/。"
         }
+      ],
+      "focusTerms": [
+        "coin 的 oi",
+        "boy 的 oy",
+        "/ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oi"
       ]
     }
   },
@@ -372,9 +347,9 @@
       ],
       "whyCorrect": "mouse 含 ou 並發 /aʊ/，與 house 押韻。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。",
-        "B": "選項中的單字發音為：toy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。",
-        "C": "選項中的單字發音為：baby 的目標發音為 /i/。題目要求的是 /aʊ/，因此這組不符合。"
+        "A": "boy 含字母組合 oy，發 /ɔɪ/ 音，不含 ou。",
+        "B": "toy 以 oy 結尾並發 /ɔɪ/ 音，不是題目要求的 ou /aʊ/。",
+        "C": "baby 不含 ou，字尾 y 發 /i/ 音。"
       },
       "similarQuestion": {
         "prompt": "Which word has the /aʊ/ sound spelled with “ow”?",
@@ -403,89 +378,63 @@
     "audioText": "boy, toy, baby, mouse",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "Which word contains ou /aʊ/?",
       "concept": "發音複習",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "Which word contains ou /aʊ/?",
+          "title": "讀題與線索",
+          "narration": "四個字中只有一個拼有字母組合 o-u，先靠拼字特徵搭配母音 /aʊ/ 確認。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "Which word contains ou /aʊ/?",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "發音複習 · 比對字母與讀音",
           "narration": "mouse 含 ou 並發 /aʊ/，與 house 押韻。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "mouse",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "發音複習",
               "text": "mouse 含 ou 並發 /aʊ/，與 house 押韻。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜mouse。mouse 含 ou 並發 /aʊ/，與 house 押韻。",
+          "title": "核對答案",
+          "narration": "D｜mouse",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜mouse",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "mouse 含 ou 並發 /aʊ/，與 house 押韻。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜mouse",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "mouse",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "boy, toy, baby, mouse",
       "optionReview": [
         {
           "id": "A",
           "text": "boy",
           "correct": false,
-          "reason": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "boy 含字母組合 oy，發 /ɔɪ/ 音，不含 ou。"
         },
         {
           "id": "B",
           "text": "toy",
           "correct": false,
-          "reason": "選項中的單字發音為：toy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "toy 以 oy 結尾並發 /ɔɪ/ 音，不是題目要求的 ou /aʊ/。"
         },
         {
           "id": "C",
           "text": "baby",
           "correct": false,
-          "reason": "選項中的單字發音為：baby 的目標發音為 /i/。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "baby 不含 ou，字尾 y 發 /i/ 音。"
         },
         {
           "id": "D",
@@ -493,6 +442,20 @@
           "correct": true,
           "reason": "mouse 含 ou 並發 /aʊ/，與 house 押韻。"
         }
+      ],
+      "focusTerms": [
+        "mouse 含 ou",
+        "/aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "mouse",
+          "pattern": "ou",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou"
       ]
     }
   },
@@ -537,9 +500,9 @@
       ],
       "whyCorrect": "cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：happy 的目標發音為 /i/；baby 的目標發音為 /i/。題目要求的是 /aʊ/，因此這組不符合。",
-        "B": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）；boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。",
-        "C": "選項中的單字發音為：toy 的目標發音為 /ɔɪ/（oy）；noise 的目標發音為 /ɔɪ/（oi）。題目要求的是 /aʊ/，因此這組不符合。"
+        "A": "happy 與 baby 的字尾 y 都發 /i/ 音，兩者皆不含 /aʊ/。",
+        "B": "coin（oi）與 boy（oy）兩個字發的都是 /ɔɪ/ 音，不是 /aʊ/。",
+        "C": "toy（oy）與 noise（oi）同樣都發 /ɔɪ/ 音，不符合題目指定的 /aʊ/。"
       },
       "similarQuestion": {
         "prompt": "Choose the pair that shares the EXACT SAME /ɔɪ/ vowel sound:",
@@ -568,90 +531,63 @@
     "audioText": "happy and baby, coin and boy, toy and noise, cloud and brown",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "Which pair has the same /aʊ/ sound?",
       "concept": "發音複習",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "Which pair has the same /aʊ/ sound?",
+          "title": "讀題與線索",
+          "narration": "念念看每對單字的母音核心：找出「兩個字都發 /aʊ/（就像『凹』音）」的組合。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "Which pair has the same /aʊ/ sound?",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "發音複習 · 比對字母與讀音",
           "narration": "cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "cloud",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "發音複習",
               "text": "cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜cloud and brown。cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
+          "title": "核對答案",
+          "narration": "D｜cloud and brown",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜cloud and brown",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜cloud and brown",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou",
-        "ow"
-      ],
-      "phonicsWord": "cloud",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "happy and baby, coin and boy, toy and noise, cloud and brown",
       "optionReview": [
         {
           "id": "A",
           "text": "happy and baby",
           "correct": false,
-          "reason": "選項中的單字發音為：happy 的目標發音為 /i/；baby 的目標發音為 /i/。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "happy 與 baby 的字尾 y 都發 /i/ 音，兩者皆不含 /aʊ/。"
         },
         {
           "id": "B",
           "text": "coin and boy",
           "correct": false,
-          "reason": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）；boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "coin（oi）與 boy（oy）兩個字發的都是 /ɔɪ/ 音，不是 /aʊ/。"
         },
         {
           "id": "C",
           "text": "toy and noise",
           "correct": false,
-          "reason": "選項中的單字發音為：toy 的目標發音為 /ɔɪ/（oy）；noise 的目標發音為 /ɔɪ/（oi）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "toy（oy）與 noise（oi）同樣都發 /ɔɪ/ 音，不符合題目指定的 /aʊ/。"
         },
         {
           "id": "D",
@@ -659,6 +595,27 @@
           "correct": true,
           "reason": "cloud 的 ou 與 brown 的 ow 在本課例字中都代表 /aʊ/。"
         }
+      ],
+      "focusTerms": [
+        "cloud 的 ou",
+        "brown 的 ow",
+        "/aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "cloud",
+          "pattern": "ou",
+          "sound": "aʊ"
+        },
+        {
+          "word": "brown",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou",
+        "ow"
       ]
     }
   },
@@ -734,61 +691,44 @@
     "audioText": "cake and cheese, rice and fish, bread and egg, apple and milk",
     "learningAnimation": {
       "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "title": "Which pair contains one fruit and one drink?",
       "concept": "食物字彙",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "Which pair contains one fruit and one drink?",
+          "title": "讀題與線索",
+          "narration": "看清楚條件：必須剛好包含「一種水果（fruit）」和「一種飲料（drink）」。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "Which pair contains one fruit and one drink?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "食物字彙 · 找出推理依據",
           "narration": "apple 是水果，milk 是飲品。",
           "nodes": [
             {
-              "label": "字義依據",
+              "label": "食物字彙",
               "text": "apple 是水果，milk 是飲品。",
               "tone": "purple"
-            },
-            {
-              "label": "字母／拼字焦點",
-              "text": "食物字彙",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：D｜apple and milk。apple 是水果，milk 是飲品。",
+          "title": "核對答案",
+          "narration": "D｜apple and milk",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜apple and milk",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "apple 是水果，milk 是飲品。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜apple and milk",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "cake and cheese, rice and fish, bread and egg, apple and milk",
       "optionReview": [
         {
@@ -815,6 +755,10 @@
           "correct": true,
           "reason": "apple 是水果，milk 是飲品。"
         }
+      ],
+      "focusTerms": [
+        "apple 是水果",
+        "milk 是飲品"
       ]
     }
   },
@@ -859,9 +803,9 @@
       ],
       "whyCorrect": "45＋25＝70，因此總價為 NT$70。",
       "wrongOptionsReason": {
-        "B": "選項 NT$90 的金額是 90 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。",
-        "C": "選項 NT$80 的金額是 80 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。",
-        "D": "選項 NT$60 的金額是 60 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
+        "B": "NT$90 是把三明治 45 元算成兩份（45×2），但牛奶只要 25 元，合計應為 70 元。",
+        "C": "NT$80 比正確總和多了 10 元；45 加 25 進位後等於 70 元。",
+        "D": "NT$60 忘記把個位數 5＋5＝10 進位加上去，45＋25 應為 NT$70。"
       },
       "similarQuestion": {
         "prompt": "A hot dog is NT$35 and orange juice is NT$30. How much are they together?",
@@ -889,62 +833,55 @@
     },
     "audioText": "A sandwich costs 45 dollars and milk costs 25 dollars.",
     "learningAnimation": {
-      "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "scene": "english-reading",
+      "title": "A sandwich costs NT$45 and milk costs NT$25. What is the total?",
       "concept": "價格判讀",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "A sandwich costs NT$45 and milk costs NT$25. What is the total?",
+          "title": "讀題與線索",
+          "narration": "將三明治的 NT$45 與牛奶的 NT$25 相加算出總金額。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "A sandwich costs NT$45 and milk costs NT$25. What is the total?",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "價格判讀",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
-          "narration": "把兩項價格相加：45＋25。",
+          "title": "價格判讀 · 找出推理依據",
+          "narration": "45＋25＝70，因此總價為 NT$70。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "推理 1",
               "text": "把兩項價格相加：45＋25。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 2",
+              "text": "計算得到 70。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "答案是 NT$70。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：A｜NT$70。45＋25＝70，因此總價為 NT$70。",
+          "title": "核對答案",
+          "narration": "A｜NT$70",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜NT$70",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "45＋25＝70，因此總價為 NT$70。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜NT$70",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "A sandwich costs 45 dollars and milk costs 25 dollars.",
       "optionReview": [
         {
@@ -957,20 +894,24 @@
           "id": "B",
           "text": "NT$90",
           "correct": false,
-          "reason": "選項 NT$90 的金額是 90 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "NT$90 是把三明治 45 元算成兩份（45×2），但牛奶只要 25 元，合計應為 70 元。"
         },
         {
           "id": "C",
           "text": "NT$80",
           "correct": false,
-          "reason": "選項 NT$80 的金額是 80 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "NT$80 比正確總和多了 10 元；45 加 25 進位後等於 70 元。"
         },
         {
           "id": "D",
           "text": "NT$60",
           "correct": false,
-          "reason": "選項 NT$60 的金額是 60 元；題目正確計算結果為 70 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "NT$60 忘記把個位數 5＋5＝10 進位加上去，45＋25 應為 NT$70。"
         }
+      ],
+      "focusTerms": [
+        "45＋25＝70",
+        "NT$70"
       ]
     }
   },
@@ -1015,9 +956,9 @@
       ],
       "whyCorrect": "100－68＝32，因此找零為 NT$32。",
       "wrongOptionsReason": {
-        "A": "選項 NT$38 的金額是 38 元；題目正確計算結果為 32 元，因此金額不符。請依題目重新加總、比較或找零。",
-        "B": "選項 NT$42 的金額是 42 元；題目正確計算結果為 32 元，因此金額不符。請依題目重新加總、比較或找零。",
-        "D": "選項 NT$28 的金額是 28 元；題目正確計算結果為 32 元，因此金額不符。請依題目重新加總、比較或找零。"
+        "A": "NT$38 是個位數退位減法算錯（10－8 應為 2 而非 8），100－68 應找回 NT$32。",
+        "B": "NT$42 是十位數被借走 1 後忘了減掉（誤算成 10－6＝4），正確找零應為 32 元。",
+        "D": "NT$28 少找了 4 元（68＋28＝96，未達付款的 100 元）。"
       },
       "similarQuestion": {
         "prompt": "You pay with a NT$100 bill for lunch costing NT$76. How much change should you get?",
@@ -1045,80 +986,68 @@
     },
     "audioText": "You have 100 dollars. Breakfast costs 68 dollars.",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "You have NT$100. Breakfast costs NT$68. How much change do you get?",
       "concept": "價格判讀",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "You have NT$100. Breakfast costs NT$68. How much change do you get?",
+          "title": "讀題與線索",
+          "narration": "“change” 是找回的零錢，用手上帶的 100 元減去早餐花費 68 元。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "You have NT$100. Breakfast costs NT$68. How much change do you get?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "You have 100 dollars. Breakfast costs 68 dollars.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
-          "narration": "用 100－68 計算。",
+          "title": "價格判讀 · 找出推理依據",
+          "narration": "100－68＝32，因此找零為 NT$32。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "推理 1",
+              "text": "先寫下付款 100 元與價格 68 元。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 2",
               "text": "用 100－68 計算。",
               "tone": "purple"
             },
             {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
+              "label": "推理 3",
+              "text": "找回 NT$32。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：C｜NT$32。100－68＝32，因此找零為 NT$32。",
+          "title": "核對答案",
+          "narration": "C｜NT$32",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜NT$32",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "100－68＝32，因此找零為 NT$32。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜NT$32",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "You have 100 dollars. Breakfast costs 68 dollars.",
       "optionReview": [
         {
           "id": "A",
           "text": "NT$38",
           "correct": false,
-          "reason": "選項 NT$38 的金額是 38 元；題目正確計算結果為 32 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "NT$38 是個位數退位減法算錯（10－8 應為 2 而非 8），100－68 應找回 NT$32。"
         },
         {
           "id": "B",
           "text": "NT$42",
           "correct": false,
-          "reason": "選項 NT$42 的金額是 42 元；題目正確計算結果為 32 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "NT$42 是十位數被借走 1 後忘了減掉（誤算成 10－6＝4），正確找零應為 32 元。"
         },
         {
           "id": "C",
@@ -1130,8 +1059,12 @@
           "id": "D",
           "text": "NT$28",
           "correct": false,
-          "reason": "選項 NT$28 的金額是 28 元；題目正確計算結果為 32 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "NT$28 少找了 4 元（68＋28＝96，未達付款的 100 元）。"
         }
+      ],
+      "focusTerms": [
+        "100－68＝32",
+        "NT$32"
       ]
     }
   },
@@ -1206,62 +1139,45 @@
     },
     "audioText": "Which question asks the price of two eggs?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-sentence",
+      "title": "Which question asks the price of two eggs?",
       "concept": "價格問句",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which question asks the price of two eggs?",
+          "title": "讀題與線索",
+          "narration": "問兩顆蛋（複數名詞 eggs）多少錢時，be 動詞記得改為複數形態 are 並用 How much 開頭。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which question asks the price of two eggs?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "價格問句 · 找出推理依據",
           "narration": "eggs 是複數名詞，詢問價格用 How much are…?",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "價格問句",
               "text": "eggs 是複數名詞，詢問價格用 How much are…?",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：D｜How much are the eggs?。eggs 是複數名詞，詢問價格用 How much are…?",
+          "title": "核對答案",
+          "narration": "D｜How much are the eggs?",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜How much are the eggs?",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "eggs 是複數名詞，詢問價格用 How much are…?",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜How much are the eggs?",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Which question asks the price of two eggs?",
       "optionReview": [
         {
@@ -1288,6 +1204,10 @@
           "correct": true,
           "reason": "eggs 是複數名詞，詢問價格用 How much are…?"
         }
+      ],
+      "focusTerms": [
+        "eggs 是複數名詞",
+        "How much are"
       ]
     }
   },
@@ -1362,62 +1282,45 @@
     },
     "audioText": "Which sentence correctly asks for the number of apples?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-sentence",
+      "title": "Which sentence correctly asks for the number of apples?",
       "concept": "數量問句",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which sentence correctly asks for the number of apples?",
+          "title": "讀題與線索",
+          "narration": "“How many + 複數可數名詞 + do you need?”，檢查這句裡哪個選項名詞有加 s 且語序對。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which sentence correctly asks for the number of apples?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "數量問句 · 找出推理依據",
           "narration": "How many 後面接可數複數名詞 apples，句型語序如題。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "數量問句",
               "text": "How many 後面接可數複數名詞 apples，句型語序如題。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：D｜How many apples do you need?。How many 後面接可數複數名詞 apples，句型語序如題。",
+          "title": "核對答案",
+          "narration": "D｜How many apples do you need?",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜How many apples do you need?",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "How many 後面接可數複數名詞 apples，句型語序如題。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜How many apples do you need?",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Which sentence correctly asks for the number of apples?",
       "optionReview": [
         {
@@ -1444,6 +1347,10 @@
           "correct": true,
           "reason": "How many 後面接可數複數名詞 apples，句型語序如題。"
         }
+      ],
+      "focusTerms": [
+        "How many",
+        "可數複數名詞 apples"
       ]
     }
   },
@@ -1488,9 +1395,9 @@
       ],
       "whyCorrect": "sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
       "wrongOptionsReason": {
-        "A": "題目問的是 sandwich 的複數形式；選項「sandwich」沒有依名詞複數拼字規則變化，應使用「sandwiches」。",
-        "B": "題目問的是 sandwich 的複數形式；選項「sandwichs」沒有依名詞複數拼字規則變化，應使用「sandwiches」。",
-        "D": "題目問的是 sandwich 的複數形式；選項「sandwichies」沒有依名詞複數拼字規則變化，應使用「sandwiches」。"
+        "A": "sandwich 是單數形式，字尾為 ch，變成複數時必須加上 es。",
+        "B": "sandwich 以 ch 結尾，若只加 s 寫成 sandwichs 不符合拼字規則，應加 es。",
+        "D": "sandwich 字尾不是子音加 y，不能加 ies 寫成 sandwichies。"
       },
       "similarQuestion": {
         "prompt": "What is the plural form of “peach” (水蜜桃)?",
@@ -1519,74 +1426,57 @@
     "audioText": "Choose the correct plural form of sandwich.",
     "learningAnimation": {
       "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "title": "Choose the correct plural form of sandwich.",
       "concept": "複數名詞",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "Choose the correct plural form of sandwich.",
+          "title": "讀題與線索",
+          "narration": "以字尾 ch 結尾的單字變複數時，為了發音順暢通常要加上 e-s 而非單純一個 s。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "Choose the correct plural form of sandwich.",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "複數名詞",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "複數名詞 · 找出推理依據",
           "narration": "sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "複數名詞",
               "text": "sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：C｜sandwiches。sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
+          "title": "核對答案",
+          "narration": "C｜sandwiches",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜sandwiches",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "sandwich 以 ch 結尾，複數通常加 es，成為 sandwiches。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜sandwiches",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Choose the correct plural form of sandwich.",
       "optionReview": [
         {
           "id": "A",
           "text": "sandwich",
           "correct": false,
-          "reason": "題目問的是 sandwich 的複數形式；選項「sandwich」沒有依名詞複數拼字規則變化，應使用「sandwiches」。"
+          "reason": "sandwich 是單數形式，字尾為 ch，變成複數時必須加上 es。"
         },
         {
           "id": "B",
           "text": "sandwichs",
           "correct": false,
-          "reason": "題目問的是 sandwich 的複數形式；選項「sandwichs」沒有依名詞複數拼字規則變化，應使用「sandwiches」。"
+          "reason": "sandwich 以 ch 結尾，若只加 s 寫成 sandwichs 不符合拼字規則，應加 es。"
         },
         {
           "id": "C",
@@ -1598,8 +1488,13 @@
           "id": "D",
           "text": "sandwichies",
           "correct": false,
-          "reason": "題目問的是 sandwich 的複數形式；選項「sandwichies」沒有依名詞複數拼字規則變化，應使用「sandwiches」。"
+          "reason": "sandwich 字尾不是子音加 y，不能加 ies 寫成 sandwichies。"
         }
+      ],
+      "focusTerms": [
+        "ch 結尾",
+        "加 es",
+        "sandwiches"
       ]
     }
   },
@@ -1644,9 +1539,9 @@
       ],
       "whyCorrect": "I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
       "wrongOptionsReason": {
-        "A": "選項「Id like toasts and milks, please.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "B": "選項「I likes toast milk.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。",
-        "C": "選項「I am toast and milk.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+        "A": "toast 與 milk 在日常點餐中通常作不可數名詞，字尾不應加 s 寫成 toasts、milks。",
+        "B": "主詞 I 不能接第三人稱單數動詞 likes，且 toast 與 milk 之間漏了連接詞 and，也缺少禮貌句型 I’d like。",
+        "C": "I am toast and milk. 字面變成「我是吐司和牛奶」，點餐應說 I’d like toast and milk, please.。"
       },
       "similarQuestion": {
         "prompt": "Order breakfast politely without grammar errors:",
@@ -1674,80 +1569,63 @@
     },
     "learningAnimation": {
       "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "title": "Which sentence politely says「我想要吐司和牛奶」？",
       "concept": "早餐句型",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "Which sentence politely says「我想要吐司和牛奶」？",
+          "title": "讀題與線索",
+          "narration": "remember that toast and milk 作為常見餐點總稱時常維持單數不可數形式，不加 s，句型配 I’d like...please。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "Which sentence politely says「我想要吐司和牛奶」？",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "早餐句型",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "早餐句型 · 找出推理依據",
           "narration": "I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "早餐句型",
               "text": "I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：D｜I’d like toast and milk, please.。I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
+          "title": "核對答案",
+          "narration": "D｜I’d like toast and milk, please.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜I’d like toast and milk, please.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜I’d like toast and milk, please.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
           "id": "A",
           "text": "I’d like toasts and milks, please.",
           "correct": false,
-          "reason": "選項「Id like toasts and milks, please.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "toast 與 milk 在日常點餐中通常作不可數名詞，字尾不應加 s 寫成 toasts、milks。"
         },
         {
           "id": "B",
           "text": "I likes toast milk.",
           "correct": false,
-          "reason": "選項「I likes toast milk.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "主詞 I 不能接第三人稱單數動詞 likes，且 toast 與 milk 之間漏了連接詞 and，也缺少禮貌句型 I’d like。"
         },
         {
           "id": "C",
           "text": "I am toast and milk.",
           "correct": false,
-          "reason": "選項「I am toast and milk.」沒有依對話中的請求或拒絕情境作出合宜的禮貌回應；應使用符合情境的 would like／Yes, please／No, thank you 句型。"
+          "reason": "I am toast and milk. 字面變成「我是吐司和牛奶」，點餐應說 I’d like toast and milk, please.。"
         },
         {
           "id": "D",
@@ -1755,6 +1633,10 @@
           "correct": true,
           "reason": "I’d like…please 是禮貌點餐句型，toast、milk 通常作不可數名詞使用。"
         }
+      ],
+      "focusTerms": [
+        "I’d like…please",
+        "toast、milk"
       ]
     }
   },
@@ -1799,9 +1681,9 @@
       ],
       "whyCorrect": "問題詢問早餐想吃什麼，回答應提供食物選擇。",
       "wrongOptionsReason": {
-        "B": "選項「I am ten years old.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "C": "選項「It is Monday.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。",
-        "D": "選項「The menu is blue.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+        "B": "I am ten years old. 是在回答自己十歲，不能用來回應早餐想吃什麼。",
+        "C": "It is Monday. 是在說明今天星期一，與點早餐的問句無關。",
+        "D": "The menu is blue. 只在描述菜單是藍色的，沒有回答想點的早餐餐點。"
       },
       "similarQuestion": {
         "prompt": "Clerk: “What would you like for breakfast?” You: “___”",
@@ -1830,66 +1712,44 @@
     "audioText": "What would you like for breakfast?",
     "learningAnimation": {
       "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "title": "A: “What would you like for breakfast?” B: “___”",
       "concept": "早餐對話",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "A: “What would you like for breakfast?” B: “___”",
+          "title": "讀題與線索",
+          "narration": "回答有關早餐點餐需求的問題時，應挑選包含具體餐點名稱的完整禮貌回應。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "A: “What would you like for breakfast?” B: “___”",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "What would you like for breakfast?",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "早餐對話 · 找出推理依據",
           "narration": "問題詢問早餐想吃什麼，回答應提供食物選擇。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "早餐對話",
               "text": "問題詢問早餐想吃什麼，回答應提供食物選擇。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜I’d like an egg sandwich.。問題詢問早餐想吃什麼，回答應提供食物選擇。",
+          "title": "核對答案",
+          "narration": "A｜I’d like an egg sandwich.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜I’d like an egg sandwich.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "問題詢問早餐想吃什麼，回答應提供食物選擇。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜I’d like an egg sandwich.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "What would you like for breakfast?",
       "optionReview": [
         {
@@ -1902,20 +1762,24 @@
           "id": "B",
           "text": "I am ten years old.",
           "correct": false,
-          "reason": "選項「I am ten years old.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "I am ten years old. 是在回答自己十歲，不能用來回應早餐想吃什麼。"
         },
         {
           "id": "C",
           "text": "It is Monday.",
           "correct": false,
-          "reason": "選項「It is Monday.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "It is Monday. 是在說明今天星期一，與點早餐的問句無關。"
         },
         {
           "id": "D",
           "text": "The menu is blue.",
           "correct": false,
-          "reason": "選項「The menu is blue.」沒有直接回答想吃／喝的項目，或沒有使用符合情境的 would like 回應；正確回應應清楚說出想要的食物或飲料。"
+          "reason": "The menu is blue. 只在描述菜單是藍色的，沒有回答想點的早餐餐點。"
         }
+      ],
+      "focusTerms": [
+        "早餐想吃什麼",
+        "食物選擇"
       ]
     }
   },
@@ -1960,9 +1824,9 @@
       ],
       "whyCorrect": "3＋4＝7，總共需要 seven eggs。",
       "wrongOptionsReason": {
-        "B": "選項「twelve eggs」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「seven eggs」。",
-        "C": "選項「six eggs」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「seven eggs」。",
-        "D": "選項「eight eggs」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「seven eggs」。"
+        "B": "twelve eggs（12 顆）是誤把兩道食譜的蛋數相乘（3×4＝12），求總共需要幾顆應相加（3＋4＝7）。",
+        "C": "six eggs（6 顆）少算了 1 顆（可能誤把兩份都當成 3 顆），3＋4 應為 seven eggs。",
+        "D": "eight eggs（8 顆）多算了 1 顆（可能誤把兩份都當成 4 顆），3 加 4 合計是 7 顆。"
       },
       "similarQuestion": {
         "prompt": "You need 2 eggs for toast and 3 eggs for pancakes. How many eggs altogether?",
@@ -1990,67 +1854,55 @@
     },
     "audioText": "A recipe needs 3 eggs and another needs 4 eggs.",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "A recipe needs 3 eggs. Another needs 4 eggs. How many eggs are needed in all?",
       "concept": "數量與單位",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "A recipe needs 3 eggs. Another needs 4 eggs. How many eggs are needed in all?",
+          "title": "讀題與線索",
+          "narration": "先將兩份食譜需要的數量 3 顆加上 4 顆算出來，再挑出對應的英文數字。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "A recipe needs 3 eggs. Another needs 4 eggs. How many eggs are needed in all?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "A recipe needs 3 eggs and another needs 4 eggs.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
-          "narration": "3＋4＝7，故為 seven eggs。",
+          "title": "數量與單位 · 找出推理依據",
+          "narration": "3＋4＝7，總共需要 seven eggs。",
           "nodes": [
             {
-              "label": "關鍵資訊",
-              "text": "3＋4＝7，故為 seven eggs。",
+              "label": "推理 1",
+              "text": "第一份食譜需要 3 顆蛋。",
               "tone": "purple"
             },
             {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "第二份需要 4 顆蛋。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "3＋4＝7，故為 seven eggs。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜seven eggs。3＋4＝7，總共需要 seven eggs。",
+          "title": "核對答案",
+          "narration": "A｜seven eggs",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜seven eggs",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "3＋4＝7，總共需要 seven eggs。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜seven eggs",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "A recipe needs 3 eggs and another needs 4 eggs.",
       "optionReview": [
         {
@@ -2063,20 +1915,24 @@
           "id": "B",
           "text": "twelve eggs",
           "correct": false,
-          "reason": "選項「twelve eggs」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「seven eggs」。"
+          "reason": "twelve eggs（12 顆）是誤把兩道食譜的蛋數相乘（3×4＝12），求總共需要幾顆應相加（3＋4＝7）。"
         },
         {
           "id": "C",
           "text": "six eggs",
           "correct": false,
-          "reason": "選項「six eggs」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「seven eggs」。"
+          "reason": "six eggs（6 顆）少算了 1 顆（可能誤把兩份都當成 3 顆），3＋4 應為 seven eggs。"
         },
         {
           "id": "D",
           "text": "eight eggs",
           "correct": false,
-          "reason": "選項「eight eggs」沒有符合題目要求的加總或找零結果；請把題目列出的金額依要求相加或用付款金額減去消費金額。正確結果為「seven eggs」。"
+          "reason": "eight eggs（8 顆）多算了 1 顆（可能誤把兩份都當成 4 顆），3 加 4 合計是 7 顆。"
         }
+      ],
+      "focusTerms": [
+        "3＋4＝7",
+        "seven eggs"
       ]
     }
   },
@@ -2151,67 +2007,45 @@
     },
     "audioText": "Toast is 25, eggs are 20, and milk is 15.",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "A menu lists toast NT$25, eggs NT$20, and milk NT$15. Which two items cost NT$40?",
       "concept": "綜合閱讀",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "A menu lists toast NT$25, eggs NT$20, and milk NT$15. Which two items cost NT$40?",
+          "title": "讀題與線索",
+          "narration": "從菜單三種價格（25, 20, 15）中挑出兩樣相加剛好等於 40 元的組合。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "A menu lists toast NT$25, eggs NT$20, and milk NT$15. Which two items cost NT$40?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "Toast is 25, eggs are 20, and milk is 15.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合閱讀 · 找出推理依據",
           "narration": "吐司 25 元加牛奶 15 元等於 40 元。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "綜合閱讀",
               "text": "吐司 25 元加牛奶 15 元等於 40 元。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜toast and milk。吐司 25 元加牛奶 15 元等於 40 元。",
+          "title": "核對答案",
+          "narration": "A｜toast and milk",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜toast and milk",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "吐司 25 元加牛奶 15 元等於 40 元。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜toast and milk",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Toast is 25, eggs are 20, and milk is 15.",
       "optionReview": [
         {
@@ -2238,6 +2072,11 @@
           "correct": false,
           "reason": "雞蛋 20 元加牛奶 15 元共 35 元，少於 40 元；吐司 25 元加牛奶 15 元才剛好 40 元。"
         }
+      ],
+      "focusTerms": [
+        "吐司 25 元",
+        "牛奶 15 元",
+        "40 元"
       ]
     }
   },
@@ -2282,9 +2121,9 @@
       ],
       "whyCorrect": "eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
       "wrongOptionsReason": {
-        "A": "選項「How many egg and how much milks do you need?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。",
-        "B": "選項「How many milk and how much eggs do you need?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。",
-        "D": "選項「How much eggs and how many milk do you need?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+        "A": "兩處名詞都錯了：How many 後的 egg 應改複數 eggs，不可數的 milk 則不應加 s 寫成 milks。",
+        "B": "把疑問詞完全配反了：不可數的 milk 不能接在 How many 後，複數 eggs 也不能配 How much。",
+        "D": "How much 不能用來問複數可數名詞 eggs 的數量，How many 也不能接不可數名詞 milk。"
       },
       "similarQuestion": {
         "prompt": "Find the sentence that uses BOTH “How many” and “How much” accurately:",
@@ -2312,75 +2151,58 @@
     },
     "audioText": "Which sentence is grammatically correct?",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-sentence",
+      "title": "Which sentence is grammatically correct?",
       "concept": "綜合文法",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Which sentence is grammatically correct?",
+          "title": "讀題與線索",
+          "narration": "可數複數蛋類前搭 How many；不可數牛奶前搭 How much 且 milk 不加 s。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Which sentence is grammatically correct?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合文法 · 找出推理依據",
           "narration": "eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "綜合文法",
               "text": "eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：C｜How many eggs and how much milk do you need?。eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
+          "title": "核對答案",
+          "narration": "C｜How many eggs and how much milk do you need?",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜How many eggs and how much milk do you need?",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "eggs 是可數複數，用 How many；milk 通常不可數，用 How much。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜How many eggs and how much milk do you need?",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Which sentence is grammatically correct?",
       "optionReview": [
         {
           "id": "A",
           "text": "How many egg and how much milks do you need?",
           "correct": false,
-          "reason": "選項「How many egg and how much milks do you need?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+          "reason": "兩處名詞都錯了：How many 後的 egg 應改複數 eggs，不可數的 milk 則不應加 s 寫成 milks。"
         },
         {
           "id": "B",
           "text": "How many milk and how much eggs do you need?",
           "correct": false,
-          "reason": "選項「How many milk and how much eggs do you need?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+          "reason": "把疑問詞完全配反了：不可數的 milk 不能接在 How many 後，複數 eggs 也不能配 How much。"
         },
         {
           "id": "C",
@@ -2392,8 +2214,14 @@
           "id": "D",
           "text": "How much eggs and how many milk do you need?",
           "correct": false,
-          "reason": "選項「How much eggs and how many milk do you need?」用 How many 詢問不可直接逐一計數的物質名詞；這類名詞通常用 How much。"
+          "reason": "How much 不能用來問複數可數名詞 eggs 的數量，How many 也不能接不可數名詞 milk。"
         }
+      ],
+      "focusTerms": [
+        "eggs 是可數複數",
+        "How many",
+        "milk 通常不可數",
+        "How much"
       ]
     }
   },
@@ -2438,9 +2266,9 @@
       ],
       "whyCorrect": "coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；cloud 的目標發音為 /aʊ/（ou）；house 的目標發音為 /aʊ/（ou）。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "C": "選項中的單字發音為：sky 的目標發音為 /aɪ/；fly 的目標發音為 /aɪ/；happy 的目標發音為 /i/。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "D": "選項中的單字發音為：brown 的目標發音為 /aʊ/（ow）；mouse 的目標發音為 /aʊ/（ou）；down 的目標發音為 /aʊ/（ow）。題目要求的是 /ɔɪ/，因此這組不符合。"
+        "A": "cow、cloud、house 三個字分別以 ow 與 ou 發 /aʊ/ 音，沒有任何 /ɔɪ/ 單字。",
+        "C": "sky、fly 字尾 y 發 /aɪ/，happy 字尾 y 發 /i/，整組都不含 /ɔɪ/ 音。",
+        "D": "brown、mouse、down 全部都是發 /aʊ/ 音的單字，不符合 /ɔɪ/ 的要求。"
       },
       "similarQuestion": {
         "prompt": "Pick the word group containing ONLY /aʊ/ words:",
@@ -2469,79 +2297,51 @@
     "audioText": "cow, cloud, house; coin, boy, toy; sky, fly, happy; brown, mouse, down",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "Which group contains only /ɔɪ/ words?",
       "concept": "綜合發音",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "Which group contains only /ɔɪ/ words?",
+          "title": "讀題與線索",
+          "narration": "檢查四組單字哪一組「全部都是 oi 或 oy 拼寫」而發出一致的 /ɔɪ/ 雙母音。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "Which group contains only /ɔɪ/ words?",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "綜合發音 · 比對字母與讀音",
           "narration": "coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "coin",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "綜合發音",
               "text": "coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜coin, boy, toy。coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
+          "title": "核對答案",
+          "narration": "B｜coin, boy, toy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜coin, boy, toy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin、boy、toy 都含 /ɔɪ/；其他選項包含 /aʊ/ 或 /aɪ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜coin, boy, toy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi"
-      ],
-      "phonicsWord": "coin",
-      "phonicsSound": "",
-      "phonicsSounds": [
-        "ɔɪ",
-        "aʊ",
-        "aɪ"
-      ],
       "audioText": "cow, cloud, house; coin, boy, toy; sky, fly, happy; brown, mouse, down",
       "optionReview": [
         {
           "id": "A",
           "text": "cow, cloud, house",
           "correct": false,
-          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；cloud 的目標發音為 /aʊ/（ou）；house 的目標發音為 /aʊ/（ou）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "cow、cloud、house 三個字分別以 ow 與 ou 發 /aʊ/ 音，沒有任何 /ɔɪ/ 單字。"
         },
         {
           "id": "B",
@@ -2553,14 +2353,39 @@
           "id": "C",
           "text": "sky, fly, happy",
           "correct": false,
-          "reason": "選項中的單字發音為：sky 的目標發音為 /aɪ/；fly 的目標發音為 /aɪ/；happy 的目標發音為 /i/。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "sky、fly 字尾 y 發 /aɪ/，happy 字尾 y 發 /i/，整組都不含 /ɔɪ/ 音。"
         },
         {
           "id": "D",
           "text": "brown, mouse, down",
           "correct": false,
-          "reason": "選項中的單字發音為：brown 的目標發音為 /aʊ/（ow）；mouse 的目標發音為 /aʊ/（ou）；down 的目標發音為 /aʊ/（ow）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "brown、mouse、down 全部都是發 /aʊ/ 音的單字，不符合 /ɔɪ/ 的要求。"
         }
+      ],
+      "focusTerms": [
+        "coin、boy、toy",
+        "/ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "toy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oi",
+        "oy"
       ]
     }
   },
@@ -2605,9 +2430,9 @@
       ],
       "whyCorrect": "28＋32＋35＝95，超過 90 元預算 5 元。",
       "wrongOptionsReason": {
-        "B": "選項 No. The total is NT$100. 的金額是 100 元；題目正確計算結果為 95 元，因此金額不符。請依題目重新加總、比較或找零。",
-        "C": "選項 Yes. The total is NT$90. 的金額是 90 元；題目正確計算結果為 95 元，因此金額不符。請依題目重新加總、比較或找零。",
-        "D": "選項 Yes. The total is NT$85. 的金額是 85 元；題目正確計算結果為 95 元，因此金額不符。請依題目重新加總、比較或找零。"
+        "B": "雖然判斷不能買正確，但 28＋32＋35＝95 元，並沒有湊到 100 元。",
+        "C": "三項合計為 28＋32＋35＝95 元，已超出 90 元預算，不能誤算成剛好 90 元而回答 Yes。",
+        "D": "總價少算了 10 元（28＋32 已是 60 元，再加 35 元應為 95 元而非 85 元），因此 90 元不夠買。"
       },
       "similarQuestion": {
         "prompt": "You have NT$80. Hot dog is NT$38, cookies are NT$25, and juice is NT$30. Can you buy all three?",
@@ -2635,67 +2460,55 @@
     },
     "audioText": "You have 90 dollars. Eggs are 28, bread is 32, and milk is 35.",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "You have NT$90. You buy eggs for NT$28 and bread for NT$32. Can you also buy milk for NT$35?",
       "concept": "綜合預算",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "You have NT$90. You buy eggs for NT$28 and bread for NT$32. Can you also buy milk for NT$35?",
+          "title": "讀題與線索",
+          "narration": "先把三樣東西（28、32、35）全部加起來算總金額，再看看有沒有超過預算 90 元。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "You have NT$90. You buy eggs for NT$28 and bread for NT$32. Can you also buy milk for NT$35?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "You have 90 dollars. Eggs are 28, bread is 32, and milk is 35.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
-          "narration": "先將三項價格相加：28＋32＋35。",
+          "title": "綜合預算 · 找出推理依據",
+          "narration": "28＋32＋35＝95，超過 90 元預算 5 元。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "推理 1",
               "text": "先將三項價格相加：28＋32＋35。",
               "tone": "purple"
             },
             {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "總計 95 元。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "95 大於 90，因此超過預算。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜No. The total is NT$95.。28＋32＋35＝95，超過 90 元預算 5 元。",
+          "title": "核對答案",
+          "narration": "A｜No. The total is NT$95.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜No. The total is NT$95.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "28＋32＋35＝95，超過 90 元預算 5 元。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜No. The total is NT$95.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "You have 90 dollars. Eggs are 28, bread is 32, and milk is 35.",
       "optionReview": [
         {
@@ -2708,20 +2521,24 @@
           "id": "B",
           "text": "No. The total is NT$100.",
           "correct": false,
-          "reason": "選項 No. The total is NT$100. 的金額是 100 元；題目正確計算結果為 95 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "雖然判斷不能買正確，但 28＋32＋35＝95 元，並沒有湊到 100 元。"
         },
         {
           "id": "C",
           "text": "Yes. The total is NT$90.",
           "correct": false,
-          "reason": "選項 Yes. The total is NT$90. 的金額是 90 元；題目正確計算結果為 95 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "三項合計為 28＋32＋35＝95 元，已超出 90 元預算，不能誤算成剛好 90 元而回答 Yes。"
         },
         {
           "id": "D",
           "text": "Yes. The total is NT$85.",
           "correct": false,
-          "reason": "選項 Yes. The total is NT$85. 的金額是 85 元；題目正確計算結果為 95 元，因此金額不符。請依題目重新加總、比較或找零。"
+          "reason": "總價少算了 10 元（28＋32 已是 60 元，再加 35 元應為 95 元而非 85 元），因此 90 元不夠買。"
         }
+      ],
+      "focusTerms": [
+        "28＋32＋35＝95",
+        "超過 90 元預算 5 元"
       ]
     }
   },
@@ -2797,66 +2614,44 @@
     "audioText": "What would you like for breakfast? I’d like eggs, please.",
     "learningAnimation": {
       "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "title": "Choose the correct conversation.",
       "concept": "綜合對話",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Choose the correct conversation.",
+          "title": "讀題與線索",
+          "narration": "找出發問與回答在「早餐情境、文法單複數與禮貌結構」都無誤的那一組對話。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Choose the correct conversation.",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "What would you like for breakfast? I’d like eggs, please.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合對話 · 找出推理依據",
           "narration": "問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。",
           "nodes": [
             {
-              "label": "關鍵資訊",
+              "label": "綜合對話",
               "text": "問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。",
               "tone": "purple"
-            },
-            {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：D｜A: What would you like for breakfast? B: I’d like eggs, please.。問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。",
+          "title": "核對答案",
+          "narration": "D｜A: What would you like for breakfast? B: I’d like eggs, please.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜A: What would you like for breakfast? B: I’d like eggs, please.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜A: What would you like for breakfast? B: I’d like eggs, please.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "What would you like for breakfast? I’d like eggs, please.",
       "optionReview": [
         {
@@ -2883,6 +2678,10 @@
           "correct": true,
           "reason": "問句與回答都符合早餐點餐語境，且使用 I’d like 的禮貌表達。"
         }
+      ],
+      "focusTerms": [
+        "早餐點餐語境",
+        "I’d like"
       ]
     }
   },
@@ -2956,67 +2755,50 @@
     },
     "audioText": "Breakfast: two eggs and milk; Lunch: rice and vegetables; Dinner: fish and apple.",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "Meal Table — Breakfast: 2 eggs & milk; Lunch: rice & vegetables; Dinner: fish & apple. Which self-check fits this table?",
       "concept": "綜合推論",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "Meal Table — Breakfast: 2 eggs & milk; Lunch: rice & vegetables; Dinner: fish & apple. Which self-check fits this table?",
+          "title": "讀題與線索",
+          "narration": "對照表格中的三餐清單，檢查飲食種類是否真的兼顧穀類、蛋魚蛋白質與蔬菜水果。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "Meal Table — Breakfast: 2 eggs & milk; Lunch: rice & vegetables; Dinner: fish & apple. Which self-check fits this table?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "Breakfast: two eggs and milk; Lunch: rice and vegetables; Dinner: fish and apple.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合推論 · 找出推理依據",
           "narration": "整合三餐資訊可知，此飲食計畫包含穀物、蛋白質、蔬菜與水果。",
           "nodes": [
             {
-              "label": "關鍵資訊",
-              "text": "整合三餐資訊可知，此飲食計畫包含穀物、蛋白質、蔬菜與水果。",
+              "label": "推理 1",
+              "text": "檢查表格三餐項目：eggs、milk、rice、vegetables、fish、apple。",
               "tone": "purple"
             },
             {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "對應營養類別：穀類（rice）、蛋魚奶蛋白質（eggs/fish/milk）、蔬果（vegetables/apple），均已具備。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：B｜This plan includes grains, protein, vegetables, and fruit across three meals.。整合三餐資訊可知，此飲食計畫包含穀物、蛋白質、蔬菜與水果。",
+          "title": "核對答案",
+          "narration": "B｜This plan includes grains, protein, vegetables, and fruit across three meals.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜This plan includes grains, protein, vegetables, and fruit across three meals.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "整合三餐資訊可知，此飲食計畫包含穀物、蛋白質、蔬菜與水果。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜This plan includes grains, protein, vegetables, and fruit across three meals.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "Breakfast: two eggs and milk; Lunch: rice and vegetables; Dinner: fish and apple.",
       "optionReview": [
         {
@@ -3043,6 +2825,10 @@
           "correct": false,
           "reason": "晚餐欄列的是 fish 和 apple，不是只出現早餐食物；這個選項把餐別內容看錯了。"
         }
+      ],
+      "focusTerms": [
+        "三餐資訊",
+        "穀物、蛋白質、蔬菜與水果"
       ]
     }
   },
@@ -3116,67 +2902,50 @@
     },
     "audioText": "I'd like two eggs, one slice of toast, and milk, please.",
     "learningAnimation": {
-      "scene": "english-dialogue",
-      "title": "從問句與聽到的內容抓出關鍵資訊",
+      "scene": "english-reading",
+      "title": "A breakfast order is two eggs, one slice of toast, and milk. Which sentence best reports the order?",
       "concept": "綜合整合",
       "stages": [
         {
-          "title": "先確認問句要找哪種資訊",
-          "narration": "A breakfast order is two eggs, one slice of toast, and milk. Which sentence best reports the order?",
+          "title": "讀題與線索",
+          "narration": "egg 可數因此兩顆要複數 eggs；toast 不可數，表達「一片吐司」英語固定會用專屬量詞搭配。",
           "nodes": [
             {
-              "label": "問句焦點",
+              "label": "題目",
               "text": "A breakfast order is two eggs, one slice of toast, and milk. Which sentence best reports the order?",
               "tone": "blue"
-            },
-            {
-              "label": "聽力原文／語音文字",
-              "text": "I'd like two eggs, one slice of toast, and milk, please.",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "從對話中抓出數量、價格或偏好",
+          "title": "綜合整合 · 找出推理依據",
           "narration": "two eggs 複數正確，one slice of toast 與不可數 milk 搭配 I’d like…please 最地道。",
           "nodes": [
             {
-              "label": "關鍵資訊",
-              "text": "two eggs 複數正確，one slice of toast 與不可數 milk 搭配 I’d like…please 最地道。",
+              "label": "推理 1",
+              "text": "檢查可數複數：兩顆蛋是 two eggs。",
               "tone": "purple"
             },
             {
-              "label": "要核對",
-              "text": "數量、單位、價格或回答是否一致",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "檢查不可數食物搭配：吐司用 one slice of toast（不加 s），牛奶用 milk（不加 s）。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "把聽到的內容和選項逐項核對",
-          "narration": "核對答案：A｜I’d like two eggs, one slice of toast, and milk, please.。two eggs 複數正確，one slice of toast 與不可數 milk 搭配 I’d like…please 最地道。",
+          "title": "核對答案",
+          "narration": "A｜I’d like two eggs, one slice of toast, and milk, please.",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜I’d like two eggs, one slice of toast, and milk, please.",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "two eggs 複數正確，one slice of toast 與不可數 milk 搭配 I’d like…please 最地道。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜I’d like two eggs, one slice of toast, and milk, please.",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "I'd like two eggs, one slice of toast, and milk, please.",
       "optionReview": [
         {
@@ -3203,6 +2972,12 @@
           "correct": false,
           "reason": "eggs 是可數複數，要用 many 或明確數字；milk 是不可數名詞，應用 much，因此選項把 many／much 的用法顛倒。"
         }
+      ],
+      "focusTerms": [
+        "two eggs",
+        "one slice of toast",
+        "不可數 milk",
+        "I’d like…please"
       ]
     }
   }

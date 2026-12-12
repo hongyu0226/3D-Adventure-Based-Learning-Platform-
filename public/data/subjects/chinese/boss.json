@@ -70,61 +70,44 @@
     },
     "learningAnimation": {
       "scene": "chinese-timeline",
-      "title": "把事件、原因與結果串成脈絡",
+      "title": "閱讀一段故事時，主角先皺眉、握緊拳頭，接著沉默地把工具收好。若要推論他的情緒，最恰當的做法是什麼？",
       "concept": "情緒轉折與敘事",
       "stages": [
         {
-          "title": "找出事件與人物所在情境",
+          "title": "讀題與線索",
           "narration": "閱讀一段故事時，主角先皺眉、握緊拳頭，接著沉默地把工具收好。若要推論他的情緒，最恰當的做法是什麼？",
           "nodes": [
             {
-              "label": "閱讀任務",
+              "label": "題目",
               "text": "閱讀一段故事時，主角先皺眉、握緊拳頭，接著沉默地把工具收好。若要推論他的情緒，最恰當的做法是什麼？",
               "tone": "blue"
-            },
-            {
-              "label": "本題焦點",
-              "text": "情緒轉折與敘事",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把原因、轉折和結果串起來",
+          "title": "情緒轉折與敘事 · 找出推理依據",
           "narration": "觀察人物情緒要綜合言行與情境，不能只憑單一表情。",
           "nodes": [
             {
-              "label": "線索／文本依據",
+              "label": "情緒轉折與敘事",
               "text": "觀察人物情緒要綜合言行與情境，不能只憑單一表情。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用事件脈絡驗證人物或情節判斷",
-          "narration": "核對答案：A｜從前後事件、動作與語句找線索，再提出有根據的推論。觀察人物情緒要綜合言行與情境，不能只憑單一表情。",
+          "title": "核對答案",
+          "narration": "A｜從前後事件、動作與語句找線索，再提出有根據的推論",
           "nodes": [
             {
-              "label": "推論結論",
+              "label": "正確答案",
               "text": "A｜從前後事件、動作與語句找線索，再提出有根據的推論",
               "tone": "green"
-            },
-            {
-              "label": "證據檢查",
-              "text": "觀察人物情緒要綜合言行與情境，不能只憑單一表情。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜從前後事件、動作與語句找線索，再提出有根據的推論",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -151,6 +134,10 @@
           "correct": false,
           "reason": "讀者自己的心情不等於主角的心情，必須根據主角的言行和處境判斷。"
         }
+      ],
+      "focusTerms": [
+        "言行與情境",
+        "不能只憑單一表情"
       ]
     }
   },
@@ -223,69 +210,52 @@
       "reviewStatus": "Pending",
       "verifiedBy": "依使用者明確提供的南一教材範圍自編；未宣稱逐字核對課本"
     },
-    "readingPassage": "《飢渴好「火」伴》中，布萊恩面對無人荒島獨自絕望痛哭後，學會冷靜觀察與調整方法；《少年筆耕》中，敘里奧默默忍受父親的誤會與責難，堅持半夜代筆替全家分勞。",
+    "readingPassage": "曹軍把船隻連在一起，船隊比較平穩，遇上火攻時卻難以分散。",
     "learningAnimation": {
-      "scene": "chinese-organizer",
-      "title": "把零散訊息整理成清楚的架構",
+      "scene": "chinese-evidence",
+      "title": "閱讀〈火燒連環船〉相關內容後，若要用圖表整理各方情勢與事件因果，哪一種做法最有幫助？",
       "concept": "連環船與水戰問題",
       "stages": [
         {
-          "title": "先確認要整理哪些訊息",
+          "title": "讀題與線索",
           "narration": "閱讀〈火燒連環船〉相關內容後，若要用圖表整理各方情勢與事件因果，哪一種做法最有幫助？",
           "nodes": [
             {
-              "label": "閱讀任務",
+              "label": "題目",
               "text": "閱讀〈火燒連環船〉相關內容後，若要用圖表整理各方情勢與事件因果，哪一種做法最有幫助？",
               "tone": "blue"
             },
             {
-              "label": "提供的文本",
-              "text": "《飢渴好「火」伴》中，布萊恩面對無人荒島獨自絕望痛哭後，學會冷靜觀察與調整方法；《少年筆耕》中，敘里奧默默忍受父親的誤會與責難，堅持半夜代筆替全家分勞。",
+              "label": "閱讀材料",
+              "text": "曹軍把船隻連在一起，船隊比較平穩，遇上火攻時卻難以分散。",
               "tone": "gold"
             }
           ]
         },
         {
-          "title": "把重點依關係分組或排序",
-          "narration": "依照線索與文本內容判斷：圖表應呈現人物關係、事件順序與因果，才能看出情勢變化。",
+          "title": "連環船與水戰問題 · 找出推理依據",
+          "narration": "圖表應呈現人物關係、事件順序與因果，才能看出情勢變化。",
           "nodes": [
             {
-              "label": "線索／文本依據",
-              "text": "依照線索與文本內容判斷：圖表應呈現人物關係、事件順序與因果，才能看出情勢變化。",
-              "tone": "purple"
-            },
-            {
-              "label": "判斷方向",
+              "label": "連環船與水戰問題",
               "text": "圖表應呈現人物關係、事件順序與因果，才能看出情勢變化。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "檢查整理後是否回應題目",
-          "narration": "核對答案：A｜用角色／陣營、目標、行動、結果欄整理線索。圖表應呈現人物關係、事件順序與因果，才能看出情勢變化。",
+          "title": "核對答案",
+          "narration": "A｜用角色／陣營、目標、行動、結果欄整理線索",
           "nodes": [
             {
-              "label": "推論結論",
+              "label": "正確答案",
               "text": "A｜用角色／陣營、目標、行動、結果欄整理線索",
               "tone": "green"
-            },
-            {
-              "label": "證據檢查",
-              "text": "圖表應呈現人物關係、事件順序與因果，才能看出情勢變化。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜用角色／陣營、目標、行動、結果欄整理線索",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -312,6 +282,10 @@
           "correct": false,
           "reason": "只畫單一場面會漏掉前因後果與各陣營的變化，無法完整整理問題解決歷程。"
         }
+      ],
+      "focusTerms": [
+        "人物關係、事件順序與因果",
+        "情勢變化"
       ]
     }
   },
@@ -386,61 +360,44 @@
     },
     "learningAnimation": {
       "scene": "chinese-organizer",
-      "title": "把零散訊息整理成清楚的架構",
+      "title": "讀完一篇篇幅較長的文章，要做成方便複習的圖像筆記，最適合先做哪件事？",
       "concept": "圖像化整理",
       "stages": [
         {
-          "title": "先確認要整理哪些訊息",
+          "title": "讀題與線索",
           "narration": "讀完一篇篇幅較長的文章，要做成方便複習的圖像筆記，最適合先做哪件事？",
           "nodes": [
             {
-              "label": "閱讀任務",
+              "label": "題目",
               "text": "讀完一篇篇幅較長的文章，要做成方便複習的圖像筆記，最適合先做哪件事？",
               "tone": "blue"
-            },
-            {
-              "label": "本題焦點",
-              "text": "圖像化整理",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把重點依關係分組或排序",
+          "title": "圖像化整理 · 找出推理依據",
           "narration": "先理解文章主旨與重點，再用圖像呈現層次和關係，筆記才有助理解。",
           "nodes": [
             {
-              "label": "線索／文本依據",
+              "label": "圖像化整理",
               "text": "先理解文章主旨與重點，再用圖像呈現層次和關係，筆記才有助理解。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "檢查整理後是否回應題目",
-          "narration": "核對答案：A｜找出主題句與關鍵訊息，再用層次或箭頭整理關係。先理解文章主旨與重點，再用圖像呈現層次和關係，筆記才有助理解。",
+          "title": "核對答案",
+          "narration": "A｜找出主題句與關鍵訊息，再用層次或箭頭整理關係",
           "nodes": [
             {
-              "label": "推論結論",
+              "label": "正確答案",
               "text": "A｜找出主題句與關鍵訊息，再用層次或箭頭整理關係",
               "tone": "green"
-            },
-            {
-              "label": "證據檢查",
-              "text": "先理解文章主旨與重點，再用圖像呈現層次和關係，筆記才有助理解。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜找出主題句與關鍵訊息，再用層次或箭頭整理關係",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -467,6 +424,10 @@
           "correct": false,
           "reason": "先畫裝飾而不理解內容，無法呈現訊息之間的關係。"
         }
+      ],
+      "focusTerms": [
+        "主旨與重點",
+        "層次和關係"
       ]
     }
   },
@@ -539,64 +500,52 @@
       "reviewStatus": "Pending",
       "verifiedBy": "依使用者明確提供的南一教材範圍自編；未宣稱逐字核對課本"
     },
-    "readingPassage": "《明智的抉擇》建議人要像修剪花苞一樣懂得「專注取捨」；蘇軾〈題西林壁〉則寫「橫看成嶺側成峰，遠近高低各不同」。",
+    "readingPassage": "文章聲稱改用某種方法就能解決問題。讀者想知道作者觀察到什麼，以及觀察結果能否支持這個說法。",
     "learningAnimation": {
-      "scene": "chinese-compare",
-      "title": "把文本線索放在同一個比較架構",
+      "scene": "chinese-evidence",
+      "title": "一篇文章提出「某項方法能解決問題」的結論。讀者想判斷結論是否可靠，最應該檢查什麼？",
       "concept": "證據與結論",
       "stages": [
         {
-          "title": "確認比較的文本或對象",
+          "title": "讀題與線索",
           "narration": "一篇文章提出「某項方法能解決問題」的結論。讀者想判斷結論是否可靠，最應該檢查什麼？",
           "nodes": [
             {
-              "label": "閱讀任務",
+              "label": "題目",
               "text": "一篇文章提出「某項方法能解決問題」的結論。讀者想判斷結論是否可靠，最應該檢查什麼？",
               "tone": "blue"
             },
             {
-              "label": "提供的文本",
-              "text": "《明智的抉擇》建議人要像修剪花苞一樣懂得「專注取捨」；蘇軾〈題西林壁〉則寫「橫看成嶺側成峰，遠近高低各不同」。",
+              "label": "閱讀材料",
+              "text": "文章聲稱改用某種方法就能解決問題。讀者想知道作者觀察到什麼，以及觀察結果能否支持這個說法。",
               "tone": "gold"
             }
           ]
         },
         {
-          "title": "把相同與不同的依據放在一起",
+          "title": "證據與結論 · 找出推理依據",
           "narration": "判斷推論要檢查證據與結論之間是否有合理連結。",
           "nodes": [
             {
-              "label": "線索／文本依據",
+              "label": "證據與結論",
               "text": "判斷推論要檢查證據與結論之間是否有合理連結。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "只選符合文本證據的比較結論",
-          "narration": "核對答案：A｜作者提出的事實、例子或資料是否足以支持結論。判斷推論要檢查證據與結論之間是否有合理連結。",
+          "title": "核對答案",
+          "narration": "A｜作者提出的事實、例子或資料是否足以支持結論",
           "nodes": [
             {
-              "label": "推論結論",
+              "label": "正確答案",
               "text": "A｜作者提出的事實、例子或資料是否足以支持結論",
               "tone": "green"
-            },
-            {
-              "label": "證據檢查",
-              "text": "判斷推論要檢查證據與結論之間是否有合理連結。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜作者提出的事實、例子或資料是否足以支持結論",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -623,6 +572,10 @@
           "correct": false,
           "reason": "結論不能只因符合讀者原本想法就被接受，仍須檢查證據是否充分。"
         }
+      ],
+      "focusTerms": [
+        "證據與結論",
+        "合理連結"
       ]
     }
   },
@@ -696,62 +649,45 @@
       "verifiedBy": "依使用者明確提供的南一教材範圍自編；未宣稱逐字核對課本"
     },
     "learningAnimation": {
-      "scene": "chinese-compare",
-      "title": "把文本線索放在同一個比較架構",
+      "scene": "chinese-evidence",
+      "title": "閱讀〈戲術〉這類古典文言作品時，遇到不熟悉的詞語，哪一種理解方式較恰當？",
       "concept": "文言文特色",
       "stages": [
         {
-          "title": "確認比較的文本或對象",
+          "title": "讀題與線索",
           "narration": "閱讀〈戲術〉這類古典文言作品時，遇到不熟悉的詞語，哪一種理解方式較恰當？",
           "nodes": [
             {
-              "label": "閱讀任務",
+              "label": "題目",
               "text": "閱讀〈戲術〉這類古典文言作品時，遇到不熟悉的詞語，哪一種理解方式較恰當？",
               "tone": "blue"
-            },
-            {
-              "label": "本題焦點",
-              "text": "文言文特色",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把相同與不同的依據放在一起",
+          "title": "文言文特色 · 找出推理依據",
           "narration": "文言詞義須放回語境理解，不能只靠字音或現代常用義猜測。",
           "nodes": [
             {
-              "label": "線索／文本依據",
+              "label": "文言文特色",
               "text": "文言詞義須放回語境理解，不能只靠字音或現代常用義猜測。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "只選符合文本證據的比較結論",
-          "narration": "核對答案：A｜結合上下文、人物動作與語句關係推測，再查證詞義。文言詞義須放回語境理解，不能只靠字音或現代常用義猜測。",
+          "title": "核對答案",
+          "narration": "A｜結合上下文、人物動作與語句關係推測，再查證詞義",
           "nodes": [
             {
-              "label": "推論結論",
+              "label": "正確答案",
               "text": "A｜結合上下文、人物動作與語句關係推測，再查證詞義",
               "tone": "green"
-            },
-            {
-              "label": "證據檢查",
-              "text": "文言詞義須放回語境理解，不能只靠字音或現代常用義猜測。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜結合上下文、人物動作與語句關係推測，再查證詞義",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -778,6 +714,10 @@
           "correct": false,
           "reason": "標點只能協助分句，不能單獨決定詞義和整句語意。"
         }
+      ],
+      "focusTerms": [
+        "放回語境理解",
+        "不能只靠字音或現代常用義猜測"
       ]
     }
   },
@@ -852,66 +792,44 @@
     },
     "learningAnimation": {
       "scene": "chinese-timeline",
-      "title": "把事件、原因與結果串成脈絡",
+      "title": "分析〈少年筆耕〉的人物時，若要說明人物為何做出某個選擇，最可靠的依據是什麼？",
       "concept": "情節轉折與人物心理",
       "stages": [
         {
-          "title": "找出事件與人物所在情境",
+          "title": "讀題與線索",
           "narration": "分析〈少年筆耕〉的人物時，若要說明人物為何做出某個選擇，最可靠的依據是什麼？",
           "nodes": [
             {
-              "label": "閱讀任務",
+              "label": "題目",
               "text": "分析〈少年筆耕〉的人物時，若要說明人物為何做出某個選擇，最可靠的依據是什麼？",
               "tone": "blue"
-            },
-            {
-              "label": "本題焦點",
-              "text": "情節轉折與人物心理",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把原因、轉折和結果串起來",
-          "narration": "依照線索與文本內容判斷：人物動機需要由情境與行為線索推論，並回到文本找證據。",
+          "title": "情節轉折與人物心理 · 找出推理依據",
+          "narration": "人物動機需要由情境與行為線索推論，並回到文本找證據。",
           "nodes": [
             {
-              "label": "線索／文本依據",
-              "text": "依照線索與文本內容判斷：人物動機需要由情境與行為線索推論，並回到文本找證據。",
-              "tone": "purple"
-            },
-            {
-              "label": "判斷方向",
+              "label": "情節轉折與人物心理",
               "text": "人物動機需要由情境與行為線索推論，並回到文本找證據。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用事件脈絡驗證人物或情節判斷",
-          "narration": "核對答案：A｜結合人物處境、言行與事件發展推論動機。人物動機需要由情境與行為線索推論，並回到文本找證據。",
+          "title": "核對答案",
+          "narration": "A｜結合人物處境、言行與事件發展推論動機",
           "nodes": [
             {
-              "label": "推論結論",
+              "label": "正確答案",
               "text": "A｜結合人物處境、言行與事件發展推論動機",
               "tone": "green"
-            },
-            {
-              "label": "證據檢查",
-              "text": "人物動機需要由情境與行為線索推論，並回到文本找證據。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜結合人物處境、言行與事件發展推論動機",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -938,6 +856,10 @@
           "correct": false,
           "reason": "只看結尾會漏掉人物面臨的問題和前面的行動線索，無法完整推論動機。"
         }
+      ],
+      "focusTerms": [
+        "情境與行為線索",
+        "回到文本找證據"
       ]
     }
   }

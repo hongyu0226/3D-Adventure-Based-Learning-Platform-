@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { QuestionItem } from '../../types/learniverse';
-import { formatCorrectAnswerText } from '../../services/AnswerEvaluation';
-import { AnimationScene, makeFallbackPlan, SCENE_META } from '../lesson/VideoLessonVisuals';
+import { AnimationScene, HighlightedText, makeFallbackPlan, SCENE_META } from '../lesson/VideoLessonVisuals';
 import { SoundService } from '../../services/SoundService';
 import { CartoonModal } from '../ui/CartoonPrimitives';
 import { HandDrawnIcon, HandDrawnIconName } from '../ui/HandDrawnIcons';
@@ -11,13 +10,18 @@ export const VideoLessonModal: React.FC<{
   onClose: () => void;
 }> = ({ question, onClose }) => {
   const plan = useMemo(() => question.learningAnimation || makeFallbackPlan(question), [question]);
+  const reviews = useMemo(() => question.options.flatMap((option, index) => {
+    const review = plan.optionReview?.find(entry => entry.id === option.id);
+    return review ? [{ ...review, label: String.fromCharCode(65 + index) }] : [];
+  }), [plan, question.options]);
   const [activeStage, setActiveStage] = useState(0);
   const [playing, setPlaying] = useState(true);
   const [audioUnavailable, setAudioUnavailable] = useState(false);
   const [expandedOption, setExpandedOption] = useState<string | null>(null);
-  const totalStages = plan.stages.length || 1;
+  const [replay, setReplay] = useState(0);
+  const totalStages = plan.stages.length;
   const stage = plan.stages[activeStage] || plan.stages[0];
-  const meta = SCENE_META[plan.scene] || { tag: '概念圖解', iconName: 'sparkles' as HandDrawnIconName, descriptor: '', accent: 'violet' };
+  const meta = SCENE_META[plan.scene] || { tag: '概念圖解', iconName: 'sparkles' as HandDrawnIconName, accent: 'violet' };
 
   useEffect(() => {
     setActiveStage(0);
@@ -33,16 +37,25 @@ export const VideoLessonModal: React.FC<{
       setPlaying(false);
       return;
     }
+    const contentLength = stage.nodes.reduce((n, node) => n + node.text.length, stage.narration.length);
+    const readingTime = Math.min(30000, Math.max(6000, contentLength * 130));
     const timer = window.setTimeout(() => {
       setActiveStage((current) => Math.min(current + 1, totalStages - 1));
-    }, 4200);
+    }, readingTime);
     return () => window.clearTimeout(timer);
-  }, [playing, activeStage, totalStages, question.id]);
+  }, [playing, activeStage, totalStages, stage, replay, question.id]);
 
   const goToStage = (index: number) => {
     const next = Math.max(0, Math.min(totalStages - 1, index));
     setActiveStage(next);
     setPlaying(false);
+  };
+
+  const restart = () => {
+    setActiveStage(0);
+    setPlaying(true);
+    setExpandedOption(null);
+    setReplay(current => current + 1);
   };
 
   return (
@@ -65,7 +78,7 @@ export const VideoLessonModal: React.FC<{
               教學目標：{plan.concept}
             </span>
           </div>
-          <p className="text-base sm:text-lg font-black text-[#3B2308] leading-[1.7] tracking-wide">{question.question}</p>
+          <p className="text-base sm:text-lg font-black text-[#3B2308] leading-[1.7] tracking-wide"><HighlightedText text={question.question} terms={activeStage === 0 ? plan.mathValues : []} /></p>
         </div>
 
         {/* 動畫主舞台：明確的步驟膠囊切換列＋大字體圖解區＋溫潤老師講解卡 */}
@@ -89,12 +102,13 @@ export const VideoLessonModal: React.FC<{
                 key={`${st.title}-${index}`}
                 type="button"
                 onClick={() => goToStage(index)}
+                aria-current={index === activeStage ? 'step' : undefined}
                 aria-label={`跳到教學畫面：${st.title}`}
                 className={`rounded-xl px-2.5 py-2 text-xs sm:text-sm font-black transition-all border-2 truncate cursor-pointer ${index === activeStage
                   ? 'bg-gradient-to-r from-[#7C5CFF] to-[#5B8DEF] text-white border-[#C4B5FD] shadow-sm'
                   : index < activeStage
                     ? 'bg-violet-100/80 text-violet-900 border-violet-200'
-                    : 'bg-white text-slate-500 border-slate-200 hover:border-violet-300'
+                    : 'bg-white text-slate-600 border-slate-200 hover:border-violet-300'
                   }`}
               >
                 {index + 1}. {st.title}
@@ -102,16 +116,8 @@ export const VideoLessonModal: React.FC<{
             ))}
           </div>
 
-          <AnimationScene plan={plan} question={question} stageIndex={activeStage} key={`${question.id}-${activeStage}`} />
+          <AnimationScene plan={plan} question={question} stageIndex={activeStage} key={`${question.id}-${activeStage}-${replay}`} />
 
-          {/* 老師講解重點卡（放大字體與行距） */}
-          <div className="rounded-2xl bg-sky-50/95 border-2 border-sky-200 px-4 py-3.5 sm:px-5 sm:py-4 text-sm sm:text-base font-bold leading-[1.8] text-sky-950 flex items-start gap-3">
-            <HandDrawnIcon name="book" className="w-6 h-6 shrink-0 mt-0.5" />
-            <div>
-              <span className="font-black text-sky-900">老師重點講解：</span>
-              <span>{stage?.narration}</span>
-            </div>
-          </div>
         </div>
 
         {/* 播放控制工具列 */}
@@ -129,10 +135,11 @@ export const VideoLessonModal: React.FC<{
             <button
               type="button"
               onClick={() => setPlaying((value) => !value)}
-              className="gold-cta rounded-full px-5 py-2 text-sm font-black text-[#4A2805] inline-flex items-center gap-1.5 cursor-pointer"
+              disabled={activeStage === totalStages - 1}
+              className="gold-cta disabled:opacity-50 rounded-full px-5 py-2 text-sm font-black text-[#4A2805] inline-flex items-center gap-1.5 cursor-pointer"
             >
               <HandDrawnIcon name={playing ? 'pause' : 'play'} className="w-4 h-4" />
-              <span>{playing ? '暫停播放' : '繼續播放'}</span>
+              <span>{activeStage === totalStages - 1 ? '播放完畢' : playing ? '暫停播放' : '繼續播放'}</span>
             </button>
             <button
               type="button"
@@ -145,7 +152,7 @@ export const VideoLessonModal: React.FC<{
             </button>
             <button
               type="button"
-              onClick={() => { setActiveStage(0); setPlaying(true); setExpandedOption(null); }}
+              onClick={restart}
               className="rounded-full bg-white/90 hover:bg-white px-4 py-2 text-sm font-black text-[#5C3408] border-2 border-[#D7B77A] inline-flex items-center gap-1.5 cursor-pointer transition"
             >
               <HandDrawnIcon name="rotate" className="w-4 h-4" />
@@ -174,40 +181,27 @@ export const VideoLessonModal: React.FC<{
         </div>
 
         {/* 最後一步：完整答案與選項逐一核對 */}
-        {activeStage === totalStages - 1 && (
+        {activeStage === totalStages - 1 && reviews.length > 0 && (
           <div className="rounded-[22px] bg-emerald-50/95 border-2 border-emerald-300 p-4 sm:p-5 space-y-3.5">
             <div className="flex items-center gap-2 text-emerald-900 font-black text-base sm:text-lg">
               <HandDrawnIcon name="check" className="w-6 h-6 shrink-0" />
-              <span>答案總整理與選項核對</span>
+              <span>各選項的理由</span>
             </div>
-            <div className="rounded-2xl bg-white border-2 border-emerald-200 p-3.5 sm:p-4">
-              <div className="text-xs font-black text-emerald-700 mb-1">正確答案</div>
-              <div className="text-base sm:text-lg font-black text-emerald-950 leading-relaxed">{plan.answerText || formatCorrectAnswerText(question)}</div>
-            </div>
-            {plan.optionReview.length > 0 && (
-              <div className="space-y-2.5">
-                <div className="text-sm font-black text-emerald-900">點選各選項查看原因：</div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  {plan.optionReview.map((option) => (
-                    <div key={option.id} className={`rounded-2xl border-2 p-3 ${option.correct ? 'bg-emerald-100/90 border-emerald-300' : 'bg-white border-slate-200'}`}>
-                      <button type="button" onClick={() => setExpandedOption((current) => current === option.id ? null : option.id)} className="w-full flex items-start gap-2 text-left cursor-pointer">
-                        <HandDrawnIcon name={option.correct ? 'check' : 'xCircle'} className="w-5 h-5 shrink-0 mt-0.5" />
-                        <span className="flex-1 text-sm font-black text-slate-900 leading-snug">{option.id}. {option.text}</span>
-                        <span className="text-xs font-black text-slate-500 shrink-0">{expandedOption === option.id ? '收合' : '詳解'}</span>
-                      </button>
-                      {expandedOption === option.id && (
-                        <p className="mt-2 pt-2 border-t border-black/10 text-xs sm:text-sm font-bold leading-relaxed text-slate-700">
-                          {option.reason || (option.correct ? question.explanation.whyCorrect : '請回到題目條件比較此選項。')}
-                        </p>
-                      )}
-                    </div>
-                  ))}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              {reviews.map((option) => (
+                <div key={option.id} className={`rounded-2xl border-2 p-3 ${option.correct ? 'bg-emerald-100/90 border-emerald-300' : 'bg-white border-slate-200'}`}>
+                  <button type="button" aria-expanded={expandedOption === option.id} onClick={() => setExpandedOption((current) => current === option.id ? null : option.id)} className="w-full flex items-start gap-2 text-left cursor-pointer">
+                    <HandDrawnIcon name={option.correct ? 'check' : 'xCircle'} className="w-5 h-5 shrink-0 mt-0.5" />
+                    <span className="flex-1 text-sm font-black text-slate-900 leading-snug">{option.label}. {option.text}</span>
+                    <span className="text-xs font-black text-slate-500 shrink-0">{expandedOption === option.id ? '收合' : '詳解'}</span>
+                  </button>
+                  {expandedOption === option.id && (
+                    <p className="mt-2 pt-2 border-t border-black/10 text-xs sm:text-sm font-bold leading-relaxed text-slate-700">
+                      {option.reason || (option.correct ? question.explanation.whyCorrect : '請回到題目條件比較此選項。')}
+                    </p>
+                  )}
                 </div>
-              </div>
-            )}
-            <div className="rounded-2xl bg-amber-50 border-2 border-amber-200 p-3.5 sm:p-4 text-sm sm:text-base font-bold leading-relaxed text-amber-950 flex items-start gap-2.5">
-              <HandDrawnIcon name="sparkles" className="w-5 h-5 shrink-0 mt-0.5" />
-              <span>{question.explanation.whyCorrect}</span>
+              ))}
             </div>
           </div>
         )}

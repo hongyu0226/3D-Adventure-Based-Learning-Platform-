@@ -40,9 +40,9 @@
       ],
       "whyCorrect": "本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
       "wrongOptionsReason": {
-        "A": "單字 house 的字尾／目標字母組合發 /aʊ/；選項 /uː/ 所列的 /uː/ 與實際發音不同。",
-        "C": "單字 house 的字尾／目標字母組合發 /aʊ/；選項 /iː/ 所列的 /iː/ 與實際發音不同。",
-        "D": "單字 house 的字尾／目標字母組合發 /aʊ/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。"
+        "A": "/uː/ 是 food、moon 等字的長母音；house 中的 ou 在本課發雙母音 /aʊ/。",
+        "C": "/iː/ 是 see、read 的長 e 音，與 house 中 ou 的 /aʊ/ 發音無關。",
+        "D": "/ɔɪ/ 是 coin、noise 中 oi 的讀音，house 的字母組合是 ou 而非 oi。"
       },
       "similarQuestion": {
         "prompt": "Which vowel sound do you hear in the word “mouse”?",
@@ -71,77 +71,51 @@
     "audioText": "house",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "單字 house 中的 ou 通常發什麼音？",
       "concept": "ou 發音",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "單字 house 中的 ou 通常發什麼音？",
+          "title": "讀題與線索",
+          "narration": "念出「房子」的英文時，注意字中間 h 和 se 之間發出的雙母音（嘴巴先張大再收圓）。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "單字 house 中的 ou 通常發什麼音？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "ou 發音 · 比對字母與讀音",
           "narration": "本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "house",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "ou 發音",
               "text": "本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜/aʊ/。本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
+          "title": "核對答案",
+          "narration": "B｜/aʊ/",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜/aʊ/",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "本課常見的例字包含 cloud、house、mouse、shout 為 ou 的 /aʊ/ 例字。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜/aʊ/",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "house",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "house",
       "optionReview": [
         {
           "id": "A",
           "text": "/uː/",
           "correct": false,
-          "reason": "單字 house 的字尾／目標字母組合發 /aʊ/；選項 /uː/ 所列的 /uː/ 與實際發音不同。"
+          "reason": "/uː/ 是 food、moon 等字的長母音；house 中的 ou 在本課發雙母音 /aʊ/。"
         },
         {
           "id": "B",
@@ -153,14 +127,28 @@
           "id": "C",
           "text": "/iː/",
           "correct": false,
-          "reason": "單字 house 的字尾／目標字母組合發 /aʊ/；選項 /iː/ 所列的 /iː/ 與實際發音不同。"
+          "reason": "/iː/ 是 see、read 的長 e 音，與 house 中 ou 的 /aʊ/ 發音無關。"
         },
         {
           "id": "D",
           "text": "/ɔɪ/",
           "correct": false,
-          "reason": "單字 house 的字尾／目標字母組合發 /aʊ/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。"
+          "reason": "/ɔɪ/ 是 coin、noise 中 oi 的讀音，house 的字母組合是 ou 而非 oi。"
         }
+      ],
+      "focusTerms": [
+        "cloud、house、mouse、shout",
+        "ou 的 /aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "house",
+          "pattern": "ou",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou"
       ]
     }
   },
@@ -234,69 +222,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "表示「老鼠」的英文單字是哪一個？",
       "concept": "ou 例字",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "表示「老鼠」的英文單字是哪一個？",
+          "title": "讀題與線索",
+          "narration": "注意這個單字的字中和「房子」僅差開頭一個字母，且都含字母組合 ou。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "表示「老鼠」的英文單字是哪一個？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "ou 例字 · 找出推理依據",
           "narration": "mouse 表示老鼠，拼字含 ou。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "mouse",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "ou 例字",
               "text": "mouse 表示老鼠，拼字含 ou。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜mouse。mouse 表示老鼠，拼字含 ou。",
+          "title": "核對答案",
+          "narration": "A｜mouse",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜mouse",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "mouse 表示老鼠，拼字含 ou。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜mouse",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "mouse",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -323,6 +287,10 @@
           "correct": false,
           "reason": "moose 是「駝鹿」，不是老鼠；mouse 和 moose 的母音不同，意思也不同。"
         }
+      ],
+      "focusTerms": [
+        "mouse",
+        "老鼠"
       ]
     }
   },
@@ -396,71 +364,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "表示「雲」的英文單字是哪一個？",
       "concept": "ou 例字",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "表示「雲」的英文單字是哪一個？",
+          "title": "讀題與線索",
+          "narration": "「雲朵」開頭是 cl，中間加上發出 /aʊ/ 音的雙字母，字尾是 d。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "表示「雲」的英文單字是哪一個？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "ou 例字 · 找出推理依據",
           "narration": "cloud 表示雲，字中含 ou，發 /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "cloud",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "ou 例字",
               "text": "cloud 表示雲，字中含 ou，發 /aʊ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜cloud。cloud 表示雲，字中含 ou，發 /aʊ/。",
+          "title": "核對答案",
+          "narration": "B｜cloud",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜cloud",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "cloud 表示雲，字中含 ou，發 /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜cloud",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "cloud",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "",
       "optionReview": [
         {
@@ -487,6 +429,10 @@
           "correct": false,
           "reason": "close 是「關閉／接近」，不是雲；cloud 的 ou 發 /aʊ/，而 close 的母音讀音不同。"
         }
+      ],
+      "focusTerms": [
+        "cloud",
+        "雲"
       ]
     }
   },
@@ -531,9 +477,9 @@
       ],
       "whyCorrect": "本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
       "wrongOptionsReason": {
-        "A": "單字 cow 的字尾／目標字母組合發 /aʊ/；選項 /iː/ 所列的 /iː/ 與實際發音不同。",
-        "B": "單字 cow 的字尾／目標字母組合發 /aʊ/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。",
-        "D": "單字 cow 的字尾／目標字母組合發 /aʊ/；選項 /eɪ/ 所列的 /eɪ/ 與實際發音不同。"
+        "A": "/iː/ 是長母音 e 的讀音，cow 中的 ow 發雙母音 /aʊ/。",
+        "B": "/ɔɪ/ 是 boy、toy 中 oy 的讀音，把 ow 與 oy 的發音搞混了。",
+        "D": "/eɪ/ 是長母音 a 的讀音，不符合 cow 中 ow 發 /aʊ/ 的規則。"
       },
       "similarQuestion": {
         "prompt": "In the word “owl”, what sound does “ow” make?",
@@ -562,83 +508,57 @@
     "audioText": "cow",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "單字 cow 中的 ow 在本課發什麼音？",
       "concept": "ow 發音",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "單字 cow 中的 ow 在本課發什麼音？",
+          "title": "讀題與線索",
+          "narration": "回想學過的「母牛」念法：和「房子」的字母組合雖然拼法不同，但唸起來的雙母音一樣嗎？",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "單字 cow 中的 ow 在本課發什麼音？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "ow 發音 · 比對字母與讀音",
           "narration": "本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "cow",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "ow 發音",
               "text": "本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：C｜/aʊ/。本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
+          "title": "核對答案",
+          "narration": "C｜/aʊ/",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜/aʊ/",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "本課常見的例字包含 brown、cow、down、owl 為 ow /aʊ/ 例字。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜/aʊ/",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "cow",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "cow",
       "optionReview": [
         {
           "id": "A",
           "text": "/iː/",
           "correct": false,
-          "reason": "單字 cow 的字尾／目標字母組合發 /aʊ/；選項 /iː/ 所列的 /iː/ 與實際發音不同。"
+          "reason": "/iː/ 是長母音 e 的讀音，cow 中的 ow 發雙母音 /aʊ/。"
         },
         {
           "id": "B",
           "text": "/ɔɪ/",
           "correct": false,
-          "reason": "單字 cow 的字尾／目標字母組合發 /aʊ/；選項 /ɔɪ/ 所列的 /ɔɪ/ 與實際發音不同。"
+          "reason": "/ɔɪ/ 是 boy、toy 中 oy 的讀音，把 ow 與 oy 的發音搞混了。"
         },
         {
           "id": "C",
@@ -650,8 +570,22 @@
           "id": "D",
           "text": "/eɪ/",
           "correct": false,
-          "reason": "單字 cow 的字尾／目標字母組合發 /aʊ/；選項 /eɪ/ 所列的 /eɪ/ 與實際發音不同。"
+          "reason": "/eɪ/ 是長母音 a 的讀音，不符合 cow 中 ow 發 /aʊ/ 的規則。"
         }
+      ],
+      "focusTerms": [
+        "brown、cow、down、owl",
+        "ow /aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ow"
       ]
     }
   },
@@ -725,71 +659,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "表示「棕色」的英文單字是哪一個？",
       "concept": "ow 例字",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "表示「棕色」的英文單字是哪一個？",
+          "title": "讀題與線索",
+          "narration": "開頭 br 加上發出 /aʊ/ 的字尾／字中組合，再接字母 n，就是常見顏色的「棕色」。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "表示「棕色」的英文單字是哪一個？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "ow 例字 · 找出推理依據",
           "narration": "brown 表示棕色，含 ow /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "brown",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "ow 例字",
               "text": "brown 表示棕色，含 ow /aʊ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜brown。brown 表示棕色，含 ow /aʊ/。",
+          "title": "核對答案",
+          "narration": "D｜brown",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜brown",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "brown 表示棕色，含 ow /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜brown",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "brown",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "",
       "optionReview": [
         {
@@ -816,6 +724,10 @@
           "correct": true,
           "reason": "brown 表示棕色，含 ow /aʊ/。"
         }
+      ],
+      "focusTerms": [
+        "brown",
+        "棕色"
       ]
     }
   },
@@ -860,9 +772,9 @@
       ],
       "whyCorrect": "owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
       "wrongOptionsReason": {
-        "B": "all 表示「全部」，不是貓頭鷹；owl 才是貓頭鷹，ow 在此發 /aʊ/。",
-        "C": "old 是「年老的」，不是貓頭鷹；owl 的拼字是 o-w-l，發 /aʊ/。",
-        "D": "選項 oil 的字義是oil 是「油」，不是題目所問的「貓頭鷹」；應選能對應該中文意思的單字。"
+        "B": "all 表示「全部」，不含 ow，也不是「貓頭鷹」。",
+        "C": "old 是形容詞「年老的、舊的」，不是「貓頭鷹」owl。",
+        "D": "oil 的意思是「油」，母音為 oi 發 /ɔɪ/，不是「貓頭鷹」owl。"
       },
       "similarQuestion": {
         "prompt": "Choose the right spelling for「母牛」:",
@@ -889,71 +801,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "表示「貓頭鷹」的英文單字是哪一個？",
       "concept": "ow 例字",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "表示「貓頭鷹」的英文單字是哪一個？",
+          "title": "讀題與線索",
+          "narration": "注意只有三個字母、前面用發出 /aʊ/ 的雙字母開頭，再加字母 l 的夜間鳥類。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "表示「貓頭鷹」的英文單字是哪一個？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "ow 例字 · 找出推理依據",
           "narration": "owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "owl",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "ow 例字",
               "text": "owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜owl。owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
+          "title": "核對答案",
+          "narration": "A｜owl",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜owl",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "owl 表示貓頭鷹，拼字含 ow，發 /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜owl",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "owl",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "",
       "optionReview": [
         {
@@ -966,20 +852,24 @@
           "id": "B",
           "text": "all",
           "correct": false,
-          "reason": "all 表示「全部」，不是貓頭鷹；owl 才是貓頭鷹，ow 在此發 /aʊ/。"
+          "reason": "all 表示「全部」，不含 ow，也不是「貓頭鷹」。"
         },
         {
           "id": "C",
           "text": "old",
           "correct": false,
-          "reason": "old 是「年老的」，不是貓頭鷹；owl 的拼字是 o-w-l，發 /aʊ/。"
+          "reason": "old 是形容詞「年老的、舊的」，不是「貓頭鷹」owl。"
         },
         {
           "id": "D",
           "text": "oil",
           "correct": false,
-          "reason": "選項 oil 的字義是oil 是「油」，不是題目所問的「貓頭鷹」；應選能對應該中文意思的單字。"
+          "reason": "oil 的意思是「油」，母音為 oi 發 /ɔɪ/，不是「貓頭鷹」owl。"
         }
+      ],
+      "focusTerms": [
+        "owl",
+        "貓頭鷹"
       ]
     }
   },
@@ -1055,71 +945,44 @@
     "audioText": "house, cow",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "ou 與 ow 在本課所練習的例字中有何共同點？",
       "concept": "ou 與 ow 比較",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "ou 與 ow 在本課所練習的例字中有何共同點？",
+          "title": "讀題與線索",
+          "narration": "對照「房子」與「母牛」的中間主要發音，想想這兩組不同拼法卻發出哪個相同的音？",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "ou 與 ow 在本課所練習的例字中有何共同點？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "ou 與 ow 比較 · 比對字母與讀音",
           "narration": "本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "看題目中的例字",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "ou 與 ow 比較",
               "text": "本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜/aʊ/。本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。",
+          "title": "核對答案",
+          "narration": "A｜/aʊ/",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜/aʊ/",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "本課例字的 ou 和 ow 都用來代表 /aʊ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜/aʊ/",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou",
-        "ow"
-      ],
-      "phonicsWord": "",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "house, cow",
       "optionReview": [
         {
@@ -1146,6 +1009,26 @@
           "correct": false,
           "reason": "/ɔɪ/ 由 oi／oy 常見表示，ou／ow 在本課 house、cow 例字中發 /aʊ/。"
         }
+      ],
+      "focusTerms": [
+        "ou 和 ow",
+        "/aʊ/ 音"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "house",
+          "pattern": "ou",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou",
+        "ow"
       ]
     }
   },
@@ -1221,70 +1104,44 @@
     "audioText": "house, cloud",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "在 house、cloud 中，/aʊ/ 音使用哪一組字母？",
       "concept": "拼字位置",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "在 house、cloud 中，/aʊ/ 音使用哪一組字母？",
+          "title": "讀題與線索",
+          "narration": "觀察這兩個單字的英文字母拼法，裡面發 /aʊ/ 音的是「o 配哪個母音字母」？",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "在 house、cloud 中，/aʊ/ 音使用哪一組字母？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "拼字位置 · 比對字母與讀音",
           "narration": "house 和 cloud 使用 ou 表示 /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "house",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "拼字位置",
               "text": "house 和 cloud 使用 ou 表示 /aʊ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜ou。house 和 cloud 使用 ou 表示 /aʊ/。",
+          "title": "核對答案",
+          "narration": "B｜ou",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜ou",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "house 和 cloud 使用 ou 表示 /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜ou",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "house",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "house, cloud",
       "optionReview": [
         {
@@ -1311,6 +1168,26 @@
           "correct": false,
           "reason": "ea 常見發音不是本題要找的 /aʊ/；house、cloud 使用 ou，cow、down 使用 ow。"
         }
+      ],
+      "focusTerms": [
+        "house 和 cloud",
+        "ou",
+        "/aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "house",
+          "pattern": "ou",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cloud",
+          "pattern": "ou",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou"
       ]
     }
   },
@@ -1386,70 +1263,44 @@
     "audioText": "cow, down",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "在 cow、down 中，/aʊ/ 音使用哪一組字母？",
       "concept": "拼字位置",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "在 cow、down 中，/aʊ/ 音使用哪一組字母？",
+          "title": "讀題與線索",
+          "narration": "觀察這兩個單字裡發 /aʊ/ 音的組合，字母 o 後面接的是 u 還是 w？",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "在 cow、down 中，/aʊ/ 音使用哪一組字母？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "拼字位置 · 比對字母與讀音",
           "narration": "cow 和 down 使用 ow 表示 /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "cow",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "拼字位置",
               "text": "cow 和 down 使用 ow 表示 /aʊ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：C｜ow。cow 和 down 使用 ow 表示 /aʊ/。",
+          "title": "核對答案",
+          "narration": "C｜ow",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜ow",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "cow 和 down 使用 ow 表示 /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜ow",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "cow",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "cow, down",
       "optionReview": [
         {
@@ -1476,6 +1327,26 @@
           "correct": false,
           "reason": "cow、down 的目標聲音由 ow 表示；ou 是 house、cloud 的拼字，不是這兩個例字的組合。"
         }
+      ],
+      "focusTerms": [
+        "cow 和 down",
+        "ow",
+        "/aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "down",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ow"
       ]
     }
   },
@@ -1549,71 +1420,50 @@
     },
     "audioText": "shout",
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "What does the word shout mean?",
       "concept": "字義辨識",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "What does the word shout mean?",
+          "title": "讀題與線索",
+          "narration": "想一想課堂遊戲常說 “Don’t ___ in the library!” 指的是哪種放大音量的動作。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "What does the word shout mean?",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
-          "narration": "shout 表示大聲喊叫。",
+          "title": "字義辨識 · 找出推理依據",
+          "narration": "shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "shout",
+              "label": "推理 1",
+              "text": "shout 表示大聲喊叫。",
               "tone": "purple"
             },
             {
-              "label": "發音／規則",
-              "text": "shout 表示大聲喊叫。",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "字母組合 ou 在這個字中發 /aʊ/。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：C｜to call out loudly。shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。",
+          "title": "核對答案",
+          "narration": "C｜to call out loudly",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜to call out loudly",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "shout 的意思是大聲喊叫；本課也練習 ou 的 /aʊ/ 發音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜to call out loudly",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "shout",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "shout",
       "optionReview": [
         {
@@ -1640,6 +1490,10 @@
           "correct": false,
           "reason": "downward 表示向下移動；shout 是發出大聲呼喊，並非方向動作。"
         }
+      ],
+      "focusTerms": [
+        "shout",
+        "大聲喊叫"
       ]
     }
   },
@@ -1683,9 +1537,9 @@
       ],
       "whyCorrect": "down 表示向下；字母組合 ow 在此發 /aʊ/。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：sky 的目標發音為 /aɪ/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "B": "down 表示向下或較低的位置，不是「很快地」；很快地通常用 quickly。",
-        "C": "選項中的單字發音為：house 的目標發音為 /aʊ/（ou）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        "A": "toward the sky 是「朝向天空（向上）」，與 down「向下」的方向正好相反。",
+        "B": "very quickly 是「非常快地」，描述速度而非 down 所代表的「往低處」方向。",
+        "C": "inside a house 是「在房子裡面」，描述室內位置，不是 down 的字義。"
       },
       "similarQuestion": {
         "prompt": "What does “mouse” mean in “A small mouse ran past the door.”?",
@@ -1713,90 +1567,69 @@
     },
     "audioText": "down",
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "What does the word down mean?",
       "concept": "字義辨識",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "What does the word down mean?",
+          "title": "讀題與線索",
+          "narration": "這個字常與 up 配對成反義詞（sit ___ / go ___），想想方向是往哪裡。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "What does the word down mean?",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "字義辨識 · 找出推理依據",
           "narration": "down 表示向下；字母組合 ow 在此發 /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "down",
+              "label": "推理 1",
+              "text": "down 的常見意思是向下。",
               "tone": "purple"
             },
             {
-              "label": "發音／規則",
-              "text": "down 表示向下；字母組合 ow 在此發 /aʊ/。",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "字母組合 ow 在這個字中發 /aʊ/。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜toward a lower position。down 表示向下；字母組合 ow 在此發 /aʊ/。",
+          "title": "核對答案",
+          "narration": "D｜toward a lower position",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜toward a lower position",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "down 表示向下；字母組合 ow 在此發 /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜toward a lower position",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "down",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "down",
       "optionReview": [
         {
           "id": "A",
           "text": "toward the sky",
           "correct": false,
-          "reason": "選項中的單字發音為：sky 的目標發音為 /aɪ/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "toward the sky 是「朝向天空（向上）」，與 down「向下」的方向正好相反。"
         },
         {
           "id": "B",
           "text": "very quickly",
           "correct": false,
-          "reason": "down 表示向下或較低的位置，不是「很快地」；很快地通常用 quickly。"
+          "reason": "very quickly 是「非常快地」，描述速度而非 down 所代表的「往低處」方向。"
         },
         {
           "id": "C",
           "text": "inside a house",
           "correct": false,
-          "reason": "選項中的單字發音為：house 的目標發音為 /aʊ/（ou）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "inside a house 是「在房子裡面」，描述室內位置，不是 down 的字義。"
         },
         {
           "id": "D",
@@ -1804,6 +1637,10 @@
           "correct": true,
           "reason": "down 表示向下；字母組合 ow 在此發 /aʊ/。"
         }
+      ],
+      "focusTerms": [
+        "down",
+        "向下"
       ]
     }
   },
@@ -1878,61 +1715,44 @@
     },
     "learningAnimation": {
       "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "title": "下列哪一個單字表示「喊叫」且含有 ou？",
       "concept": "拼字應用",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "下列哪一個單字表示「喊叫」且含有 ou？",
+          "title": "讀題與線索",
+          "narration": "「喊叫」開頭是 sh、字尾是 t，中間採用的是與 house 相同的雙母音字母組合。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "下列哪一個單字表示「喊叫」且含有 ou？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "拼字應用 · 找出推理依據",
           "narration": "shout 的正確拼字為 s-h-o-u-t。",
           "nodes": [
             {
-              "label": "字義依據",
+              "label": "拼字應用",
               "text": "shout 的正確拼字為 s-h-o-u-t。",
               "tone": "purple"
-            },
-            {
-              "label": "字母／拼字焦點",
-              "text": "拼字應用",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：B｜shout。shout 的正確拼字為 s-h-o-u-t。",
+          "title": "核對答案",
+          "narration": "B｜shout",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜shout",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "shout 的正確拼字為 s-h-o-u-t。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜shout",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1959,6 +1779,10 @@
           "correct": false,
           "reason": "showt 把 ou 換成 ow；題目要求含 ou 的 shout，不是 showt。"
         }
+      ],
+      "focusTerms": [
+        "shout",
+        "s-h-o-u-t"
       ]
     }
   },
@@ -2003,9 +1827,9 @@
       ],
       "whyCorrect": "cow 中的 ow 發 /aʊ/ 音。",
       "wrongOptionsReason": {
-        "A": "key 的 ey 發 /iː/，不是 /aʊ/；本題要找 cow 中 ow 的 /aʊ/。",
-        "B": "cue 的 ue 發 /uː/，不是 /aʊ/；cow 的 ow 才符合目標音。",
-        "D": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /aʊ/，因此這組不符合。"
+        "A": "key 以 ey 結尾發 /iː/ 音，既不含 ow，也沒有 /aʊ/ 音。",
+        "B": "cue 以 ue 結尾發 /juː/ 音，不含字母組合 ow。",
+        "D": "coin 使用的是 oi 並發 /ɔɪ/ 音，不是題目要找的 ow /aʊ/ 單字 cow。"
       },
       "similarQuestion": {
         "prompt": "You hear a teacher pronounce /haʊs/. Which spelling matches?",
@@ -2034,83 +1858,62 @@
     "audioText": "cow",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "請聽單字發音，選出字母組合 ow 發 /aʊ/ 音的單字：",
       "concept": "辨音應用",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "請聽單字發音，選出字母組合 ow 發 /aʊ/ 音的單字：",
+          "title": "讀題與線索",
+          "narration": "先聽出字首音 /k/，再辨識結尾的 /aʊ/ 音。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
+              "label": "題目",
+              "text": "請聽單字發音，選出字母組合 ow 發 /aʊ/ 音的單字：",
               "tone": "blue"
             },
             {
-              "label": "題目任務",
-              "text": "請聽單字發音，選出字母組合 ow 發 /aʊ/ 音的單字：",
+              "label": "聽力原文",
+              "text": "cow",
               "tone": "gold"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
-          "narration": "確認題目指定的字尾或字母組合及其發音。",
+          "title": "辨音應用 · 比對字母與讀音",
+          "narration": "cow 中的 ow 發 /aʊ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "cow",
+              "label": "辨音應用",
+              "text": "cow 中的 ow 發 /aʊ/ 音。",
               "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
-              "text": "確認題目指定的字尾或字母組合及其發音。",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：C｜cow。cow 中的 ow 發 /aʊ/ 音。",
+          "title": "核對答案",
+          "narration": "C｜cow",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜cow",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "cow 中的 ow 發 /aʊ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜cow",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "cow",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "cow",
       "optionReview": [
         {
           "id": "A",
           "text": "key",
           "correct": false,
-          "reason": "key 的 ey 發 /iː/，不是 /aʊ/；本題要找 cow 中 ow 的 /aʊ/。"
+          "reason": "key 以 ey 結尾發 /iː/ 音，既不含 ow，也沒有 /aʊ/ 音。"
         },
         {
           "id": "B",
           "text": "cue",
           "correct": false,
-          "reason": "cue 的 ue 發 /uː/，不是 /aʊ/；cow 的 ow 才符合目標音。"
+          "reason": "cue 以 ue 結尾發 /juː/ 音，不含字母組合 ow。"
         },
         {
           "id": "C",
@@ -2122,8 +1925,22 @@
           "id": "D",
           "text": "coin",
           "correct": false,
-          "reason": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "coin 使用的是 oi 並發 /ɔɪ/ 音，不是題目要找的 ow /aʊ/ 單字 cow。"
         }
+      ],
+      "focusTerms": [
+        "cow 中的 ow",
+        "/aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ow"
       ]
     }
   },
@@ -2168,9 +1985,9 @@
       ],
       "whyCorrect": "cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：toy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "C": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "D": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /ɔɪ/，因此這組不符合。"
+        "A": "toy 含有 oy，發音為 /ɔɪ/，題目要選的是發 /aʊ/ 音的單字。",
+        "C": "coin 含有 oi，發音為 /ɔɪ/，不具有題目指定的 /aʊ/ 音。",
+        "D": "boy 的字尾 oy 發 /ɔɪ/ 音，與 cow 的 /aʊ/ 音不同。"
       },
       "similarQuestion": {
         "prompt": "Odd one out (vowel sound): cloud, coin, shout, owl",
@@ -2199,78 +2016,51 @@
     "audioText": "toy, cow, coin, boy",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "下列哪一個字含 /aʊ/ 音，而不是 /ɔɪ/ 音？",
       "concept": "辨音比較",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "下列哪一個字含 /aʊ/ 音，而不是 /ɔɪ/ 音？",
+          "title": "讀題與線索",
+          "narration": "找出唯一念起來「嘴巴張大後收圓像『凹』音（/aʊ/）」，而不是念成「歐伊（/ɔɪ/）」的單字。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "下列哪一個字含 /aʊ/ 音，而不是 /ɔɪ/ 音？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "辨音比較 · 比對字母與讀音",
           "narration": "cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "cow",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "辨音比較",
               "text": "cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜cow。cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
+          "title": "核對答案",
+          "narration": "B｜cow",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜cow",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "cow 使用 ow 發 /aʊ/；coin、boy、toy 都含 /ɔɪ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜cow",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "cow",
-      "phonicsSound": "",
-      "phonicsSounds": [
-        "aʊ",
-        "ɔɪ"
-      ],
       "audioText": "toy, cow, coin, boy",
       "optionReview": [
         {
           "id": "A",
           "text": "toy",
           "correct": false,
-          "reason": "選項中的單字發音為：toy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "toy 含有 oy，發音為 /ɔɪ/，題目要選的是發 /aʊ/ 音的單字。"
         },
         {
           "id": "B",
@@ -2282,14 +2072,28 @@
           "id": "C",
           "text": "coin",
           "correct": false,
-          "reason": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "coin 含有 oi，發音為 /ɔɪ/，不具有題目指定的 /aʊ/ 音。"
         },
         {
           "id": "D",
           "text": "boy",
           "correct": false,
-          "reason": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "boy 的字尾 oy 發 /ɔɪ/ 音，與 cow 的 /aʊ/ 音不同。"
         }
+      ],
+      "focusTerms": [
+        "cow 使用 ow 發 /aʊ/",
+        "coin、boy、toy 都含 /ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ow"
       ]
     }
   },
@@ -2334,9 +2138,9 @@
       ],
       "whyCorrect": "house 和 cloud 都是 ou /aʊ/ 的例字。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）；coin 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "C": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；brown 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "D": "選項中的單字發音為：happy 的目標發音為 /i/；baby 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        "A": "boy 含 oy、coin 含 oi，兩者都是 /ɔɪ/ 的例字，不含 ou。",
+        "C": "cow 與 brown 雖然都發 /aʊ/，但拼法皆為 ow，不是題目指定的 ou 例字。",
+        "D": "happy 與 baby 是多音節字尾 -y 發 /i/ 的例字，沒有字母組合 ou。"
       },
       "similarQuestion": {
         "prompt": "Which pair uses “ou” for the /aʊ/ sound?",
@@ -2365,77 +2169,51 @@
     "audioText": "boy, coin, house, cloud, cow, brown",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "哪一組全部都是本課 ou 的例字？",
       "concept": "拼字分類",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "哪一組全部都是本課 ou 的例字？",
+          "title": "讀題與線索",
+          "narration": "檢查四個選項，找出兩個字裡面都真正寫出字母組合 o-u（而非 o-w 或 o-i）的那組。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "哪一組全部都是本課 ou 的例字？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "拼字分類 · 比對字母與讀音",
           "narration": "house 和 cloud 都是 ou /aʊ/ 的例字。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "house",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "拼字分類",
               "text": "house 和 cloud 都是 ou /aʊ/ 的例字。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜house、cloud。house 和 cloud 都是 ou /aʊ/ 的例字。",
+          "title": "核對答案",
+          "narration": "B｜house、cloud",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜house、cloud",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "house 和 cloud 都是 ou /aʊ/ 的例字。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜house、cloud",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "house",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "boy, coin, house, cloud, cow, brown",
       "optionReview": [
         {
           "id": "A",
           "text": "boy、coin",
           "correct": false,
-          "reason": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）；coin 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "boy 含 oy、coin 含 oi，兩者都是 /ɔɪ/ 的例字，不含 ou。"
         },
         {
           "id": "B",
@@ -2447,14 +2225,33 @@
           "id": "C",
           "text": "cow、brown",
           "correct": false,
-          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；brown 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "cow 與 brown 雖然都發 /aʊ/，但拼法皆為 ow，不是題目指定的 ou 例字。"
         },
         {
           "id": "D",
           "text": "happy、baby",
           "correct": false,
-          "reason": "選項中的單字發音為：happy 的目標發音為 /i/；baby 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "happy 與 baby 是多音節字尾 -y 發 /i/ 的例字，沒有字母組合 ou。"
         }
+      ],
+      "focusTerms": [
+        "house 和 cloud",
+        "ou /aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "house",
+          "pattern": "ou",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cloud",
+          "pattern": "ou",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou"
       ]
     }
   },
@@ -2499,9 +2296,9 @@
       ],
       "whyCorrect": "brown 和 down 都使用 ow 表示 /aʊ/。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：baby 的目標發音為 /i/；jelly 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "B": "選項中的單字發音為：house 的目標發音為 /aʊ/（ou）；mouse 的目標發音為 /aʊ/（ou）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "C": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）；noise 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        "A": "baby 和 jelly 都是字尾 -y 發 /i/ 的單字，拼字裡沒有 ow。",
+        "B": "house 和 mouse 雖然發 /aʊ/，但使用的是 ou 而非題目指定的 ow。",
+        "C": "coin 和 noise 是 oi 發 /ɔɪ/ 的例字，不含字母組合 ow。"
       },
       "similarQuestion": {
         "prompt": "Which pair uses “ow” for the /aʊ/ sound?",
@@ -2530,89 +2327,63 @@
     "audioText": "brown, down",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "哪一組全部都是本課 ow 的例字？",
       "concept": "拼字分類",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "哪一組全部都是本課 ow 的例字？",
+          "title": "讀題與線索",
+          "narration": "檢查四個選項，找出兩個字裡面都真正拼有字母組合 o-w 的那一組。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "哪一組全部都是本課 ow 的例字？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "拼字分類 · 比對字母與讀音",
           "narration": "brown 和 down 都使用 ow 表示 /aʊ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "brown",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "拼字分類",
               "text": "brown 和 down 都使用 ow 表示 /aʊ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜brown、down。brown 和 down 都使用 ow 表示 /aʊ/。",
+          "title": "核對答案",
+          "narration": "D｜brown、down",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜brown、down",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "brown 和 down 都使用 ow 表示 /aʊ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜brown、down",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "brown",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "brown, down",
       "optionReview": [
         {
           "id": "A",
           "text": "baby、jelly",
           "correct": false,
-          "reason": "選項中的單字發音為：baby 的目標發音為 /i/；jelly 的目標發音為 /i/。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "baby 和 jelly 都是字尾 -y 發 /i/ 的單字，拼字裡沒有 ow。"
         },
         {
           "id": "B",
           "text": "house、mouse",
           "correct": false,
-          "reason": "選項中的單字發音為：house 的目標發音為 /aʊ/（ou）；mouse 的目標發音為 /aʊ/（ou）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "house 和 mouse 雖然發 /aʊ/，但使用的是 ou 而非題目指定的 ow。"
         },
         {
           "id": "C",
           "text": "coin、noise",
           "correct": false,
-          "reason": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）；noise 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "coin 和 noise 是 oi 發 /ɔɪ/ 的例字，不含字母組合 ow。"
         },
         {
           "id": "D",
@@ -2620,6 +2391,26 @@
           "correct": true,
           "reason": "brown 和 down 都使用 ow 表示 /aʊ/。"
         }
+      ],
+      "focusTerms": [
+        "brown 和 down",
+        "ow",
+        "/aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "brown",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "down",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ow"
       ]
     }
   },
@@ -2664,9 +2455,9 @@
       ],
       "whyCorrect": "brown、cow、down、house 都是本課 /aʊ/ 的例字。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：house 的目標發音為 /aʊ/（ou）。題目要求的是 /aʊ/，因此這組不符合。",
-        "C": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；brown 的目標發音為 /aʊ/（ow）；coin 的目標發音為 /ɔɪ/（oi）；boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。",
-        "D": "選項中的單字發音為：brown 的目標發音為 /aʊ/（ow）。題目要求的是 /aʊ/，因此這組不符合。"
+        "A": "這組只有 house 含 /aʊ/；冠詞 a、the 與動詞 is 都不含 /aʊ/ 音。",
+        "C": "coin 與 boy 根本沒出現在原句中，且它們發 /ɔɪ/ 而非 /aʊ/。",
+        "D": "這組漏了 cow、down、house，且混入發 /aɪ/ 的 by 以及無 /aʊ/ 音的 the、is。"
       },
       "similarQuestion": {
         "prompt": "Count the /aʊ/ words in “The mouse shouted outside the brown house.” (Hint: mouse, shouted, outside, brown, house -> focus on Unit 3 list): which group from this sentence uses “ou”?",
@@ -2695,77 +2486,51 @@
     "audioText": "A brown cow is down by the house.",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "在 “A brown cow is down by the house.” 中，有哪些字包含 /aʊ/ 音？",
       "concept": "綜合應用",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "在 “A brown cow is down by the house.” 中，有哪些字包含 /aʊ/ 音？",
+          "title": "讀題與線索",
+          "narration": "把句子裡的實詞一個個念出來，找出含有與「雲、老鼠」同母音的字，別把冠詞或介系詞算進去。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ow",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "在 “A brown cow is down by the house.” 中，有哪些字包含 /aʊ/ 音？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "綜合應用 · 比對字母與讀音",
           "narration": "brown、cow、down、house 都是本課 /aʊ/ 的例字。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "brown",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "綜合應用",
               "text": "brown、cow、down、house 都是本課 /aʊ/ 的例字。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜brown、cow、down、house。brown、cow、down、house 都是本課 /aʊ/ 的例字。",
+          "title": "核對答案",
+          "narration": "B｜brown、cow、down、house",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜brown、cow、down、house",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "brown、cow、down、house 都是本課 /aʊ/ 的例字。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜brown、cow、down、house",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ow",
-      "phonicsPatterns": [
-        "ow"
-      ],
-      "phonicsWord": "brown",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "A brown cow is down by the house.",
       "optionReview": [
         {
           "id": "A",
           "text": "house、a、the、is",
           "correct": false,
-          "reason": "選項中的單字發音為：house 的目標發音為 /aʊ/（ou）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "這組只有 house 含 /aʊ/；冠詞 a、the 與動詞 is 都不含 /aʊ/ 音。"
         },
         {
           "id": "B",
@@ -2777,14 +2542,44 @@
           "id": "C",
           "text": "cow、brown、coin、boy",
           "correct": false,
-          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；brown 的目標發音為 /aʊ/（ow）；coin 的目標發音為 /ɔɪ/（oi）；boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "coin 與 boy 根本沒出現在原句中，且它們發 /ɔɪ/ 而非 /aʊ/。"
         },
         {
           "id": "D",
           "text": "brown、by、the、is",
           "correct": false,
-          "reason": "選項中的單字發音為：brown 的目標發音為 /aʊ/（ow）。題目要求的是 /aʊ/，因此這組不符合。"
+          "reason": "這組漏了 cow、down、house，且混入發 /aɪ/ 的 by 以及無 /aʊ/ 音的 the、is。"
         }
+      ],
+      "focusTerms": [
+        "brown、cow、down、house",
+        "/aʊ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "brown",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "down",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "house",
+          "pattern": "ou",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ow",
+        "ou"
       ]
     }
   },
@@ -2831,7 +2626,7 @@
       "wrongOptionsReason": {
         "A": "單字長度與是否有 /aʊ/ 沒有固定對應；要檢查完整字母組合，例如 ou 或 ow。",
         "C": "只看首字母無法判斷中間的母音組合；要確認 ou、ow 等完整拼字並核對發音。",
-        "D": "選項 把任何 o 都讀成 /aʊ/ 把目標音標成 /aʊ/；依題目例字，應辨認的發音是 檢查完整字母組合與例字發音，兩者不同。"
+        "D": "字母 o 在不同單字中有不同讀音。要同時看完整拼字和例字讀音，單看 o 無法確定是否發 /aʊ/。"
       },
       "similarQuestion": {
         "prompt": "Why shouldn’t you guess /aʊ/ just because a word contains the single letter “o” (like “dog”)?",
@@ -2860,71 +2655,44 @@
     "audioText": "house, cloud, brown, cow",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "若單字含有 /aʊ/，不能只因為它有字母 o 就判斷；還要看什麼？",
       "concept": "綜合聽辨",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "若單字含有 /aʊ/，不能只因為它有字母 o 就判斷；還要看什麼？",
+          "title": "讀題與線索",
+          "narration": "只靠看到字母 o 無法分辨是 /aʊ/、/ɔɪ/ 還是長短音 o，還要檢查後面接了哪個字母構成組合。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "若單字含有 /aʊ/，不能只因為它有字母 o 就判斷；還要看什麼？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "綜合聽辨 · 比對字母與讀音",
           "narration": "/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "看題目中的例字",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "綜合聽辨",
               "text": "/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜檢查完整字母組合與例字發音。/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。",
+          "title": "核對答案",
+          "narration": "B｜檢查完整字母組合與例字發音",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜檢查完整字母組合與例字發音",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "/aʊ/ 由 ou 或 ow 等組合表示，不能只憑單一字母推定。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜檢查完整字母組合與例字發音",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou",
-        "ow"
-      ],
-      "phonicsWord": "",
-      "phonicsSound": "aʊ",
-      "phonicsSounds": [
-        "aʊ"
-      ],
       "audioText": "house, cloud, brown, cow",
       "optionReview": [
         {
@@ -2949,8 +2717,38 @@
           "id": "D",
           "text": "把任何 o 都讀成 /aʊ/",
           "correct": false,
-          "reason": "選項 把任何 o 都讀成 /aʊ/ 把目標音標成 /aʊ/；依題目例字，應辨認的發音是 檢查完整字母組合與例字發音，兩者不同。"
+          "reason": "字母 o 在不同單字中有不同讀音。要同時看完整拼字和例字讀音，單看 o 無法確定是否發 /aʊ/。"
         }
+      ],
+      "focusTerms": [
+        "ou 或 ow",
+        "不能只憑單一字母推定"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "house",
+          "pattern": "ou",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cloud",
+          "pattern": "ou",
+          "sound": "aʊ"
+        },
+        {
+          "word": "brown",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou",
+        "ow"
       ]
     }
   },
@@ -3026,71 +2824,44 @@
     "audioText": "house, cow, coin",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "若把 house、cow、coin 依發音分類，哪個分組正確？",
       "concept": "綜合拼讀",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "若把 house、cow、coin 依發音分類，哪個分組正確？",
+          "title": "讀題與線索",
+          "narration": "把這三個字分為兩組：一組念 /aʊ/（2 個字），另一組念 /ɔɪ/（1 個字）。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "ou",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "若把 house、cow、coin 依發音分類，哪個分組正確？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "綜合拼讀 · 比對字母與讀音",
           "narration": "house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "house",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "綜合拼讀",
               "text": "house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜/aʊ/：house、cow；/ɔɪ/：coin。house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。",
+          "title": "核對答案",
+          "narration": "A｜/aʊ/：house、cow；/ɔɪ/：coin",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜/aʊ/：house、cow；/ɔɪ/：coin",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "house 和 cow 含 /aʊ/；coin 含 /ɔɪ/，需辨別不同音組。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜/aʊ/：house、cow；/ɔɪ/：coin",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "ou",
-      "phonicsPatterns": [
-        "ou"
-      ],
-      "phonicsWord": "house",
-      "phonicsSound": "",
-      "phonicsSounds": [
-        "aʊ",
-        "ɔɪ"
-      ],
       "audioText": "house, cow, coin",
       "optionReview": [
         {
@@ -3117,6 +2888,32 @@
           "correct": false,
           "reason": "coin 使用 oi 發 /ɔɪ/，house 和 cow 使用 ou、ow 發 /aʊ/；此選項將兩類配對顛倒。"
         }
+      ],
+      "focusTerms": [
+        "house 和 cow 含 /aʊ/",
+        "coin 含 /ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "house",
+          "pattern": "ou",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ou",
+        "ow",
+        "oi"
       ]
     }
   },
@@ -3153,17 +2950,17 @@
     },
     "hint": "觀察 ow 在每個單字中的位置，是出現在開頭還是後面。",
     "explanation": {
-      "summary": "owl 的開頭就是 ow；brown、down、cow 的 ow 都在字尾。",
+      "summary": "owl 的 ow 在字首，brown、down 的 ow 在字中，cow 的 ow 在字尾。",
       "steps": [
         "owl 的拼字以 ow 開頭。",
         "brown、down、cow 的 ow 都出現在單字後段。",
         "因此正確答案是 owl。"
       ],
-      "whyCorrect": "owl 的開頭就是 ow；brown、down、cow 的 ow 都在字尾。",
+      "whyCorrect": "owl 的 ow 在字首，brown、down 的 ow 在字中，cow 的 ow 在字尾。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：brown 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "B": "選項中的單字發音為：down 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "C": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        "A": "brown 的 ow 位於字中偏後（br-ow-n），開頭字母是 br 而非 ow。",
+        "B": "down 以子音 d 開頭，ow 位於字中，不在字首。",
+        "C": "cow 以子音 c 開頭，ow 位於字尾而非字首。"
       },
       "similarQuestion": {
         "prompt": "What is the main phonics goal when studying “house, mouse, cow, brown” together?",
@@ -3191,88 +2988,107 @@
     },
     "audioText": "cloud, brown, mouse, owl",
     "learningAnimation": {
-      "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "scene": "english-phonics",
+      "title": "下列哪一個單字的字母組合 ow 位於字首？",
       "concept": "綜合應用",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "下列哪一個單字的字母組合 ow 位於字首？",
+          "title": "讀題與線索",
+          "narration": "觀察 ow 在每個單字中的位置，是出現在開頭還是後面。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "下列哪一個單字的字母組合 ow 位於字首？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
-          "narration": "owl 的開頭就是 ow；brown、down、cow 的 ow 都在字尾。",
+          "title": "綜合應用 · 比對字母與讀音",
+          "narration": "owl 的 ow 在字首，brown、down 的 ow 在字中，cow 的 ow 在字尾。",
           "nodes": [
             {
-              "label": "字義依據",
-              "text": "owl 的開頭就是 ow；brown、down、cow 的 ow 都在字尾。",
+              "label": "推理 1",
+              "text": "owl 的拼字以 ow 開頭。",
               "tone": "purple"
             },
             {
-              "label": "字母／拼字焦點",
-              "text": "綜合應用",
-              "tone": "gold"
+              "label": "推理 2",
+              "text": "brown、down、cow 的 ow 都出現在單字後段。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：D｜owl。owl 的開頭就是 ow；brown、down、cow 的 ow 都在字尾。",
+          "title": "核對答案",
+          "narration": "D｜owl",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜owl",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "owl 的開頭就是 ow；brown、down、cow 的 ow 都在字尾。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜owl",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "cloud, brown, mouse, owl",
       "optionReview": [
         {
           "id": "A",
           "text": "brown",
           "correct": false,
-          "reason": "選項中的單字發音為：brown 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "brown 的 ow 位於字中偏後（br-ow-n），開頭字母是 br 而非 ow。"
         },
         {
           "id": "B",
           "text": "down",
           "correct": false,
-          "reason": "選項中的單字發音為：down 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "down 以子音 d 開頭，ow 位於字中，不在字首。"
         },
         {
           "id": "C",
           "text": "cow",
           "correct": false,
-          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "cow 以子音 c 開頭，ow 位於字尾而非字首。"
         },
         {
           "id": "D",
           "text": "owl",
           "correct": true,
-          "reason": "owl 的開頭就是 ow；brown、down、cow 的 ow 都在字尾。"
+          "reason": "owl 的 ow 在字首，brown、down 的 ow 在字中，cow 的 ow 在字尾。"
         }
+      ],
+      "focusTerms": [
+        "owl",
+        "字首",
+        "brown、down",
+        "cow"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "owl",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "brown",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "down",
+          "pattern": "ow",
+          "sound": "aʊ"
+        },
+        {
+          "word": "cow",
+          "pattern": "ow",
+          "sound": "aʊ"
+        }
+      ],
+      "phonicsPatterns": [
+        "ow"
       ]
     }
   }

@@ -807,3 +807,33 @@ button,
 .title-insignia-sparkle {
   animation: titleSparkleTwinkle 2.1s ease-in-out infinite;
 }
+
+@keyframes lessonTrace {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes lessonGrow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes lessonAppear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes lessonHighlight {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+.lesson-trace { stroke-dasharray: 1; animation: lessonTrace 950ms ease-out both; }
+.lesson-grow { transform-origin: left; animation: lessonGrow 850ms ease-out both; }
+.lesson-appear { animation: lessonAppear 300ms ease-out both; }
+.lesson-evidence-mark {
+  color: inherit;
+  background: linear-gradient(transparent 50%, #ffdf88 50%) left center / 100% 100% no-repeat;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  animation: lessonHighlight 600ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lesson-trace, .lesson-grow, .lesson-appear, .lesson-evidence-mark { animation: none; }
+}

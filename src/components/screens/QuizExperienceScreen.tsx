@@ -1249,7 +1249,7 @@ export const QuizExperienceScreen: React.FC = () => {
                 <div className="flex flex-wrap justify-end gap-2">
                   <button
                     type="button"
-                    onClick={() => setVideoLessonQuestion(currentQ)}
+                    onClick={() => setVideoLessonQuestion({ ...currentQ, options: displayedOptions })}
                     className="cream-pill px-4 py-2 rounded-full text-xs font-black text-[#5C3408] inline-flex items-center gap-1.5 cursor-pointer"
                   >
                     <HandDrawnIcon name="video" className="w-4 h-4" />
@@ -1294,7 +1294,7 @@ export const QuizExperienceScreen: React.FC = () => {
                   </div>
                   <button
                     type="button"
-                    onClick={() => setVideoLessonQuestion(currentQ)}
+                    onClick={() => setVideoLessonQuestion({ ...currentQ, options: displayedOptions })}
                     className="candy-btn px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#7C5CFF] to-[#9B74FF] text-white text-xs sm:text-sm font-black inline-flex items-center gap-1.5 shadow cursor-pointer"
                   >
                     <HandDrawnIcon name="video" className="w-4 h-4" />

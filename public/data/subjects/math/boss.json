@@ -70,72 +70,54 @@
     },
     "learningAnimation": {
       "scene": "math-comparison",
-      "title": "用線段和倍數關係比較兩個量",
+      "title": "乙箱有 50 顆球，甲箱的球數是乙箱的 1.4 倍。甲箱有幾顆球？",
       "concept": "兩量和問題",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "乙箱有 50 顆球，甲箱的球數是乙箱的 1.4 倍。甲箱有幾顆球？",
+          "title": "讀題與線索",
+          "narration": "先用乙箱的數量乘以 1.4，求出甲箱的數量。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "50 顆、1.4 倍、50、1.4",
+              "label": "題目",
+              "text": "乙箱有 50 顆球，甲箱的球數是乙箱的 1.4 倍。甲箱有幾顆球？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "兩量和問題",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "甲箱是比較量：50×1.4＝70 顆。",
+          "title": "兩量和問題 · 逐步列式",
+          "narration": "甲箱是乙箱的 1.4 倍，所以 50×1.4＝70 顆。",
           "nodes": [
             {
-              "label": "關係／公式",
+              "label": "推理 1",
+              "text": "乙箱是基準量：50 顆。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 2",
               "text": "甲箱是比較量：50×1.4＝70 顆。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "兩量和問題",
-              "tone": "blue"
+              "label": "推理 3",
+              "text": "題目只問甲箱，因此答案是70顆。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜70 顆。甲箱是乙箱的 1.4 倍，所以 50×1.4＝70 顆。",
+          "title": "核對答案",
+          "narration": "A｜70 顆",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜70 顆",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "甲箱是乙箱的 1.4 倍，所以 50×1.4＝70 顆。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜70 顆",
-      "formula": "甲箱是比較量：50×1.4＝70 顆。",
-      "mathValues": [
-        "50 顆",
-        "1.4 倍",
-        "50",
-        "1.4",
-        "70 顆"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -162,7 +144,32 @@
           "correct": false,
           "reason": "120 顆是把 50 和 1.4 直接相加後再誤作數量，倍數關係應用乘法計算。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "甲箱是乙箱的 1.4 倍",
+        "所以 50×1.4",
+        "70 顆"
+      ],
+      "mathValues": [
+        "50 顆",
+        "1.4 倍"
+      ],
+      "formula": "甲箱是比較量：50×1.4＝70 顆",
+      "graphic": {
+        "kind": "bars",
+        "rows": [
+          {
+            "label": "基準量",
+            "value": 1,
+            "display": "1 倍"
+          },
+          {
+            "label": "比較量",
+            "value": 1.4,
+            "display": "1.4 倍"
+          }
+        ]
+      }
     }
   },
   {
@@ -236,72 +243,54 @@
     },
     "learningAnimation": {
       "scene": "math-comparison",
-      "title": "用線段和倍數關係比較兩個量",
+      "title": "甲箱比乙箱多 24 顆球，甲箱的球數是乙箱的 1.4 倍。甲箱有幾顆球？",
       "concept": "兩量差問題",
       "stages": [
         {
-          "title": "先放入題目給的條件",
-          "narration": "甲箱比乙箱多 24 顆球，甲箱的球數是乙箱的 1.4 倍。甲箱有幾顆球？",
+          "title": "讀題與線索",
+          "narration": "甲比乙多的部分是乙的 0.4 倍。先用24除以0.4求乙箱，再求甲箱。",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "24 顆、1.4 倍、1.4、1",
+              "label": "題目",
+              "text": "甲箱比乙箱多 24 顆球，甲箱的球數是乙箱的 1.4 倍。甲箱有幾顆球？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "兩量差問題",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "倍數差：1.4－1＝0.4。",
+          "title": "兩量差問題 · 逐步列式",
+          "narration": "甲箱是乙箱的1.4倍，兩箱差24顆，故甲箱為84顆。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "甲箱：60×1.4＝84 顆。",
+              "label": "推理 1",
+              "text": "倍數差：1.4－1＝0.4。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "兩量差問題",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "乙箱：24÷0.4＝60 顆。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "甲箱：60×1.4＝84 顆。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜84 顆。甲箱是乙箱的1.4倍，兩箱差24顆，故甲箱為84顆。",
+          "title": "核對答案",
+          "narration": "A｜84 顆",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜84 顆",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "甲箱是乙箱的1.4倍，兩箱差24顆，故甲箱為84顆。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜84 顆",
-      "formula": "甲箱：60×1.4＝84 顆。",
-      "mathValues": [
-        "24 顆",
-        "1.4 倍",
-        "1.4",
-        "1",
-        "0.4"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -328,7 +317,32 @@
           "correct": false,
           "reason": "96 顆不符合兩箱相差 24 顆且甲為乙的 1.4 倍；代入後差額會是 28 顆。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "甲箱是乙箱的1.4倍",
+        "兩箱差24顆",
+        "故甲箱為84顆"
+      ],
+      "mathValues": [
+        "24 顆",
+        "1.4 倍"
+      ],
+      "formula": "① 倍數差：1.4－1＝0.4 → ② 乙箱：24÷0.4＝60 顆 → ③ 甲箱：60×1.4＝84 顆",
+      "graphic": {
+        "kind": "bars",
+        "rows": [
+          {
+            "label": "基準量",
+            "value": 1,
+            "display": "1 倍"
+          },
+          {
+            "label": "比較量",
+            "value": 1.4,
+            "display": "1.4 倍"
+          }
+        ]
+      }
     }
   },
   {
@@ -402,72 +416,54 @@
     },
     "learningAnimation": {
       "scene": "math-geometry",
-      "title": "把圓形與扇形拆成可計算的部分",
+      "title": "一個半徑 12 公分、圓心角 90° 的扇形，取 π＝3.14，弧長是多少？",
       "concept": "扇形弧長",
       "stages": [
         {
-          "title": "先放入題目給的條件",
+          "title": "讀題與線索",
           "narration": "一個半徑 12 公分、圓心角 90° 的扇形，取 π＝3.14，弧長是多少？",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "12 公分、90°、3.14、2",
+              "label": "題目",
+              "text": "一個半徑 12 公分、圓心角 90° 的扇形，取 π＝3.14，弧長是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "扇形弧長",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "整圓周長：2×3.14×12＝75.36 公分。",
+          "title": "扇形弧長 · 逐步列式",
+          "narration": "弧長＝2×3.14×12×90÷360＝18.84 公分。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "弧長：75.36÷4＝18.84 公分。",
+              "label": "推理 1",
+              "text": "整圓周長：2×3.14×12＝75.36 公分。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "扇形弧長",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "90° 是整圓的四分之一。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "弧長：75.36÷4＝18.84 公分。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜18.84 公分。弧長＝2×3.14×12×90÷360＝18.84 公分。",
+          "title": "核對答案",
+          "narration": "A｜18.84 公分",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜18.84 公分",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "弧長＝2×3.14×12×90÷360＝18.84 公分。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜18.84 公分",
-      "formula": "弧長：75.36÷4＝18.84 公分。",
-      "mathValues": [
-        "12 公分",
-        "90°",
-        "3.14",
-        "2",
-        "12"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -494,7 +490,26 @@
           "correct": false,
           "reason": "75.36 公分是整圓周長，沒有取 90°占整圓四分之一的弧長。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "弧長",
+        "2×3.14×12×90÷360",
+        "18.84 公分"
+      ],
+      "mathValues": [
+        "12 公分",
+        "90°",
+        "3.14"
+      ],
+      "formula": "① 整圓周長：2×3.14×12＝75.36 公分 → ② 弧長：75.36÷4＝18.84 公分",
+      "graphic": {
+        "kind": "sectors",
+        "angles": [
+          90
+        ],
+        "radius": "12 公分",
+        "perimeter": false
+      }
     }
   },
   {
@@ -566,73 +581,50 @@
       "verifiedBy": "依使用者明確提供的翰林第五至第八單元範圍自編；計算題另經程式及人工抽查"
     },
     "learningAnimation": {
-      "scene": "math-scale",
-      "title": "用對應邊與倍率看出縮放關係",
+      "scene": "math-map",
+      "title": "地圖比例尺是 1：25,000，兩地在圖上相距 4 公分，實際距離是多少公尺？",
       "concept": "比例尺與實際距離",
       "stages": [
         {
-          "title": "先放入題目給的條件",
+          "title": "讀題與線索",
           "narration": "地圖比例尺是 1：25,000，兩地在圖上相距 4 公分，實際距離是多少公尺？",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "1、25、000、4 公分",
+              "label": "題目",
+              "text": "地圖比例尺是 1：25,000，兩地在圖上相距 4 公分，實際距離是多少公尺？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "比例尺與實際距離",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "圖上距離乘比例尺分母：4×25,000＝100,000 公分。",
+          "title": "比例尺與實際距離 · 逐步列式",
+          "narration": "4×25,000＝100,000 公分＝1,000 公尺。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "100,000 公分÷100＝1,000 公尺。",
+              "label": "推理 1",
+              "text": "圖上距離乘比例尺分母：4×25,000＝100,000 公分。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "比例尺與實際距離",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "100,000 公分÷100＝1,000 公尺。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜1,000 公尺。4×25,000＝100,000 公分＝1,000 公尺。",
+          "title": "核對答案",
+          "narration": "A｜1,000 公尺",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜1,000 公尺",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "4×25,000＝100,000 公分＝1,000 公尺。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜1,000 公尺",
-      "formula": "100,000 公分÷100＝1,000 公尺。",
-      "mathValues": [
-        "1",
-        "25",
-        "000",
-        "4 公分",
-        "4"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -659,7 +651,26 @@
           "correct": false,
           "reason": "10,000 公尺多算十倍；100,000 公分應除以 100，得到 1,000 公尺。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "4×25,000",
+        "100,000 公分",
+        "1,000 公尺"
+      ],
+      "mathValues": [
+        "1：25,000",
+        "4 公分"
+      ],
+      "formula": "① 圖上距離乘比例尺分母：4×25,000＝100,000 公分 → ② 100,000 公分÷100＝1,000 公尺",
+      "graphic": {
+        "kind": "map",
+        "scales": [
+          {
+            "label": "1：25,000",
+            "denominator": 25000
+          }
+        ]
+      }
     }
   },
   {
@@ -733,72 +744,54 @@
     },
     "learningAnimation": {
       "scene": "math-interval",
-      "title": "把「點」和「間隔」分開計數",
+      "title": "一條長 48 公尺的直線步道，每隔 6 公尺設一根標柱，起點與終點都設。共需要幾根標柱？",
       "concept": "間隔問題",
       "stages": [
         {
-          "title": "先放入題目給的條件",
+          "title": "讀題與線索",
           "narration": "一條長 48 公尺的直線步道，每隔 6 公尺設一根標柱，起點與終點都設。共需要幾根標柱？",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "48 公尺、6 公尺、48、6",
+              "label": "題目",
+              "text": "一條長 48 公尺的直線步道，每隔 6 公尺設一根標柱，起點與終點都設。共需要幾根標柱？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "間隔問題",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "間隔數：48÷6＝8。",
+          "title": "間隔問題 · 逐步列式",
+          "narration": "48÷6＝8 個間隔；直線兩端都設，標柱數＝8＋1＝9 根。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "8＋1＝9 根。",
+              "label": "推理 1",
+              "text": "間隔數：48÷6＝8。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "間隔問題",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "兩端都有標柱，標柱數比間隔數多1。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "8＋1＝9 根。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜9 根。48÷6＝8 個間隔；直線兩端都設，標柱數＝8＋1＝9 根。",
+          "title": "核對答案",
+          "narration": "A｜9 根",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜9 根",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "48÷6＝8 個間隔；直線兩端都設，標柱數＝8＋1＝9 根。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜9 根",
-      "formula": "8＋1＝9 根。",
-      "mathValues": [
-        "48 公尺",
-        "6 公尺",
-        "48",
-        "6",
-        "8"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -825,7 +818,38 @@
           "correct": false,
           "reason": "10 根多算 1 根；8 個間隔的直線排列，兩端都設只需 9 根。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "48÷6",
+        "8 個間隔",
+        "直線兩端都設",
+        "標柱數",
+        "8＋1",
+        "9 根"
+      ],
+      "mathValues": [
+        "48 公尺",
+        "6 公尺"
+      ],
+      "formula": "① 間隔數：48÷6＝8 → ② 8＋1＝9 根",
+      "graphic": {
+        "kind": "route",
+        "shape": "line",
+        "distances": [
+          0,
+          6,
+          12,
+          18,
+          24,
+          30,
+          36,
+          42,
+          48
+        ],
+        "unit": "公尺",
+        "startMarked": true,
+        "endMarked": true
+      }
     }
   },
   {
@@ -899,72 +923,54 @@
     },
     "learningAnimation": {
       "scene": "math-comparison",
-      "title": "用線段和倍數關係比較兩個量",
+      "title": "兩數的和是 96，較大數比較小數多 28。較小數是多少？",
       "concept": "和差問題",
       "stages": [
         {
-          "title": "先放入題目給的條件",
+          "title": "讀題與線索",
           "narration": "兩數的和是 96，較大數比較小數多 28。較小數是多少？",
           "nodes": [
             {
-              "label": "題目數值",
-              "text": "96、28、68、2",
+              "label": "題目",
+              "text": "兩數的和是 96，較大數比較小數多 28。較小數是多少？",
               "tone": "blue"
-            },
-            {
-              "label": "求解焦點",
-              "text": "和差問題",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "讓數量關係或圖形關係顯示出來",
-          "narration": "和減差：96－28＝68。",
+          "title": "和差問題 · 逐步列式",
+          "narration": "較小數＝(96－28)÷2＝34。",
           "nodes": [
             {
-              "label": "關係／公式",
-              "text": "驗算：34＋62＝96，62－34＝28。",
+              "label": "推理 1",
+              "text": "和減差：96－28＝68。",
               "tone": "purple"
             },
             {
-              "label": "解題焦點",
-              "text": "和差問題",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "較小數：68÷2＝34。",
+              "tone": "purple"
+            },
+            {
+              "label": "推理 3",
+              "text": "驗算：34＋62＝96，62－34＝28。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "計算後回頭檢查答案",
-          "narration": "核對答案：A｜34。較小數＝(96－28)÷2＝34。",
+          "title": "核對答案",
+          "narration": "A｜34",
           "nodes": [
             {
-              "label": "答案",
+              "label": "正確答案",
               "text": "A｜34",
               "tone": "green"
-            },
-            {
-              "label": "驗算依據",
-              "text": "較小數＝(96－28)÷2＝34。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜34",
-      "formula": "驗算：34＋62＝96，62－34＝28。",
-      "mathValues": [
-        "96",
-        "28",
-        "68",
-        "2",
-        "34"
-      ],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -991,7 +997,17 @@
           "correct": false,
           "reason": "68 是和減差的結果，還要再除以 2 才是較小數；68÷2＝34。"
         }
-      ]
+      ],
+      "focusTerms": [
+        "較小數",
+        "(96－28)÷2",
+        "34"
+      ],
+      "mathValues": [
+        "96",
+        "28"
+      ],
+      "formula": "① 和減差：96－28＝68 → ② 較小數：68÷2＝34 → ③ 驗算：34＋62＝96，62－34＝28"
     }
   }
 ]

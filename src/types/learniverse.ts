@@ -117,7 +117,24 @@ export interface LearningAnimationOptionReview {
   reason: string;
 }
 
+const LessonGraphicSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('sectors'), angles: z.array(z.number().positive().lt(360)).min(1), radius: z.string(), perimeter: z.boolean() }),
+  z.object({ kind: z.literal('circles'), measures: z.array(z.object({ label: z.enum(['半徑', '直徑']), value: z.number().positive(), unit: z.string() })).min(1) }),
+  z.object({ kind: z.literal('bars'), rows: z.array(z.object({ label: z.string(), value: z.number().positive(), display: z.string() })).min(1) }),
+  z.object({ kind: z.literal('route'), shape: z.enum(['line', 'circle', 'square']), distances: z.array(z.number().nonnegative()).min(2), unit: z.string(), startMarked: z.boolean(), endMarked: z.boolean() }),
+  z.object({ kind: z.literal('sequence'), terms: z.array(z.string()).min(2) }),
+  z.object({ kind: z.literal('choices'), groups: z.array(z.object({ label: z.string(), count: z.number().int().positive() })).min(2) }),
+  z.object({ kind: z.literal('coordinates'), x: z.number().nonnegative(), y: z.number().nonnegative(), factor: z.number().positive() }),
+  z.object({ kind: z.literal('rectangles'), width: z.number().positive(), height: z.number().positive(), unit: z.string(), factor: z.number().positive() }),
+  z.object({ kind: z.literal('pairs'), count: z.number().int().min(2), label: z.string() }),
+  z.object({ kind: z.literal('map'), scales: z.array(z.object({ label: z.string(), denominator: z.number().positive() })).min(1) }),
+]);
+export type LessonGraphic = z.infer<typeof LessonGraphicSchema>;
+
 export interface QuestionLearningAnimation {
+  graphic?: LessonGraphic;
+  focusTerms?: string[];
+  phonicsExamples?: Array<{ word: string; pattern: string; sound: string }>;
   scene: string;
   title: string;
   concept: string;
@@ -444,6 +461,9 @@ const VisualDiagramKindSchema = z.enum([
   'english-dialogue', 'chinese-story', 'social-civic',
 ]);
 const LearningAnimationSchema = z.object({
+  graphic: LessonGraphicSchema.optional(),
+  focusTerms: z.array(z.string().min(1)).optional(),
+  phonicsExamples: z.array(z.object({ word: z.string(), pattern: z.string(), sound: z.string() })).optional(),
   scene: z.string().min(3),
   title: z.string().min(1),
   concept: z.string().min(1),
@@ -467,7 +487,7 @@ const LearningAnimationSchema = z.object({
   audioText: z.string().optional(),
   optionReview: z.array(z.object({
     id: z.string(), text: z.string().min(1), correct: z.boolean(), reason: z.string(),
-  })).optional(),
+  })).default([]),
 });
 
 export const QuestionSchema = z.object({

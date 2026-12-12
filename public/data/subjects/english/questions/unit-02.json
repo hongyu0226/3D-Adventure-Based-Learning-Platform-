@@ -40,9 +40,9 @@
       ],
       "whyCorrect": "本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
       "wrongOptionsReason": {
-        "A": "單字 coin 的字尾／目標字母組合發 /ɔɪ/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。",
-        "B": "單字 coin 的字尾／目標字母組合發 /ɔɪ/；選項 /iː/ 所列的 /iː/ 與實際發音不同。",
-        "D": "單字 coin 的字尾／目標字母組合發 /ɔɪ/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
+        "A": "/aɪ/ 是 sky、fly 等單音節字尾 y 的雙母音，coin 中的 oi 發 /ɔɪ/。",
+        "B": "/iː/ 是 bee、tea 等長母音 e 的讀音，不是 coin 中 oi 的發音。",
+        "D": "/aʊ/ 是 house、cow 的雙母音，與 coin 中 oi 的 /ɔɪ/ 不同。"
       },
       "similarQuestion": {
         "prompt": "Which letter pair makes the /ɔɪ/ sound in “point”?",
@@ -71,83 +71,57 @@
     "audioText": "coin",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "單字 coin 中的 oi 常發什麼音？",
       "concept": "oi 發音",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "單字 coin 中的 oi 常發什麼音？",
+          "title": "讀題與線索",
+          "narration": "試著慢動作念出「硬幣」的英文，注意中間那組母音雙組合的圓唇滑動音。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "單字 coin 中的 oi 常發什麼音？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "oi 發音 · 比對字母與讀音",
           "narration": "本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "coin",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "oi 發音",
               "text": "本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：C｜/ɔɪ/。本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
+          "title": "核對答案",
+          "narration": "C｜/ɔɪ/",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜/ɔɪ/",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "本課常見的例字包含 coin、noise、oil、point 作為 oi 例字，皆含 /ɔɪ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜/ɔɪ/",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi"
-      ],
-      "phonicsWord": "coin",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "coin",
       "optionReview": [
         {
           "id": "A",
           "text": "/aɪ/",
           "correct": false,
-          "reason": "單字 coin 的字尾／目標字母組合發 /ɔɪ/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。"
+          "reason": "/aɪ/ 是 sky、fly 等單音節字尾 y 的雙母音，coin 中的 oi 發 /ɔɪ/。"
         },
         {
           "id": "B",
           "text": "/iː/",
           "correct": false,
-          "reason": "單字 coin 的字尾／目標字母組合發 /ɔɪ/；選項 /iː/ 所列的 /iː/ 與實際發音不同。"
+          "reason": "/iː/ 是 bee、tea 等長母音 e 的讀音，不是 coin 中 oi 的發音。"
         },
         {
           "id": "C",
@@ -159,8 +133,23 @@
           "id": "D",
           "text": "/aʊ/",
           "correct": false,
-          "reason": "單字 coin 的字尾／目標字母組合發 /ɔɪ/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
+          "reason": "/aʊ/ 是 house、cow 的雙母音，與 coin 中 oi 的 /ɔɪ/ 不同。"
         }
+      ],
+      "focusTerms": [
+        "coin、noise、oil、point",
+        "oi 例字",
+        "/ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oi"
       ]
     }
   },
@@ -234,69 +223,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "哪個英文單字表示「硬幣」？",
       "concept": "oi 例字",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "哪個英文單字表示「硬幣」？",
+          "title": "讀題與線索",
+          "narration": "c 開頭加上發 /ɔɪ/ 音的字中雙字母，最後以 n 收尾。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "哪個英文單字表示「硬幣」？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "oi 例字 · 找出推理依據",
           "narration": "coin 的意思是硬幣，字中含 oi。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "coin",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "oi 例字",
               "text": "coin 的意思是硬幣，字中含 oi。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：C｜coin。coin 的意思是硬幣，字中含 oi。",
+          "title": "核對答案",
+          "narration": "C｜coin",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜coin",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin 的意思是硬幣，字中含 oi。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜coin",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi"
-      ],
-      "phonicsWord": "coin",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -323,6 +288,10 @@
           "correct": false,
           "reason": "keen 是「敏銳的／熱衷的」形容詞，不是硬幣；coin 是名詞，意思是硬幣。"
         }
+      ],
+      "focusTerms": [
+        "coin",
+        "硬幣"
       ]
     }
   },
@@ -367,9 +336,9 @@
       ],
       "whyCorrect": "boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
       "wrongOptionsReason": {
-        "B": "單字 boy 的字尾／目標字母組合發 /ɔɪ/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。",
-        "C": "單字 boy 的字尾／目標字母組合發 /ɔɪ/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。",
-        "D": "單字 boy 的字尾／目標字母組合發 /ɔɪ/；選項 /uː/ 所列的 /uː/ 與實際發音不同。"
+        "B": "/aʊ/ 是 cow、down 中 ow 的發音；boy 的字尾是 oy，應讀作 /ɔɪ/。",
+        "C": "/aɪ/ 是 cry、shy 字尾 y 的讀音，忽略了 boy 前方的字母 o 與 y 合成 /ɔɪ/。",
+        "D": "/uː/ 是 too、zoo 等 oo 組合的長母音，不是 boy 中 oy 的發音。"
       },
       "similarQuestion": {
         "prompt": "In the name “Joy”, what sound does oy make?",
@@ -398,70 +367,44 @@
     "audioText": "boy",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "單字 boy 中的 oy 常發什麼音？",
       "concept": "oy 發音",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "單字 boy 中的 oy 常發什麼音？",
+          "title": "讀題與線索",
+          "narration": "「男孩」的字尾組合和硬幣裡面的字中組合發出完全相同的雙母音。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oy",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "單字 boy 中的 oy 常發什麼音？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "oy 發音 · 比對字母與讀音",
           "narration": "boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "boy",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "oy 發音",
               "text": "boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜/ɔɪ/。boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
+          "title": "核對答案",
+          "narration": "A｜/ɔɪ/",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜/ɔɪ/",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "boy、toy、Joy 都是 oy 的常見例字，發 /ɔɪ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜/ɔɪ/",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oy",
-      "phonicsPatterns": [
-        "oy"
-      ],
-      "phonicsWord": "boy",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "boy",
       "optionReview": [
         {
@@ -474,20 +417,35 @@
           "id": "B",
           "text": "/aʊ/",
           "correct": false,
-          "reason": "單字 boy 的字尾／目標字母組合發 /ɔɪ/；選項 /aʊ/ 所列的 /aʊ/ 與實際發音不同。"
+          "reason": "/aʊ/ 是 cow、down 中 ow 的發音；boy 的字尾是 oy，應讀作 /ɔɪ/。"
         },
         {
           "id": "C",
           "text": "/aɪ/",
           "correct": false,
-          "reason": "單字 boy 的字尾／目標字母組合發 /ɔɪ/；選項 /aɪ/ 所列的 /aɪ/ 與實際發音不同。"
+          "reason": "/aɪ/ 是 cry、shy 字尾 y 的讀音，忽略了 boy 前方的字母 o 與 y 合成 /ɔɪ/。"
         },
         {
           "id": "D",
           "text": "/uː/",
           "correct": false,
-          "reason": "單字 boy 的字尾／目標字母組合發 /ɔɪ/；選項 /uː/ 所列的 /uː/ 與實際發音不同。"
+          "reason": "/uː/ 是 too、zoo 等 oo 組合的長母音，不是 boy 中 oy 的發音。"
         }
+      ],
+      "focusTerms": [
+        "boy、toy、Joy",
+        "oy 的常見例字",
+        "/ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oy"
       ]
     }
   },
@@ -561,69 +519,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "表示「玩具」的正確英文單字是哪一個？",
       "concept": "oy 例字",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "表示「玩具」的正確英文單字是哪一個？",
+          "title": "讀題與線索",
+          "narration": "想一想本課常擺在字尾發出 /ɔɪ/ 的字母組合是哪兩個字母。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oy",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "表示「玩具」的正確英文單字是哪一個？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "oy 例字 · 找出推理依據",
           "narration": "toy 是「玩具」，以 oy 結尾。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "toy",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "oy 例字",
               "text": "toy 是「玩具」，以 oy 結尾。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：C｜toy。toy 是「玩具」，以 oy 結尾。",
+          "title": "核對答案",
+          "narration": "C｜toy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜toy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "toy 是「玩具」，以 oy 結尾。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜toy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oy",
-      "phonicsPatterns": [
-        "oy"
-      ],
-      "phonicsWord": "toy",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -650,6 +584,11 @@
           "correct": false,
           "reason": "tow 是「拖曳」，不是玩具；toy 的字尾是 oy，發 /ɔɪ/。"
         }
+      ],
+      "focusTerms": [
+        "toy",
+        "玩具",
+        "oy 結尾"
       ]
     }
   },
@@ -725,71 +664,44 @@
     "audioText": "coin, boy",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "oi 與 oy 在本課例字中通常有什麼共同點？",
       "concept": "oi 與 oy 比較",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "oi 與 oy 在本課例字中通常有什麼共同點？",
+          "title": "讀題與線索",
+          "narration": "分別念出硬幣與男孩，聽聽中間那段雙母音是不是聽起來完全一樣。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "oi 與 oy 在本課例字中通常有什麼共同點？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "oi 與 oy 比較 · 比對字母與讀音",
           "narration": "oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "看題目中的例字",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "oi 與 oy 比較",
               "text": "oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜相同的 /ɔɪ/ 音。oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。",
+          "title": "核對答案",
+          "narration": "A｜相同的 /ɔɪ/ 音",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜相同的 /ɔɪ/ 音",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "oi 與 oy 在本課常見例字中都代表 /ɔɪ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜相同的 /ɔɪ/ 音",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi",
-        "oy"
-      ],
-      "phonicsWord": "",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "coin, boy",
       "optionReview": [
         {
@@ -816,6 +728,26 @@
           "correct": false,
           "reason": "oi、oy 都是發音的母音組合，會發出 /ɔɪ/，不是不發音的字母。"
         }
+      ],
+      "focusTerms": [
+        "oi 與 oy",
+        "/ɔɪ/ 音"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oi",
+        "oy"
       ]
     }
   },
@@ -890,71 +822,49 @@
     "audioText": "coin, noise, point",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "在 coin、noise、point 等常見單字中，發出 /ɔɪ/ 音的 oi 出現在哪個位置？",
       "concept": "拼字位置",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "在 coin、noise、point 等常見單字中，發出 /ɔɪ/ 音的 oi 出現在哪個位置？",
+          "title": "讀題與線索",
+          "narration": "觀察 c-o-i-n、n-o-i-s-e、p-o-i-n-t，字母組合出現在字的開頭、正中間還是結尾？",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "在 coin、noise、point 等常見單字中，發出 /ɔɪ/ 音的 oi 出現在哪個位置？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
-          "narration": "觀察字母位置：c-oi-n、n-oi-se、p-oi-nt 的 oi 都夾在子音之間，即字中位置。",
+          "title": "拼字位置 · 比對字母與讀音",
+          "narration": "coin、noise、point 的 oi 都在字中，且都發 /ɔɪ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "coin",
+              "label": "推理 1",
+              "text": "觀察字母位置：c-oi-n、n-oi-se、p-oi-nt 的 oi 都夾在子音之間，即字中位置。",
               "tone": "purple"
             },
             {
-              "label": "發音／規則",
-              "text": "觀察字母位置：c-oi-n、n-oi-se、p-oi-nt 的 oi 都夾在子音之間，即字中位置。",
-              "tone": "blue"
+              "label": "推理 2",
+              "text": "另提醒：oil 的 oi 位於字首，因此 oi 不會出現在字尾（字尾常用 oy，如 boy、toy）。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜字中。coin、noise、point 的 oi 都在字中，且都發 /ɔɪ/。",
+          "title": "核對答案",
+          "narration": "D｜字中",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜字中",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin、noise、point 的 oi 都在字中，且都發 /ɔɪ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜字中",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi",
-        "oy"
-      ],
-      "phonicsWord": "coin",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "coin, noise, point",
       "optionReview": [
         {
@@ -981,6 +891,30 @@
           "correct": true,
           "reason": "coin、noise、point 的 oi 都在字中，且都發 /ɔɪ/。"
         }
+      ],
+      "focusTerms": [
+        "coin、noise、point",
+        "oi 都在字中"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "noise",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "point",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oi"
       ]
     }
   },
@@ -1056,68 +990,44 @@
     "audioText": "boy, toy, joy",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "在常見例字中，oy 通常出現在單字的哪個位置？",
       "concept": "拼字位置",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "在常見例字中，oy 通常出現在單字的哪個位置？",
+          "title": "讀題與線索",
+          "narration": "觀察 b-o-y、t-o-y、J-o-y，這組雙字母通常緊接著放在單字的哪一個位置？",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oy",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "在常見例字中，oy 通常出現在單字的哪個位置？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "拼字位置 · 比對字母與讀音",
           "narration": "toy、boy、Joy 是 oy 在字尾的常見例字。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "toy",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "拼字位置",
               "text": "toy、boy、Joy 是 oy 在字尾的常見例字。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜字尾。toy、boy、Joy 是 oy 在字尾的常見例字。",
+          "title": "核對答案",
+          "narration": "B｜字尾",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜字尾",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "toy、boy、Joy 是 oy 在字尾的常見例字。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜字尾",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oy",
-      "phonicsPatterns": [
-        "oy"
-      ],
-      "phonicsWord": "toy",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "boy, toy, joy",
       "optionReview": [
         {
@@ -1144,6 +1054,30 @@
           "correct": false,
           "reason": "boy、toy、joy 的 oy 都接近單字末端；「只會在字首」不但位置相反，也忽略了本課例字的共同拼字規則。"
         }
+      ],
+      "focusTerms": [
+        "toy、boy、Joy",
+        "oy 在字尾"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "toy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "joy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oy"
       ]
     }
   },
@@ -1217,71 +1151,45 @@
       "verifiedBy": "依使用者明確提供的 Super Fun 7 範圍自編；發音題使用瀏覽器語音合成播放"
     },
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-word",
+      "title": "表示「噪音」的英文單字是哪一個？",
       "concept": "拼字辨識",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "表示「噪音」的英文單字是哪一個？",
+          "title": "讀題與線索",
+          "narration": "由 n 開頭、中間含 oi、再接 se 收尾，意思是讓人覺得很吵的聲音。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "表示「噪音」的英文單字是哪一個？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "拼字辨識 · 找出推理依據",
           "narration": "noise 是噪音，oi 位於字中，發 /ɔɪ/。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "noise",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "拼字辨識",
               "text": "noise 是噪音，oi 位於字中，發 /ɔɪ/。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜noise。noise 是噪音，oi 位於字中，發 /ɔɪ/。",
+          "title": "核對答案",
+          "narration": "A｜noise",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜noise",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "noise 是噪音，oi 位於字中，發 /ɔɪ/。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜noise",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi"
-      ],
-      "phonicsWord": "noise",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "",
       "optionReview": [
         {
@@ -1308,6 +1216,10 @@
           "correct": false,
           "reason": "nose 是「鼻子」，不是「噪音」；noise 多了 i，且中間的 oi 發 /ɔɪ/。"
         }
+      ],
+      "focusTerms": [
+        "noise 是噪音",
+        "oi 位於字中"
       ]
     }
   },
@@ -1352,9 +1264,9 @@
       ],
       "whyCorrect": "oil 的拼字含 oi，表示油。",
       "wrongOptionsReason": {
-        "B": "all 表示「全部」，不是油；oil 的拼字含有 oi，且 l 前有 i。",
-        "C": "ail 是「生病／使苦惱」的動詞，不是油；表示油的單字是 oil。",
-        "D": "選項 owl 的字義是owl 是「貓頭鷹」，不是題目所問的「油」；應選能對應該中文意思的單字。"
+        "B": "all 的意思是「全部、所有」，不是「油」；油的英文是 oil。",
+        "C": "ail 表示「生病、不適」，拼字是 ai 而非 oi，不是「油」。",
+        "D": "owl 的意思是「貓頭鷹」，使用 ow 發 /aʊ/，不是表示「油」的 oil。"
       },
       "similarQuestion": {
         "prompt": "Fill in the missing letters to spell「硬幣」: c _ _ n",
@@ -1382,61 +1294,44 @@
     },
     "learningAnimation": {
       "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "title": "表示「油」的英文單字是哪一個？",
       "concept": "拼字辨識",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "表示「油」的英文單字是哪一個？",
+          "title": "讀題與線索",
+          "narration": "先由表示 /ɔɪ/ 的字首雙母音組合開頭，後面加上字母 l，表示炒菜用的油。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "表示「油」的英文單字是哪一個？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "拼字辨識 · 找出推理依據",
           "narration": "oil 的拼字含 oi，表示油。",
           "nodes": [
             {
-              "label": "字義依據",
+              "label": "拼字辨識",
               "text": "oil 的拼字含 oi，表示油。",
               "tone": "purple"
-            },
-            {
-              "label": "字母／拼字焦點",
-              "text": "拼字辨識",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：A｜oil。oil 的拼字含 oi，表示油。",
+          "title": "核對答案",
+          "narration": "A｜oil",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜oil",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "oil 的拼字含 oi，表示油。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜oil",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -1449,20 +1344,24 @@
           "id": "B",
           "text": "all",
           "correct": false,
-          "reason": "all 表示「全部」，不是油；oil 的拼字含有 oi，且 l 前有 i。"
+          "reason": "all 的意思是「全部、所有」，不是「油」；油的英文是 oil。"
         },
         {
           "id": "C",
           "text": "ail",
           "correct": false,
-          "reason": "ail 是「生病／使苦惱」的動詞，不是油；表示油的單字是 oil。"
+          "reason": "ail 表示「生病、不適」，拼字是 ai 而非 oi，不是「油」。"
         },
         {
           "id": "D",
           "text": "owl",
           "correct": false,
-          "reason": "選項 owl 的字義是owl 是「貓頭鷹」，不是題目所問的「油」；應選能對應該中文意思的單字。"
+          "reason": "owl 的意思是「貓頭鷹」，使用 ow 發 /aʊ/，不是表示「油」的 oil。"
         }
+      ],
+      "focusTerms": [
+        "oil",
+        "表示油"
       ]
     }
   },
@@ -1538,61 +1437,44 @@
     "audioText": "point",
     "learningAnimation": {
       "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "title": "單字 point 常見的意思之一是什麼？",
       "concept": "字義辨識",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "單字 point 常見的意思之一是什麼？",
+          "title": "讀題與線索",
+          "narration": "想一想 “point at the picture” 或分數、圓點在英語中的意思。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "單字 point 常見的意思之一是什麼？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "字義辨識 · 找出推理依據",
           "narration": "point 可表示點或位置，字中含 oi。",
           "nodes": [
             {
-              "label": "字義依據",
+              "label": "字義辨識",
               "text": "point 可表示點或位置，字中含 oi。",
               "tone": "purple"
-            },
-            {
-              "label": "字母／拼字焦點",
-              "text": "字義辨識",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：D｜點、位置。point 可表示點或位置，字中含 oi。",
+          "title": "核對答案",
+          "narration": "D｜點、位置",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜點、位置",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "point 可表示點或位置，字中含 oi。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜點、位置",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "point",
       "optionReview": [
         {
@@ -1619,6 +1501,10 @@
           "correct": true,
           "reason": "point 可表示點或位置，字中含 oi。"
         }
+      ],
+      "focusTerms": [
+        "point",
+        "點或位置"
       ]
     }
   },
@@ -1662,9 +1548,9 @@
       ],
       "whyCorrect": "boy 的最後兩個字母為 oy；coin、noise、oil 則皆使用 oi 拼寫。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "B": "選項中的單字發音為：noise 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "D": "選項中的單字發音為：oil 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        "A": "coin 以字母 n 結尾，/ɔɪ/ 音是由字中的 oi 拼成，不是字尾 oy。",
+        "B": "noise 以 se 結尾，使用的是字中 oi，並非以 oy 結尾。",
+        "D": "oil 以字母 l 結尾，開頭是 oi，不符合題目要求的字尾 oy。"
       },
       "similarQuestion": {
         "prompt": "Which word contains “oi” inside the word rather than “oy” at the end?",
@@ -1692,75 +1578,63 @@
     },
     "audioText": "coin, noise, boy, oil",
     "learningAnimation": {
-      "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "scene": "english-phonics",
+      "title": "Which word ends with the letters oy?",
       "concept": "拼字應用",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "Which word ends with the letters oy?",
+          "title": "讀題與線索",
+          "narration": "逐一拼讀四個字的結尾字母：找出尾巴是「兩個字母組成」而非單一子音的字。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "Which word ends with the letters oy?",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "拼字應用 · 比對字母與讀音",
           "narration": "boy 的最後兩個字母為 oy；coin、noise、oil 則皆使用 oi 拼寫。",
           "nodes": [
             {
-              "label": "字義依據",
-              "text": "boy 的最後兩個字母為 oy；coin、noise、oil 則皆使用 oi 拼寫。",
+              "label": "推理 1",
+              "text": "逐一檢查四個單字的結尾字母。",
               "tone": "purple"
             },
             {
-              "label": "字母／拼字焦點",
-              "text": "拼字應用",
-              "tone": "gold"
+              "label": "推理 2",
+              "text": "只有 boy 以 oy 結尾（coin、noise 含字中 oi，oil 含字首 oi）。",
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：C｜boy。boy 的最後兩個字母為 oy；coin、noise、oil 則皆使用 oi 拼寫。",
+          "title": "核對答案",
+          "narration": "C｜boy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "C｜boy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "boy 的最後兩個字母為 oy；coin、noise、oil 則皆使用 oi 拼寫。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "C｜boy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "coin, noise, boy, oil",
       "optionReview": [
         {
           "id": "A",
           "text": "coin",
           "correct": false,
-          "reason": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "coin 以字母 n 結尾，/ɔɪ/ 音是由字中的 oi 拼成，不是字尾 oy。"
         },
         {
           "id": "B",
           "text": "noise",
           "correct": false,
-          "reason": "選項中的單字發音為：noise 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "noise 以 se 結尾，使用的是字中 oi，並非以 oy 結尾。"
         },
         {
           "id": "C",
@@ -1772,8 +1646,22 @@
           "id": "D",
           "text": "oil",
           "correct": false,
-          "reason": "選項中的單字發音為：oil 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "oil 以字母 l 結尾，開頭是 oi，不符合題目要求的字尾 oy。"
         }
+      ],
+      "focusTerms": [
+        "boy 的最後兩個字母為 oy",
+        "coin、noise、oil 則皆使用 oi"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oy"
       ]
     }
   },
@@ -1849,70 +1737,49 @@
     "audioText": "toy",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "請聽單字發音，選出字尾 oy 發 /ɔɪ/ 音的單字：",
       "concept": "聽辨應用",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "請聽單字發音，選出字尾 oy 發 /ɔɪ/ 音的單字：",
+          "title": "讀題與線索",
+          "narration": "注意聽開頭的 /t/ 與結尾的雙母音 /ɔɪ/，字尾常以 oy 拼寫。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oy",
+              "label": "題目",
+              "text": "請聽單字發音，選出字尾 oy 發 /ɔɪ/ 音的單字：",
               "tone": "blue"
             },
             {
-              "label": "題目任務",
-              "text": "請聽單字發音，選出字尾 oy 發 /ɔɪ/ 音的單字：",
+              "label": "聽力原文",
+              "text": "toy",
               "tone": "gold"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
-          "narration": "確認題目指定的字尾或字母組合及其發音。",
+          "title": "聽辨應用 · 比對字母與讀音",
+          "narration": "toy 的字尾是 oy，發 /ɔɪ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "toy",
+              "label": "聽辨應用",
+              "text": "toy 的字尾是 oy，發 /ɔɪ/ 音。",
               "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
-              "text": "確認題目指定的字尾或字母組合及其發音。",
-              "tone": "blue"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜toy。toy 的字尾是 oy，發 /ɔɪ/ 音。",
+          "title": "核對答案",
+          "narration": "B｜toy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜toy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "toy 的字尾是 oy，發 /ɔɪ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜toy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oy",
-      "phonicsPatterns": [
-        "oy"
-      ],
-      "phonicsWord": "toy",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "toy",
       "optionReview": [
         {
@@ -1939,6 +1806,20 @@
           "correct": false,
           "reason": "tie 的 ie 發 /aɪ/，意思是領帶或繫上；它不是字尾 oy 的 /ɔɪ/ 音。"
         }
+      ],
+      "focusTerms": [
+        "toy 的字尾是 oy",
+        "/ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "toy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oy"
       ]
     }
   },
@@ -2013,71 +1894,45 @@
     },
     "audioText": "The boy has a coin.",
     "learningAnimation": {
-      "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "scene": "english-reading",
+      "title": "句子 “The boy has a coin.” 中，coin 表示什麼？",
       "concept": "句意理解",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "句子 “The boy has a coin.” 中，coin 表示什麼？",
+          "title": "讀題與線索",
+          "narration": "男孩手裡拿著一個圓圓的小東西，回想該單字在中譯裡表示什麼物品。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oy",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "句子 “The boy has a coin.” 中，coin 表示什麼？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "句意理解 · 找出推理依據",
           "narration": "coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "boy",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "句意理解",
               "text": "coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜硬幣。coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。",
+          "title": "核對答案",
+          "narration": "B｜硬幣",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜硬幣",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin 是硬幣，boy 是男孩；兩個字都含本課的 /ɔɪ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜硬幣",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oy",
-      "phonicsPatterns": [
-        "oy"
-      ],
-      "phonicsWord": "boy",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "The boy has a coin.",
       "optionReview": [
         {
@@ -2104,6 +1959,10 @@
           "correct": false,
           "reason": "「玩具」對應 toy；coin 表示「硬幣」，不是玩具。"
         }
+      ],
+      "focusTerms": [
+        "coin 是硬幣",
+        "boy 是男孩"
       ]
     }
   },
@@ -2178,61 +2037,44 @@
     },
     "learningAnimation": {
       "scene": "english-word",
-      "title": "把英文拼字、字義與選項配對",
+      "title": "下列哪一組的字母組合與字義配對完全正確？",
       "concept": "拼字比較",
       "stages": [
         {
-          "title": "看清題目要找的單字或意思",
-          "narration": "下列哪一組的字母組合與字義配對完全正確？",
+          "title": "讀題與線索",
+          "narration": "逐一檢查每個選項裡兩個英文單字與後方中文解釋是否都吻合、沒有錯置。",
           "nodes": [
             {
-              "label": "語意任務",
+              "label": "題目",
               "text": "下列哪一組的字母組合與字義配對完全正確？",
               "tone": "blue"
             }
           ]
         },
         {
-          "title": "把拼字與字義配成一組",
+          "title": "拼字比較 · 找出推理依據",
           "narration": "coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。",
           "nodes": [
             {
-              "label": "字義依據",
+              "label": "拼字比較",
               "text": "coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。",
               "tone": "purple"
-            },
-            {
-              "label": "字母／拼字焦點",
-              "text": "拼字比較",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "用正確配對檢查干擾選項",
-          "narration": "核對答案：D｜coin－硬幣；toy－玩具。coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。",
+          "title": "核對答案",
+          "narration": "D｜coin－硬幣；toy－玩具",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜coin－硬幣；toy－玩具",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜coin－硬幣；toy－玩具",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "",
       "optionReview": [
         {
@@ -2259,6 +2101,10 @@
           "correct": true,
           "reason": "coin 表示硬幣，toy 表示玩具，其餘配對混淆了單字意思。"
         }
+      ],
+      "focusTerms": [
+        "coin 表示硬幣",
+        "toy 表示玩具"
       ]
     }
   },
@@ -2303,9 +2149,9 @@
       ],
       "whyCorrect": "boy 用 oy，其他選項都用 oi 拼寫。",
       "wrongOptionsReason": {
-        "B": "選項中的單字發音為：point 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "C": "選項中的單字發音為：noise 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "D": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。"
+        "B": "point 雖然含有 /ɔɪ/ 音，但它是用 oi 拼寫，題目要找的是不用 oi 拼寫的字。",
+        "C": "noise 中的 /ɔɪ/ 音正是用 oi 拼成，不符合「不是用 oi 拼寫」的條件。",
+        "D": "coin 使用字中 oi 表示 /ɔɪ/，題目要求選出改用 oy 拼寫的 boy。"
       },
       "similarQuestion": {
         "prompt": "Which word does NOT belong to the “oi” spelling group (though it has the same /ɔɪ/ sound)?",
@@ -2334,71 +2180,44 @@
     "audioText": "boy, point, noise, coin",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "下列哪一個單字含有 /ɔɪ/ 音，但不是用 oi 拼寫？",
       "concept": "辨音比較",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "下列哪一個單字含有 /ɔɪ/ 音，但不是用 oi 拼寫？",
+          "title": "讀題與線索",
+          "narration": "這四個字都有 /ɔɪ/ 音，觀察其中唯一放在字尾且不是用字母 i 拼成的選項。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oy",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "下列哪一個單字含有 /ɔɪ/ 音，但不是用 oi 拼寫？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "辨音比較 · 比對字母與讀音",
           "narration": "boy 用 oy，其他選項都用 oi 拼寫。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "boy",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "辨音比較",
               "text": "boy 用 oy，其他選項都用 oi 拼寫。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜boy。boy 用 oy，其他選項都用 oi 拼寫。",
+          "title": "核對答案",
+          "narration": "A｜boy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜boy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "boy 用 oy，其他選項都用 oi 拼寫。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜boy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oy",
-      "phonicsPatterns": [
-        "oi",
-        "oy"
-      ],
-      "phonicsWord": "boy",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "boy, point, noise, coin",
       "optionReview": [
         {
@@ -2411,20 +2230,34 @@
           "id": "B",
           "text": "point",
           "correct": false,
-          "reason": "選項中的單字發音為：point 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "point 雖然含有 /ɔɪ/ 音，但它是用 oi 拼寫，題目要找的是不用 oi 拼寫的字。"
         },
         {
           "id": "C",
           "text": "noise",
           "correct": false,
-          "reason": "選項中的單字發音為：noise 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "noise 中的 /ɔɪ/ 音正是用 oi 拼成，不符合「不是用 oi 拼寫」的條件。"
         },
         {
           "id": "D",
           "text": "coin",
           "correct": false,
-          "reason": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "coin 使用字中 oi 表示 /ɔɪ/，題目要求選出改用 oy 拼寫的 boy。"
         }
+      ],
+      "focusTerms": [
+        "boy 用 oy",
+        "其他選項都用 oi"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oy"
       ]
     }
   },
@@ -2469,9 +2302,9 @@
       ],
       "whyCorrect": "coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
       "wrongOptionsReason": {
-        "B": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）；toy 的目標發音為 /ɔɪ/（oy）；coin 的目標發音為 /ɔɪ/（oi）；oil 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。",
-        "C": "coin、oil 含 oi；boy、toy 含 oy。把四個字都歸到 oi，會把兩種不同拼字組合混在一起。",
-        "D": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）；toy 的目標發音為 /ɔɪ/（oy）；oil 的目標發音為 /ɔɪ/（oi）；boy 的目標發音為 /ɔɪ/（oy）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+        "B": "把兩組拼法完全顛倒了：boy、toy 含有 oy，coin、oil 才含有 oi。",
+        "C": "boy 與 toy 的母音拼法是 oy，沒有字母 i，不能全部歸入 oi 組。",
+        "D": "toy 含 oy、oil 含 oi，這個選項把 toy 與 oil 的組別放反了。"
       },
       "similarQuestion": {
         "prompt": "Look at “Joy, toy, boy”. What spelling pattern do all three words use?",
@@ -2500,69 +2333,44 @@
     "audioText": "coin, oil, boy, toy",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "將 coin、oil、boy、toy 分成 oi 組與 oy 組，哪種分類正確？",
       "concept": "例字分類",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "將 coin、oil、boy、toy 分成 oi 組與 oy 組，哪種分類正確？",
+          "title": "讀題與線索",
+          "narration": "檢查每一組裡的單字拼法，是否「字母組合」都分別對應正確寫法。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "將 coin、oil、boy、toy 分成 oi 組與 oy 組，哪種分類正確？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "例字分類 · 比對字母與讀音",
           "narration": "coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "coin",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "例字分類",
               "text": "coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜oi：coin、oil；oy：boy、toy。coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
+          "title": "核對答案",
+          "narration": "A｜oi：coin、oil；oy：boy、toy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜oi：coin、oil；oy：boy、toy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin 和 oil 使用 oi；boy 和 toy 使用 oy。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜oi：coin、oil；oy：boy、toy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi",
-        "oy"
-      ],
-      "phonicsWord": "coin",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "coin, oil, boy, toy",
       "optionReview": [
         {
@@ -2575,20 +2383,50 @@
           "id": "B",
           "text": "oi：boy、toy；oy：coin、oil",
           "correct": false,
-          "reason": "選項中的單字發音為：boy 的目標發音為 /ɔɪ/（oy）；toy 的目標發音為 /ɔɪ/（oy）；coin 的目標發音為 /ɔɪ/（oi）；oil 的目標發音為 /ɔɪ/（oi）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "把兩組拼法完全顛倒了：boy、toy 含有 oy，coin、oil 才含有 oi。"
         },
         {
           "id": "C",
           "text": "四個字都屬於 oi",
           "correct": false,
-          "reason": "coin、oil 含 oi；boy、toy 含 oy。把四個字都歸到 oi，會把兩種不同拼字組合混在一起。"
+          "reason": "boy 與 toy 的母音拼法是 oy，沒有字母 i，不能全部歸入 oi 組。"
         },
         {
           "id": "D",
           "text": "oi：coin、toy；oy：oil、boy",
           "correct": false,
-          "reason": "選項中的單字發音為：coin 的目標發音為 /ɔɪ/（oi）；toy 的目標發音為 /ɔɪ/（oy）；oil 的目標發音為 /ɔɪ/（oi）；boy 的目標發音為 /ɔɪ/（oy）。請依每個字的實際字母組合與發音逐一判斷，不能只看字母相似。"
+          "reason": "toy 含 oy、oil 含 oi，這個選項把 toy 與 oil 的組別放反了。"
         }
+      ],
+      "focusTerms": [
+        "coin 和 oil 使用 oi",
+        "boy 和 toy 使用 oy"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "oil",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "toy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oi",
+        "oy"
       ]
     }
   },
@@ -2663,62 +2501,45 @@
     },
     "audioText": "The boy is playing with a toy.",
     "learningAnimation": {
-      "scene": "english-sentence",
-      "title": "把句型中的關鍵位置排清楚",
+      "scene": "english-reading",
+      "title": "在 “The ___ is playing with a ___.” 中，若要表達「男孩玩玩具」，應填哪組？",
       "concept": "綜合應用",
       "stages": [
         {
-          "title": "先找問句中的主詞與關鍵詞",
-          "narration": "在 “The ___ is playing with a ___.” 中，若要表達「男孩玩玩具」，應填哪組？",
+          "title": "讀題與線索",
+          "narration": "第一個空格需要主詞人物，第二個空格需要手裡拿著玩耍的物品，注意語意搭配。",
           "nodes": [
             {
-              "label": "題目句型",
+              "label": "題目",
               "text": "在 “The ___ is playing with a ___.” 中，若要表達「男孩玩玩具」，應填哪組？",
               "tone": "blue"
-            },
-            {
-              "label": "學習焦點",
-              "text": "綜合應用",
-              "tone": "gold"
             }
           ]
         },
         {
-          "title": "把句型位置和語意連起來",
+          "title": "綜合應用 · 找出推理依據",
           "narration": "boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。",
           "nodes": [
             {
-              "label": "句型依據",
+              "label": "綜合應用",
               "text": "boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。",
               "tone": "purple"
             }
           ]
         },
         {
-          "title": "用完整句意核對答案",
-          "narration": "核對答案：B｜boy；toy。boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。",
+          "title": "核對答案",
+          "narration": "B｜boy；toy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜boy；toy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "boy 表示男孩，toy 表示玩具，句意為男孩正在玩玩具。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜boy；toy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "",
-      "phonicsPatterns": [],
-      "phonicsWord": "",
-      "phonicsSound": "",
-      "phonicsSounds": [],
       "audioText": "The boy is playing with a toy.",
       "optionReview": [
         {
@@ -2745,6 +2566,10 @@
           "correct": false,
           "reason": "這組把兩個名詞順序顛倒；句子主詞應是 boy（男孩），受詞才是 toy（玩具）。"
         }
+      ],
+      "focusTerms": [
+        "boy 表示男孩",
+        "toy 表示玩具"
       ]
     }
   },
@@ -2819,71 +2644,44 @@
     },
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "要將 /ɔɪ/ 這個發音對應到拼字，哪個判斷最合理？",
       "concept": "綜合應用",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "要將 /ɔɪ/ 這個發音對應到拼字，哪個判斷最合理？",
+          "title": "讀題與線索",
+          "narration": "先辨認 /ɔɪ/ 音，再回想本課例字中 oi 和 oy 常出現的位置。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "要將 /ɔɪ/ 這個發音對應到拼字，哪個判斷最合理？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "綜合應用 · 比對字母與讀音",
           "narration": "oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "看題目中的例字",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "綜合應用",
               "text": "oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：A｜先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy。oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。",
+          "title": "核對答案",
+          "narration": "A｜先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "A｜先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "oi 常見於字中，oy 常見於字尾，但仍需依實際單字拼字確認。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "A｜先確認 /ɔɪ/ 音，再依字中或字尾位置判斷 oi／oy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi",
-        "oy"
-      ],
-      "phonicsWord": "",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "",
       "optionReview": [
         {
@@ -2910,6 +2708,16 @@
           "correct": false,
           "reason": "單字長短不能決定 /ɔɪ/ 的拼法；要檢查聲音及 oi 在字中、oy 常在字尾的拼字位置。"
         }
+      ],
+      "focusTerms": [
+        "oi 常見於字中",
+        "oy 常見於字尾",
+        "依實際單字拼字確認"
+      ],
+      "phonicsExamples": [],
+      "phonicsPatterns": [
+        "oi",
+        "oy"
       ]
     }
   },
@@ -2985,70 +2793,44 @@
     "audioText": "Joy has a toy.",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "短文出現 “Joy has a toy.”，讀者應辨識哪一個發音規則？",
       "concept": "綜合閱讀",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "短文出現 “Joy has a toy.”，讀者應辨識哪一個發音規則？",
+          "title": "讀題與線索",
+          "narration": "圈出例句裡出現的 Joy 與字尾同樣是 y 前面配 o 的單字，對應本課學過哪條規則？",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oy",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "短文出現 “Joy has a toy.”，讀者應辨識哪一個發音規則？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "綜合閱讀 · 比對字母與讀音",
           "narration": "Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "Joy",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "綜合閱讀",
               "text": "Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：D｜字尾 oy 發 /ɔɪ/。Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。",
+          "title": "核對答案",
+          "narration": "D｜字尾 oy 發 /ɔɪ/",
           "nodes": [
             {
               "label": "正確答案",
               "text": "D｜字尾 oy 發 /ɔɪ/",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "D｜字尾 oy 發 /ɔɪ/",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oy",
-      "phonicsPatterns": [
-        "oy"
-      ],
-      "phonicsWord": "Joy",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "Joy has a toy.",
       "optionReview": [
         {
@@ -3075,6 +2857,26 @@
           "correct": true,
           "reason": "Joy 和 toy 都使用 oy，發 /ɔɪ/ 音。"
         }
+      ],
+      "focusTerms": [
+        "Joy 和 toy",
+        "oy",
+        "/ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "Joy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "toy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oy"
       ]
     }
   },
@@ -3119,9 +2921,9 @@
       ],
       "whyCorrect": "coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
       "wrongOptionsReason": {
-        "A": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；happy 的目標發音為 /i/。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "C": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /ɔɪ/，因此這組不符合。",
-        "D": "選項中的單字發音為：happy 的目標發音為 /i/；coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。"
+        "A": "cow 發 /aʊ/、happy 字尾發 /i/，兩個字都不含本課的 /ɔɪ/ 音。",
+        "C": "boy 雖然含 /ɔɪ/，但同組的 cow 發 /aʊ/，並非兩個字都含 /ɔɪ/。",
+        "D": "coin 含 /ɔɪ/，但 happy 的字尾 y 發 /i/，整組沒有全部符合。"
       },
       "similarQuestion": {
         "prompt": "Which pair of words BOTH contain the /ɔɪ/ sound?",
@@ -3150,78 +2952,51 @@
     "audioText": "coin, cow, happy, boy",
     "learningAnimation": {
       "scene": "english-phonics",
-      "title": "把字母組合與實際發音連起來",
+      "title": "在 coin、cow、happy、boy 中，哪一組字含有本課的 /ɔɪ/ 音？",
       "concept": "綜合辨識",
       "stages": [
         {
-          "title": "先鎖定要聽辨的字母或字尾",
-          "narration": "在 coin、cow、happy、boy 中，哪一組字含有本課的 /ɔɪ/ 音？",
+          "title": "讀題與線索",
+          "narration": "仔細辨認哪一組「兩個字都有 /ɔɪ/」，排除混入 /aʊ/（cow）或 /i/（happy）的選項。",
           "nodes": [
             {
-              "label": "字母線索",
-              "text": "oi",
-              "tone": "blue"
-            },
-            {
-              "label": "題目任務",
+              "label": "題目",
               "text": "在 coin、cow、happy、boy 中，哪一組字含有本課的 /ɔɪ/ 音？",
-              "tone": "gold"
+              "tone": "blue"
             }
           ]
         },
         {
-          "title": "把字母組合放回例字中觀察",
+          "title": "綜合辨識 · 比對字母與讀音",
           "narration": "coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
           "nodes": [
             {
-              "label": "例字",
-              "text": "coin",
-              "tone": "purple"
-            },
-            {
-              "label": "發音／規則",
+              "label": "綜合辨識",
               "text": "coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
-              "tone": "blue"
+              "tone": "purple"
             }
           ]
         },
         {
-          "title": "用發音規則核對選項",
-          "narration": "核對答案：B｜coin、boy。coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
+          "title": "核對答案",
+          "narration": "B｜coin、boy",
           "nodes": [
             {
               "label": "正確答案",
               "text": "B｜coin、boy",
               "tone": "green"
-            },
-            {
-              "label": "判斷依據",
-              "text": "coin 的 oi 與 boy 的 oy 都代表 /ɔɪ/，cow 和 happy 的尾音不同。",
-              "tone": "gold"
             }
           ]
         }
       ],
       "answerText": "B｜coin、boy",
-      "formula": "",
-      "mathValues": [],
-      "phonicsPattern": "oi",
-      "phonicsPatterns": [
-        "oi",
-        "oy"
-      ],
-      "phonicsWord": "coin",
-      "phonicsSound": "ɔɪ",
-      "phonicsSounds": [
-        "ɔɪ"
-      ],
       "audioText": "coin, cow, happy, boy",
       "optionReview": [
         {
           "id": "A",
           "text": "cow、happy",
           "correct": false,
-          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；happy 的目標發音為 /i/。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "cow 發 /aʊ/、happy 字尾發 /i/，兩個字都不含本課的 /ɔɪ/ 音。"
         },
         {
           "id": "B",
@@ -3233,14 +3008,35 @@
           "id": "C",
           "text": "cow、boy",
           "correct": false,
-          "reason": "選項中的單字發音為：cow 的目標發音為 /aʊ/（ow）；boy 的目標發音為 /ɔɪ/（oy）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "boy 雖然含 /ɔɪ/，但同組的 cow 發 /aʊ/，並非兩個字都含 /ɔɪ/。"
         },
         {
           "id": "D",
           "text": "happy、coin",
           "correct": false,
-          "reason": "選項中的單字發音為：happy 的目標發音為 /i/；coin 的目標發音為 /ɔɪ/（oi）。題目要求的是 /ɔɪ/，因此這組不符合。"
+          "reason": "coin 含 /ɔɪ/，但 happy 的字尾 y 發 /i/，整組沒有全部符合。"
         }
+      ],
+      "focusTerms": [
+        "coin 的 oi",
+        "boy 的 oy",
+        "/ɔɪ/"
+      ],
+      "phonicsExamples": [
+        {
+          "word": "coin",
+          "pattern": "oi",
+          "sound": "ɔɪ"
+        },
+        {
+          "word": "boy",
+          "pattern": "oy",
+          "sound": "ɔɪ"
+        }
+      ],
+      "phonicsPatterns": [
+        "oi",
+        "oy"
       ]
     }
   }
